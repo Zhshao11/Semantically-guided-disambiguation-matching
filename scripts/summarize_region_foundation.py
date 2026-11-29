@@ -80,7 +80,20 @@ def summarize(cfg):
         max_difference=max(max_difference,abs(rmse-float(row['registration_rmse_px'])))
         assert (rmse<=3)==(row['success_3.0']=='True');checked+=1
     assert max_difference<1e-9
-    summary=dict(methods=metrics,paired=paired,verification=dict(valid_transform_rmse_checked=checked,max_absolute_rmse_difference=max_difference),
+    logs=[json.loads(l) for l in (root/'training/training.jsonl').read_text().splitlines()]
+    training_diagnostics={}
+    assert [r['step'] for r in logs]==list(range(1,5001))
+    for branch in ['region_learned','region_spatial']:
+        records=[r[branch] for r in logs]
+        assert not any(r['skipped'] for r in records)
+        values=np.array([r['loss'] for r in records]);assert np.isfinite(values).all()
+        components={k:np.array([r['gradient_components'][k] for r in records]) for k in records[0]['gradient_components']}
+        assert all(np.isfinite(v).all() for v in components.values())
+        training_diagnostics[branch]=dict(updates=len(records),first100_online_loss_mean=float(values[:100].mean()),last100_online_loss_mean=float(values[-100:].mean()),final_alpha=records[-1]['alpha'],
+            max_bias_observed=max(r['bias_max'] for r in records),max_empty_slots={side:max(r[side]['empty_slots'] for r in records) for side in ['optical','sar']},
+            gradient_norm_range={k:[float(v.min()),float(v.max())] for k,v in components.items()},interpretation='online changing batches and transforms; not fixed-set generalization comparison')
+    save_json(root/'training_diagnostics.json',training_diagnostics)
+    summary=dict(methods=metrics,paired=paired,training=training_diagnostics,verification=dict(valid_transform_rmse_checked=checked,max_absolute_rmse_difference=max_difference),
         scope='OS fixed validation development,synthetic-label-relative; one paired training seed; family isolation does not certify geographic independence',OS_test_evaluated=False,UBC_evaluated=False)
     save_json(root/'registration_summary.json',summary);save_csv(root/'paired_family_changes.csv',family_rows);save_csv(root/'stage_timings.csv',stages)
     write_report(root,cfg,summary)
@@ -101,6 +114,7 @@ def write_report(root,cfg,s):
     lines+=['',f"正式训练每支5000步，batch16，全部144查询、1024目标位置；AdamW学习率1e-3恒定，weight_decay1e-4、betas(0.9,0.999)，裁剪1.0。配对种子{cfg['training']['seed']}，实际批次和epoch增强共享，全部共同参数相同初值且独立存储。仅新增区域参数入优化器。全有效查询均值稠密8px正邻域概率质量损失，无辅助项及额外温度。每1000步保存全状态，5000固定终点，不使用验证选步数。",'',
         '原结构前端、第一个预登记上下文种子的5000步权重、共享局部精定位器及全部几何选择／拒配规则冻结。训练直接调用区域模块与稠密损失；run_matching仅用于无梯度评价。原图源掩码查询有效性契约不变，无区域证据时回退原4结构。区域槽不代表语义类别，mask不是SAR物理可见性。','',
         '学习分配41217个参数，固定空间分配24705个参数；后者移除内容分配头，保留相同局部空间先验及其余区域投影、兼容、路由强度训练。这是指定机制消融，不是等参数容量对照。','',
+        *[f"{branch}：末步α={s['training'][branch]['final_alpha']:.6f}；全程梯度有限；最大空槽数（光学/SAR）={s['training'][branch]['max_empty_slots']['optical']}/{s['training'][branch]['max_empty_slots']['sar']}。" for branch in ['region_learned','region_spatial']], '',
         '## 完整配准主结果','',
         '固定952对／238个来源family；4路分别独立运行同一冻结完整匹配链路，计时顺序循环轮换，warmup不计入。成功判据是有效GT重叠域17×17探针映射RMSE≤3px；分母包含全部拒配和错误估计。','',
         '| 方法 | 成功≤3px | 总失败（含拒配） | 未输出估计 | 有效估计RMSE中位数/P95 | 平均耗时ms | 候选@4≤8px |','| --- | ---: | ---: | ---: | ---: | ---: | ---: |']

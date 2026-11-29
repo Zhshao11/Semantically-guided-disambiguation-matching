@@ -94,6 +94,7 @@ def evaluate(run_cfg):
         if pair%50==0:
             save_json(out/'progress.json',dict(pairs_completed=pair+1,total_pairs=len(view)))
             print(json.dumps(dict(stage='evaluate',pair=pair+1,total=len(view),last_method=method)),flush=True)
+    save_json(out/'progress.json',dict(pairs_completed=len(view),total_pairs=len(view),completed=True))
     save_csv(out/'per_pair.csv',rows);save_csv(out/'timings.csv',timings);save_jsonl(out/'transforms.jsonl',matrices)
     keys=[k for k in queries[0] if k not in ['sample_id','method']]
     np.savez_compressed(out/'queries.npz',sample_id=np.array([r['sample_id'] for r in queries]),method=np.array([r['method'] for r in queries]),**{k:np.stack([r[k] for r in queries]) for k in keys})
