@@ -1,5 +1,7 @@
 # Semantically Guided Disambiguation Matching
 
+区域路由审查补测已完成：[不规则源掩码与区域返回点数值核验](artifacts/structure_region_routing_followup_20261129/REVIEW_REPORT_zh.md)。新回归复现旧版关闭路径的额外拒配，已改为基座显式传入原图源点`source_query_valid`，粗分配支持只决定区域证据是否可用；局部证据不足不额外拒配，完全无区域证据时回退零偏置。另用不同的两个批次、手工归属与兼容矩阵，独立逐项核验`A_o C A_sᵀ`、有效目标均值、tanh偏置和融合分数。123项全套测试通过（25项区域测试），仍为待审查代码，未训练、无参数更新。
+
 新增[结构区域路由v1：待用户代码审查](docs/structure_region_routing_review.md)，配置入口为[`configs/structure_region_routing.json`](configs/structure_region_routing.json)。内部执行局部软点→64区域槽→完整跨图兼容→点级有界偏置，外部仍输出每源点4个具体候选；区域信息只作分析，不接入现有精定位／选择／拒配／几何估计。固定空间软分配消融同步实现，phi/W/alpha初值与学习分配版相同。
 
 **本次未训练、未启动效果实验，等待用户审查固定提交。** 118项测试通过，其中20项区域专项测试覆盖归一化、空槽、全无效输入、掩码、坐标、非零新分支梯度、原结构关闭回退、去重／耗尽及共用下游回归。合成数值审计仅做前向和backward：`optimizer_steps=0`、`parameter_updates=0`，未读真实数据，未导出模型权重。审计见[代码交付报告](artifacts/structure_region_routing_review_20261129/REVIEW_REPORT_zh.md)，不构成机制有效性证据。

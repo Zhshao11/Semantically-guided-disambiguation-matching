@@ -37,6 +37,12 @@
     "routing_off": "explicit original4structure spatial_candidates path, not a2+2 equivalence assumption",
     "analysis_only": "assignments, region descriptors/masses/validity, compatibility, dense routing and bias, candidate origin/fused score; never new downstream features"
   },
+  "source_validity_contract": {
+    "foundation": "explicit source_query_valid from sample_support(original_source_mask,X,image_hw); identical A/B/R query eligibility",
+    "region_evidence": "partial coarse assignments renormalized; missing all coarse assignment support gives zero routing bias, not additional rejection",
+    "standalone_compatibility": "when source_query_valid omitted, conservative complete coarse-mask support remains a fallback; cannot reconstruct native holes from a coarse mask",
+    "analysis": ["source_valid", "coarse_source_valid", "routing_source_valid"]
+  },
   "loss": {
     "name": "dense_GT_neighborhood_probability_mass",
     "positive_radius_original_px": 8.0,

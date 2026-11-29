@@ -23,7 +23,8 @@ def generate_candidates(model,context,pyramid,projection,source_support,target_s
             raise ValueError('Learned vs fixed-spatial region method does not match the supplied module')
         mo=sample_support(source_support,model.target_pixel_xy,model.image_hw).reshape(-1,*model.feature_hw)
         ms=target_valid.reshape(-1,*model.feature_hw)
-        output=region_router(pyramid['optical8'],pyramid['sar8'],model.source_pixel_xy[None].expand(len(source_support),-1,-1),mo,ms,pyramid['scores'])
+        query_valid=sample_support(source_support,model.source_pixel_xy,model.image_hw)
+        output=region_router(pyramid['optical8'],pyramid['sar8'],model.source_pixel_xy[None].expand(len(source_support),-1,-1),mo,ms,pyramid['scores'],source_query_valid=query_valid)
         return dict(indices=output['candidate_indices'],pixel_xy=output['candidate_xy'],valid=output['candidate_valid'],
             scores=output['candidate_score'],region_analysis=output)
     original=spatial_candidates(pyramid['scores'],target_valid,model.target_pixel_xy,count=4,nms_radius_px=24)

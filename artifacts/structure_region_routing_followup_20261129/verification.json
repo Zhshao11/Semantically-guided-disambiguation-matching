@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "base_commit": "4dcce89c0232e4b6207c8a010f3248367ca77a6f",
+  "training_started": false,
+  "optimizer_steps": 0,
+  "parameter_updates": 0,
+  "tests_passed": 123,
+  "region_tests": 25,
+  "prior_failure_reproduced": true,
+  "prior_irregular_candidate_valid_mismatches": 16,
+  "prior_extra_rejected_queries": 4,
+  "native_query_validity_explicit": true,
+  "partial_region_evidence_renormalized": true,
+  "no_region_evidence_zero_bias_structural_fallback": true,
+  "controlled_local_evidence_test_returns_valid_identity_affine": true,
+  "actual_frozen_front_refiner_regression_passed": true,
+  "independent_two_batch_region_point_formula_passed": true,
+  "run_matching_AST_unchanged": true,
+  "unchanged_file_sha256": {
+    "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+    "sdgm/semantic_supplement.py": "101ec3d38b7278ae578c3d1131df2fd84f6d6012004eea6c0a35076800f10274"
+  },
+  "original_dataset_read": false,
+  "validation_or_test_evaluated": false,
+  "new_model_checkpoint_written": false,
+  "final_numerical_audit": "final_numerical/numerical_review.json",
+  "missing_region_evidence_exact_original4_fallback": true
+}

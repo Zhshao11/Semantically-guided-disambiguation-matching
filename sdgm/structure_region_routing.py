@@ -103,16 +103,18 @@ class StructuralRegionRouter(nn.Module):
         safe=torch.where(finite[...,None],xy,torch.zeros_like(xy))
         field=regions['assignment'].transpose(1,2).reshape(len(xy),-1,*source_mask.shape[-2:])
         # Same half-pixel / align_corners=False / border feature extension as
-        # existing native-map sampling. In-image queries require all sampled
-        # mask contributors valid; out-of-image queries never become valid.
+        # existing native-map sampling. Coarse support is a conservative
+        # standalone validity fallback, not native query eligibility when the
+        # foundation supplies that contract explicitly. Partial assignments
+        # remain usable after renormalization; no evidence stays exactly zero.
         a=sample_native_map(field,safe,self.image_hw).transpose(1,2)
         support=sample_native_map(source_mask[:,None].to(a.dtype),safe,self.image_hw)[:,0]
         valid=inside&(support>=1-1e-6)
         a=a/a.sum(-1,keepdim=True).clamp_min(1e-8)
-        return a*valid[...,None],valid
+        return a*inside[...,None],valid
 
     def forward(self,F_o,F_s,X,mask_o,mask_s,S_struct,*,routing_enabled=True,
-                return_candidate_descriptors=False,semantic_o=None,semantic_s=None):
+                return_candidate_descriptors=False,semantic_o=None,semantic_s=None,source_query_valid=None):
         if semantic_o is not None or semantic_s is not None:
             raise NotImplementedError('v1 uses structural features only; semantic inputs require a separately reviewed extension')
         if F_o.ndim!=4 or F_s.ndim!=4 or F_o.shape[:2]!=F_s.shape[:2] or F_o.shape[1]!=self.channels:
@@ -124,7 +126,17 @@ class StructuralRegionRouter(nn.Module):
         if S_struct.shape!=(len(F_o),X.shape[1],F_s.shape[-2]*F_s.shape[-1]):
             raise ValueError('S_struct must cover ALL target grid positions')
         optical=self.optical(F_o.detach(),mask_o);sar=self.sar(F_s.detach(),mask_s)
-        a_source,source_valid=self.sample_source_assignment(optical,X,mask_o)
+        a_source,coarse_source_valid=self.sample_source_assignment(optical,X,mask_o)
+        if source_query_valid is None:
+            source_valid=coarse_source_valid
+        else:
+            if source_query_valid.shape!=X.shape[:2] or source_query_valid.dtype!=torch.bool or source_query_valid.device!=X.device:
+                raise ValueError('Explicit source_query_valid must be boolean BxN on the input device')
+            extent=X.new_tensor([self.image_hw[1]-1,self.image_hw[0]-1])
+            inside=torch.isfinite(X).all(-1)&(X>=0).all(-1)&(X<=extent).all(-1)
+            source_valid=source_query_valid.detach()&inside
+        a_source=a_source*source_valid[...,None]
+        routing_source_valid=source_valid&(a_source.sum(-1)>1e-8)
         target_valid=mask_s.flatten(1)
         support=source_valid[...,None]&target_valid[:,None]
         base=torch.where(support,S_struct.detach(),torch.zeros_like(S_struct))
@@ -156,8 +168,13 @@ class StructuralRegionRouter(nn.Module):
                 original[key]=torch.cat([original[key],original[key].new_full((*base.shape[:2],missing),fill)],-1)
             original['pixel_xy']=torch.cat([original['pixel_xy'],target_xy.new_zeros((*base.shape[:2],missing,2))],-2)
         if enabled:
-            chosen=supplement_from_full_grid(original,finite_mixed,target_valid,target_xy,radius=self.nms_radius_px)
+            fused=supplement_from_full_grid(original,finite_mixed,target_valid,target_xy,radius=self.nms_radius_px)
+            # A native-valid point can have no coarse regional evidence.
+            # Explicit per-query structural fallback avoids relying on 2+2
+            # equivalence when its residual is identically zero.
+            chosen={key:torch.where(routing_source_valid[(...,)+(None,)*(value.ndim-2)],value,original[key]) for key,value in fused.items()}
             provenance=torch.tensor([0,0,1,1],device=F_s.device).view(1,1,4).expand_as(chosen['indices']).clone()
+            provenance=torch.where(routing_source_valid[...,None],provenance,torch.zeros_like(provenance))
         else:
             # Exact original API call; do NOT assume 2+2 equals 4 under ties.
             chosen=original;provenance=torch.zeros_like(chosen['indices'])
@@ -172,6 +189,7 @@ class StructuralRegionRouter(nn.Module):
             mixed_scores=mixed,base_scores=base.masked_fill(~support,-torch.inf),routing_scores=routing,routing_mean=mean,
             routing_bias=bias,alpha=self.strength,alpha_max=self.alpha_max,
             source_valid=source_valid,target_valid=target_valid,source_assignment=a_source,
+            routing_source_valid=routing_source_valid,coarse_source_valid=coarse_source_valid,
             optical_regions=optical,sar_regions=sar,compatibility=compatibility,compatibility_valid=pair_valid)
         if return_candidate_descriptors:
             safe_feature=torch.where(mask_s[:,None],F_s.detach(),torch.zeros_like(F_s))

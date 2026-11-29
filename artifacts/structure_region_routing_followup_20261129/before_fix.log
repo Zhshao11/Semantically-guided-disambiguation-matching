@@ -1,0 +1,30 @@
+F.                                                                       [100%]
+=================================== FAILURES ===================================
+___ test_irregular_native_masks_continuous_queries_closed_routing_matches_A ____
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x791317d9e050>
+
+    def test_irregular_native_masks_continuous_queries_closed_routing_matches_A(monkeypatch):
+        cfg,model,refiner,regional,image,ss,ts,pyramid=irregular_source_fixture(monkeypatch)
+        native=sample_support(ss,model.source_pixel_xy,(256,256))[0]
+        # Witnesses: a coarse-support hole, boundary gap, image-edge gap and a
+        # native-valid island with no valid surrounding coarse assignment samples.
+        assert native[7:11].all() and not native[11:13].any()
+        a=run_matching(model,torch.nn.Identity(),refiner,None,image,image,ss,ts,'A',cfg)
+        r=run_matching(model,torch.nn.Identity(),refiner,None,image,image,ss,ts,'R',cfg,region_router=regional)
+>       np.testing.assert_array_equal(r['candidate_valid'],a['candidate_valid'])
+E       AssertionError:
+E       Arrays are not equal
+E
+E       Mismatched elements: 16 / 64 (25%)
+E        ACTUAL: array([[ True,  True,  True,  True],
+E              [ True,  True,  True,  True],
+E              [ True,  True,  True,  True],...
+E        DESIRED: array([[ True,  True,  True,  True],
+E              [ True,  True,  True,  True],
+E              [ True,  True,  True,  True],...
+
+tests/test_structure_region_routing.py:313: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_structure_region_routing.py::test_irregular_native_masks_continuous_queries_closed_routing_matches_A
+1 failed, 1 passed, 20 deselected in 1.42s

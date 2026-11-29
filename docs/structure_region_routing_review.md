@@ -31,7 +31,9 @@
 
 区域向量分别经过独立`W_o/W_s:64→64`，L2归一化后计算完整`64×64`余弦兼容矩阵。唯一有效性屏蔽来自空槽；没有同编号对应假设、跨图空间距离限制、跨图硬top-k或一一匹配。
 
-源点归属由源分配图双线性采样，沿用现有`align_corners=False`和特征边界延拓。原图坐标映射到32网格为`(x-3.5)/8`；普通图内边界点可以读取边界特征，但越出原图或采样涉及无效源支持的点仍无效。采样后归属再次按R归一化，避免插值舍入造成和偏离1。
+源点归属由源分配图双线性采样，沿用现有`align_corners=False`和特征边界延拓。原图坐标映射到32网格为`(x-3.5)/8`。**基座显式传入`source_query_valid=sample_support(原图源掩码,X,image_hw)`，与原A路径相同；不能用粗分配图插值支持另行决定源点是否可匹配。** 越界或非有限坐标仍无效。
+
+部分粗分配支持插值后，沿R重新归一化；完全没有粗分配证据的原图有效点仍可检索，区域分配与偏置为0，退回基础结构分数。分析中`source_valid`表示源点可匹配，`routing_source_valid`表示可取得区域证据，`coarse_source_valid`保留完整粗支持的保守诊断。若单独调用模块且省略`source_query_valid`，保留粗mask完整插值支持作为兼容兜底；只有粗mask不能还原原图孔洞，接入基座或新的trainer时必须显式传入原图查询有效性。
 
 点对支持为`A_o(X) @ C @ A_s.transpose(1,2)`，覆盖全部目标位置。这里只是区域对点的搜索偏好；候选位置始终是目标粗网格的具体像素坐标，不用锚点中心替代。
 
@@ -53,7 +55,8 @@
 ## 4. 外部候选四槽契约
 
 ```python
-output = router(F_o, F_s, X, mask_o, mask_s, S_struct)
+output = router(F_o, F_s, X, mask_o, mask_s, S_struct,
+                source_query_valid=native_query_valid)
 # output['candidate_xy']:    B,N,4,2
 # output['candidate_score']: B,N,4 —— 原基础结构logit
 # output['candidate_valid']: B,N,4
@@ -71,7 +74,8 @@ output = router(F_o, F_s, X, mask_o, mask_s, S_struct)
 
 ```python
 from sdgm.structure_region_routing import retrieval_mass_loss
-out = router(F_o, F_s, X, mask_o, mask_s, S_struct)
+out = router(F_o, F_s, X, mask_o, mask_s, S_struct,
+             source_query_valid=native_query_valid)
 loss, status = retrieval_mass_loss(out, geometry['positive'], geometry['supervised'])
 # 正集合必须由现有8原图像素规则生成；geometry仅到这里。
 if status['skip_update']:
@@ -109,7 +113,9 @@ result = run_matching(model, context, shared_refiner, projection,
 
 ## 7. 本轮已做与待批准事项
 
-本轮专项测试覆盖独立NumPy分配/聚合/损失、空槽、掩码外值、全无效输入、坐标插值、非零新分支梯度、冻结输入无梯度、稠密监督、原结构旁路、去重和耗尽、关闭精确回退、远处兼容区域检索以及完整共用下游回归。
+专项测试覆盖独立NumPy分配/聚合/损失、空槽、掩码外值、全无效输入、坐标插值、非零新分支梯度、冻结输入无梯度、稠密监督、原结构旁路、去重和耗尽、关闭精确回退、远处兼容区域检索以及完整共用下游回归。
+
+后续补测复现了旧提交在不规则原图源mask下的真实差异，现已修复。新增测试包括：源/目标内部孔洞和边界缺口、缺口附近连续查询、无粗证据的原图有效小岛；关闭路由后候选有效性、有效候选坐标、最终采纳点和几何结果一致。受控局部证据用例要求两路均得到有效单位仿射，另有真实冻结前端/局部头的回归。双批次手工分配和余弦兼容矩阵逐项独立核验`A_o C A_sᵀ`、有效目标均值、tanh偏置及融合分数，不依赖最终选峰判断正确性。
 
 合成审计命令只有前向与一次backward，没有optimizer、数据集读取、训练循环或checkpoint导出：
 
