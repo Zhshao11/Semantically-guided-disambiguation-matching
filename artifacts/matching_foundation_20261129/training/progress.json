@@ -1,0 +1,27 @@
+{
+  "step": 2000,
+  "loss": 9.248998641967773,
+  "gradient_norm": 2.2053661346435547,
+  "details": {
+    "A": {
+      "stage4_positive": 70,
+      "stage2_positive": 38,
+      "capture": 70,
+      "quality_positives": 22,
+      "quality_negatives": 270,
+      "coordinate": 4.859529972076416,
+      "quality": 0.650292694568634,
+      "local_error_mean": 4.646655559539795
+    },
+    "B": {
+      "stage4_positive": 71,
+      "stage2_positive": 39,
+      "capture": 71,
+      "quality_positives": 23,
+      "quality_negatives": 269,
+      "coordinate": 4.887625694274902,
+      "quality": 0.6040887832641602,
+      "local_error_mean": 4.635659217834473
+    }
+  }
+}

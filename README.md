@@ -1,6 +1,33 @@
 # Semantically Guided Disambiguation Matching
 
-最新完成[冻结前端上下文描述子的正式三配对种子比较](artifacts/os_context_formal_20261127/REPORT_zh.md)。四组均从新头及空AdamW开始，每组每种子固定5,000次更新；首种子四组全部完成并通过工程验收后，再完成其余两种子。第30轮结构、DINO/32原型及KL续训总10,000步SAR头全冻结，同一种子四组共享初始化、样本顺序与增强。未按验证选步数，最终测试继续封存。
+最新完成[完整匹配基座与A/B开发回归](artifacts/matching_foundation_20261129/REPORT_zh.md)，接口见[匹配基座说明](docs/matching_foundation.md)。两路仅候选生成不同：A原4结构，B首2结构＋2结构上下文。其余共用多候选仿射解释、实际stride4/stride2局部证据与连续偏移、选择/拒配、鲁棒估计及SAR重采样。粗阶段保留最多8个几何解释，全部4候选精定位后才最终选择；共享精定位器在两路真实候选上等权训练一个版本。
+
+| 固定952对开发验证 | A | B |
+| --- | ---: | ---: |
+| 候选覆盖@8px | 60.1276% | 64.8696% |
+| 配准成功率（探针RMSE≤3px） | 39.8109%（379） | 40.9664%（390） |
+| 未输出估计 | 39 | 47 |
+| 条件配准RMSE中位数/P95 | 3.5429/11.8250px | 3.4775/10.2294px |
+| 每对含重采样均值耗时 | 0.1190s | 0.1247s |
+
+**功能链路已跑通，候选收益尚未稳定转化为最终配准收益。** B成功新增69、丢失58，净增11对；3px成功率差+1.1555个百分点，family配对95%区间[−1.1555,+3.4664]跨0。新增粗覆盖查询中1,567个有3px精定位候选，355个被最终选对，说明当前共享定位/选择仍有明显瓶颈。单对推理相对历史batch4有浮点argmax近似并列差异，A覆盖少1个查询，已独立记录。
+
+98项单测通过，相同候选下A/B共用下游逐项一致；1904行结果和全部探针RMSE独立复算通过。**当前原生256、OS合成仿射、1/2/3/5px门槛均为开发回归设置；新论文正式数据集、方法及评价协议待确认，OS最终测试和UBCv2继续封存。**
+
+```bash
+export PYTHONPATH=.
+# 新运行需修改config的output，脚本拒绝覆盖。
+.venv/bin/python scripts/run_matching_foundation.py --phase smoke
+.venv/bin/python scripts/run_matching_foundation.py --phase train
+.venv/bin/python scripts/run_matching_foundation.py --phase pilot
+.venv/bin/python scripts/run_matching_foundation.py --phase evaluate
+.venv/bin/python scripts/summarize_matching_foundation.py
+.venv/bin/python scripts/verify_matching_foundation.py
+# 单对推理，无GT；实际无效区须显式提供mask，零像素不默认无效。
+.venv/bin/python scripts/match_image_pair.py --optical optical.png --sar sar.png --output pair_result
+```
+
+此前完成[冻结前端上下文描述子的正式三配对种子比较](artifacts/os_context_formal_20261127/REPORT_zh.md)。四组均从新头及空AdamW开始，每组每种子固定5,000次更新；首种子四组全部完成并通过工程验收后，再完成其余两种子。第30轮结构、DINO/32原型及KL续训总10,000步SAR头全冻结，同一种子四组共享初始化、样本顺序与增强。未按验证选步数，最终测试继续封存。
 
 | 验证2结构＋2描述子@4 | 种子2026112706 | 种子2026112707 | 种子2026112708 | 三种子均值 |
 | --- | ---: | ---: | ---: | ---: |

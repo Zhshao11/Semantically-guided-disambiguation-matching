@@ -1,0 +1,50 @@
+{
+  "completed": true,
+  "development_only": true,
+  "formal_paper_protocol_confirmed": false,
+  "shared_refiner_steps": 2000,
+  "evaluation_pairs": 952,
+  "methods": [
+    "A",
+    "B"
+  ],
+  "tests_passed": 98,
+  "one_shared_checkpoint_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "verification": {
+    "passed": true,
+    "identical_candidates_identical_downstream_outputs": true,
+    "one_shared_checkpoint_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "frozen_sources_unchanged": true,
+    "no_GT_forward_input": true,
+    "formal_paper_protocol_confirmed": false,
+    "OS_test_evaluated": false,
+    "UBC_evaluated": false,
+    "evaluation_pairs": 952,
+    "evaluation_method_rows": 1904,
+    "independent_candidate_selection_and_success_counts": true,
+    "same_first2_structural_candidates": true,
+    "same_GT_queries_and_masks": true,
+    "independent_registration_RMSE_recomputed": true,
+    "failures_kept_in_denominator": true
+  },
+  "implementation_sha256": {
+    "configs/matching_foundation.json": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+    "sdgm/matching_foundation.py": "b17a3e795d5951fdf28bfb151e9eaa342d0a4c32028941967c8d48f68ebfd117",
+    "scripts/run_matching_foundation.py": "8c024a16ef21eb0074c5bb5c33dbebee544b0f83df4555694986a16af97240c1",
+    "scripts/summarize_matching_foundation.py": "afe32490cd2673d1c8cc52d653ff86ea4db3bb7aafc2e00c3ef3acbc4c974186",
+    "scripts/verify_matching_foundation.py": "8af4105926523dc579276040ba20726fc206ef78f3938946696d5f1cde72aae4",
+    "scripts/match_image_pair.py": "fa4bdbe44de1ac8d032ff4cbf55ac48a063ca52126ce7a4571a5d5c3bc08be2f",
+    "tests/test_matching_foundation.py": "c9793abc0d56bd241df5c67844702a45ae4743db607b38eeb5fea38c05d8f1db",
+    "docs/matching_foundation.md": "b9eee423f90e5de166277b6830fd45015ddd2bb1d6c51e98ac87a975d8d947a7"
+  },
+  "environment": {
+    "python": "3.10.20",
+    "torch": "2.11.0+cu128",
+    "GPU": "NVIDIA GeForce RTX 5090",
+    "cuda_device": 6
+  },
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}

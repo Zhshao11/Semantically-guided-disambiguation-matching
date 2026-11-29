@@ -1,0 +1,12 @@
+{
+  "A": {
+    "changed_candidate_slots": 615,
+    "changed_queries": 391,
+    "note": "batch1 complete pipeline vs historical batch4 descriptor evaluation; unchanged weights/coordinates/rules; boundary argmax rounding can change slots"
+  },
+  "B": {
+    "changed_candidate_slots": 410,
+    "changed_queries": 254,
+    "note": "batch1 complete pipeline vs historical batch4 descriptor evaluation; unchanged weights/coordinates/rules; boundary argmax rounding can change slots"
+  }
+}

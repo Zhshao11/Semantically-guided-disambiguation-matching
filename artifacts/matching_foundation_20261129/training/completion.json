@@ -1,0 +1,17 @@
+{
+  "completed": true,
+  "steps": 2000,
+  "fresh_model_and_optimizer": true,
+  "one_shared_A_B_head": true,
+  "initial_digest": "07681300805def75dba7a84be7111441d9a00ec35aa55caeeebd920b814107b2",
+  "schedule_digest": "4a86b95458eb1e5bb5c4b3613e7855f7682604d2a44577b3be0e26de4c80e7a6",
+  "frozen_before_after": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1"
+  },
+  "checkpoint_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "wall_seconds": 88.13204092299566,
+  "peak_allocated_mib": 160.97705078125,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}

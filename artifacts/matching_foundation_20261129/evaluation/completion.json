@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "pairs": 952,
+  "methods": [
+    "A",
+    "B"
+  ],
+  "same_shared_refiner_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "shared_weights_windows_iterations_and_rejection": true,
+  "parameters_unchanged_during_evaluation": true,
+  "affine_development_regression_only": true,
+  "formal_paper_protocol_confirmed": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}

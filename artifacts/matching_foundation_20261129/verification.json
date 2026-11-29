@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "identical_candidates_identical_downstream_outputs": true,
+  "one_shared_checkpoint_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "frozen_sources_unchanged": true,
+  "no_GT_forward_input": true,
+  "formal_paper_protocol_confirmed": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false,
+  "evaluation_pairs": 952,
+  "evaluation_method_rows": 1904,
+  "independent_candidate_selection_and_success_counts": true,
+  "same_first2_structural_candidates": true,
+  "same_GT_queries_and_masks": true,
+  "independent_registration_RMSE_recomputed": true,
+  "failures_kept_in_denominator": true
+}

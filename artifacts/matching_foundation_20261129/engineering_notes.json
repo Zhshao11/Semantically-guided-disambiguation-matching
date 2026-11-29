@@ -1,0 +1,10 @@
+{
+  "pilot_first32_validation_pairs_fixed": true,
+  "no_retuning_after_pilot": true,
+  "initial_train_only_smoke_preserved_at": "reports/matching_foundation_20261129_initial_smoke",
+  "ambiguity_rejection_added_before_locked_shared_training": true,
+  "registered_valid_support_intersection_tightened": true,
+  "source_support_all_true_in_this_regression": true,
+  "registered_mask_tightening_did_not_change_this_regression_results": true,
+  "compressed_arrays_loaded_once_for_summary_performance_only": true
+}

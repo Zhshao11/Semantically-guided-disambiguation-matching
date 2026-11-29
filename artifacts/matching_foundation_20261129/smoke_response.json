@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "before": {
+    "loss": 12.053327083587646,
+    "capture_error": {
+      "A": 8.191040456295013,
+      "B": 8.180556654930115
+    }
+  },
+  "after": {
+    "loss": 9.832085609436035,
+    "capture_error": {
+      "A": 5.405910432338715,
+      "B": 5.458826541900635
+    }
+  },
+  "finite_gradients": true,
+  "frozen_unchanged": true,
+  "shared_equal_A_B_training": true,
+  "formal_will_reset": true,
+  "validation_used": false
+}
