@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "path": "REVIEW_REPORT_zh.md",
+      "bytes": 5292,
+      "sha256": "bc4603351c0d951a9a1df39bba15c6abdd98fa1251ccda04510935b8902623e6"
+    },
+    {
+      "path": "completion.json",
+      "bytes": 522,
+      "sha256": "436e2316994439618efeef32aa58edec1aa48ece0985fe520e4545ecbac17bb9"
+    },
+    {
+      "path": "final_check/numerical_review.json",
+      "bytes": 17844,
+      "sha256": "4ba86388a0e54ed9ae736f05f6c9b46411a3faaf15ed727d79bb9b25be567df9"
+    },
+    {
+      "path": "final_check/review_config.json",
+      "bytes": 4218,
+      "sha256": "cad381e419d7595dfc2c9ec61cc611e545d76aa9c475178e60b46603eeac56a5"
+    },
+    {
+      "path": "integration_static_verification.json",
+      "bytes": 711,
+      "sha256": "e25db07d20a530ee2daa73321e457aa050606ac853793a48c4bcba842c162e92"
+    },
+    {
+      "path": "numerical_review.json",
+      "bytes": 17844,
+      "sha256": "7b8684de8091d0cbb79905558fa0bda85007b9d81c776f515e322a3922ca22da"
+    },
+    {
+      "path": "review_config.json",
+      "bytes": 4218,
+      "sha256": "cad381e419d7595dfc2c9ec61cc611e545d76aa9c475178e60b46603eeac56a5"
+    },
+    {
+      "path": "tests/junit.xml",
+      "bytes": 16466,
+      "sha256": "700ee5156cb332306f7ea82ffe53ef6da240dd3a34a66401218f5d7917033518"
+    },
+    {
+      "path": "tests/pytest.log",
+      "bytes": 3338,
+      "sha256": "fcd7c800d44bc79b446540152845e1ea2fee8c64e88ec2324a4642a82bbf44d5"
+    }
+  ],
+  "training_started": false,
+  "optimizer_steps": 0,
+  "new_model_checkpoint_written": false,
+  "code_review_pending": true
+}

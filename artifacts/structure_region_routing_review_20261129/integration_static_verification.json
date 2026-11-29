@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "base_commit": "810f95ddd0aeff33d5c12b86ff8e515d91132892",
+  "original_A_B_generator_body_unchanged_except_dispatch_and_error_message": true,
+  "downstream_mathematical_body_AST_unchanged": true,
+  "original_downstream_result_fields_AST_unchanged": true,
+  "unchanged_file_sha256": {
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+    "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+    "sdgm/semantic_supplement.py": "101ec3d38b7278ae578c3d1131df2fd84f6d6012004eea6c0a35076800f10274"
+  }
+}

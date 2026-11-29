@@ -1,6 +1,19 @@
 # Semantically Guided Disambiguation Matching
 
-最新完成[完整匹配基座与A/B开发回归](artifacts/matching_foundation_20261129/REPORT_zh.md)，接口见[匹配基座说明](docs/matching_foundation.md)。两路仅候选生成不同：A原4结构，B首2结构＋2结构上下文。其余共用多候选仿射解释、实际stride4/stride2局部证据与连续偏移、选择/拒配、鲁棒估计及SAR重采样。粗阶段保留最多8个几何解释，全部4候选精定位后才最终选择；共享精定位器在两路真实候选上等权训练一个版本。
+新增[结构区域路由v1：待用户代码审查](docs/structure_region_routing_review.md)，配置入口为[`configs/structure_region_routing.json`](configs/structure_region_routing.json)。内部执行局部软点→64区域槽→完整跨图兼容→点级有界偏置，外部仍输出每源点4个具体候选；区域信息只作分析，不接入现有精定位／选择／拒配／几何估计。固定空间软分配消融同步实现，phi/W/alpha初值与学习分配版相同。
+
+**本次未训练、未启动效果实验，等待用户审查固定提交。** 118项测试通过，其中20项区域专项测试覆盖归一化、空槽、全无效输入、掩码、坐标、非零新分支梯度、原结构关闭回退、去重／耗尽及共用下游回归。合成数值审计仅做前向和backward：`optimizer_steps=0`、`parameter_updates=0`，未读真实数据，未导出模型权重。审计见[代码交付报告](artifacts/structure_region_routing_review_20261129/REVIEW_REPORT_zh.md)，不构成机制有效性证据。
+
+历史训练监测的结构logit标准差1.434693确定alpha上限0.143469，初始alpha0.0143469；来源哈希可核对，未用验证校准。新增候选的下游`candidate_score`仍是原结构logit，融合分数与来源单列；关闭路由显式走原4结构路径。未来审查通过后统一冻结下游比较原结构、既有上下文、学习区域和固定空间区域，以完整基座成功率／失败率／区间／耗时评估，不把区域槽叫语义区域。
+
+```bash
+export PYTHONPATH=.
+# 仅数值/接口审计；没有训练入口或优化器更新。
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -q tests/test_structure_region_routing.py
+.venv/bin/python scripts/audit_structure_region_routing.py --output reports/new_region_numerical_review
+```
+
+此前完成[完整匹配基座与A/B开发回归](artifacts/matching_foundation_20261129/REPORT_zh.md)，接口见[匹配基座说明](docs/matching_foundation.md)。两路仅候选生成不同：A原4结构，B首2结构＋2结构上下文。其余共用多候选仿射解释、实际stride4/stride2局部证据与连续偏移、选择/拒配、鲁棒估计及SAR重采样。粗阶段保留最多8个几何解释，全部4候选精定位后才最终选择；共享精定位器在两路真实候选上等权训练一个版本。
 
 | 固定952对开发验证 | A | B |
 | --- | ---: | ---: |

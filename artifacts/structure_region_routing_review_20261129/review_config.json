@@ -1,0 +1,98 @@
+{
+  "stage": "code_review_only_no_training_authorized",
+  "name": "structural_point_region_point_routing_v1",
+  "base_foundation_config": "configs/matching_foundation.json",
+  "frozen_base_commit": "810f95ddd0aeff33d5c12b86ff8e515d91132892",
+  "structural_checkpoint_sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+  "frozen_shared_refiner_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "score_scale_reference": {
+    "path": "artifacts/os_semantic_routing_20261126/routing_calibration.json",
+    "sha256": "e98deaf16dc3c6cf57b670626fa56ea024f7e75fffdea04636b370949148015b",
+    "field": "structural_within_query_rms_std",
+    "value": 1.4346930859021165,
+    "source": "existing fixed training monitor,116953queries,epoch30 structure; no validation calibration",
+    "base_score_definition": "L2-normalized128D descriptor dot product divided by original structural temperature0.1"
+  },
+  "module": {
+    "channels": 128,
+    "region_dim": 64,
+    "compatibility_dim": 64,
+    "anchor_hw": [
+      8,
+      8
+    ],
+    "neighbor_radius": 1,
+    "distance_weight": 1.0,
+    "mass_epsilon": 1e-06,
+    "image_hw": [
+      256,
+      256
+    ],
+    "reference_structural_std": 1.4346930859021165,
+    "max_residual_std_ratio": 0.1,
+    "initial_strength_fraction": 0.1,
+    "route_temperature": 0.1,
+    "nms_radius_px": 24.0
+  },
+  "candidate_contract": {
+    "count": 4,
+    "structural_prefix": 2,
+    "routing_fill": 2,
+    "score": "original structural logit at each selected target, including region-sourced slots; fused score separate",
+    "fill": "existing full-grid sequential NMS: next available fused maximum, no structural top-pool prescreen; never duplicate or relax24px radius; exhausted slots invalid",
+    "routing_off": "explicit original4structure spatial_candidates path, not a2+2 equivalence assumption",
+    "analysis_only": "assignments, region descriptors/masses/validity, compatibility, dense routing and bias, candidate origin/fused score; never new downstream features"
+  },
+  "loss": {
+    "name": "dense_GT_neighborhood_probability_mass",
+    "positive_radius_original_px": 8.0,
+    "reduction": "mean over all valid queries, same original structural retrieval convention",
+    "extra_temperature": "none; input structural logits already use original0.1 temperature",
+    "auxiliary_losses": [],
+    "empty_supervision": "finite differentiable zero with skip_update=True; future trainer must skip optimizer step"
+  },
+  "ablation": {
+    "methods_after_review": [
+      "A_4structure",
+      "B_2structure_2context",
+      "R_learned_region",
+      "R_fixed_spatial_region"
+    ],
+    "fixed_spatial": "content logits identically zero; same local distance prior and all remaining phi/W/alpha initialization copied from learned variant; no equal-area or correspondence constraints",
+    "capacity_scope": "fixed-spatial variant removes content heads; this requested ablation is not an equal-parameter control"
+  },
+  "freeze": [
+    "structural_front_and_statistics",
+    "existing_context_head",
+    "shared_refiner",
+    "geometric_selection_rejection_and_estimation"
+  ],
+  "trainable_after_approval": [
+    "content_assignment_heads_if_enabled",
+    "region_feature_phi",
+    "compatibility_W",
+    "raw_bounded_routing_strength"
+  ],
+  "future_evaluation": {
+    "primary": [
+      "RMSE<=3px_success",
+      "failure_including_abstention",
+      "paired_family_interval",
+      "timing"
+    ],
+    "diagnostics": [
+      "candidate_recall8px",
+      "region_mass_occupancy",
+      "assignment_entropy",
+      "empty_slots",
+      "routing_amplitude"
+    ],
+    "no_downstream_adaptation_in_v1": true,
+    "if_refiner_adapts": "train one shared version on all three candidate families and reevaluate all uniformly",
+    "status": "not_started_pending_user_review; development protocol only, final tests sealed"
+  },
+  "training_budget": "not_run_or_selected; agree protocol after user code review",
+  "audit_seed": 2026112905,
+  "audit_output": "reports/structure_region_routing_review_20261129",
+  "semantic_inputs": "reserved independent kwargs explicitly rejected in v1; regional slots do not establish semantic classes"
+}

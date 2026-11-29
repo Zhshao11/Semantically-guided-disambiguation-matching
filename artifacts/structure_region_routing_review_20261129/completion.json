@@ -1,0 +1,16 @@
+{
+  "completed_code_and_numerical_review": true,
+  "waiting_for_user_code_review": true,
+  "training_started": false,
+  "optimizer_steps": 0,
+  "parameter_updates": 0,
+  "new_checkpoint_written": false,
+  "real_dataset_read": false,
+  "effectiveness_experiment_started": false,
+  "tests_passed": 118,
+  "region_special_tests": 20,
+  "final_numerical_check": "final_check/numerical_review.json",
+  "static_integration_check": "integration_static_verification.json",
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}
