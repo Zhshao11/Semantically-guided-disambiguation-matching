@@ -1,0 +1,52 @@
+{
+  "output": "reports/structure_region_training_20261129",
+  "region_config": "configs/structure_region_routing.json",
+  "foundation_config": "configs/matching_foundation.json",
+  "input_code_commit": "eb78ae391cbce339ba32d5c83c76505a09dc11a9",
+  "authorization": "User explicitly authorized real-update smoke then paired learned/fixed regional training; supersedes review-only stage in historical region config",
+  "training": {
+    "seed": 2026112911,
+    "sampler_seed": 2026112912,
+    "steps": 5000,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gradient_clip": 1.0,
+    "scheduler": "constant",
+    "checkpoint_every": 1000,
+    "queries": "all unchanged144 source queries",
+    "augmentation": "existing OSFamilyDataset epoch-seeded affine, identical actual batch shared by both branches",
+    "loss": "unchanged dense regional retrieval_mass_loss,8px positives,global valid query mean; no extra temperature or auxiliary loss"
+  },
+  "smoke": {
+    "families": 32,
+    "batch_size": 4,
+    "steps": 100,
+    "resume_steps": 2,
+    "selection_seed": 2026112913,
+    "seed": 2026112914,
+    "resume_atol": 1e-07,
+    "resume_rtol": 1e-06,
+    "augmentation": "fixed existing epoch1 transforms; training-only; formal run resets all region parameters and optimizers"
+  },
+  "evaluation": {
+    "methods": [
+      "A",
+      "B",
+      "R",
+      "R_fixed"
+    ],
+    "split": "unchanged fixed952 validation pairs,238 source families",
+    "primary": "synthetic-label-relative registration probe RMSE<=3px,all attempted pairs denominator including rejection",
+    "timing": "same frozen full pipeline,4-method cyclic execution order,warmup excluded",
+    "bootstrap_seed": 2026112915,
+    "bootstrap_replicates": 2000,
+    "endpoint": "fixed5000 steps,no validation selection",
+    "training_seeds": "one paired seed; family intervals do not quantify training randomness"
+  },
+  "sealed": "OS final test and UBCv2 not accessed; current validation is development regression,not confirmed paper protocol"
+}

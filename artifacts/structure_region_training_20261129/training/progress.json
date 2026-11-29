@@ -1,0 +1,65 @@
+{
+  "elapsed_this_invocation_seconds": 230.1284616040066,
+  "step": 5000,
+  "epoch": 11,
+  "region_learned": {
+    "skipped": false,
+    "loss": 1.6228201389312744,
+    "valid_queries": 1979,
+    "empty_positive": 250,
+    "gradient_norm": 0.02037058211863041,
+    "gradient_components": {
+      "phi_optical": 0.015670861684981,
+      "phi_sar": 0.01203122560480877,
+      "compatibility_optical": 0.002056053536362491,
+      "compatibility_sar": 0.0017023979830162203,
+      "assignment_optical": 0.000699602019473016,
+      "assignment_sar": 0.0009818218734562979,
+      "strength": 0.004006914794445038
+    },
+    "alpha": 0.13349543511867523,
+    "bias_rms": 0.11485414206981659,
+    "bias_max": 0.13349543511867523,
+    "optical": {
+      "entropy": 1.1648502349853516,
+      "empty_slots": 0,
+      "occupancy_min": 4.946813533024397e-06,
+      "occupancy_max": 0.05560237541794777
+    },
+    "sar": {
+      "entropy": 1.5245308876037598,
+      "empty_slots": 0,
+      "occupancy_min": 0.00017536667292006314,
+      "occupancy_max": 0.04741410166025162
+    }
+  },
+  "region_spatial": {
+    "skipped": false,
+    "loss": 1.6371814012527466,
+    "valid_queries": 1979,
+    "empty_positive": 250,
+    "gradient_norm": 0.02100508101284504,
+    "gradient_components": {
+      "phi_optical": 0.018429296972685135,
+      "phi_sar": 0.00863685655420332,
+      "compatibility_optical": 0.003096005856348078,
+      "compatibility_sar": 0.0026902164398727407,
+      "strength": 0.003186940448358655
+    },
+    "alpha": 0.1331356018781662,
+    "bias_rms": 0.10724232345819473,
+    "bias_max": 0.1331356018781662,
+    "optical": {
+      "entropy": 1.7035492658615112,
+      "empty_slots": 0,
+      "occupancy_min": 0.014026828110218048,
+      "occupancy_max": 0.01730937324464321
+    },
+    "sar": {
+      "entropy": 1.7525484561920166,
+      "empty_slots": 0,
+      "occupancy_min": 0.0023740327451378107,
+      "occupancy_max": 0.02088693156838417
+    }
+  }
+}

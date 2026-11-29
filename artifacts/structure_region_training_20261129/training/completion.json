@@ -1,0 +1,36 @@
+{
+  "completed": true,
+  "steps_per_branch": 5000,
+  "seed": 2026112911,
+  "fresh_after_smoke": true,
+  "common_initial_digest": "1eefbf0a8bb5e8051dd38f5bcfb27eb6a37f90822731e93fdf557ea9f997c1be",
+  "shared_schedule_sha256": "eb20c0dd31e35f60d47a88f9d4d5c64c60ecfa289ccdfa4d145cee2d0c25f2c8",
+  "same_actual_batches_and_augmentations": true,
+  "frozen_before": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0"
+  },
+  "frozen_after": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0"
+  },
+  "frozen_source_sha256": {
+    "configs/matching_foundation.json": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+    "configs/structure_region_routing.json": "e3bd9f694ef94b704b4df3da1c7a9093eeae638eefa97364f7dbacdb79094e6d",
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/os_family_baseline_20261126/freeze_receipt.json": "3c037aab3c7ac39357a7b07095d7f0cc848b066af59d4a039ef171a33925f0c0"
+  },
+  "checkpoint_sha256": {
+    "region_learned": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+    "region_spatial": "b9781b0a49abd5199ce3a470a992331136c3b35b52d676f308d490c8e0347a1d"
+  },
+  "wall_seconds_this_invocation": 230.1733035510406,
+  "peak_allocated_mib": 278.86962890625,
+  "validation_used_for_training_or_selection": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}

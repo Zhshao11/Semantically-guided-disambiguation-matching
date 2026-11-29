@@ -1,0 +1,22 @@
+{
+  "input_git_commit": "eb78ae391cbce339ba32d5c83c76505a09dc11a9",
+  "source_sha256": {
+    "configs/structure_region_training.json": "ae5fa2c8f5168899762e18a0c803daac3a31d0ca720e3ed259543b2054c50658",
+    "configs/structure_region_routing.json": "e3bd9f694ef94b704b4df3da1c7a9093eeae638eefa97364f7dbacdb79094e6d",
+    "configs/matching_foundation.json": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+    "scripts/run_region_training.py": "26f929ce4b00fbf463ce48049a9b64bd338586bd323c68c64ac40ae058be1009",
+    "scripts/evaluate_region_foundation.py": "a36f07def3a7f71136fa41e3ecd6122f9a8c543480436df2467f16b36f3a152f",
+    "scripts/summarize_region_foundation.py": "85c44cc051a6bbe4cc2890441b79a4a84dace0641d06c040f5c18fbfdd7cd8dc",
+    "sdgm/structure_region_routing.py": "c9ec4ab6329bbf6bd276592009c7b789242fde43dcc66c1986fca15dc7f2ef6d",
+    "sdgm/region_routing_config.py": "bdc181bdb5b67e3c349342ce3d034b19edcea645ae4569c8a2d55fd90eb3d3e2",
+    "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca"
+  },
+  "python": "3.10.20",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "training_authorized": true,
+  "review_scope_expanded": false
+}

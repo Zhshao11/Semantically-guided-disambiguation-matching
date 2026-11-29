@@ -1,0 +1,95 @@
+{
+  "output": "reports/matching_foundation_20261129",
+  "context_config": "configs/os_context_descriptor.json",
+  "structure_context_checkpoint": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+  "structure_context_sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+  "candidate_policy": "A original4structure; B first2structure+2structure_context, original1024grid/144sources/24px sequentialNMS; downstream never uses heterogeneous generator scores or generator identity",
+  "context_endpoint_policy": "first preregistered context seed2706, fixed5000 endpoint, not selected by validation quality",
+  "geometry": {
+    "model": "affine development only",
+    "proposal_trials": 4096,
+    "coarse_threshold_px": 12.0,
+    "hypotheses": 8,
+    "diversity_px": 4.0,
+    "minimum_source_triangle_area": 32.0,
+    "minimum_linear_singular": 0.1,
+    "maximum_linear_singular": 10.0,
+    "fine_geometry_sigma_px": 4.0,
+    "selection_gate_px": 8.0,
+    "hypothesis_relative_margin": 0.01,
+    "final_trials": 2048,
+    "final_threshold_px": 3.0,
+    "minimum_inliers": 6,
+    "minimum_source_bbox_area_fraction": 0.05,
+    "irls_iterations": 3,
+    "seed": 2026112901
+  },
+  "refiner": {
+    "feature_scales": [
+      4,
+      2
+    ],
+    "channels": [
+      64,
+      32
+    ],
+    "projection_dim": 32,
+    "stage1_radius_px": 16,
+    "stage1_spacing_px": 4,
+    "stage2_radius_px": 4,
+    "stage2_spacing_px": 1,
+    "temperature": 0.1,
+    "continuous_residual_bound_px": 0.5,
+    "confidence_threshold": 0.5,
+    "chunk_queries": 48,
+    "interpretation": "local evidence from actual stride4/stride2 feature maps, learned soft coordinates plus bounded fine residual; no claim of native base-label precision"
+  },
+  "training": {
+    "seed": 2026112902,
+    "sampler_seed": 2026112903,
+    "batch_size": 4,
+    "queries_per_pair": 24,
+    "steps": 2000,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gradient_clip": 1.0,
+    "scheduler": "constant",
+    "capture_radius_px": 12.0,
+    "heatmap_sigma_px": [
+      2.0,
+      0.75
+    ],
+    "coordinate_weight": 0.25,
+    "confidence_weight": 0.5,
+    "correct_local_px": 3.0,
+    "source_policy": "same sampled source points for both complete candidate pools, equal A/B loss weighting; no GT candidate injection; only train split, original epoch affine augmentation",
+    "smoke_pairs": 32,
+    "smoke_steps": 200,
+    "reset_after_smoke": true
+  },
+  "development": {
+    "validation": "all fixed952 validation pairs, perturbations unchanged, never official test",
+    "primary_metric": "RMSE of estimated vs synthetic optical->SAR displacement on fixed17x17 source probes with valid GT overlap",
+    "success_thresholds_px": [
+      1.0,
+      2.0,
+      3.0,
+      5.0
+    ],
+    "primary_success_px": 3.0,
+    "failure_policy": "report operational abstention separately from estimated-transform errors above threshold; all attempted pairs in denominator",
+    "timing": "warmup then CUDA synchronize; A/B alternate first; each includes frozen extraction/generation/coarse geometry/refinement/selection/robust fit; data loading/render excluded, per-stage saved",
+    "not_paper_protocol": true,
+    "formal_paper_dataset_methods_evaluation": "unconfirmed; requires explicit protocol confirmation before formal experiments"
+  },
+  "bootstrap": {
+    "seed": 2026112904,
+    "replicates": 2000
+  },
+  "cuda_device": 6,
+  "sealed": "OS final test and UBCv2 remain sealed; WHU/SRIF/SpaceNet9 not added to this development experiment"
+}

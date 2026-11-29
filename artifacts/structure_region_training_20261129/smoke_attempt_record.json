@@ -1,0 +1,8 @@
+{
+  "first_attempt": "reports/structure_region_training_20261129_smoke_attempt1",
+  "first_attempt_status": "parameter updates and loss response completed; resume comparison harness asserted CPU vs CUDA optimizer step tensor device",
+  "correction": "load checkpoint on CPU before moving parameters through load_state_dict; compare numerical tensors on CPU; model and optimization settings unchanged",
+  "action": "preserved first attempt; reran full smoke from original seed; both branches resume parameter/optimizer/output bitwise identical",
+  "successful_attempt": "reports/structure_region_training_20261129/smoke_response.json",
+  "formal_training_reset": true
+}

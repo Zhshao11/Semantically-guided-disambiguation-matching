@@ -105,6 +105,7 @@ def write_report(root,cfg,s):
     smoke=json.loads((root/'smoke_response.json').read_text());train=json.loads((root/'training/completion.json').read_text())
     lines=['# 结构区域路由：真实更新与冻结基座比较','',
         '本次完成训练集真实更新冒烟、学习分配／固定空间分配等预算训练及冻结完整基座四路验证。仅为OS固定验证集开发回归，误差相对合成标签；不认证真实底图精度，不是正式论文实验。OS最终测试与UBCv2未访问。','',
+        f"**本轮未显示区域路由带来最终配准收益。** R与A同为{s['methods']['R']['success3_count']}/952成功，B为{s['methods']['B']['success3_count']}/952，R-fixed为{s['methods']['R_fixed']['success3_count']}/952。R相对A候选新增{s['paired']['R_minus_A']['candidate_recall8']['new_hits']}、丢失{s['paired']['R_minus_A']['candidate_recall8']['lost_hits']}，但最终成功新增与丢失各10对。学习分配相对固定空间分配的最终成功率区间跨0，尚不能确认学习分配的有效性。",'',
         '## 训练与复现','',
         '32个训练family各1对，固定现有epoch1扰动，batch4，两支各100步冒烟；检查全部新增参数变化、各组件有限非零梯度、冻结参数和buffer不变。保存模型、AdamW、随机状态和显式sampler游标后，实际续训2步与磁盘重载续训2步比较。正式训练不继承冒烟权重。','',
         '| 冒烟项 | 学习分配 | 固定空间分配 |','| --- | ---: | ---: |',

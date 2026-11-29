@@ -1,0 +1,78 @@
+{
+  "region_learned": {
+    "updates": 5000,
+    "first100_online_loss_mean": 1.5811860477924347,
+    "last100_online_loss_mean": 1.5358938372135162,
+    "final_alpha": 0.13349543511867523,
+    "max_bias_observed": 0.13349543511867523,
+    "max_empty_slots": {
+      "optical": 0,
+      "sar": 0
+    },
+    "gradient_norm_range": {
+      "phi_optical": [
+        0.0014661228593666328,
+        0.0442137171238221
+      ],
+      "phi_sar": [
+        0.0008412640105334324,
+        0.01770005137034026
+      ],
+      "compatibility_optical": [
+        0.0004801870464785931,
+        0.006894423466598408
+      ],
+      "compatibility_sar": [
+        0.0003335486531227942,
+        0.00485262223453888
+      ],
+      "assignment_optical": [
+        9.929845193510134e-06,
+        0.001397885852574213
+      ],
+      "assignment_sar": [
+        2.0417081544341996e-05,
+        0.001339868045289256
+      ],
+      "strength": [
+        5.1230625103926286e-05,
+        0.018642297014594078
+      ]
+    },
+    "interpretation": "online changing batches and transforms; not fixed-set generalization comparison"
+  },
+  "region_spatial": {
+    "updates": 5000,
+    "first100_online_loss_mean": 1.581307064294815,
+    "last100_online_loss_mean": 1.549216262102127,
+    "final_alpha": 0.1331356018781662,
+    "max_bias_observed": 0.1331356018781662,
+    "max_empty_slots": {
+      "optical": 0,
+      "sar": 0
+    },
+    "gradient_norm_range": {
+      "phi_optical": [
+        0.002023518222427407,
+        0.07986577011275811
+      ],
+      "phi_sar": [
+        0.001208775874021943,
+        0.02020449803294424
+      ],
+      "compatibility_optical": [
+        0.000784005972825292,
+        0.009204693681609267
+      ],
+      "compatibility_sar": [
+        0.0005592434083056694,
+        0.008380756314287415
+      ],
+      "strength": [
+        5.1157247071387246e-05,
+        0.014660417102277279
+      ]
+    },
+    "interpretation": "online changing batches and transforms; not fixed-set generalization comparison"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "before_loss": {
+    "region_learned": 1.7321916818618774,
+    "region_spatial": 1.732191488146782
+  },
+  "after_loss": {
+    "region_learned": 1.7259698957204819,
+    "region_spatial": 1.72627654671669
+  },
+  "updates_before_checkpoint": 100,
+  "continuation_updates": 2,
+  "parameter_max_changes": {
+    "region_learned": {
+      "raw_strength": 0.11972594261169434,
+      "optical.phi.weight": 0.07165300846099854,
+      "optical.phi.bias": 0.030472151935100555,
+      "optical.assignment.weight": 0.10826586931943893,
+      "optical.assignment.bias": 0.0906735509634018,
+      "sar.phi.weight": 0.07468017190694809,
+      "sar.phi.bias": 0.03276687115430832,
+      "sar.assignment.weight": 0.09263766556978226,
+      "sar.assignment.bias": 0.06006059795618057,
+      "compatibility_o.weight": 0.07123573869466782,
+      "compatibility_s.weight": 0.054109930992126465
+    },
+    "region_spatial": {
+      "raw_strength": 0.11921453475952148,
+      "optical.phi.weight": 0.07327006757259369,
+      "optical.phi.bias": 0.030317099764943123,
+      "sar.phi.weight": 0.07119108736515045,
+      "sar.phi.bias": 0.032640062272548676,
+      "compatibility_o.weight": 0.06974685192108154,
+      "compatibility_s.weight": 0.053274884819984436
+    }
+  },
+  "resume": {
+    "region_learned": {
+      "parameters": {
+        "bitwise": true,
+        "max_absolute_difference": 0.0,
+        "atol": 1e-07,
+        "rtol": 1e-06
+      },
+      "optimizer": {
+        "bitwise": true,
+        "max_absolute_difference": 0.0,
+        "atol": 1e-07,
+        "rtol": 1e-06
+      },
+      "outputs": {
+        "bitwise": true,
+        "max_absolute_difference": 0.0,
+        "atol": 1e-07,
+        "rtol": 1e-06
+      }
+    },
+    "region_spatial": {
+      "parameters": {
+        "bitwise": true,
+        "max_absolute_difference": 0.0,
+        "atol": 1e-07,
+        "rtol": 1e-06
+      },
+      "optimizer": {
+        "bitwise": true,
+        "max_absolute_difference": 0.0,
+        "atol": 1e-07,
+        "rtol": 1e-06
+      },
+      "outputs": {
+        "bitwise": true,
+        "max_absolute_difference": 0.0,
+        "atol": 1e-07,
+        "rtol": 1e-06
+      }
+    }
+  },
+  "sampler_exact": true,
+  "common_initial_digest": "628daac6c0a9206ab1ad2eba87a9395f55f3f1e653e20e7cff9efd50b123ceb6",
+  "frozen_parameters_and_buffers_before": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0"
+  },
+  "frozen_parameters_and_buffers_after": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0"
+  },
+  "frozen_gradients_absent": true,
+  "finite_nonzero_component_gradients": true,
+  "training_entry": "direct router + retrieval_mass_loss,not run_matching",
+  "formal_reset_required": true,
+  "validation_used": false
+}

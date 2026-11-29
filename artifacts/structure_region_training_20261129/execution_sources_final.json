@@ -1,0 +1,15 @@
+{
+  "code_commit": "6ab4b8eba3e11ff6bc6a6f9f2d9451a1ac1c354b",
+  "source_sha256": {
+    "configs/structure_region_training.json": "ae5fa2c8f5168899762e18a0c803daac3a31d0ca720e3ed259543b2054c50658",
+    "scripts/run_region_training.py": "26f929ce4b00fbf463ce48049a9b64bd338586bd323c68c64ac40ae058be1009",
+    "scripts/evaluate_region_foundation.py": "5565cbc7ebbef22792262af96fbf811cb21feb9d952f77339bd47b0d15dc9ab1",
+    "scripts/summarize_region_foundation.py": "a0042fcf02dd951f6a473950f1169bc62ef4762d7708b20c0ef2a2d91ea47fc2",
+    "sdgm/structure_region_routing.py": "c9ec4ab6329bbf6bd276592009c7b789242fde43dcc66c1986fca15dc7f2ef6d",
+    "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca"
+  },
+  "training_code_unchanged_since_real_update_smoke": true,
+  "evaluation_code_locked_before_validation": true
+}
