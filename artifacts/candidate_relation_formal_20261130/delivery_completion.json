@@ -1,0 +1,49 @@
+{
+  "completed": true,
+  "pinned_training_commit": "abdd3631777b4c7cfb2a6777925f91a0504d575d",
+  "execution_observers_initial_commit": "b861d50",
+  "delivery_code_commit": "3992c004262ef5219245018023bf32d87461c24c",
+  "actual_optimizer_updates": 5000,
+  "iterations": 5000,
+  "skipped_updates": 0,
+  "maximum_iterations_predeclared": 10000,
+  "one_shared_disambiguator": true,
+  "model_seed": 2026113002,
+  "sampler_seed": 2026113003,
+  "smoke_weights_or_updates_used": false,
+  "endpoint_checkpoint_sha256": "37eb5bb5ef4e2bf6023213126c2d84aab122b0e4ab181a21093c346ba3a632ee",
+  "evaluation_pairs": 952,
+  "evaluation_families": 238,
+  "methods": [
+    "A_original",
+    "R_original",
+    "A_module2",
+    "R_module2",
+    "A_nonlearning",
+    "R_nonlearning"
+  ],
+  "tests_passed": 186,
+  "single_seed": true,
+  "no_validation_checkpoint_selection": true,
+  "no_extra_training_after_endpoint": true,
+  "validation_diagnostic_failure_fixed_only_offline": true,
+  "training_inference_thresholds_unchanged": true,
+  "code_sha256": {
+    "configs/candidate_relation_formal_20261130.json": "fc571d0a97c4a6ddb66cdef6b3257a5143c127e6d6c7c8e19d0400776c05992b",
+    "scripts/run_candidate_relation_formal.py": "6d9e848399c1f2a4eea050fc1fdd42633ceef22f2c087d1695c1425ad27fd035",
+    "scripts/evaluate_candidate_relation_formal.py": "25c8afc3328df8d4f7df0b13019e96ee7684eb1e2ded69d71cf8d278f56e2fc6",
+    "scripts/summarize_candidate_relation_formal.py": "8866e5e8816f150336e495767e88753ab1b9590ddbb560a1cf6939932103dadf",
+    "sdgm/relation_quality_diagnostics.py": "b36db2ec0579102e58635aff02f07677db880388d50220764b9afd55a1e15eff",
+    "docs/candidate_relation_formal_20261130.md": "a0221d462ef82d7198842a585c11bf267b981f15432a4855e637ce0325aa9a7b"
+  },
+  "weights_sha256": {
+    "training/last.pt": "37eb5bb5ef4e2bf6023213126c2d84aab122b0e4ab181a21093c346ba3a632ee",
+    "training/fresh_initial.pt": "8da124473201201b49480b5f225262de56dc4ffcd10e1ef3bc72597fa255a6e3"
+  },
+  "scope": "fixed synthetic-label-relative OS validation; no effectiveness demonstrated; family intervals conditional on one seed",
+  "local_output": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/candidate_relation_formal_20261130",
+  "remote_output": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/candidate_relation_formal_20261130",
+  "pinned_worktree": "/mnt/sda/zhushihao/sdgm-module2-abdd363",
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}

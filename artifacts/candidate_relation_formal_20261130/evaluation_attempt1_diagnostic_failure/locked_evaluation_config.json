@@ -1,0 +1,22 @@
+{
+  "pairs": 952,
+  "families": 238,
+  "methods": [
+    "A_original",
+    "R_original",
+    "A_module2",
+    "R_module2",
+    "A_nonlearning",
+    "R_nonlearning"
+  ],
+  "endpoint_optimizer_updates": 5000,
+  "sampling_context": {
+    "phase": "fixed_development",
+    "version": 1
+  },
+  "bootstrap_seed": 2026113010,
+  "bootstrap_replicates": 2000,
+  "validation_selection": false,
+  "single_training_seed": true,
+  "timing": "independent complete calls with CUDA sync,includes CPU hypothesis sampling; cyclic six-method first order,warmup excluded"
+}

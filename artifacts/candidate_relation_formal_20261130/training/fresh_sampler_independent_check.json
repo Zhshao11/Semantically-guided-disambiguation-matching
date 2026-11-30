@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "sampler_seed": 2026113003,
+  "expected_first_sample_ids": [
+    "OSdataset/256/train/6083",
+    "OSdataset/256/train/1138",
+    "OSdataset/256/train/7176",
+    "OSdataset/256/train/7642",
+    "OSdataset/256/train/1661",
+    "OSdataset/256/train/273",
+    "OSdataset/256/train/1710",
+    "OSdataset/256/train/5237"
+  ],
+  "actual_first_sample_ids": [
+    "OSdataset/256/train/6083",
+    "OSdataset/256/train/1138",
+    "OSdataset/256/train/7176",
+    "OSdataset/256/train/7642",
+    "OSdataset/256/train/1661",
+    "OSdataset/256/train/273",
+    "OSdataset/256/train/1710",
+    "OSdataset/256/train/5237"
+  ],
+  "first_sampling_context": {
+    "phase": "train",
+    "epoch": 1,
+    "iteration": 1,
+    "optimizer_updates_before": 0,
+    "skipped_updates_before": 0
+  },
+  "only_train_manifest_read": true
+}

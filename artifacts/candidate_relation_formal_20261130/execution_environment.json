@@ -1,0 +1,17 @@
+{
+  "extension_commit": "b861d503c6076a86a57958f7cd98f35f3f9055ad",
+  "pinned_training_commit": "abdd3631777b4c7cfb2a6777925f91a0504d575d",
+  "python": "3.10.20",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "cpu": "x86_64",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "source_sha256": {
+    "configs/candidate_relation_formal_20261130.json": "fc571d0a97c4a6ddb66cdef6b3257a5143c127e6d6c7c8e19d0400776c05992b",
+    "scripts/run_candidate_relation_formal.py": "6d9e848399c1f2a4eea050fc1fdd42633ceef22f2c087d1695c1425ad27fd035",
+    "scripts/evaluate_candidate_relation_formal.py": "7b5ca9e083bb0a3684fea7be3bac6d4cf279097f75fa1ccf9593353896a518d3",
+    "scripts/summarize_candidate_relation_formal.py": "3400a888a804d1defb2392629cb76b906c872f3f47e827f604c86c09e82249ab",
+    "sdgm/relation_quality_diagnostics.py": "aea3ddf62cf3961d1a68dd2356a377598f86dd6429112c9986e3498faa1f63f1"
+  }
+}

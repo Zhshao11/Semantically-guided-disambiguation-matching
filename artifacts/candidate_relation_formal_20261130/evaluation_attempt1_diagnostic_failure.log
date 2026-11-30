@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/scripts/evaluate_candidate_relation_formal.py", line 144, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--config',required=True);p.add_argument('--extension-root',required=True);a=p.parse_args();evaluate(a.config,a.extension_root)
+  File "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/scripts/evaluate_candidate_relation_formal.py", line 96, in evaluate
+    _,detail=relation_loss(decision,inputs,batch['matrix'],geometry['supervised'],control,control_valid,cfg['loss'])
+  File "/mnt/sda/zhushihao/sdgm-module2-abdd363/sdgm/candidate_relation_loss.py", line 99, in relation_loss
+    raise FloatingPointError('Nonfinite candidate-relation loss')
+FloatingPointError: Nonfinite candidate-relation loss

@@ -1,0 +1,29 @@
+{
+  "completed": true,
+  "shared_module_A_R": true,
+  "step": 5000,
+  "iterations": 5000,
+  "optimizer_updates": 5000,
+  "skipped_updates": 0,
+  "budget": {
+    "unit": "optimizer_updates",
+    "target": 5000,
+    "max_iterations": 10000,
+    "status": "locked before formal training; hitting10000 loops without5000 updates means incomplete"
+  },
+  "budget_completed": true,
+  "frozen_before": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "region_router": "110532c834792583242e71f7007655b4be32a539dc6caca12efa565009a2698a"
+  },
+  "frozen_after": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "region_router": "110532c834792583242e71f7007655b4be32a539dc6caca12efa565009a2698a"
+  },
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "iterations": 5000,
+  "optimizer_updates": 5000,
+  "skipped_updates": 0,
+  "optimizer_parameter_states": 56,
+  "optimizer_parameter_step_min": 5000,
+  "optimizer_parameter_step_max": 5000,
+  "all_logged_gradients_finite": true,
+  "A_R_presentations": 40000,
+  "A_presentations": 20122,
+  "R_presentations": 19878,
+  "training_schedule_sha256": "80f39736cda591ad27a03b7f6fab7bbd8f2a6c5e460a2f53824ba501726364bf",
+  "training_log_sha256": "c1711a7d4eaa813800e67346c5f5fe89a693ae523d70d8869ea613a5da8ed18f",
+  "checkpoint_sha256": "37eb5bb5ef4e2bf6023213126c2d84aab122b0e4ab181a21093c346ba3a632ee",
+  "frozen_complete_state_dict_unchanged": true,
+  "validation_or_test_not_used_for_updates": true
+}

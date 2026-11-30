@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "pinned_commit": "abdd3631777b4c7cfb2a6777925f91a0504d575d",
+  "unchanged_model_loss_geometry_and_sampling_fields": [
+    "module",
+    "hypotheses",
+    "loss",
+    "foundation_config",
+    "region_config",
+    "region_checkpoint",
+    "region_checkpoint_sha256",
+    "structural_checkpoint_sha256",
+    "shared_refiner_sha256",
+    "sampling"
+  ],
+  "unchanged_optimizer_and_initialization_fields": [
+    "candidate_A_probability",
+    "seed",
+    "sampler_seed",
+    "batch_size",
+    "learning_rate",
+    "weight_decay",
+    "gradient_clip",
+    "betas",
+    "scheduler"
+  ],
+  "budget": {
+    "unit": "optimizer_updates",
+    "target": 5000,
+    "max_iterations": 10000
+  },
+  "configuration_sha256": "fc571d0a97c4a6ddb66cdef6b3257a5143c127e6d6c7c8e19d0400776c05992b",
+  "changed_fields_scope": "authorization,output/status metadata,and preregistered endpoint evaluation/GT diagnostic observers only",
+  "validation_evaluated": false
+}

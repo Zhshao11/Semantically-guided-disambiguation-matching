@@ -1,0 +1,36 @@
+{
+  "completed": true,
+  "pairs": 952,
+  "methods": [
+    "A_original",
+    "R_original",
+    "A_module2",
+    "R_module2",
+    "A_nonlearning",
+    "R_nonlearning"
+  ],
+  "pinned_commit": "abdd3631777b4c7cfb2a6777925f91a0504d575d",
+  "endpoint_optimizer_updates": 5000,
+  "shared_checkpoint_sha256": "37eb5bb5ef4e2bf6023213126c2d84aab122b0e4ab181a21093c346ba3a632ee",
+  "source_weights_sha256": {
+    "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/candidate_relation_formal_20261130/training/last.pt": "37eb5bb5ef4e2bf6023213126c2d84aab122b0e4ab181a21093c346ba3a632ee",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/structure_region_training_20261129/training/region_learned_step05000.pt": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
+  },
+  "modules_before_after": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "router": "110532c834792583242e71f7007655b4be32a539dc6caca12efa565009a2698a",
+    "module2": "18bd9e6767d04f18499b50aefd4ddf12634d5bef20e3cba6e9c54b1529c16185"
+  },
+  "no_evaluation_parameter_updates": true,
+  "matched_nonlearning_attempts": 256,
+  "nonlearning_dedup_px": 2,
+  "nonlearning_backend_calls_max": 1,
+  "quality_truth_inference_separated": true,
+  "wall_seconds": 798.2409753290704,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false
+}

@@ -1,0 +1,64 @@
+{
+  "A": {
+    "sample_presentations": 2044,
+    "gt_control_supervised": 2044,
+    "matrix_rows": [
+      "pool_has_le3px",
+      "pool_has_no_le3px"
+    ],
+    "matrix_columns": [
+      "any_quality_pass",
+      "all_quality_fail"
+    ],
+    "matrix": [
+      [
+        0,
+        839
+      ],
+      [
+        3,
+        1202
+      ]
+    ],
+    "good_pool_samples": 839,
+    "retained_good_samples": 0,
+    "retained_good_given_good_pool": 0.0,
+    "selected_good_samples": 0,
+    "selected_good_given_good_pool": 0.0,
+    "no_hypothesis_samples": 0,
+    "all_quality_failed_samples": 2041,
+    "point_null_queries": 0,
+    "point_null_eligible_queries": 432
+  },
+  "R": {
+    "sample_presentations": 1956,
+    "gt_control_supervised": 1956,
+    "matrix_rows": [
+      "pool_has_le3px",
+      "pool_has_no_le3px"
+    ],
+    "matrix_columns": [
+      "any_quality_pass",
+      "all_quality_fail"
+    ],
+    "matrix": [
+      [
+        0,
+        782
+      ],
+      [
+        5,
+        1169
+      ]
+    ],
+    "good_pool_samples": 782,
+    "retained_good_samples": 0,
+    "retained_good_given_good_pool": 0.0,
+    "selected_good_samples": 0,
+    "selected_good_given_good_pool": 0.0,
+    "no_hypothesis_samples": 0,
+    "all_quality_failed_samples": 1951,
+    "point_null_queries": 0,
+    "point_null_eligible_queries": 720
+  }
+}

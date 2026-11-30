@@ -1,0 +1,16 @@
+{
+  "training_completed_before_evaluation": true,
+  "optimizer_updates": 5000,
+  "training_checkpoint_sha256": "37eb5bb5ef4e2bf6023213126c2d84aab122b0e4ab181a21093c346ba3a632ee",
+  "failed_attempt": "evaluation_attempt1_diagnostic_failure.log",
+  "failure_stage": "first pair,offline diagnostic for nonlearning hard-gated scores",
+  "cause": "Using candidate set training loss to derive GT pool diagnostics can be nonfinite when heuristic conditional scores hard-mask all GT positives",
+  "fix": "Compute fixed-control-point affine RMSE and GT quality targets directly in external offline observer; no training loss needed for heuristic baselines",
+  "inference_network_candidate_sampling_thresholds_backend_changed": false,
+  "training_repeated": false,
+  "validation_metrics_used_to_select_configuration": false,
+  "final_observer_sha256": "b36db2ec0579102e58635aff02f07677db880388d50220764b9afd55a1e15eff",
+  "final_evaluator_sha256": "25c8afc3328df8d4f7df0b13019e96ee7684eb1e2ded69d71cf8d278f56e2fc6",
+  "regression_tests": "checks/quality_observer_tests_after_fix.log",
+  "tests_passed": 3
+}

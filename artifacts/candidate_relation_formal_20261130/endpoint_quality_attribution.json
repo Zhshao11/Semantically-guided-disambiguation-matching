@@ -1,0 +1,138 @@
+{
+  "A_module2": {
+    "sample_presentations": 952,
+    "gt_control_supervised": 952,
+    "matrix_rows": [
+      "pool_has_le3px",
+      "pool_has_no_le3px"
+    ],
+    "matrix_columns": [
+      "any_quality_pass",
+      "all_quality_fail"
+    ],
+    "matrix": [
+      [
+        130,
+        239
+      ],
+      [
+        23,
+        560
+      ]
+    ],
+    "good_pool_samples": 369,
+    "retained_good_samples": 125,
+    "retained_good_given_good_pool": 0.33875338753387535,
+    "selected_good_samples": 121,
+    "selected_good_given_good_pool": 0.32791327913279134,
+    "no_hypothesis_samples": 0,
+    "all_quality_failed_samples": 799,
+    "point_null_queries": 5895,
+    "point_null_eligible_queries": 22032,
+    "final_success_with_good_pool": 107,
+    "final_success_without_good_pool": 13,
+    "final_success_after_selected_bad_hypothesis": 20
+  },
+  "R_module2": {
+    "sample_presentations": 952,
+    "gt_control_supervised": 952,
+    "matrix_rows": [
+      "pool_has_le3px",
+      "pool_has_no_le3px"
+    ],
+    "matrix_columns": [
+      "any_quality_pass",
+      "all_quality_fail"
+    ],
+    "matrix": [
+      [
+        150,
+        226
+      ],
+      [
+        16,
+        560
+      ]
+    ],
+    "good_pool_samples": 376,
+    "retained_good_samples": 143,
+    "retained_good_given_good_pool": 0.3803191489361702,
+    "selected_good_samples": 139,
+    "selected_good_given_good_pool": 0.3696808510638298,
+    "no_hypothesis_samples": 0,
+    "all_quality_failed_samples": 786,
+    "point_null_queries": 6403,
+    "point_null_eligible_queries": 23904,
+    "final_success_with_good_pool": 122,
+    "final_success_without_good_pool": 8,
+    "final_success_after_selected_bad_hypothesis": 17
+  },
+  "A_nonlearning": {
+    "sample_presentations": 952,
+    "gt_control_supervised": 952,
+    "matrix_rows": [
+      "pool_has_le3px",
+      "pool_has_no_le3px"
+    ],
+    "matrix_columns": [
+      "any_quality_pass",
+      "all_quality_fail"
+    ],
+    "matrix": [
+      [
+        184,
+        0
+      ],
+      [
+        768,
+        0
+      ]
+    ],
+    "good_pool_samples": 184,
+    "retained_good_samples": 184,
+    "retained_good_given_good_pool": 1.0,
+    "selected_good_samples": 113,
+    "selected_good_given_good_pool": 0.6141304347826086,
+    "no_hypothesis_samples": 0,
+    "all_quality_failed_samples": 0,
+    "point_null_queries": 69345,
+    "point_null_eligible_queries": 137088,
+    "final_success_with_good_pool": 118,
+    "final_success_without_good_pool": 203,
+    "final_success_after_selected_bad_hypothesis": 239
+  },
+  "R_nonlearning": {
+    "sample_presentations": 952,
+    "gt_control_supervised": 952,
+    "matrix_rows": [
+      "pool_has_le3px",
+      "pool_has_no_le3px"
+    ],
+    "matrix_columns": [
+      "any_quality_pass",
+      "all_quality_fail"
+    ],
+    "matrix": [
+      [
+        185,
+        0
+      ],
+      [
+        767,
+        0
+      ]
+    ],
+    "good_pool_samples": 185,
+    "retained_good_samples": 185,
+    "retained_good_given_good_pool": 1.0,
+    "selected_good_samples": 114,
+    "selected_good_given_good_pool": 0.6162162162162163,
+    "no_hypothesis_samples": 0,
+    "all_quality_failed_samples": 0,
+    "point_null_queries": 68783,
+    "point_null_eligible_queries": 137088,
+    "final_success_with_good_pool": 118,
+    "final_success_without_good_pool": 206,
+    "final_success_after_selected_bad_hypothesis": 242
+  }
+}
