@@ -32,15 +32,21 @@
     "global_seed": 2026113001,
     "min_unique_support": 4,
     "support_radius_px": 8.0,
-    "coverage_grid": [4,4],
+    "coverage_grid": [
+      4,
+      4
+    ],
     "cell_support_cap": 4,
     "dedup_radius_px": 2.0,
-    "dedup_grid": [3,3],
-    "min_pair_distance_normalized": 0.000001,
-    "min_triangle_area_normalized": 0.00001,
-    "rank_relative_tolerance": 0.00000001,
+    "dedup_grid": [
+      3,
+      3
+    ],
+    "min_pair_distance_normalized": 1e-06,
+    "min_triangle_area_normalized": 1e-05,
+    "rank_relative_tolerance": 1e-08,
     "max_condition": 1000000.0,
-    "min_linear_singular_normalized": 0.000001,
+    "min_linear_singular_normalized": 1e-06,
     "max_sources": 256,
     "max_batch": 16
   },
@@ -52,34 +58,69 @@
     "conditional_weight": 1.0,
     "rank_weight": 0.5,
     "quality_weight": 0.5,
-    "control_grid": [17,17]
+    "control_grid": [
+      17,
+      17
+    ]
   },
   "sampling": {
     "seed_rule": "SHA256(canonicalJSON([global_seed,sample_id,explicit_context])) first8bytes little-endian -> private NumPy PCG64; no global RNG",
-    "evaluation_context": {"phase":"fixed_development","version":1},
-    "training_context": "explicit epoch and update stored in checkpoint; generator selection has an independent hash namespace"
+    "evaluation_context": {
+      "phase": "fixed_development",
+      "version": 1
+    },
+    "training_context": "explicit epoch,iteration,optimizer_updates_before,skipped_updates_before stored in checkpoint; separate generator-choice namespace"
   },
   "training_entry": {
     "candidate_A_probability": 0.5,
     "seed": 2026113002,
     "sampler_seed": 2026113003,
-    "steps": 5000,
     "batch_size": 8,
     "learning_rate": 0.001,
     "weight_decay": 0.0001,
     "gradient_clip": 1.0,
-    "betas": [0.9,0.999],
+    "betas": [
+      0.9,
+      0.999
+    ],
     "scheduler": "constant",
     "status": "prepared_only; provisional engineering defaults subject to review; no updates authorized",
-    "output": "reports/candidate_relation_training_pending_review"
+    "output": "reports/candidate_relation_training_pending_review",
+    "budget": {
+      "unit": "optimizer_updates",
+      "target": 5000,
+      "max_iterations": 10000,
+      "status": "predeclared accounting convention; formal execution still not authorized"
+    }
   },
   "ablation_overrides": {
-    "no_neighbor_graph": {"module":{"neighbor_graph":false}},
-    "no_geometry_conditioning": {"module":{"geometry_conditioning":false}},
-    "nonlearning_multi_affine": {"mode":"nonlearning"}
+    "no_neighbor_graph": {
+      "module": {
+        "neighbor_graph": false
+      }
+    },
+    "no_geometry_conditioning": {
+      "module": {
+        "geometry_conditioning": false
+      }
+    },
+    "nonlearning_multi_affine": {
+      "mode": "nonlearning"
+    }
   },
-  "prepared_comparisons": ["A_original_selection","R_original_selection","A_shared_module2","R_shared_module2"],
+  "prepared_comparisons": [
+    "A_original_selection",
+    "R_original_selection",
+    "A_shared_module2",
+    "R_shared_module2"
+  ],
   "mask_contract": "native source/candidate validity only; graph degree and coarse feature support never add source rejection; masks are not physical SAR visibility",
-  "freeze": ["encoder_and_structure","A_and_R_generation_and_weights","basic_local_refinement","final_robust_affine_math_thresholds_seed","family_split_effective_domain_evaluation"],
+  "freeze": [
+    "encoder_and_structure",
+    "A_and_R_generation_and_weights",
+    "basic_local_refinement",
+    "final_robust_affine_math_thresholds_seed",
+    "family_split_effective_domain_evaluation"
+  ],
   "sealed": "OS final test and UBCv2 untouched; no validation selection or training in implementation phase"
 }
