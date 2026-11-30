@@ -1,0 +1,78 @@
+{
+  "completed": true,
+  "stage": "implementation_complete_stop_for_user_review",
+  "implementation_commit": "d66a26c31b67baf6174777d8cc5bb1078367034a",
+  "reference_commit": "ed1059ead7418362cfe79d616c55b574080e1948",
+  "repository": "https://github.com/Zhshao11/Semantically-guided-disambiguation-matching",
+  "changed_files": [
+    "configs/deferred_refinement_review.json",
+    "docs/deferred_refinement_review.md",
+    "scripts/audit_deferred_refinement.py",
+    "sdgm/deferred_contracts.py",
+    "sdgm/deferred_geometry.py",
+    "sdgm/deferred_pipeline.py",
+    "sdgm/deferred_refinement.py",
+    "sdgm/deferred_replay.py",
+    "tests/deferred_test_helpers.py",
+    "tests/test_deferred_geometry.py",
+    "tests/test_deferred_pipeline.py",
+    "tests/test_deferred_refinement.py"
+  ],
+  "code_sha256": {
+    "configs/deferred_refinement_review.json": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+    "docs/deferred_refinement_review.md": "a5f53d5637e90e934e412922f02e2eedaf9ef65fd941b5a084a261de92562ea9",
+    "scripts/audit_deferred_refinement.py": "0df26dddbe1422502d473ae06b12e751b9b034244a5d0cc7e59b7aa63da75e16",
+    "sdgm/deferred_contracts.py": "2839335bf76e187a7c54c775f0eaaa6ce86fbcf7d98d92f5da16f0acaf3411c0",
+    "sdgm/deferred_geometry.py": "a3d10a6dbeee827837103cd2db136315c6f43eae83495ae5a43429147a3cb9d5",
+    "sdgm/deferred_pipeline.py": "aefbfcdb1f7617fa29019d5cbe7c966bfe547768cc004017fb73f6f41909d2d3",
+    "sdgm/deferred_refinement.py": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+    "sdgm/deferred_replay.py": "14c245c5e6b0b205eb06921931ef20ae5a18ad04b2f0145dbefe0e34e738ce57",
+    "tests/deferred_test_helpers.py": "27ab1bce94c116c4678ea726930b91c99d32e7591e1fd555b9550ec39190f152",
+    "tests/test_deferred_geometry.py": "d237de168fb356d2605e6db65dd42dcda95364499f9bfbb6019ac3e42a138c49",
+    "tests/test_deferred_pipeline.py": "f998103153d1e5c586068c27a4fa42e250fbcff006c7fb496e97645f314ff806",
+    "tests/test_deferred_refinement.py": "b1dbcdf7b843126de7b3af03e5e477ec9cafd185c4751d1966710c90071e764d"
+  },
+  "unchanged_legacy_sha256": {
+    "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+    "sdgm/relation_foundation.py": "358a73e79d46774152e863e9a94e41265bb831c65b0b12e1a84f91dbc7d29d15",
+    "configs/matching_foundation.json": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866"
+  },
+  "paths": [
+    "legacy_reference",
+    "single_candidate",
+    "multi_early",
+    "multi_late_shared"
+  ],
+  "tests_passed": 226,
+  "new_tests": 40,
+  "warnings": 28,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training_started": false,
+  "new_training_checkpoint_written": false,
+  "original_models_and_buffers_unchanged": true,
+  "model2_weights_loaded": false,
+  "R_weights_loaded": false,
+  "validation_evaluated": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false,
+  "gap": "Actual old locator64->128;real adapter256 feature exists,but no pretrained256 projection. New16->32 projection1088params explicitlyUNTRAINED;old local heads transferred without adaptation and unvalidated.",
+  "full_native_resolution_support": "256 only due unchanged legacy backend255^2 area normalization;geometry/local operators separately tested for nonsquare sizes",
+  "refinement_mode": "shared,no hypothesis conditioning;non-None hypothesis context explicitly unsupported",
+  "local_output": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/deferred_refinement_review_20261130",
+  "remote_output": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/deferred_refinement_review_20261130",
+  "final_audits": [
+    "frozen_release_cuda/audit.json",
+    "frozen_release_cpu/audit.json"
+  ],
+  "source_weight_sha256": {
+    "structure": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "legacy_locator": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "locator_state_sha256": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+    "new256_projection_status": "UNTRAINED fixed random seed;not written as checkpoint",
+    "new256_projection_seed": 2026113013
+  }
+}

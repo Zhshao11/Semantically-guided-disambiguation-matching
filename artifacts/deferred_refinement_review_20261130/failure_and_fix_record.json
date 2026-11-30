@@ -1,0 +1,42 @@
+{
+  "attempt1": {
+    "passed": 20,
+    "failed": 0,
+    "log": "tests_attempt1.log"
+  },
+  "attempt2": {
+    "passed": 28,
+    "failed": 2,
+    "log": "tests_attempt2.log",
+    "failures": [
+      {
+        "cause": "Trace exporter used support_128 key while pipeline exposes support128",
+        "fix": "Correct export mapping;production inference unchanged"
+      },
+      {
+        "cause": "Periodic analytic descriptors preserve correct branch,but incorrect self-consistent distant branch wins final rule;unjustified test expected late always correct",
+        "fix": "Use deterministic nonperiodic translated descriptor field to construct genuine fine-evidence correction opportunity;strengthen concrete early-wrong/late-retains-and-recovers assertions;algorithm and thresholds unchanged"
+      }
+    ]
+  },
+  "attempt3": {
+    "passed": 30,
+    "failed": 0,
+    "log": "tests_attempt3.log"
+  },
+  "attempt4": {
+    "passed": 32,
+    "failed": 0,
+    "log": "tests_attempt4.log"
+  },
+  "final_full_suite": {
+    "passed": 226,
+    "failed": 0,
+    "warnings": 28,
+    "log": "full_suite_frozen_release.log"
+  },
+  "additional_pre_delivery_fix": "Untrained projection initialization seeds only restored CPU default generator,avoids changing CUDA global RNG;added CPU RNG regression",
+  "original_foundation_changed": false,
+  "optimizer_updates": 0,
+  "hyperparameter_or_validation_selection": false
+}

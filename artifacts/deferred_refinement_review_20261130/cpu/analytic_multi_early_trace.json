@@ -1,0 +1,120 @@
+{
+  "pipeline_mode": "multi_early",
+  "failure_reason": [
+    "ok"
+  ],
+  "branch_results": [
+    [
+      {
+        "hypothesis_slot": 0,
+        "hypothesis_id": 10,
+        "backend_seed": 2026112902,
+        "selected_candidate_ids": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ],
+        "fit_selected_source_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "backend": {
+          "valid": true,
+          "reason": "ok",
+          "matrix": [
+            [
+              1.0082440510469317,
+              0.02803163308536293,
+              23.609176559448343
+            ],
+            [
+              0.00691205004523775,
+              1.0488729809929345,
+              -6.104694328308113
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inliers": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "inlier_count": 8,
+          "inlier_rmse": 1.3914525789745997,
+          "source_bbox_area_fraction": 0.34602075815200806
+        },
+        "final_score": {
+          "unique_support": 8,
+          "source_coverage": 0.5,
+          "median_residual_px": 1.1659394650917392,
+          "stable_id": 10
+        }
+      }
+    ]
+  ],
+  "events": [
+    "hypothesis_pool",
+    "global_early_selection_before128",
+    "refine128",
+    "refine256",
+    "frozen_local_residual_quality",
+    "final_fits_and_competition"
+  ],
+  "backend_calls": 1,
+  "refinement_candidates128": 16,
+  "refinement_candidates256": 16,
+  "timings": {
+    "hypothesis_pool": 0.0006187509279698133,
+    "refine128": 0.0049568109679967165,
+    "refine256": 0.014515043003484607,
+    "frozen_local_residual_quality": 0.004980531986802816,
+    "final_fits_and_competition": 0.005212094052694738,
+    "post_preparation_total": 0.031984540983103216
+  },
+  "locator_status": "256 projection UNTRAINED;128 projection/residual/local quality frozen reused;new128/256 distribution unvalidated",
+  "archive_sha256": "9557a81df82d79671f95a4153bd731d70a3026a4873c19fd988c7c30a632647b"
+}

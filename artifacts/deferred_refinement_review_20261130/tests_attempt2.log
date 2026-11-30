@@ -1,0 +1,85 @@
+.....................F.....F..                                           [100%]
+=================================== FAILURES ===================================
+_ test_wrong_coarse_order_late_retains_analytic_opportunity_without_claiming_universal_gain _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7faedbe6cbe0>
+
+    def test_wrong_coarse_order_late_retains_analytic_opportunity_without_claiming_universal_gain(monkeypatch):
+        prepared,pool=analytic_prepared();m,c=locator()
+        # Both synthetic candidates support distinct coarse interpretations;
+        # wrong+28px explanation wins coarse tie by lower stable hypothesis ID.
+        # Analytic fine evidence is globally shifted+2.25,-1.5 and can rescue the
+        # competing correct explanation. Observe retained/refined identities,
+        # not a generic performance assertion on every scene.
+        early=pipeline.run_prepared(prepared,m,'multi_early',c,NUMERICS,FOUNDATION['geometry'],pool=pool,sampling_context={})
+        late=pipeline.run_prepared(prepared,m,'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'],pool=pool,sampling_context={})
+        assert early['branch_results'][0][0]['hypothesis_id']==10
+        assert not early['stage128']['refined_valid'][0,:,1].any()
+        assert late['stage128']['refined_valid'][0,:,1].all() and late['stage256']['refined_valid'][0,:,1].all()
+        truth=prepared.bank.source_xy+torch.tensor([2.25,-1.5])
+        correct_error=(late['stage256']['refined_xy'][0,:,1]-truth[0]).norm(dim=-1)
+        assert correct_error.median()<2.
+        assert {r['hypothesis_id'] for r in late['branch_results'][0]}=={10,20}
+        assert late['final_valid'].all()
+        projected=prepared.bank.source_xy[0]@late['final_affine'][0,:,:2].T+late['final_affine'][0,:,2]
+>       assert (projected-truth[0]).norm(dim=-1).median()<3.
+E       assert tensor(20.4309) < 3.0
+E        +  where tensor(20.4309) = <built-in method median of Tensor object at 0x7faed3717650>()
+E        +    where <built-in method median of Tensor object at 0x7faed3717650> = tensor([20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309,\n        20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309]).median
+E        +      where tensor([20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309,\n        20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309, 20.4309]) = norm(dim=-1)
+E        +        where norm = (tensor([[ 67.6809,  43.5138],\n        [117.6809,  43.5138],\n        [167.6809,  43.5138],\n        [217.6809,  43.5138]...       [ 67.6809, 193.5138],\n        [117.6809, 193.5138],\n        [167.6809, 193.5138],\n        [217.6809, 193.5138]]) - tensor([[ 47.2500,  43.5000],\n        [ 97.2500,  43.5000],\n        [147.2500,  43.5000],\n        [197.2500,  43.5000]...       [ 47.2500, 193.5000],\n        [ 97.2500, 193.5000],\n        [147.2500, 193.5000],\n        [197.2500, 193.5000]])).norm
+
+tests/test_deferred_pipeline.py:59: AssertionError
+___ test_pickle_free_replay_roundtrip_full_state_does_not_resample_or_resort ___
+
+tmp_path = PosixPath('/tmp/pytest-of-zzvr/pytest-105/test_pickle_free_replay_roundt0')
+
+    def test_pickle_free_replay_roundtrip_full_state_does_not_resample_or_resort(tmp_path):
+        prepared,pool=analytic_prepared();m,c=locator();weights={'synthetic':'not_trained'}
+        path=tmp_path/'fixed_pool.npz';meta=save_replay(path,prepared,pool,c,weights,{'version':1})
+        loaded,lp,lmeta=load_replay(path,expected_config=c,expected_weights=weights)
+        a=pipeline.run_prepared(prepared,m,'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'],pool=pool,sampling_context={})
+        b=pipeline.run_prepared(loaded,m,'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'],pool=lp,sampling_context={'different_context':True})
+        for key in ['final_affine','final_valid','selected_hypothesis_id','selected_candidate_id']:torch.testing.assert_close(a[key],b[key],atol=0,rtol=0)
+        assert meta['content_sha256']==lmeta['content_sha256']
+>       save_trace(tmp_path/'trace.npz',a)
+
+tests/test_deferred_pipeline.py:129: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+path = PosixPath('/tmp/pytest-of-zzvr/pytest-105/test_pickle_free_replay_roundt0/trace.npz')
+result = {'pipeline_mode': 'multi_late_shared', 'candidate_bank': CandidateBank(source_xy=tensor([[[ 45.,  45.],
+         [ 95....
+         [[ 1.,  0.,  0.],
+          [ 0.,  1.,  0.]],
+
+         [[ 1.,  0.,  0.],
+          [ 0.,  1.,  0.]]]]), ...}
+
+    def save_trace(path,result):
+        """Coordinates, stable IDs, deltas and KxH support at every real stage."""
+        path=Path(path)
+        if path.exists():raise FileExistsError('Trace exists')
+        bank=result['candidate_bank'];arrays={
+            'source_xy':bank.source_xy,'source_valid':bank.source_valid,'candidate_xy_coarse':bank.candidate_xy_coarse,'candidate_id':bank.candidate_id,
+            'candidate_score':bank.candidate_score,'candidate_valid':bank.candidate_valid}
+        for stage in ['128','256']:
+            for k in ['refined_xy','delta_xy','local_score','refined_valid']:arrays[stage+'_'+k]=result['stage'+stage][k]
+        for stage in ['coarse','128','256']:
+>           for k in ['candidate_residual','candidate_support','unique_source_support']:arrays[stage+'_'+k]=result['support_'+stage][k]
+E           KeyError: 'support_128'
+
+sdgm/deferred_replay.py:76: KeyError
+=============================== warnings summary ===============================
+../../../../home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14
+  /home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_deferred_pipeline.py::test_wrong_coarse_order_late_retains_analytic_opportunity_without_claiming_universal_gain
+FAILED tests/test_deferred_pipeline.py::test_pickle_free_replay_roundtrip_full_state_does_not_resample_or_resort
+2 failed, 28 passed, 1 warning in 5.59s

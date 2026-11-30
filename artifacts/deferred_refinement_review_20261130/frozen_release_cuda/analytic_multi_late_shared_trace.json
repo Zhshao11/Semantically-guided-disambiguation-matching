@@ -1,0 +1,209 @@
+{
+  "pipeline_mode": "multi_late_shared",
+  "failure_reason": [
+    "ok"
+  ],
+  "branch_results": [
+    [
+      {
+        "hypothesis_slot": 0,
+        "hypothesis_id": 10,
+        "backend_seed": 2026112902,
+        "selected_candidate_ids": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ],
+        "fit_selected_source_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "backend": {
+          "valid": true,
+          "reason": "ok",
+          "matrix": [
+            [
+              1.0082440510469317,
+              0.02803163308536293,
+              23.609176559448343
+            ],
+            [
+              0.00691205004523775,
+              1.0488729809929345,
+              -6.104694328308113
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inliers": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "inlier_count": 8,
+          "inlier_rmse": 1.3914525789745997,
+          "source_bbox_area_fraction": 0.34602075815200806
+        },
+        "final_score": {
+          "unique_support": 8,
+          "source_coverage": 0.5,
+          "median_residual_px": 1.1659394650917392,
+          "stable_id": 10
+        }
+      },
+      {
+        "hypothesis_slot": 1,
+        "hypothesis_id": 20,
+        "backend_seed": 2026112902,
+        "selected_candidate_ids": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "fit_selected_source_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "backend": {
+          "valid": true,
+          "reason": "ok",
+          "matrix": [
+            [
+              0.9998792095184325,
+              3.0256271362215958e-05,
+              3.9490734004974684
+            ],
+            [
+              -0.0001866912841795648,
+              1.0002241477966303,
+              -0.0193220329284145
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inliers": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "inlier_count": 16,
+          "inlier_rmse": 0.06249597834706083,
+          "source_bbox_area_fraction": 0.34602075815200806
+        },
+        "final_score": {
+          "unique_support": 16,
+          "source_coverage": 1.0,
+          "median_residual_px": 0.059207842287833115,
+          "stable_id": 20
+        }
+      }
+    ]
+  ],
+  "events": [
+    "hypothesis_pool",
+    "refine128",
+    "refine256",
+    "frozen_local_residual_quality",
+    "late_selection_after256",
+    "final_fits_and_competition"
+  ],
+  "backend_calls": 2,
+  "refinement_candidates128": 64,
+  "refinement_candidates256": 64,
+  "timings": {
+    "hypothesis_pool": 0.0006867150077596307,
+    "refine128": 0.010949025047011673,
+    "refine256": 0.029775234987027943,
+    "frozen_local_residual_quality": 0.005434956052340567,
+    "final_fits_and_competition": 0.01074088306631893,
+    "post_preparation_total": 0.058722029090858996
+  },
+  "locator_status": "256 projection UNTRAINED;128 projection/residual/local quality frozen reused;new128/256 distribution unvalidated",
+  "archive_sha256": "852bdde42c2740baa63430b1cbc8f034f4999c64760d1fe84d5e93a09a2de21e"
+}
