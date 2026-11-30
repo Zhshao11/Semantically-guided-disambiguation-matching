@@ -1,0 +1,36 @@
+{
+  "interactive_pretest": [
+    {
+      "error": "TypeError argsort positional dim with stable keyword in PyTorch2.11",
+      "fix": "argsort(dim=-1,stable=True)",
+      "optimizer_updates": 0
+    }
+  ],
+  "test_attempt1": {
+    "passed": 44,
+    "failed": 1,
+    "log": "tests_attempt1.log",
+    "cause": "Double matrix support statistics differed from public float32 replay matrix by about1.4e-7",
+    "fix": "Quantize solved affine to output dtype before support/statistics/dedup"
+  },
+  "test_attempt2": {
+    "passed": 47,
+    "failed": 5,
+    "log": "tests_attempt2.log",
+    "cause": "Synthetic integration fixture assigned read-only source_pixel_xy property",
+    "fix": "Assign existing source_feature_xy buffer only; derive native pixel property unchanged"
+  },
+  "final_targeted": {
+    "passed": 56,
+    "failed": 0,
+    "log": "tests_attempt3.log"
+  },
+  "final_full": {
+    "passed": 179,
+    "failed": 0,
+    "warnings": 28,
+    "log": "full_suite.log"
+  },
+  "mathematical_foundation_modified": false,
+  "optimizer_updates": 0
+}

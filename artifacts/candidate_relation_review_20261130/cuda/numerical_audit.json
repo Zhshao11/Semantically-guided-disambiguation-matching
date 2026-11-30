@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "device": "cuda:6",
+  "torch": "2.11.0+cu128",
+  "python": "3.10.20",
+  "synthetic_only": true,
+  "real_dataset_read": false,
+  "validation_evaluated": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training_weight_written": false,
+  "parameter_count": 394566,
+  "new_module_before_after_digest": "d2a9a2ea8414f693ebd3f85a02b56dee424e398680d49afeced0d0ec373f3e8c",
+  "frozen_before": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "region": "110532c834792583242e71f7007655b4be32a539dc6caca12efa565009a2698a"
+  },
+  "frozen_after": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "region": "110532c834792583242e71f7007655b4be32a539dc6caca12efa565009a2698a"
+  },
+  "frozen_file_sha256": {
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/structure_region_training_20261129/training/region_learned_step05000.pt": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
+  },
+  "frozen_gradients_absent": true,
+  "gradient_norms": {
+    "source_projection": 1.1006813955218284,
+    "target_projection": 1.0124498761556904,
+    "node_encoder": 5.238115488225584,
+    "graph": 2.108508382517138,
+    "initial_candidate": 3.99781051552145,
+    "initial_null": 1.8598865381538434,
+    "condition_encoder": 0.40964954238256374,
+    "condition_candidate": 0.33448219306124904,
+    "condition_null": 0.9047719671981063,
+    "hypothesis_encoder": 0.04722877937007931,
+    "hypothesis_rank": 0.025245309945229867,
+    "hypothesis_quality": 0.013664414081795997
+  },
+  "loss": 3.9087681770324707,
+  "loss_parts": {
+    "initial": 1.6228442192077637,
+    "conditional": 1.5940544605255127,
+    "rank": 0.6914290189743042,
+    "quality": 0.6923100352287292
+  },
+  "replay_hypotheses": 2,
+  "sampler_diagnostics": [
+    {
+      "seed": 8595938324308677882,
+      "attempts": 256,
+      "numerical_proposals": 248,
+      "supported_proposals": 245,
+      "rejected": {
+        "source_near_collinear": 8,
+        "insufficient_unique_support": 3,
+        "duplicate_projection": 14
+      },
+      "replay": false,
+      "eligible_sources": 144,
+      "retained": 4
+    }
+  ],
+  "sampler_statistics": [
+    [
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.9609375,
+        1.5506621764416195e-07,
+        1.0048591563601838e-14,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.921875,
+        7.432326594583117e-16,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.921875,
+        1.5894572413799324e-07,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.921875,
+        1.5404848454636522e-06,
+        1.3919019465902238e-06,
+        1.0,
+        1.0
+      ]
+    ]
+  ],
+  "statistic_names": [
+    "support_fraction",
+    "source_coverage",
+    "target_coverage",
+    "balanced_support",
+    "bounded_mean_residual",
+    "bounded_median_residual",
+    "soft_support",
+    "available_source_fraction"
+  ],
+  "timing": {
+    "warmup": 2,
+    "repetitions": 5,
+    "seconds": [
+      0.22483840805944055,
+      0.1728765539592132,
+      0.1519598850281909,
+      0.15176494303159416,
+      0.1519267059629783
+    ],
+    "mean_seconds": 0.17067329920828342,
+    "median_seconds": 0.1519598850281909,
+    "includes_cpu_discrete_sampling": true
+  },
+  "peak_cuda_allocated_mib": 37.86962890625,
+  "process_rss_highwater_mib": 1912.8671875,
+  "rss_scope": "whole-process highwater including frozen weights; not isolated module tensor peak",
+  "resources": {
+    "sources": 144,
+    "candidates": 4,
+    "neighbors": 8,
+    "source_chunk": 32,
+    "max_hypotheses": 4,
+    "max_attempts": 256,
+    "max_sources": 256,
+    "max_batch": 16,
+    "dense_candidate_attention": false
+  },
+  "interpretation": "synthetic arithmetic/gradient/freeze/resource audit only; no learning or accuracy claim"
+}

@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "torch": "2.11.0+cu128",
+  "python": "3.10.20",
+  "synthetic_only": true,
+  "real_dataset_read": false,
+  "validation_evaluated": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training_weight_written": false,
+  "parameter_count": 394566,
+  "new_module_before_after_digest": "73a46eabf8c8053681c92d37d0591a6b42bc381024b5a52dfa6de8cfe9af6c4d",
+  "frozen_before": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "region": "110532c834792583242e71f7007655b4be32a539dc6caca12efa565009a2698a"
+  },
+  "frozen_after": {
+    "structure": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "context": "76ba132b40f46bf9003a71f60c9b09fc4553140da62539953dd94f76f7b180c1",
+    "refiner": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "region": "110532c834792583242e71f7007655b4be32a539dc6caca12efa565009a2698a"
+  },
+  "frozen_file_sha256": {
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/structure_region_training_20261129/training/region_learned_step05000.pt": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
+  },
+  "frozen_gradients_absent": true,
+  "gradient_norms": {
+    "source_projection": 1.3028979162244385,
+    "target_projection": 1.2242098351292368,
+    "node_encoder": 7.021506229575106,
+    "graph": 3.095348816549559,
+    "initial_candidate": 6.22521228678758,
+    "initial_null": 2.7478546295823048,
+    "condition_encoder": 0.5801256740770765,
+    "condition_candidate": 0.4565229636468077,
+    "condition_null": 1.5093191146213598,
+    "hypothesis_encoder": 0.03793052718592967,
+    "hypothesis_rank": 0.019066582468731882,
+    "hypothesis_quality": 0.014940566132643827
+  },
+  "loss": 3.9533653259277344,
+  "loss_parts": {
+    "initial": 1.5895333290100098,
+    "conditional": 1.6693449020385742,
+    "rank": 0.6960558891296387,
+    "quality": 0.6929183602333069
+  },
+  "replay_hypotheses": 2,
+  "sampler_diagnostics": [
+    {
+      "seed": 8595938324308677882,
+      "attempts": 256,
+      "numerical_proposals": 251,
+      "supported_proposals": 250,
+      "rejected": {
+        "source_near_collinear": 5,
+        "insufficient_unique_support": 1,
+        "duplicate_projection": 2
+      },
+      "replay": false,
+      "eligible_sources": 144,
+      "retained": 4
+    }
+  ],
+  "sampler_statistics": [
+    [
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.9609375,
+        1.5506620343330724e-07,
+        8.881784197001252e-16,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.9296875,
+        0.39113232493400574,
+        0.42246919870376587,
+        0.8906955122947693,
+        1.0
+      ],
+      [
+        0.9722222089767456,
+        1.0,
+        1.0,
+        0.9296875,
+        0.4149734377861023,
+        0.4004482924938202,
+        0.8719925880432129,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.921875,
+        7.709881821343814e-17,
+        0.0,
+        1.0,
+        1.0
+      ]
+    ]
+  ],
+  "statistic_names": [
+    "support_fraction",
+    "source_coverage",
+    "target_coverage",
+    "balanced_support",
+    "bounded_mean_residual",
+    "bounded_median_residual",
+    "soft_support",
+    "available_source_fraction"
+  ],
+  "timing": {
+    "warmup": 2,
+    "repetitions": 5,
+    "seconds": [
+      0.15969144890550524,
+      0.15723844396416098,
+      0.15823689906392246,
+      0.1574750499567017,
+      0.1583812350872904
+    ],
+    "mean_seconds": 0.15820461539551617,
+    "median_seconds": 0.15823689906392246,
+    "includes_cpu_discrete_sampling": true
+  },
+  "peak_cuda_allocated_mib": null,
+  "process_rss_highwater_mib": 726.87890625,
+  "rss_scope": "whole-process highwater including frozen weights; not isolated module tensor peak",
+  "resources": {
+    "sources": 144,
+    "candidates": 4,
+    "neighbors": 8,
+    "source_chunk": 32,
+    "max_hypotheses": 4,
+    "max_attempts": 256,
+    "max_sources": 256,
+    "max_batch": 16,
+    "dense_candidate_attention": false
+  },
+  "interpretation": "synthetic arithmetic/gradient/freeze/resource audit only; no learning or accuracy claim"
+}

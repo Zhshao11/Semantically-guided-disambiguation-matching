@@ -1,0 +1,64 @@
+{
+  "stage": "implementation_complete_waiting_user_code_review",
+  "implementation_commit": "61e518b12c37dd495483d53c1cc0ecc416a7ae33",
+  "implementation_files": [
+    "configs/candidate_relation_disambiguation.json",
+    "docs/candidate_relation_disambiguation_review.md",
+    "scripts/audit_candidate_relation.py",
+    "scripts/train_candidate_relation.py",
+    "sdgm/affine_hypothesis_pool.py",
+    "sdgm/candidate_relation_disambiguation.py",
+    "sdgm/candidate_relation_loss.py",
+    "sdgm/relation_foundation.py",
+    "tests/test_affine_hypothesis_pool.py",
+    "tests/test_candidate_relation_disambiguation.py",
+    "tests/test_relation_foundation.py"
+  ],
+  "source_sha256": {
+    "configs/candidate_relation_disambiguation.json": "12afe7db4dd81e7d1d84de5196cedff132a943c7fce7e5d986191788b8ee8f71",
+    "docs/candidate_relation_disambiguation_review.md": "8e1b7ed9ae27b702c268393ae5f163f7d3aaa183a57697dff60c60b9ad3b52a4",
+    "scripts/audit_candidate_relation.py": "962f7bda27137d7851d265687b6d042af80ac85af8aa3d9411437323deb650ae",
+    "scripts/train_candidate_relation.py": "d31933e43b9cbf88f207d3adf44c7e3465043ae1294dc190409dc342b5fa0e40",
+    "sdgm/affine_hypothesis_pool.py": "efdacc892c60f9993a33457420abd6961e6ca99ebd1c4e1a253c63d66a9f77b0",
+    "sdgm/candidate_relation_disambiguation.py": "558ac336579a6495615c4d7f5ab5cf191822b8a70290408305ec931c6270cf08",
+    "sdgm/candidate_relation_loss.py": "5f3b209a0d56627f7a3a019817c207cbc15b440fefc418aab3a9f194960e62b4",
+    "sdgm/relation_foundation.py": "358a73e79d46774152e863e9a94e41265bb831c65b0b12e1a84f91dbc7d29d15",
+    "tests/test_affine_hypothesis_pool.py": "db085500a52a8ddab279669a5cb2bf5e7a0428c5b59093a6a0beebd150952680",
+    "tests/test_candidate_relation_disambiguation.py": "652d1a5bd398b750e5f8d16bf86638234845d8c0b2013235ed31f62e25aac528",
+    "tests/test_relation_foundation.py": "218c21764f9178728273669f66b512d67eacc3db89d97d6ef071a39b389fb12b"
+  },
+  "unchanged_foundation_sha256": {
+    "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+    "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+    "configs/matching_foundation.json": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+    "configs/structure_region_routing.json": "e3bd9f694ef94b704b4df3da1c7a9093eeae638eefa97364f7dbacdb79094e6d"
+  },
+  "new_tests": 56,
+  "full_suite_passed": 179,
+  "full_suite_warnings": 28,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "new_training_weight_written": false,
+  "real_dataset_read": false,
+  "validation_evaluated": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false,
+  "no_training_directory_created": true,
+  "report_scope": "synthetic correctness/gradient/resource audit only; stop after delivery pending user code review",
+  "repository": "https://github.com/Zhshao11/Semantically-guided-disambiguation-matching",
+  "remote_evidence": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/candidate_relation_review_20261130",
+  "local_evidence": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/candidate_relation_review_20261130",
+  "final_audits": [
+    "release_cpu/numerical_audit.json",
+    "release_cuda/numerical_audit.json"
+  ],
+  "freezing": "complete parameter and buffer state_dict hashes unchanged; no gradient on frozen assets",
+  "deviations": [
+    "No foundation mathematical changes, candidate API changes or supervision-domain changes required",
+    "Discrete search uses CPU NumPy and synchronizes with GPU; not optimized",
+    "Existing local confidence>=0.5 gate retained; final fit weights are selected conditional probabilities",
+    "Replay requires provenance binding in future experiments; numerical/support checks alone cannot certify no GT construction"
+  ]
+}

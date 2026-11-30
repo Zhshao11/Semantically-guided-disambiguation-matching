@@ -1,0 +1,12 @@
+{
+  "sdgm/candidate_relation_disambiguation.py": "558ac336579a6495615c4d7f5ab5cf191822b8a70290408305ec931c6270cf08",
+  "sdgm/candidate_relation_loss.py": "5f3b209a0d56627f7a3a019817c207cbc15b440fefc418aab3a9f194960e62b4",
+  "sdgm/relation_foundation.py": "358a73e79d46774152e863e9a94e41265bb831c65b0b12e1a84f91dbc7d29d15",
+  "sdgm/affine_hypothesis_pool.py": "efdacc892c60f9993a33457420abd6961e6ca99ebd1c4e1a253c63d66a9f77b0",
+  "scripts/audit_candidate_relation.py": "d8f7202292e04f4844fed774dfd21b727da3b78d79e3ff67d2f8c124c71c8970",
+  "scripts/train_candidate_relation.py": "d31933e43b9cbf88f207d3adf44c7e3465043ae1294dc190409dc342b5fa0e40",
+  "tests/test_candidate_relation_disambiguation.py": "652d1a5bd398b750e5f8d16bf86638234845d8c0b2013235ed31f62e25aac528",
+  "tests/test_relation_foundation.py": "218c21764f9178728273669f66b512d67eacc3db89d97d6ef071a39b389fb12b",
+  "tests/test_affine_hypothesis_pool.py": "db085500a52a8ddab279669a5cb2bf5e7a0428c5b59093a6a0beebd150952680",
+  "configs/candidate_relation_disambiguation.json": "12afe7db4dd81e7d1d84de5196cedff132a943c7fce7e5d986191788b8ee8f71"
+}

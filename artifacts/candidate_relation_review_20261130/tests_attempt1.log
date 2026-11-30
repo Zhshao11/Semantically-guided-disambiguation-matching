@@ -1,0 +1,29 @@
+.........................F...................                            [100%]
+=================================== FAILURES ===================================
+____ test_fixed_pool_replay_preserves_slot_order_and_recomputes_statistics _____
+
+    def test_fixed_pool_replay_preserves_slot_order_and_recomputes_statistics():
+        x,_,_=fixture();pool=AffineHypothesisPool(CFG);a=pool(**x)
+        order=torch.tensor([2,0,3,1]);replay=dict(affine=a['affine'][:,order],valid=a['valid'][:,order])
+        b=pool(**x,replay=replay)
+        torch.testing.assert_close(b['affine'][b['valid']],replay['affine'][b['valid']],atol=0,rtol=0)
+>       torch.testing.assert_close(b['statistics'],a['statistics'][:,order],atol=0,rtol=0)
+E       AssertionError: Tensor-likes are not equal!
+E       
+E       Mismatched elements: 8 / 32 (25.0%)
+E       Greatest absolute difference: 1.432537288792446e-07 at index (0, 0, 5)
+E       Greatest relative difference: inf at index (0, 0, 5)
+
+tests/test_affine_hypothesis_pool.py:150: AssertionError
+=============================== warnings summary ===============================
+../../../../home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14
+  /home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_affine_hypothesis_pool.py::test_fixed_pool_replay_preserves_slot_order_and_recomputes_statistics
+1 failed, 44 passed, 1 warning in 3.61s
