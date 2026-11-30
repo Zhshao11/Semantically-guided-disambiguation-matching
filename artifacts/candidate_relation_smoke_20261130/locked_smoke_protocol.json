@@ -1,0 +1,30 @@
+{
+  "base_config": "configs/candidate_relation_disambiguation.json",
+  "output": "reports/candidate_relation_smoke_20261130",
+  "authorization": "User authorized actual-update small-sample smoke on training split only; full training remains disabled",
+  "smoke_authorized": true,
+  "families": 32,
+  "pairs_per_family": 1,
+  "selection_seed": 2026113006,
+  "module_seed": 2026113007,
+  "sampler_seed": 2026113008,
+  "batch_size": 4,
+  "budget": {
+    "unit": "optimizer_updates",
+    "target": 100,
+    "max_iterations": 120
+  },
+  "fixed_augmentation_epoch": 1,
+  "checkpoint_at_optimizer_updates": 50,
+  "resume_optimizer_updates": 3,
+  "resume_atol": 1e-07,
+  "resume_rtol": 1e-06,
+  "counter_probe": {
+    "enabled": true,
+    "after_optimizer_updates": 2,
+    "description": "one deliberately all-unsupervised training-batch pass to verify skip accounting; no label/threshold change or optimizer step; logged separately from naturally skipped batches"
+  },
+  "deterministic_algorithms": true,
+  "full_training_authorized": false,
+  "validation_or_sealed_test": false
+}

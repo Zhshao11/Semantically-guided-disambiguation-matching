@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "training_sample_ids": [
+    "OSdataset/256/train/1383",
+    "OSdataset/256/train/1017",
+    "OSdataset/256/train/4512",
+    "OSdataset/256/train/131"
+  ],
+  "valid_hypotheses": 16,
+  "supervised_queries": 507,
+  "loss": 7.213958263397217,
+  "initial_head_gradient_norm": 6.769211292266846,
+  "condition_head_gradient_norm": 0.4216126501560211,
+  "all_pairs_rejected": true,
+  "finite_gradients": true,
+  "optimizer_steps": 0,
+  "intervention": "quality head forced low on temporary copy for backward-only gate test; main parameters and all thresholds unchanged"
+}

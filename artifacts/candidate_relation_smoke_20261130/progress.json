@@ -1,0 +1,158 @@
+{
+  "iterations": 101,
+  "optimizer_updates": 100,
+  "skipped_updates": 1,
+  "elapsed_seconds": 66.22450037603267,
+  "last": {
+    "step": 101,
+    "iterations": 101,
+    "optimizer_updates": 100,
+    "skipped_updates": 1,
+    "loss": 1.6544691324234009,
+    "skip_update": false,
+    "gradient_norm_before_clip": 4.1135735511779785,
+    "gradients": {
+      "source_projection": {
+        "norm": 1.581876530808372,
+        "finite": true,
+        "parameters_with_gradient": 2,
+        "parameters_total": 2,
+        "corresponding_supervision_available": true
+      },
+      "target_projection": {
+        "norm": 1.1801937860751186,
+        "finite": true,
+        "parameters_with_gradient": 2,
+        "parameters_total": 2,
+        "corresponding_supervision_available": true
+      },
+      "node_encoder": {
+        "norm": 3.327995843951013,
+        "finite": true,
+        "parameters_with_gradient": 6,
+        "parameters_total": 6,
+        "corresponding_supervision_available": true
+      },
+      "graph": {
+        "norm": 1.0395930931760546,
+        "finite": true,
+        "parameters_with_gradient": 24,
+        "parameters_total": 24,
+        "corresponding_supervision_available": true
+      },
+      "initial_candidate": {
+        "norm": 0.7489257587539485,
+        "finite": true,
+        "parameters_with_gradient": 2,
+        "parameters_total": 2,
+        "corresponding_supervision_available": true
+      },
+      "initial_null": {
+        "norm": 0.3265328046314819,
+        "finite": true,
+        "parameters_with_gradient": 4,
+        "parameters_total": 4,
+        "corresponding_supervision_available": true
+      },
+      "condition_encoder": {
+        "norm": 0.3731614033368187,
+        "finite": true,
+        "parameters_with_gradient": 4,
+        "parameters_total": 4,
+        "corresponding_supervision_available": true
+      },
+      "condition_candidate": {
+        "norm": 0.09045719020996694,
+        "finite": true,
+        "parameters_with_gradient": 2,
+        "parameters_total": 2,
+        "corresponding_supervision_available": true
+      },
+      "condition_null": {
+        "norm": 0.05568539348449441,
+        "finite": true,
+        "parameters_with_gradient": 4,
+        "parameters_total": 4,
+        "corresponding_supervision_available": true
+      },
+      "hypothesis_encoder": {
+        "norm": 0.1314211118298259,
+        "finite": true,
+        "parameters_with_gradient": 2,
+        "parameters_total": 2,
+        "corresponding_supervision_available": true
+      },
+      "hypothesis_rank": {
+        "norm": 0.0016248456199502853,
+        "finite": true,
+        "parameters_with_gradient": 2,
+        "parameters_total": 2,
+        "corresponding_supervision_available": true
+      },
+      "hypothesis_quality": {
+        "norm": 0.18618925784183066,
+        "finite": true,
+        "parameters_with_gradient": 2,
+        "parameters_total": 2,
+        "corresponding_supervision_available": true
+      }
+    },
+    "loss_components": {
+      "initial": 0.4297676682472229,
+      "conditional": 0.24611274898052216,
+      "rank": 1.3852678537368774,
+      "quality": 0.5719097256660461
+    },
+    "batch_samples": 4,
+    "supervised_queries": 537,
+    "initial_supervised_samples": 4,
+    "conditional_supervised_samples": 4,
+    "conditional_supervised_hypotheses": 16,
+    "rank_supervised_samples": 4,
+    "quality_supervised_samples": 4,
+    "valid_hypotheses_per_sample": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "valid_hypotheses_total": 16,
+    "valid_hypotheses_mean": 4.0,
+    "no_hypothesis_samples": 0,
+    "no_hypothesis_fraction": 0.0,
+    "gt_control_supervised_samples": 4,
+    "pool_has_le3px_samples": 2,
+    "pool_has_le3px_fraction_all_samples": 0.5,
+    "pool_has_le3px_fraction_gt_supervised": 0.5,
+    "quality_target_positive_hypotheses": 4,
+    "quality_target_negative_hypotheses": 12,
+    "good_pool_but_all_good_quality_failed_samples": 2,
+    "positive8_but_no_le3px_pool_samples": 2,
+    "rejection": {
+      "no_valid_hypothesis_samples": 0,
+      "all_quality_failed_samples": 4,
+      "all_quality_failed_fraction_all_samples": 1.0,
+      "all_quality_failed_fraction_with_hypothesis": 1.0,
+      "point_null_queries_with_selected_hypothesis": 0,
+      "point_null_eligible_queries": 0,
+      "point_null_fraction_with_selected_hypothesis": null,
+      "source_invalid_queries": 0,
+      "source_valid_without_candidate_queries": 0,
+      "selected_queries": 0,
+      "reason_per_sample": [
+        "all_hypotheses_failed_quality",
+        "all_hypotheses_failed_quality",
+        "all_hypotheses_failed_quality",
+        "all_hypotheses_failed_quality"
+      ]
+    },
+    "threshold_contract": {
+      "candidate_positive_px": 8.0,
+      "pool_quality_rmse_px": 3.0,
+      "quality_probability_threshold": 0.5,
+      "interpretation": "3px is pre-localization hypothesis quality,not final backend success; potential8px/3px mismatch observed only,thresholds unchanged"
+    },
+    "deliberate_skip_counter_probe": false,
+    "all_quality_failed_but_updated": true
+  }
+}

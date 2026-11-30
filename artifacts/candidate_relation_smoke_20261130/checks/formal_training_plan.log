@@ -1,0 +1,21 @@
+{
+  "stage": "implementation_review_only",
+  "training_authorized": false,
+  "comparisons": [
+    "A_original_selection",
+    "R_original_selection",
+    "A_shared_module2",
+    "R_shared_module2"
+  ],
+  "ablation": null,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "skipped_updates": 0,
+  "budget": {
+    "unit": "optimizer_updates",
+    "target": 5000,
+    "max_iterations": 10000,
+    "status": "predeclared accounting convention; formal execution still not authorized"
+  },
+  "weights_written": false
+}

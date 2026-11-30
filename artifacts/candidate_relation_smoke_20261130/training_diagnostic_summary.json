@@ -1,0 +1,16 @@
+{
+  "scope": "100 primary actual optimizer updates; repeated presentations of32 training pairs,not400 independent pairs; deliberate skip excluded",
+  "sample_presentations": 400,
+  "valid_hypotheses": 1600,
+  "no_hypothesis_samples": 0,
+  "pool_has_le3px_samples": 174,
+  "gt_control_supervised_samples": 400,
+  "all_quality_failed_samples": 396,
+  "point_null_queries_with_selected_hypothesis": 31,
+  "point_null_eligible_queries": 576,
+  "pool_quality_positive_hypotheses": 288,
+  "pool_quality_negative_hypotheses": 1312,
+  "positive8_but_no_le3px_pool_samples": 226,
+  "good_pool_but_all_good_quality_failed_samples": 174,
+  "actual_all_quality_failed_but_updated_batches": 99
+}

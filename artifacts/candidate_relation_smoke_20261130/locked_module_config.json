@@ -1,0 +1,126 @@
+{
+  "stage": "implementation_review_only",
+  "training_authorized": false,
+  "input_commit": "04d86aa687fe18e6423713aad88d943e6d02c9e5",
+  "foundation_config": "configs/matching_foundation.json",
+  "region_config": "configs/structure_region_routing.json",
+  "region_checkpoint": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
+  "region_checkpoint_sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+  "structural_checkpoint_sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+  "shared_refiner_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "module": {
+    "source_dim": 128,
+    "candidate_dim": 128,
+    "projection_dim": 32,
+    "hidden_dim": 128,
+    "layers": 2,
+    "neighbors": 8,
+    "neighbor_graph": true,
+    "geometry_conditioning": true,
+    "source_chunk": 32,
+    "max_sources": 256,
+    "max_batch": 16,
+    "logit_scale": 10.0,
+    "residual_scale_px": 8.0,
+    "residual_clip": 32.0,
+    "quality_probability_threshold": 0.5
+  },
+  "hypotheses": {
+    "max_hypotheses": 4,
+    "max_attempts": 256,
+    "uniform_exploration": 0.25,
+    "global_seed": 2026113001,
+    "min_unique_support": 4,
+    "support_radius_px": 8.0,
+    "coverage_grid": [
+      4,
+      4
+    ],
+    "cell_support_cap": 4,
+    "dedup_radius_px": 2.0,
+    "dedup_grid": [
+      3,
+      3
+    ],
+    "min_pair_distance_normalized": 1e-06,
+    "min_triangle_area_normalized": 1e-05,
+    "rank_relative_tolerance": 1e-08,
+    "max_condition": 1000000.0,
+    "min_linear_singular_normalized": 1e-06,
+    "max_sources": 256,
+    "max_batch": 16
+  },
+  "loss": {
+    "positive_radius_px": 8.0,
+    "rank_temperature_px": 3.0,
+    "quality_rmse_px": 3.0,
+    "initial_weight": 1.0,
+    "conditional_weight": 1.0,
+    "rank_weight": 0.5,
+    "quality_weight": 0.5,
+    "control_grid": [
+      17,
+      17
+    ]
+  },
+  "sampling": {
+    "seed_rule": "SHA256(canonicalJSON([global_seed,sample_id,explicit_context])) first8bytes little-endian -> private NumPy PCG64; no global RNG",
+    "evaluation_context": {
+      "phase": "fixed_development",
+      "version": 1
+    },
+    "training_context": "explicit epoch,iteration,optimizer_updates_before,skipped_updates_before stored in checkpoint; separate generator-choice namespace"
+  },
+  "training_entry": {
+    "candidate_A_probability": 0.5,
+    "seed": 2026113002,
+    "sampler_seed": 2026113003,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "scheduler": "constant",
+    "status": "prepared_only; provisional engineering defaults subject to review; no updates authorized",
+    "output": "reports/candidate_relation_training_pending_review",
+    "budget": {
+      "unit": "optimizer_updates",
+      "target": 5000,
+      "max_iterations": 10000,
+      "status": "predeclared accounting convention; formal execution still not authorized"
+    }
+  },
+  "ablation_overrides": {
+    "no_neighbor_graph": {
+      "module": {
+        "neighbor_graph": false
+      }
+    },
+    "no_geometry_conditioning": {
+      "module": {
+        "geometry_conditioning": false
+      }
+    },
+    "nonlearning_multi_affine": {
+      "mode": "nonlearning"
+    }
+  },
+  "prepared_comparisons": [
+    "A_original_selection",
+    "R_original_selection",
+    "A_shared_module2",
+    "R_shared_module2"
+  ],
+  "mask_contract": "native source/candidate validity only; graph degree and coarse feature support never add source rejection; masks are not physical SAR visibility",
+  "freeze": [
+    "encoder_and_structure",
+    "A_and_R_generation_and_weights",
+    "basic_local_refinement",
+    "final_robust_affine_math_thresholds_seed",
+    "family_split_effective_domain_evaluation"
+  ],
+  "sealed": "OS final test and UBCv2 untouched; no validation selection or training in implementation phase"
+}

@@ -1,0 +1,44 @@
+{
+  "parameters": {
+    "bitwise": true,
+    "max_absolute_difference": 0.0,
+    "atol": 1e-07,
+    "rtol": 1e-06
+  },
+  "optimizer": {
+    "bitwise": true,
+    "max_absolute_difference": 0.0,
+    "atol": 1e-07,
+    "rtol": 1e-06
+  },
+  "diagnostics": {
+    "bitwise": true,
+    "max_absolute_difference": 0.0,
+    "atol": 1e-07,
+    "rtol": 1e-06
+  },
+  "checkpoint_counts": {
+    "iterations": 51,
+    "optimizer_updates": 50,
+    "skipped_updates": 1
+  },
+  "continued_counts": {
+    "iterations": 54,
+    "optimizer_updates": 53,
+    "skipped_updates": 1
+  },
+  "reloaded_counts": {
+    "iterations": 54,
+    "optimizer_updates": 53,
+    "skipped_updates": 1
+  },
+  "same_samples_context_and_augmentation": true,
+  "sampler_state_exact": true,
+  "additional_optimizer_calls_for_independent_replay": 3,
+  "outputs": {
+    "bitwise": true,
+    "max_absolute_difference": 0.0,
+    "atol": 1e-07,
+    "rtol": 1e-06
+  }
+}

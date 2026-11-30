@@ -1,0 +1,31 @@
+{
+  "implementation_commit": "9a4e33b016e8845c23e3ac2dfd3712c358ec1075",
+  "repository": "https://github.com/Zhshao11/Semantically-guided-disambiguation-matching",
+  "source_sha256": {
+    "configs/candidate_relation_disambiguation.json": "6ef9123c8a4bc6289f1ec2451305da7649d354af786c5b4dfde015ab73757757",
+    "configs/candidate_relation_smoke_20261130.json": "64caf8a2eb0d80193dbc7da578ab7ddec6a06f98a3b8294e12cf984ec5042e72",
+    "docs/candidate_relation_disambiguation_review.md": "85a8c7f12c1be181cce16e96ec8e7545fc9a93a2fdf2ca8b73bc33a042909f7a",
+    "docs/candidate_relation_smoke.md": "2f8585ee596ef2668d3197420ec5dd035ee8b4200e618fbdc3e5523108fa6276",
+    "scripts/smoke_candidate_relation.py": "365ea704ef5f4d74ed3c66878f62ff65f35dc51a75a74a61b69f2e8b508b8a6d",
+    "scripts/train_candidate_relation.py": "fd0b3d43bd16a6f25b1c3a3f9e721d408987638e288e5271889ceffed5fa3afe",
+    "sdgm/candidate_relation_loss.py": "cc26afbfb2331ab5d563ef6a73180ea8358323daa8d63a4a423047a90f2549d2",
+    "sdgm/relation_training_diagnostics.py": "df1b507aa667e7aa2c6a70cca861fcee9e7654c31bcf71c0753a68c57d550a76",
+    "tests/test_relation_training_diagnostics.py": "219ecfb99a9ac50a12f0e20699566df4c11982e281dd40e590508e92bf7fc713"
+  },
+  "weights_sha256": {
+    "smoke_last.pt": "828591623851eac64591178da4518691dd5619a0c4d342a3413b3a2fb842b8b2",
+    "resume_checkpoint.pt": "be962ca04ab44d66c0cc260e98c1962497b4f2d3da071c611c525cb6979d9611"
+  },
+  "tests_passed": 183,
+  "warnings": 28,
+  "primary_optimizer_updates": 100,
+  "additional_replay_optimizer_updates": 3,
+  "total_optimizer_step_calls_executed": 103,
+  "full_training_started": false,
+  "validation_evaluated": false,
+  "OS_test_evaluated": false,
+  "UBC_evaluated": false,
+  "note": "No failures or threshold changes during this smoke; deliberate no-supervision skip and backward-only quality-copy probe explicitly logged; historical review evidence preserved",
+  "local_output": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/candidate_relation_smoke_20261130",
+  "remote_output": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/candidate_relation_smoke_20261130"
+}
