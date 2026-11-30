@@ -70,6 +70,9 @@ def summarize(cfg_path,extension_root):
         if method.endswith(('module2','nonlearning')):
             subset=[r for r in quality_rows if r['method']==method]
             attribution[method]=quality.summarize_quality(subset)[method.split('_')[0]]
+            attribution[method]['final_success_with_good_pool']=sum(r['pool_has_good'] and boolean(groups[method][r['sample_id']]['success3']) for r in subset)
+            attribution[method]['final_success_without_good_pool']=sum(not r['pool_has_good'] and boolean(groups[method][r['sample_id']]['success3']) for r in subset)
+            attribution[method]['final_success_after_selected_bad_hypothesis']=sum(not r['selected_good'] and r['selected_hypothesis']>=0 and boolean(groups[method][r['sample_id']]['success3']) for r in subset)
         subset=[r for r in timing if r['method']==method]
         for key in sorted(set().union(*(set(r) for r in subset))-{'method','sample_id'}):
             values=[float(r[key]) for r in subset if r.get(key)]
@@ -136,6 +139,7 @@ def write_report(root,cfg,summary):
     def num(v,d=3):return '—' if v is None else f'{v:.{d}f}'
     lines=['# 共享模块二：5000次实际更新终点评价','',
         '**本报告以全部952对固定验证影像为分母，包括所有拒配。仅一个预定训练种子，误差相对合成标签；不是底图精度认证或新论文正式数据协议。OS最终测试和UBCv2未访问。**','',
+        f"**本轮没有获得完整配准收益，现配置不适合直接推进多种子有效性验证。** A+模块二为{metrics['A_module2']['success3_count']}/952，R+模块二为{metrics['R_module2']['success3_count']}/952，原A/R均为379/952；非学习基线为321/324。学习流程的大量质量拒配是直接观测到的主要失败阶段；不能把这一现象直接归因于3px质量标签，而忽略预测校准、训练目标和搜索／选择链的其它因素。",'',
         '## 固定训练及冻结','',
         f"训练在独立checkout `{cfg['execution_commit']}` 执行。新模块、新AdamW、采样器及随机状态从固定种子{cfg['training_entry']['seed']}／{cfg['training_entry']['sampler_seed']}重置，一个A/R共享模型，候选各0.5抽样；冒烟主链100次及独立3次全部不计入正式预算，也不加载冒烟权重。",
         f"完成{endpoint['optimizer_updates']}次实际更新，{endpoint['iterations']}轮循环，跳过{endpoint['skipped_updates']}次。最大循环次数预先固定10000，达到上限未满预算将标记未完成。AdamW lr1e-3恒定、wd1e-4、betas(.9,.999)、batch8、clip1.0；固定5000终点，过程检查点只恢复／诊断，没有验证挑选或追加。",'',
@@ -159,6 +163,14 @@ def write_report(root,cfg,summary):
         '| 方法 | 有好/有通过 | 有好/全不过 | 无好/有通过 | 无好/全不过 | 保留至少一好解释\u007c池有好 | 最终选中好解释\u007c池有好 |','|---|---:|---:|---:|---:|---:|---:|']
     for m,a in summary['endpoint_quality_attribution'].items():
         matrix=a['matrix'];lines.append(f"| {names[m]} | {matrix[0][0]} | {matrix[0][1]} | {matrix[1][0]} | {matrix[1][1]} | {a['retained_good_samples']}/{a['good_pool_samples']} ({num(None if a['retained_good_given_good_pool'] is None else a['retained_good_given_good_pool']*100)}%) | {a['selected_good_samples']}/{a['good_pool_samples']} ({num(None if a['selected_good_given_good_pool'] is None else a['selected_good_given_good_pool']*100)}%) |")
+    for m in ['A_module2','R_module2']:
+        a=summary['endpoint_quality_attribution'][m]
+        lost_quality=a['good_pool_samples']-a['retained_good_samples'];lost_rank=a['retained_good_samples']-a['selected_good_samples']
+        lines.append(f"\n{names[m]}：池有好解释{a['good_pool_samples']}对，其中质量阶段未保留任何好解释{lost_quality}对；已保留好解释后，相对排序又选中坏解释{lost_rank}对。该分解基于各自实际池，未做GT放行或更换阈值。")
+    lines+=['','| 方法 | 池无≤3px解释但最终成功 | 选定临时解释>3px但最终成功 |','|---|---:|---:|']
+    for m,a in summary['endpoint_quality_attribution'].items():
+        lines.append(f"| {names[m]} | {a['final_success_without_good_pool']} | {a['final_success_after_selected_bad_hypothesis']} |")
+    lines+=['','这直接说明基础定位前3px代理标签与最终后端成功并不等价，但不同流程的池、对应和选择不同，不能把这些样本作为被质量拒配样本的因果反事实。对拒配对未额外运行GT放行或多次后端；本轮没有据此改阈值。']
     lines+=['','训练阶段A/R分别同样记录2×2表与两个条件指标，见training_quality_summary.json的500更新窗口与累计记录；训练呈现反复抽样，不能当作独立样本。非学习基线无学习质量头：支持有效池的quality logit0，即全按既定.5规则通过，因此其质量列是启发式基线，不是校准预测。','',
         '## 判断边界','']
     for key in ['A_module2_minus_A_original','R_module2_minus_R_original','R_module2_minus_A_module2','A_module2_minus_A_nonlearning','R_module2_minus_R_nonlearning']:
@@ -172,7 +184,8 @@ def write_report(root,cfg,summary):
         '- training/endpoint_receipt.json、completion.json、last.pt：5000终点、冻结哈希、状态与权重身份。',
         '- evaluation/per_pair.csv、transforms.jsonl、queries.npz、hypothesis_pools.npz、quality_per_pair.jsonl：逐对输出、原始候选、临时假设、GT离线质量与拒配。',
         '- registration_summary.json、paired_family_success.csv、stage_timings.csv：全结果、family配对和完整／分阶段耗时。',
-        '- 权重保留zzvr及本地outputs，Git同步轻量数值／报告并提供哈希。OS最终测试及UBCv2继续封存。','']
+        '- 权重保留zzvr及本地outputs，Git同步轻量数值／报告并提供哈希。OS最终测试及UBCv2继续封存。',
+        '- evaluation_diagnostic_fix_record.json保留首对非学习离线诊断失败及修复：直接计算控制点RMSE代替调用不适用于硬门控分数的训练损失；不改变训练／推理／阈值。完整评价重新从同一终点启动，没有结果选参。','']
     (root/'REPORT.md').write_text('\n'.join(lines))
 
 

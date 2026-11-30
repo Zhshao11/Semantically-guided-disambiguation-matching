@@ -46,3 +46,23 @@ def summarize_quality(records):
             point_null_queries=sum(r['null_queries'] for r in rows),
             point_null_eligible_queries=sum(r['null_eligible_queries'] for r in rows))
     return result
+
+
+@torch.no_grad()
+def offline_quality_detail(output, gt_affine, control_xy, control_valid, quality_rmse_px):
+    """Only geometric GT targets; valid even for hard-gated heuristic scores.
+
+    Evaluation must not require training set-loss to be defined for every
+    baseline. This uses the same pixel-space probe RMSE and masks as the
+    training quality label, without reading candidate/conditional scores.
+    """
+    gt=gt_affine.detach()[...,:2,:]
+    points=control_xy.detach()
+    truth=torch.einsum('bij,bmj->bmi',gt[...,:2],points)+gt[...,2][:,None]
+    matrix=output['hypothesis_affine'].detach()
+    prediction=torch.einsum('bhij,bmj->bhmi',matrix[...,:2],points)+matrix[...,2][:,:,None]
+    squared=(prediction-truth[:,None]).square().sum(-1)
+    error=(torch.where(control_valid[:,None],squared,torch.zeros_like(squared)).sum(-1)/control_valid.sum(-1).clamp_min(1)[:,None]).sqrt()
+    keep=output['hypothesis_valid'] & control_valid.any(-1)[:,None]
+    return dict(geometric_supervision=keep,hypothesis_quality_target=(error<=quality_rmse_px).to(error.dtype),
+                control_supervised_samples=control_valid.any(-1),hypothesis_rmse_px=error)

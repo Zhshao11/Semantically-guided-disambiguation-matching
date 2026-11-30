@@ -26,3 +26,17 @@ def test_no_gt_control_domain_excluded_from_quality_matrix_not_rejection_counts(
     row=quality_records(out,detail,.5,['A']);s=summarize_quality(row)['A']
     assert s['matrix']==[[0,0],[0,0]] and s['no_hypothesis_samples']==1
     assert s['selected_good_given_good_pool'] is None
+
+
+def test_offline_probe_quality_is_independent_of_infinite_hard_gated_losses():
+    from sdgm.relation_quality_diagnostics import offline_quality_detail
+    controls=torch.tensor([[[0.,0.],[10.,0.],[0.,20.],[10.,20.]]])
+    matrix=torch.zeros(1,4,2,3);matrix[:,:,0,0]=1;matrix[:,:,1,1]=1;matrix[:,1,0,2]=3;matrix[:,2,1,2]=4
+    output=dict(hypothesis_affine=matrix,hypothesis_valid=torch.tensor([[True,True,True,False]]),conditional_logits=torch.full((1,2,4,5),-torch.inf))
+    gt=torch.eye(3)[None];valid=torch.ones(1,4,dtype=torch.bool)
+    d=offline_quality_detail(output,gt,controls,valid,3.)
+    torch.testing.assert_close(d['hypothesis_rmse_px'],torch.tensor([[0.,3.,4.,0.]]))
+    assert d['hypothesis_quality_target'].tolist()==[[1.,1.,0.,1.]]
+    assert d['geometric_supervision'].tolist()==[[True,True,True,False]]
+    empty=offline_quality_detail(output,gt,controls,torch.zeros_like(valid),3.)
+    assert not empty['geometric_supervision'].any()

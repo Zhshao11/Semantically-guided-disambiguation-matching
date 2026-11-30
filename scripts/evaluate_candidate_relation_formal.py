@@ -93,7 +93,7 @@ def evaluate(path,extension_root):
                 inputs=dict(source_xy=model.source_pixel_xy[None],candidate_xy=torch.tensor(result['candidates'][None],device=device),
                     source_image_hw=(256,256),target_image_hw=(256,256))
                 with torch.no_grad():
-                    _,detail=relation_loss(decision,inputs,batch['matrix'],geometry['supervised'],control,control_valid,cfg['loss'])
+                    detail=quality.offline_quality_detail(decision,batch['matrix'],control,control_valid,cfg['loss']['quality_rmse_px'])
                     qrow=quality.quality_records(decision,detail,cfg['module']['quality_probability_threshold'],[generator])[0]
                 qrow.update(sample_id=batch['id'][0],family_id=batch['family_id'][0],method=method)
                 quality_rows.append(qrow)
