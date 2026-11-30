@@ -60,7 +60,7 @@ class SharedTwoScaleLocator(nn.Module):
         self.projection128=nn.ModuleDict({side:copy.deepcopy(getattr(legacy_locator,side)[1]).requires_grad_(False) for side in ['optical','sar']})
         # Fixed local RNG initialization; no global-state pollution.
         with torch.random.fork_rng(devices=[]):
-            torch.manual_seed(config['refinement']['new_projection_seed'])
+            torch.random.default_generator.manual_seed(config['refinement']['new_projection_seed'])
             self.projection256=nn.ModuleDict({side:nn.Conv2d(16,32,1) for side in ['optical','sar']})
         self.residual=copy.deepcopy(legacy_locator.residual).requires_grad_(False)
         self.quality=copy.deepcopy(legacy_locator.quality).requires_grad_(False)

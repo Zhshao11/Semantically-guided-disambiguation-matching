@@ -106,3 +106,12 @@ def test_internal_source_hole_invalidates_local_evidence_without_changing_source
     xy=torch.tensor([[[112.2,112.3]]]);center=xy[:,:,None]
     r=m.refine_stage(xy,center,torch.ones(1,1,1,dtype=torch.bool),optical,sar,(g,g),None,stage='256')
     assert not r['refined_valid'].any() and r['diagnostics']['probability'].sum()==0
+
+
+def test_untrained_projection_initialization_restores_global_cpu_rng():
+    from sdgm.local_refinement import LocalEvidenceRefiner
+    from sdgm.deferred_refinement import SharedTwoScaleLocator
+    from deferred_test_helpers import FOUNDATION,CONFIG
+    legacy=LocalEvidenceRefiner(FOUNDATION['refiner'])
+    before=torch.get_rng_state().clone();SharedTwoScaleLocator(legacy,CONFIG)
+    assert torch.equal(before,torch.get_rng_state())
