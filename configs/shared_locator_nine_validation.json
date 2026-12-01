@@ -1,0 +1,151 @@
+{
+  "schema": "shared_locator_nine_validation_v1",
+  "evaluation_authorized": true,
+  "training_authorized": false,
+  "review_base": "5304d39ff266e5442da78a1e595baa4feb9a4434",
+  "formal_config": "configs/deferred_locator_formal_20261201.json",
+  "pipeline_config": "configs/deferred_refinement_review.json",
+  "family_root": "reports/os_family_baseline_20261126",
+  "parent_data_config": "configs/os_family_baseline.json",
+  "train_manifest_sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+  "validation_manifest_sha256": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
+  "validation_plans": "reports/os_continuation_diagnostic_20261126/validation_transforms.jsonl",
+  "validation_plans_sha256": "155541e28c5c4bdbe32fe0d7d7da1c587d6a97edac848775b90e5f0e45e27808",
+  "expected_train_pairs": 7912,
+  "expected_validation_pairs": 952,
+  "expected_validation_families": 238,
+  "checkpoint_root": "reports/shared_locator_formal_20261201/seed2026120101",
+  "checkpoint_files_sha256": {
+    "initial_locators.pt": "1559422d53d34e4746952e70423612df444b5b7217ce1b280ba52d9bdfaf3338",
+    "last.pt": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
+  },
+  "states": {
+    "U": {
+      "file": "initial_locators.pt",
+      "key": "projection256_only",
+      "weight_sha256": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e"
+    },
+    "P": {
+      "file": "last.pt",
+      "key": "projection256_only",
+      "weight_sha256": "96a00d8850e89d73cdc282c34be3a5e6b48902e5d858dbeff4ac8f199984bbf3"
+    },
+    "PR": {
+      "file": "last.pt",
+      "key": "projection256_and_residual",
+      "weight_sha256": "49845b253c4b0e32be5a8fc5ebf0c4228e6cf63a9cb6ebf80265ac1a7cf7b090"
+    }
+  },
+  "modes": {
+    "single": "single_candidate",
+    "early": "multi_early",
+    "late": "multi_late_shared"
+  },
+  "primary_comparisons": [
+    {
+      "new": "P-single",
+      "old": "U-single",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "PR-single",
+      "old": "U-single",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "PR-single",
+      "old": "P-single",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "P-early",
+      "old": "U-early",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "PR-early",
+      "old": "U-early",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "PR-early",
+      "old": "P-early",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "P-late",
+      "old": "U-late",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "PR-late",
+      "old": "U-late",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "PR-late",
+      "old": "P-late",
+      "question": "training_or_residual"
+    },
+    {
+      "new": "U-late",
+      "old": "U-early",
+      "question": "late_vs_early"
+    },
+    {
+      "new": "U-early",
+      "old": "U-single",
+      "question": "early_vs_single"
+    },
+    {
+      "new": "P-late",
+      "old": "P-early",
+      "question": "late_vs_early"
+    },
+    {
+      "new": "P-early",
+      "old": "P-single",
+      "question": "early_vs_single"
+    },
+    {
+      "new": "PR-late",
+      "old": "PR-early",
+      "question": "late_vs_early"
+    },
+    {
+      "new": "PR-early",
+      "old": "PR-single",
+      "question": "early_vs_single"
+    }
+  ],
+  "success_rmse_px": 3.0,
+  "evaluation_probe_grid": [
+    17,
+    17
+  ],
+  "gt_metric_domain": "source native support AND target native support at GT probes; original17x17 probes; real val source all-valid",
+  "local_metric_domain": "fixed source native support and target support at GT; no grid-positive exclusion; same as locator training",
+  "quality_policy": "diagnostic_only_neutral_fit_weight",
+  "candidate_error_thresholds_px": [
+    1.0,
+    3.0,
+    8.0
+  ],
+  "unchanged_tolerance_px": 0.0001,
+  "bootstrap": {
+    "seed": 2026120104,
+    "replicates": 2000,
+    "unit": "resample complete families;pair-weighted success difference",
+    "confidence": 0.95
+  },
+  "timing": {
+    "warmup_pairs": 2,
+    "methods_order": "rotate nine labels by pair index",
+    "independent_full_encoding_each_call": true,
+    "includes_cpu_sampling_and_sync": true,
+    "excludes": "dataset decoding,diagnostic/reference pool computation,identity checks,GT metrics,artifact writes",
+    "matching": "candidate and hypothesis content must exactly match per-pair canonical pool; single consumes no hypotheses"
+  },
+  "output": "reports/shared_locator_nine_validation_20261201",
+  "final_test_policy": "OS final test and UBCv2 sealed; no test reader, no optimizer, no parameter updates"
+}
