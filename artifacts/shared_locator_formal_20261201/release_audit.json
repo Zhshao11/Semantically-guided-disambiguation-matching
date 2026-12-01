@@ -1,0 +1,85 @@
+{
+  "training_code_commit": "6e5b59e98d91b06b73eaa88aea86c85d1c8949af",
+  "review_base": "d11dc7f54f6286495ae80b73cb756eab1befb67d",
+  "local_initial_clean": true,
+  "server_initial_clean": true,
+  "post_base_user_changes": [],
+  "unchanged_algorithm_and_old_config": [
+    {
+      "path": "configs/deferred_locator_training.json",
+      "base_sha256": "820ca10cc59c1b7b2bb9453a1a9c560cb875857ad8715eedf11006f2f88c29c6",
+      "current_sha256": "820ca10cc59c1b7b2bb9453a1a9c560cb875857ad8715eedf11006f2f88c29c6",
+      "unchanged": true
+    },
+    {
+      "path": "configs/deferred_refinement_review.json",
+      "base_sha256": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+      "current_sha256": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_locator_adaptation.py",
+      "base_sha256": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+      "current_sha256": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_locator_training.py",
+      "base_sha256": "1729fcdbf1c13e3c767e9561518f5ba4afa731fa870272cfd42e044da44293e3",
+      "current_sha256": "1729fcdbf1c13e3c767e9561518f5ba4afa731fa870272cfd42e044da44293e3",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_locator_protocol.py",
+      "base_sha256": "09055d09ebb04a25ffd76c0c6eced7941fec4e1abcac87d9e79c20a05e1a7513",
+      "current_sha256": "09055d09ebb04a25ffd76c0c6eced7941fec4e1abcac87d9e79c20a05e1a7513",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_refinement.py",
+      "base_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "current_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_pipeline.py",
+      "base_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "current_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/coarse.py",
+      "base_sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "current_sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/local_refinement.py",
+      "base_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "current_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/multicandidate_geometry.py",
+      "base_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "current_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/locator_training_history.py",
+      "base_sha256": "bc806ecf74b39a005bb1bcf36eb0d47c553e72eace76906a6d0a5ccb04ede2f6",
+      "current_sha256": "bc806ecf74b39a005bb1bcf36eb0d47c553e72eace76906a6d0a5ccb04ede2f6",
+      "unchanged": true
+    }
+  ],
+  "authoritative_endpoint": "5000 actual updates per mode,5001 loops,1 shared natural skip",
+  "full_train_used": true,
+  "train_pairs": 7912,
+  "train_families": 1976,
+  "initial_reference": "artifacts/shared_locator_formal_20261201/seed2026120101/initial_locators.pt",
+  "endpoint": "artifacts/shared_locator_formal_20261201/seed2026120101/last.pt",
+  "smoke_checkpoints_or_optimizers_loaded": false,
+  "validation_or_sealed_evaluation": false,
+  "GPU_backward_or_resume_bitwise_claim": false,
+  "summary_script_sha256": "8bc62cc77cecd354bf7651f985c83de9c12ee3152dfe6491009722d46b3d4981"
+}

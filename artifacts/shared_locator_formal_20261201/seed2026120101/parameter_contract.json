@@ -1,0 +1,54 @@
+{
+  "projection256_only": {
+    "mode": "projection256_only",
+    "trainable_names": [
+      "projection256.optical.weight",
+      "projection256.optical.bias",
+      "projection256.sar.weight",
+      "projection256.sar.bias"
+    ],
+    "frozen_names": [
+      "projection128.optical.weight",
+      "projection128.optical.bias",
+      "projection128.sar.weight",
+      "projection128.sar.bias",
+      "residual.0.weight",
+      "residual.0.bias",
+      "residual.2.weight",
+      "residual.2.bias",
+      "quality.0.weight",
+      "quality.0.bias",
+      "quality.2.weight",
+      "quality.2.bias"
+    ],
+    "trainable_count": 1088,
+    "quality_policy": "diagnostic_only_neutral_fit_weight",
+    "stage128": "frozen estimator; loss/coordinates monitored, not optimized in A or B"
+  },
+  "projection256_and_residual": {
+    "mode": "projection256_and_residual",
+    "trainable_names": [
+      "projection256.optical.weight",
+      "projection256.optical.bias",
+      "projection256.sar.weight",
+      "projection256.sar.bias",
+      "residual.0.weight",
+      "residual.0.bias",
+      "residual.2.weight",
+      "residual.2.bias"
+    ],
+    "frozen_names": [
+      "projection128.optical.weight",
+      "projection128.optical.bias",
+      "projection128.sar.weight",
+      "projection128.sar.bias",
+      "quality.0.weight",
+      "quality.0.bias",
+      "quality.2.weight",
+      "quality.2.bias"
+    ],
+    "trainable_count": 6466,
+    "quality_policy": "diagnostic_only_neutral_fit_weight",
+    "stage128": "frozen estimator; loss/coordinates monitored, not optimized in A or B"
+  }
+}

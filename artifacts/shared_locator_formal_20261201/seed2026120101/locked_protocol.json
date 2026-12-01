@@ -1,0 +1,99 @@
+{
+  "schema": "shared_locator_adaptation_v1",
+  "stage": "formal_paired_training_single_seed_fixed5000",
+  "training_authorized": true,
+  "review_base": "d11dc7f54f6286495ae80b73cb756eab1befb67d",
+  "pipeline_config": "configs/deferred_refinement_review.json",
+  "parent_data_config": "configs/os_family_baseline.json",
+  "family_root": "reports/os_family_baseline_20261126",
+  "adaptation_modes": [
+    "projection256_only",
+    "projection256_and_residual"
+  ],
+  "quality_policy": "diagnostic_only_neutral_fit_weight",
+  "training": {
+    "budget": {
+      "unit": "optimizer_updates",
+      "target": 5000,
+      "max_iterations": 7500
+    },
+    "seed": 2026120101,
+    "sampler_seed": 2026120102,
+    "batch_size": 2,
+    "queries_per_pair": 24,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gradient_clip": 1.0,
+    "scheduler": "constant",
+    "checkpoint_every_iterations": 100,
+    "output": "reports/shared_locator_formal_20261201/seed2026120101"
+  },
+  "loss": {
+    "likelihood_weight": 1.0,
+    "coordinate_weight": 0.25,
+    "smooth_l1_beta_px": 1.0,
+    "positive_radius_px": 8.0,
+    "quality_loss": false,
+    "reduction": "candidate_mean_per_pair_then_mean_nonempty_pairs",
+    "reachability": "inside_actual_square_and_complete_bilinear_query_stencil_and_native_feature_GT_support"
+  },
+  "data_policy": {
+    "split": "train",
+    "native_size": 256,
+    "augmentation": "unchanged OSFamilyDataset epoch-seeded affine protocol",
+    "candidate_pool": "A_structure_only, no GT injection, all four slots",
+    "hypothesis_pool": "frozen deterministic generator; no hypothesis used by locator training",
+    "validation_selection": false,
+    "sealed_test": true,
+    "label_status": "synthetic labels on publisher nominally aligned base; true fine precision uncertified",
+    "use_full_train_split": true,
+    "expected_train_pairs": 7912,
+    "expected_train_families": 1976,
+    "smoke_subset": false
+  },
+  "comparison": {
+    "paths": [
+      "single_candidate",
+      "multi_early",
+      "multi_late_shared"
+    ],
+    "one_shared_locator_per_mode": true,
+    "paired_initial_state_and_schedule": true,
+    "same_candidate_and_initial_hypothesis_pool": true,
+    "quality_gate": false,
+    "evidence_controls": [
+      "unaltered",
+      "flat",
+      "spatial_shuffle"
+    ],
+    "evaluation_authorized": false
+  },
+  "authorization": "User explicitly authorized starting A/B5000 paired training; evaluation is a separate later phase",
+  "execution": {
+    "device": "cuda:6",
+    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "cpu_threads": 2,
+    "dtype": "float32",
+    "amp": false,
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "optimizer_foreach": false,
+    "optimizer_fused": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "gpu_backward_or_resume_bitwise_claim": false
+  },
+  "initialization": {
+    "policy": "fresh paired initialization from frozen structure and original legacy local checkpoint",
+    "smoke_weights_loaded": false,
+    "smoke_optimizer_loaded": false,
+    "preserve_untrained_initial_locators": true
+  },
+  "endpoint_policy": "fixed5000 actual optimizer updates per mode; no validation selection, no added budget; evaluations not launched"
+}

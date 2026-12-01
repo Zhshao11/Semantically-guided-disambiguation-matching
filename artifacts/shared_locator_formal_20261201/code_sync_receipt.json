@@ -1,0 +1,28 @@
+{
+  "commit": "6e5b59e98d91b06b73eaa88aea86c85d1c8949af",
+  "base": "d11dc7f54f6286495ae80b73cb756eab1befb67d",
+  "verified_before_any_write": true,
+  "files": [
+    {
+      "path": "configs/deferred_locator_formal_20261201.json",
+      "already_present": true,
+      "sha256": "e61cab2ccaf4bd110becdbc1f640d4fe1862dd6e91e800dfcb2b53a7ce301085"
+    },
+    {
+      "path": "docs/shared_locator_formal_20261201.md",
+      "already_present": false,
+      "sha256": "dc587aaae47b5582a919046f7b07b5e1356307651d832fa6e1b85f1717e839b1"
+    },
+    {
+      "path": "scripts/train_deferred_locator.py",
+      "already_present": true,
+      "sha256": "eab109af911d2545d1f201f751c10644359a075318c80d243af332efed98c1a9"
+    },
+    {
+      "path": "tests/test_deferred_locator_formal.py",
+      "already_present": true,
+      "sha256": "92f513d7732d5a63fb3ecaf6c82e947638179cf96a0ce4707a243e36a385e8db"
+    }
+  ],
+  "worktree_clean": true
+}

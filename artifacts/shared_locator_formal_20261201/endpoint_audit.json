@@ -1,0 +1,550 @@
+{
+  "completed": true,
+  "code_review_base": "d11dc7f54f6286495ae80b73cb756eab1befb67d",
+  "config_sha256": "e61cab2ccaf4bd110becdbc1f640d4fe1862dd6e91e800dfcb2b53a7ce301085",
+  "full_train_pairs": 7912,
+  "full_train_families": 1976,
+  "sample_presentations": 10002,
+  "unique_samples_seen": 7912,
+  "unique_families_seen": 1976,
+  "epochs_seen": [
+    1,
+    2
+  ],
+  "fresh_initialization": true,
+  "smoke_weights_or_optimizer_used": false,
+  "actual": {
+    "progress": {
+      "iterations": 5001,
+      "optimizer_updates": 5000,
+      "skipped_updates": 1
+    },
+    "step_hooks": {
+      "projection256_only": 5000,
+      "projection256_and_residual": 5000
+    }
+  },
+  "history_verified": {
+    "verified_progress": {
+      "iterations": 5001,
+      "optimizer_updates": 5000,
+      "skipped_updates": 1
+    },
+    "verified_schedule_sha256": "0b89218561fc43cd6da33227323235fe376c719c78bec4e52ef72d6700a257c2",
+    "committed_records": 5001,
+    "discarded_complete_records": 0,
+    "discarded_final_partial_json": false,
+    "discarded_bytes": 0,
+    "tail_backup": null
+  },
+  "frozen_parameters_buffers_and_sources_unchanged": true,
+  "modes": {
+    "projection256_only": {
+      "initial_state_sha256": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+      "final_state_sha256": "96a00d8850e89d73cdc282c34be3a5e6b48902e5d858dbeff4ac8f199984bbf3",
+      "parameters": {
+        "projection128.optical.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection128.optical.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection128.sar.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection128.sar.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection256.optical.weight": {
+          "changed": true,
+          "delta_l2": 0.6233321899789749,
+          "delta_max": 0.08753140643239021,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "projection256.optical.bias": {
+          "changed": true,
+          "delta_l2": 0.17123515798201341,
+          "delta_max": 0.08544448018074036,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "projection256.sar.weight": {
+          "changed": true,
+          "delta_l2": 0.6988019309773763,
+          "delta_max": 0.1255091205239296,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "projection256.sar.bias": {
+          "changed": true,
+          "delta_l2": 0.6730255522531187,
+          "delta_max": 0.19275042414665222,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "residual.0.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "residual.0.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "residual.2.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "residual.2.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "quality.0.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "quality.0.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "quality.2.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "quality.2.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        }
+      },
+      "groups": {
+        "projection256.optical": {
+          "changed_tensors": 2,
+          "delta_l2": 0.6464243949551332,
+          "positive_gradient_records": 10000
+        },
+        "projection256.sar": {
+          "changed_tensors": 2,
+          "delta_l2": 0.9701997385710456,
+          "positive_gradient_records": 10000
+        },
+        "residual": {
+          "changed_tensors": 0,
+          "delta_l2": 0.0,
+          "positive_gradient_records": 0
+        },
+        "projection128": {
+          "changed_tensors": 0,
+          "delta_l2": 0.0,
+          "positive_gradient_records": 0
+        },
+        "quality": {
+          "changed_tensors": 0,
+          "delta_l2": 0.0,
+          "positive_gradient_records": 0
+        }
+      },
+      "stage128_aggregate": {
+        "candidate_opportunities": 820428,
+        "reachable": 175791
+      },
+      "stage256_aggregate": {
+        "candidate_opportunities": 820428,
+        "reachable": 57896,
+        "outside_window": 762532,
+        "invalid_gt_or_lattice_support": 0,
+        "paired_count": 820428,
+        "improved": 411743,
+        "worsened": 408060,
+        "unchanged": 625
+      },
+      "stage256_reachable_rate": 0.07056804497164894,
+      "training_stream_windows": {
+        "first100": {
+          "mean_total_loss": 11.521577606201172,
+          "mean_loss_components": {
+            "likelihood128": 4.301645102500916,
+            "coordinate128": 7.911644353866577,
+            "likelihood256": 4.50816132068634,
+            "coordinate256": 2.9354401564598085
+          }
+        },
+        "last100": {
+          "mean_total_loss": 11.408978185653687,
+          "mean_loss_components": {
+            "likelihood128": 4.3000195121765135,
+            "coordinate128": 8.068633713722228,
+            "likelihood256": 4.391201314926147,
+            "coordinate256": 2.802395477294922
+          }
+        }
+      },
+      "applicable_residual_batches": 5000,
+      "optimizer_state_steps": {
+        "0": 5000,
+        "1": 5000,
+        "2": 5000,
+        "3": 5000
+      },
+      "actual_optimizer_parameter_groups": [
+        {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": false,
+          "decoupled_weight_decay": true
+        }
+      ]
+    },
+    "projection256_and_residual": {
+      "initial_state_sha256": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+      "final_state_sha256": "49845b253c4b0e32be5a8fc5ebf0c4228e6cf63a9cb6ebf80265ac1a7cf7b090",
+      "parameters": {
+        "projection128.optical.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection128.optical.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection128.sar.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection128.sar.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "projection256.optical.weight": {
+          "changed": true,
+          "delta_l2": 0.623277446364924,
+          "delta_max": 0.08782114833593369,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "projection256.optical.bias": {
+          "changed": true,
+          "delta_l2": 0.17114796034445778,
+          "delta_max": 0.08524689078330994,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "projection256.sar.weight": {
+          "changed": true,
+          "delta_l2": 0.6987657138849003,
+          "delta_max": 0.1248394027352333,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "projection256.sar.bias": {
+          "changed": true,
+          "delta_l2": 0.6724252855456334,
+          "delta_max": 0.18906274437904358,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "residual.0.weight": {
+          "changed": true,
+          "delta_l2": 0.8531770257671705,
+          "delta_max": 0.03634152561426163,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "residual.0.bias": {
+          "changed": true,
+          "delta_l2": 0.11856285290195417,
+          "delta_max": 0.046427248045802116,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "residual.2.weight": {
+          "changed": true,
+          "delta_l2": 0.4957783521401795,
+          "delta_max": 0.11101299058645964,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "residual.2.bias": {
+          "changed": true,
+          "delta_l2": 0.023212893582850155,
+          "delta_max": 0.021543938666582108,
+          "gradient_records": 5000,
+          "positive_gradient_records": 5000,
+          "gradient_finite": true
+        },
+        "quality.0.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "quality.0.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "quality.2.weight": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        },
+        "quality.2.bias": {
+          "changed": false,
+          "delta_l2": 0.0,
+          "delta_max": 0.0,
+          "gradient_records": 0,
+          "positive_gradient_records": 0,
+          "gradient_finite": true
+        }
+      },
+      "groups": {
+        "projection256.optical": {
+          "changed_tensors": 2,
+          "delta_l2": 0.6463485123965621,
+          "positive_gradient_records": 10000
+        },
+        "projection256.sar": {
+          "changed_tensors": 2,
+          "delta_l2": 0.9697573343585502,
+          "positive_gradient_records": 10000
+        },
+        "residual": {
+          "changed_tensors": 4,
+          "delta_l2": 0.9941343974858158,
+          "positive_gradient_records": 20000
+        },
+        "projection128": {
+          "changed_tensors": 0,
+          "delta_l2": 0.0,
+          "positive_gradient_records": 0
+        },
+        "quality": {
+          "changed_tensors": 0,
+          "delta_l2": 0.0,
+          "positive_gradient_records": 0
+        }
+      },
+      "stage128_aggregate": {
+        "candidate_opportunities": 820428,
+        "reachable": 175791
+      },
+      "stage256_aggregate": {
+        "candidate_opportunities": 820428,
+        "reachable": 57896,
+        "outside_window": 762532,
+        "invalid_gt_or_lattice_support": 0,
+        "paired_count": 820428,
+        "improved": 409852,
+        "worsened": 409820,
+        "unchanged": 756
+      },
+      "stage256_reachable_rate": 0.07056804497164894,
+      "training_stream_windows": {
+        "first100": {
+          "mean_total_loss": 11.521923770904541,
+          "mean_loss_components": {
+            "likelihood128": 4.301645102500916,
+            "coordinate128": 7.911644353866577,
+            "likelihood256": 4.508126358985901,
+            "coordinate256": 2.9369645428657534
+          }
+        },
+        "last100": {
+          "mean_total_loss": 11.408046064376832,
+          "mean_loss_components": {
+            "likelihood128": 4.3000195121765135,
+            "coordinate128": 8.068633713722228,
+            "likelihood256": 4.391297340393066,
+            "coordinate256": 2.798282952308655
+          }
+        }
+      },
+      "applicable_residual_batches": 5000,
+      "optimizer_state_steps": {
+        "0": 5000,
+        "1": 5000,
+        "2": 5000,
+        "3": 5000,
+        "4": 5000,
+        "5": 5000,
+        "6": 5000,
+        "7": 5000
+      },
+      "actual_optimizer_parameter_groups": [
+        {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0001,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": false,
+          "decoupled_weight_decay": true
+        }
+      ]
+    }
+  },
+  "execution": {
+    "device": "cuda:6",
+    "gpu_name": "NVIDIA GeForce RTX 5090",
+    "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "python": "3.10.20",
+    "execution": {
+      "device": "cuda:6",
+      "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+      "cpu_threads": 2,
+      "dtype": "float32",
+      "amp": false,
+      "deterministic_algorithms": false,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "allow_tf32": false,
+      "float32_matmul_precision": "highest",
+      "optimizer_foreach": false,
+      "optimizer_fused": false,
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "gpu_backward_or_resume_bitwise_claim": false
+    },
+    "actual_cpu_threads": 2,
+    "dtype": "torch.float32",
+    "amp_used": false,
+    "actual_deterministic_algorithms": false,
+    "actual_matmul_precision": "highest",
+    "actual_matmul_tf32": false,
+    "actual_cudnn_tf32": false,
+    "actual_cudnn_deterministic": true,
+    "actual_optimizer_flags": {
+      "projection256_only": {
+        "foreach": false,
+        "fused": false
+      },
+      "projection256_and_residual": {
+        "foreach": false,
+        "fused": false
+      }
+    },
+    "train_pairs": 7912,
+    "train_families": 1976,
+    "fresh_initialization": true,
+    "initial": {
+      "projection256_only": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+      "projection256_and_residual": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e"
+    },
+    "run_config_sha256": "b706b3677e20b631a523c108d72a2a200591058c7ea783adc911c6d41d3d6425",
+    "gpu_backward_or_resume_bitwise_claim": false
+  },
+  "wall_seconds": 482.0273102960782,
+  "peak_cuda_allocated_mib": 408.7607421875,
+  "checkpoint_sha256": {
+    "last.pt": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf",
+    "initial_locators.pt": "1559422d53d34e4746952e70423612df444b5b7217ce1b280ba52d9bdfaf3338"
+  },
+  "validation_evaluated": false,
+  "sealed_test": false,
+  "zero_update_reference_preserved": true,
+  "interpretation": "one paired training seed,online augmented train-stream diagnostics only;no generalization/registration comparison or configuration selection;GPU backward/resume not bitwise-guaranteed"
+}

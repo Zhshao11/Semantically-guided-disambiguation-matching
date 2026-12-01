@@ -1,0 +1,51 @@
+{
+  "device": "cuda:6",
+  "gpu_name": "NVIDIA GeForce RTX 5090",
+  "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "python": "3.10.20",
+  "execution": {
+    "device": "cuda:6",
+    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "cpu_threads": 2,
+    "dtype": "float32",
+    "amp": false,
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "optimizer_foreach": false,
+    "optimizer_fused": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "gpu_backward_or_resume_bitwise_claim": false
+  },
+  "actual_cpu_threads": 2,
+  "dtype": "torch.float32",
+  "amp_used": false,
+  "actual_deterministic_algorithms": false,
+  "actual_matmul_precision": "highest",
+  "actual_matmul_tf32": false,
+  "actual_cudnn_tf32": false,
+  "actual_cudnn_deterministic": true,
+  "actual_optimizer_flags": {
+    "projection256_only": {
+      "foreach": false,
+      "fused": false
+    },
+    "projection256_and_residual": {
+      "foreach": false,
+      "fused": false
+    }
+  },
+  "train_pairs": 7912,
+  "train_families": 1976,
+  "fresh_initialization": true,
+  "initial": {
+    "projection256_only": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+    "projection256_and_residual": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e"
+  },
+  "run_config_sha256": "b706b3677e20b631a523c108d72a2a200591058c7ea783adc911c6d41d3d6425",
+  "gpu_backward_or_resume_bitwise_claim": false
+}

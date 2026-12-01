@@ -1,0 +1,11 @@
+{
+  "original": "training.jsonl",
+  "archived": "training.jsonl.gz",
+  "original_bytes": 32602088,
+  "gzip_bytes": 4849107,
+  "original_sha256": "6ad58861480ee2e6d09854806118b3ef123f57558cbcb699bac3ebaeae7145ee",
+  "gzip_sha256": "3b7d2cd51d446d883219c7229ecb175b0d756cd432fb7e28203bcbd5af53eb03",
+  "lossless": true,
+  "records": 5001,
+  "server_raw_path": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/shared_locator_formal_20261201/seed2026120101/training.jsonl"
+}
