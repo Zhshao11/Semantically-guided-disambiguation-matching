@@ -31,6 +31,39 @@ def validate_config(cfg):
     if type(t['checkpoint_every_iterations']) is not int or t['checkpoint_every_iterations']<1:raise ValueError('Invalid checkpoint cadence')
 
 
+def configure_execution(cfg,device_name):
+    """Lock numeric/runtime and optimizer implementation before any training."""
+    import os
+    settings=cfg.get('execution')
+    if settings is None:return None  # Historical review config stays disabled.
+    if settings['device']!=device_name:raise ValueError('Device differs from locked protocol')
+    if settings['dtype']!='float32' or settings['amp'] is not False:raise ValueError('This entry supports full float32 only')
+    if type(settings['cpu_threads']) is not int or settings['cpu_threads']<1:raise ValueError('Invalid locked CPU threads')
+    if settings['optimizer_foreach'] is not False or settings['optimizer_fused'] is not False:
+        raise ValueError('Reviewed AdamW implementation is foreach=False,fused=False')
+    if settings['gpu_backward_or_resume_bitwise_claim'] is not False:raise ValueError('No GPU bitwise-backward claim allowed')
+    required_env=settings['CUBLAS_WORKSPACE_CONFIG']
+    if os.environ.get('CUBLAS_WORKSPACE_CONFIG',required_env)!=required_env:raise ValueError('CUBLAS workspace differs from locked config')
+    os.environ['CUBLAS_WORKSPACE_CONFIG']=required_env
+    import torch
+    torch.set_num_threads(settings['cpu_threads'])
+    torch.set_default_dtype(torch.float32)
+    torch.use_deterministic_algorithms(settings['deterministic_algorithms'])
+    torch.backends.cudnn.benchmark=settings['cudnn_benchmark']
+    torch.backends.cudnn.deterministic=settings['cudnn_deterministic']
+    torch.set_float32_matmul_precision(settings['float32_matmul_precision'])
+    torch.backends.cuda.matmul.allow_tf32=settings['allow_tf32']
+    torch.backends.cudnn.allow_tf32=settings['allow_tf32']
+    device=torch.device(device_name)
+    if device.type=='cuda':
+        torch.cuda.set_device(device)
+        actual_uuid=str(torch.cuda.get_device_properties(device).uuid)
+        from uuid import UUID
+        if UUID(actual_uuid.removeprefix('GPU-'))!=UUID(settings['gpu_uuid'].removeprefix('GPU-')):
+            raise ValueError('Physical GPU UUID differs from locked device: '+actual_uuid)
+    return settings
+
+
 def training_guard(cfg):
     # MUST precede data runtime, directory creation and optimizer construction.
     if cfg.get('training_authorized') is not True:
@@ -107,12 +140,13 @@ class Schedule:
         self.order=saved['order'];self.position=saved['position'];self.epoch=saved['epoch'];self.generator.set_state(saved['generator'].cpu())
 
 
-def _rng_state():
+def _rng_state(device=None):
     import random
     import numpy as np
     import torch
     return dict(python=random.getstate(),numpy=np.random.get_state(),torch=torch.get_rng_state(),
-        cuda=torch.cuda.get_rng_state_all() if torch.cuda.is_available() else [])
+        cuda=(dict(device=str(device),state=torch.cuda.get_rng_state(device)) if device is not None and device.type=='cuda'
+              else torch.cuda.get_rng_state_all() if device is None and torch.cuda.is_available() else []))
 
 
 def _restore_rng(s):
@@ -120,7 +154,8 @@ def _restore_rng(s):
     import numpy as np
     import torch
     random.setstate(s['python']);np.random.set_state(s['numpy']);torch.set_rng_state(s['torch'].cpu())
-    if s['cuda']:torch.cuda.set_rng_state_all([v.cpu() for v in s['cuda']])
+    if isinstance(s['cuda'],dict):torch.cuda.set_rng_state(s['cuda']['state'].cpu(),s['cuda']['device'])
+    elif s['cuda']:torch.cuda.set_rng_state_all([v.cpu() for v in s['cuda']])
 
 
 def runtime(cfg,device):
@@ -152,12 +187,13 @@ def runtime(cfg,device):
         'sdgm/deferred_locator_protocol.py','scripts/train_deferred_locator.py','sdgm/deferred_refinement.py',
         'sdgm/coarse.py','sdgm/local_refinement.py','sdgm/os_family_data.py',
         'sdgm/raw_tiles.py','sdgm/geometry.py','sdgm/deferred_contracts.py',
-        'sdgm/locator_training_history.py']
+        'sdgm/locator_training_history.py',str(Path(cfg['family_root'])/'native256_train.jsonl')]
     return pipeline,model,legacy,dataset,{p:sha256_file(p) for p in sources}
 
 
 def train(cfg,device_name,resume=False):
     training_guard(cfg)
+    execution=configure_execution(cfg,device_name)
     import hashlib
     import random
     import numpy as np
@@ -178,12 +214,16 @@ def train(cfg,device_name,resume=False):
     device=torch.device(device_name)
     if device.type=='cuda':torch.cuda.set_device(device)
     pipeline,model,legacy,data,sources=runtime(cfg,device)
+    if cfg['data_policy'].get('use_full_train_split'):
+        if len(data)!=cfg['data_policy']['expected_train_pairs'] or len({r['family_id'] for r in data.records})!=cfg['data_policy']['expected_train_families']:
+            raise ValueError('Full train split count/family contract mismatch')
     models={k:m.to(device) for k,m in paired_locators(legacy,pipeline).items()}
     initial={k:state_digest(m.state_dict()) for k,m in models.items()}
     if len(set(initial.values()))!=1:raise RuntimeError('Paired initial weights differ')
     frozen_before=dict(encoder=state_digest(model.state_dict()),legacy=state_digest(legacy.state_dict()),
         per_mode={k:state_digest({n:v for n,v in m.state_dict().items() if not dict(m.named_parameters()).get(n,torch.empty(0)).requires_grad}) for k,m in models.items()})
-    optimizers={k:torch.optim.AdamW(m.trainable_parameters(),lr=t['learning_rate'],weight_decay=t['weight_decay'],betas=tuple(t['betas'])) for k,m in models.items()}
+    optimizer_flags=({k:execution['optimizer_'+k] for k in ['foreach','fused']} if execution else {})
+    optimizers={k:torch.optim.AdamW(m.trainable_parameters(),lr=t['learning_rate'],weight_decay=t['weight_decay'],betas=tuple(t['betas']),**optimizer_flags) for k,m in models.items()}
     schedule=Schedule(len(data),t['batch_size'],t['queries_per_pair'],t['sampler_seed'])
     progress=dict(iterations=0,optimizer_updates=0,skipped_updates=0)
     schedule_sha='0'*64
@@ -198,6 +238,24 @@ def train(cfg,device_name,resume=False):
         recovery=recover_training_history(root/'training.jsonl',progress,schedule_sha)
         (root/'resume_history_receipt.json').write_text(json.dumps(recovery,indent=2)+'\n')
     root.mkdir(parents=True,exist_ok=True)
+    if not resume:
+        if any(opt.state for opt in optimizers.values()):raise RuntimeError('Fresh optimizer unexpectedly has state')
+        if cfg.get('initialization',{}).get('preserve_untrained_initial_locators'):
+            torch.save(dict(locators={k:m.state_dict() for k,m in models.items()},initial=initial,config=cfg,
+                optimizer_updates=0,optimizer_states_empty=True,sources=sources),root/'initial_locators.pt')
+    import platform
+    environment=dict(device=str(device),gpu_name=torch.cuda.get_device_name(device) if device.type=='cuda' else None,
+        gpu_uuid=str(torch.cuda.get_device_properties(device).uuid) if device.type=='cuda' else None,
+        torch=torch.__version__,cuda=torch.version.cuda,python=platform.python_version(),
+        execution=execution,actual_cpu_threads=torch.get_num_threads(),dtype=str(torch.get_default_dtype()),
+        amp_used=False,actual_deterministic_algorithms=torch.are_deterministic_algorithms_enabled(),
+        actual_matmul_precision=torch.get_float32_matmul_precision(),actual_matmul_tf32=torch.backends.cuda.matmul.allow_tf32,
+        actual_cudnn_tf32=torch.backends.cudnn.allow_tf32,actual_cudnn_deterministic=torch.backends.cudnn.deterministic,
+        actual_optimizer_flags={k:{flag:opt.param_groups[0][flag] for flag in ['foreach','fused']} for k,opt in optimizers.items()},
+        train_pairs=len(data),train_families=len({r['family_id'] for r in data.records}),
+        fresh_initialization=not resume,initial=initial,run_config_sha256=digest_json(cfg),
+        gpu_backward_or_resume_bitwise_claim=False)
+    (root/('resume_environment.json' if resume else 'start_receipt.json')).write_text(json.dumps(environment,indent=2)+'\n')
     (root/'locked_protocol.json').write_text(json.dumps(cfg,indent=2)+'\n')
     (root/'parameter_contract.json').write_text(json.dumps({k:m.parameter_contract() for k,m in models.items()},indent=2)+'\n')
 
@@ -213,12 +271,21 @@ def train(cfg,device_name,resume=False):
 
     def checkpoint(log):
         audit_frozen();log.flush()
+        if any(c!=progress['optimizer_updates']-start_updates for c in optimizer_calls.values()):raise RuntimeError('Optimizer call count disagrees with actual update budget')
         torch.save(dict(config=cfg,sources=sources,locators={k:m.state_dict() for k,m in models.items()},
             optimizers={k:o.state_dict() for k,o in optimizers.items()},initial=initial,
-            frozen_before=frozen_before,schedule=schedule.state_dict(),rng=_rng_state(),
+            frozen_before=frozen_before,schedule=schedule.state_dict(),rng=_rng_state(device),
             progress=progress.copy(),schedule_sha256=schedule_sha),root/'last.tmp.pt')
         (root/'last.tmp.pt').replace(root/'last.pt')
 
+    import time
+    if device.type=='cuda':torch.cuda.synchronize(device);torch.cuda.reset_peak_memory_stats(device)
+    train_start=time.perf_counter();start_updates=progress['optimizer_updates'];optimizer_calls={k:0 for k in optimizers};hooks=[]
+    for name,opt in optimizers.items():
+        def record_step(optimizer,args,kwargs,name=name):optimizer_calls[name]+=1
+        hooks.append(opt.register_step_post_hook(record_step))
+    (root/'frozen_before.json').write_text(json.dumps(frozen_before,indent=2)+'\n')
+    (root/'sources_before.json').write_text(json.dumps(sources,indent=2)+'\n')
     with (root/'training.jsonl').open('a') as log:
         while progress['optimizer_updates']<t['budget']['target']:
             if progress['iterations']>=t['budget']['max_iterations']:
@@ -242,9 +309,18 @@ def train(cfg,device_name,resume=False):
             if progress['iterations']%t['checkpoint_every_iterations']==0 or progress['optimizer_updates']==t['budget']['target']:
                 checkpoint(log);print(json.dumps(dict(**progress,schedule_sha256=schedule_sha)),flush=True)
     audit_frozen()
+    if device.type=='cuda':torch.cuda.synchronize(device)
+    for hook in hooks:hook.remove()
+    (root/'frozen_after.json').write_text(json.dumps(frozen_before,indent=2)+'\n')
+    (root/'sources_after.json').write_text(json.dumps({p:sha256_file(p) for p in sources},indent=2)+'\n')
     (root/'completion.json').write_text(json.dumps(dict(completed=True,**progress,paired_update_counts_equal=True,
         initial=initial,final={k:state_digest(m.state_dict()) for k,m in models.items()},frozen_unchanged=True,
-        validation_read=False,sealed_test=False,quality_gate=False,schedule_sha256=schedule_sha),indent=2)+'\n')
+        validation_read=False,sealed_test=False,quality_gate=False,schedule_sha256=schedule_sha,
+        optimizer_step_calls_this_invocation=optimizer_calls,execution=execution,train_pairs=len(data),
+        wall_seconds=time.perf_counter()-train_start,
+        peak_cuda_allocated_mib=torch.cuda.max_memory_allocated(device)/2**20 if device.type=='cuda' else None,
+        initial_locators_checkpoint_preserved=(root/'initial_locators.pt').exists(),
+        gpu_backward_or_resume_bitwise_claim=False,evaluation_started=False),indent=2)+'\n')
 
 
 def main():
