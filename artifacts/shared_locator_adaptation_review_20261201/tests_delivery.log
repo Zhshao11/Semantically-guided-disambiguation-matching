@@ -1,0 +1,35 @@
+Optimizer constructor guard active; synthetic/regression only; targets=['tests/test_deferred_geometry.py', 'tests/test_deferred_locator_adaptation.py', 'tests/test_deferred_pipeline.py', 'tests/test_deferred_refinement.py', 'tests/test_deferred_replay.py']
+.........................................F.............................. [ 71%]
+.............................                                            [100%]
+=================================== FAILURES ===================================
+_____ test_two_batch_different_gt_and_support_no_cross_batch_target_mixing _____
+
+    def test_two_batch_different_gt_and_support_no_cross_batch_target_mixing():
+        args,gt,valid=inputs(n=1);m=identity_fixture()
+        for key in ['F_o128','F_s128','F_o256','F_s256','source_xy','candidate_xy','candidate_valid']:
+            args[key]=args[key].repeat(2,*([1]*(args[key].ndim-1)))
+        args['source_context']={k:v.repeat(2,*([1]*(v.ndim-1))) for k,v in args['source_context'].items()}
+        args['source_context']['target_support'][1,:,70:130,60:130]=False
+        gt=gt.repeat(2,1,1);valid=valid.repeat(2,1)
+        out=m(**args);loss,detail=supervised_loss(out,gt,valid,TRAIN_CONFIG['loss'])
+        assert detail['labels']['128']['reachable'][0].any() and not detail['labels']['128']['reachable'][1].any()
+        assert detail['labels']['256']['reachable'][0].any() and not detail['labels']['256']['reachable'][1].any()
+>       assert not out['refined_valid'][1].any()
+E       assert not tensor(True)
+E        +  where tensor(True) = <built-in method any of Tensor object at 0x7326aeba1120>()
+E        +    where <built-in method any of Tensor object at 0x7326aeba1120> = tensor([[False, False, False,  True]]).any
+
+tests/test_deferred_locator_adaptation.py:409: AssertionError
+=============================== warnings summary ===============================
+../../../../home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14
+  /home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_deferred_locator_adaptation.py::test_two_batch_different_gt_and_support_no_cross_batch_target_mixing
+1 failed, 100 passed, 1 warning in 17.69s
+optimizer_created=False optimizer_updates=0 training_started=False

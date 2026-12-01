@@ -1,0 +1,78 @@
+{
+  "review_base": "974bb8c421e3b5bb2a8547c9518e2012d7d38cba",
+  "initial_local_head": "974bb8c421e3b5bb2a8547c9518e2012d7d38cba",
+  "initial_local_clean": true,
+  "remote_pre_sync_head": "974bb8c421e3b5bb2a8547c9518e2012d7d38cba",
+  "post_base_user_changes_observed": [],
+  "unchanged_files": [
+    {
+      "path": "sdgm/deferred_refinement.py",
+      "base_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "current_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_pipeline.py",
+      "base_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "current_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_geometry.py",
+      "base_sha256": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+      "current_sha256": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_replay.py",
+      "base_sha256": "1617bea4cbdf4c17a65bcd9b850a09a440cd1537182175cb514d4ac932ee2fda",
+      "current_sha256": "1617bea4cbdf4c17a65bcd9b850a09a440cd1537182175cb514d4ac932ee2fda",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/coarse.py",
+      "base_sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "current_sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/local_refinement.py",
+      "base_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "current_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/matching_foundation.py",
+      "base_sha256": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+      "current_sha256": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/multicandidate_geometry.py",
+      "base_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "current_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "unchanged": true
+    },
+    {
+      "path": "configs/deferred_refinement_review.json",
+      "base_sha256": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+      "current_sha256": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+      "unchanged": true
+    },
+    {
+      "path": "configs/matching_foundation.json",
+      "base_sha256": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+      "current_sha256": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+      "unchanged": true
+    }
+  ],
+  "boundaries": {
+    "optimizer_created": false,
+    "optimizer_updates": 0,
+    "training": false,
+    "dataset_read": false,
+    "full_validation": false,
+    "OS_test": false,
+    "UBCv2": false
+  }
+}

@@ -148,6 +148,8 @@ def build_runtime_context(model,legacy_locator,locator,images,sample_ids,config,
     """
     for key in ['refinement_mode','stage_128_window','stage_256_window','refinement']:
         compare(config[key],locator.config[key],'runtime.locator_config.'+key)
+    if 'locator_adaptation' in locator.config or 'locator_adaptation' in config:
+        compare(locator.config.get('locator_adaptation'),config.get('locator_adaptation'),'runtime.locator_adaptation')
     required=['optical','sar','source_support','target_support']
     require(images,required,'runtime.images')
     source_hw=tuple(images['optical'].shape[-2:]);target_hw=tuple(images['sar'].shape[-2:])

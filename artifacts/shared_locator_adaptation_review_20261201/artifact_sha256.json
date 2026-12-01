@@ -1,0 +1,23 @@
+{
+  "delivery_cpu/audit.json": "3c18a77add38c6ee1299de970e05d58bfc2ab2ceb1b51080f6da49666f9ee7a0",
+  "delivery_cpu/locked_config.json": "d701d550bef0ab44d7fc40da71b00a80694d1f5f70d2f1b27fccff158c055b0e",
+  "delivery_cpu/source_sha256.json": "6884bd758dadcdebe7b3dd0e3d97a32f9d5742390f39a481ea548f178fc560e9",
+  "delivery_cpu/synthetic_candidates.npz": "8d975df870ba78f81512d4fbe60754c525087e58cdbcafad5baa706efb1d68db",
+  "delivery_cpu.log": "419edde504828c6ab78c6a87525148a03965ca10e7d10a9ae9c4c0be91fcf6a8",
+  "delivery_cuda/audit.json": "19d3245c97cd604b6b13e48dbc1c850ad1b1bd69b947676a1995e378781557e8",
+  "delivery_cuda/locked_config.json": "d701d550bef0ab44d7fc40da71b00a80694d1f5f70d2f1b27fccff158c055b0e",
+  "delivery_cuda/source_sha256.json": "6884bd758dadcdebe7b3dd0e3d97a32f9d5742390f39a481ea548f178fc560e9",
+  "delivery_cuda/synthetic_candidates.npz": "2f4641d2f34838ce320a864ce365d6a07ad5051ec1125c752dac6cbd3641c26e",
+  "delivery_cuda.log": "7f75a3b049c760331b154a82605a8b1c239af725836a38d4c15510672f099c76",
+  "plan_release.json": "0d46eb1d5915ff63837eae61087bea166cf117b7d210d11f92522f1ba80d1b56",
+  "review_source_sha256.json": "b4223da9bab0223b75238186c5e0d7320a9f556f3c6f17d354b3afaef5e5df8f",
+  "tests_attempt1.log": "c9eeb54a9ac2136200e3e8b426ccc50b18db84c021148521b614cc04c95140bb",
+  "tests_attempt2.log": "1a8a64ad2b02349e0348582677a6473a142b5c2713c1390fa7db0a8b88c70e61",
+  "tests_attempt3.log": "ec119f672b1cc97722455ebee1ddf67e2839d738b542e0193493bf7c5a260511",
+  "tests_delivery.log": "7b8e5830fb4a9979bbdb244887a71b2bf9ef375e1254d37ad1396c4d4f87190a",
+  "tests_delivery_fixed.log": "bd28376d1099f3f058d0605d61b0217179e5811201251b6f57a4a31bd8e05d7b",
+  "tests_final.log": "67013e6f6f9baef5355de6fb0f4ea9fbb3b44bb5d263991f2144b12a1699c764",
+  "tests_fixed_prediction.log": "fd15e7f5718939e0097f7290162692fa7a5dc909bd81b3981ad7581e969935bf",
+  "tests_release.log": "29c7c116b5fbed80434428214e3201ad940f7dfb02cdc73e9d55b3d918ee32d0",
+  "workspace_and_freeze_receipt.json": "9eb1282b72911f4945f0c938bf7a463b7544f604447d23acbbe325cc26734112"
+}

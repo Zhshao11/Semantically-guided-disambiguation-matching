@@ -1,0 +1,10 @@
+{
+  "sdgm/deferred_locator_training.py": "1729fcdbf1c13e3c767e9561518f5ba4afa731fa870272cfd42e044da44293e3",
+  "sdgm/deferred_locator_protocol.py": "09055d09ebb04a25ffd76c0c6eced7941fec4e1abcac87d9e79c20a05e1a7513",
+  "sdgm/deferred_locator_adaptation.py": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+  "sdgm/deferred_identity.py": "47b6a6978c24b1aa6e14f6fd45d737d4b8876df0bcb100271877abcb66ab08dd",
+  "scripts/train_deferred_locator.py": "faca8bfdc4e196036dc4a0750ab18be1f1356ce50dbf264859c8f28eb73996b3",
+  "scripts/audit_deferred_locator_adaptation.py": "e028d8e3ebe382ac63705cc108b6bc67319290630a61c08aa45dd02566821488",
+  "configs/deferred_locator_training.json": "820ca10cc59c1b7b2bb9453a1a9c560cb875857ad8715eedf11006f2f88c29c6",
+  "tests/test_deferred_locator_adaptation.py": "0b48f9736daa2aa6038260026b303e79fff14ed2859639ef473631a8d73d85f8"
+}
