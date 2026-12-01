@@ -1,0 +1,23 @@
+{
+  "configs/shared_locator_nine_validation.json": "6fb287bf97b4bd1910e2e7bf2ab4f996ee6741d2cbbfdc4fc374af65237e4a05",
+  "configs/deferred_locator_formal_20261201.json": "e61cab2ccaf4bd110becdbc1f640d4fe1862dd6e91e800dfcb2b53a7ce301085",
+  "configs/deferred_refinement_review.json": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+  "configs/os_family_baseline.json": "69b92e50178af821415162262a1206f12f28c5292515d86c8dfd585ca01cebe3",
+  "reports/os_continuation_diagnostic_20261126/validation_transforms.jsonl": "155541e28c5c4bdbe32fe0d7d7da1c587d6a97edac848775b90e5f0e45e27808",
+  "reports/os_family_baseline_20261126/native256_train.jsonl": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+  "reports/os_family_baseline_20261126/native256_val.jsonl": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
+  "scripts/evaluate_shared_locator_nine.py": "67fd99ece89876fd75680e3171a1c2f4de0c18bb2022f2d98a98c3522e374a24",
+  "sdgm/locator_validation_metrics.py": "697a215503d2659aeca36608f978268c92dbabd71785599a7c8b35990d1f79df",
+  "sdgm/deferred_pipeline.py": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+  "sdgm/deferred_locator_adaptation.py": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+  "sdgm/deferred_geometry.py": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+  "sdgm/deferred_locator_training.py": "1729fcdbf1c13e3c767e9561518f5ba4afa731fa870272cfd42e044da44293e3",
+  "sdgm/deferred_refinement.py": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+  "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+  "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+  "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+  "sdgm/os_family_data.py": "7fdbc53ecebd65eba4ebbdd05ceb11e1280c17e47c94582070dc3c186039fc83",
+  "sdgm/continuation_diagnostics.py": "0d7983a41c2863a77c7260ef2fbecf1e681983e7b2d4c5909b087646e61f331d",
+  "reports/shared_locator_formal_20261201/seed2026120101/initial_locators.pt": "1559422d53d34e4746952e70423612df444b5b7217ce1b280ba52d9bdfaf3338",
+  "reports/shared_locator_formal_20261201/seed2026120101/last.pt": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
+}

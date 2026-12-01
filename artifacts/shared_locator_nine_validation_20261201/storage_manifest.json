@@ -1,0 +1,43 @@
+[
+  {
+    "original": "per_pair.jsonl",
+    "archived": "per_pair.jsonl.gz",
+    "original_bytes": 15030176,
+    "original_sha256": "174e84dd31e2b95d34778993ba74bafef1a5861e9709f411cd6c5187fe34c8d9",
+    "archive_sha256": "0685c251699e287aec7a201f266679003eeea944c65086351b4800b94d72dc5a",
+    "lossless": true
+  },
+  {
+    "original": "summary/paired_common_candidates_per_pair.csv",
+    "archived": "summary/paired_common_candidates_per_pair.csv.gz",
+    "original_bytes": 3317305,
+    "original_sha256": "51b2355e2c8388eb5aeaf3dee5c2fdad4e49dc1b6f1451fb24c8ede72b7b88b8",
+    "archive_sha256": "157420210f09820f47bc4061851bfb686f34ece231379531ffc70443a2936f9c",
+    "lossless": true
+  },
+  {
+    "original": "summary/all_three_common_per_pair.csv",
+    "archived": "summary/all_three_common_per_pair.csv.gz",
+    "original_bytes": 684328,
+    "original_sha256": "dd47295ec35da99cb6935291dc7b47dcb5459ce411d9d80842cc71ad4712d1e3",
+    "archive_sha256": "ce7db536270a229dc002251b39978edc4a7fd9f01360d3b562ef4d07bb81de82",
+    "lossless": true
+  },
+  {
+    "original": "summary/per_pair_outcomes.csv",
+    "archived": "summary/per_pair_outcomes.csv.gz",
+    "original_bytes": 3054589,
+    "original_sha256": "83f7ececbf7b0a4ab2dc2c6f8b2c139ef565c52523b795dfa605feb3385a6475",
+    "archive_sha256": "dd65c6dfb0ba7b109ef30ce8cf27b9f74bfcbe4a02c764d52e11ee0dcbb58bd6",
+    "lossless": true
+  },
+  {
+    "original": "pair_states/*.npz",
+    "archive": "pair_states.tar.gz",
+    "files": 952,
+    "archive_sha256": "8fabfe8e5884c5aadebcdd38be282a2efd039f90bb14fc9530a3bdc34c1fdcf3",
+    "per_file_manifest": "pair_state_files.json",
+    "lossless": true,
+    "storage": "extract tar in evaluation root to restore paths;NPZ are offline candidate states,not feature-complete replayv2"
+  }
+]

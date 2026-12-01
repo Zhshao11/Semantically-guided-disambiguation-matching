@@ -1,0 +1,199 @@
+{
+  "isolation": {
+    "train_pairs": 7912,
+    "validation_pairs": 952,
+    "train_families": 1976,
+    "validation_families": 238,
+    "overlaps": {
+      "sample_ids": 0,
+      "families": 0,
+      "joint_pixels": 0,
+      "paired_paths": 0
+    },
+    "interpretation": "sample/content/source-family disjoint; larger-scene geographic independence not established"
+  },
+  "weights": {
+    "U": {
+      "file": "initial_locators.pt",
+      "key": "projection256_only",
+      "weight_sha256": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+      "actual_state_sha256": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+      "all_parameters_frozen": true
+    },
+    "P": {
+      "file": "last.pt",
+      "key": "projection256_only",
+      "weight_sha256": "96a00d8850e89d73cdc282c34be3a5e6b48902e5d858dbeff4ac8f199984bbf3",
+      "actual_state_sha256": "96a00d8850e89d73cdc282c34be3a5e6b48902e5d858dbeff4ac8f199984bbf3",
+      "all_parameters_frozen": true
+    },
+    "PR": {
+      "file": "last.pt",
+      "key": "projection256_and_residual",
+      "weight_sha256": "49845b253c4b0e32be5a8fc5ebf0c4228e6cf63a9cb6ebf80265ac1a7cf7b090",
+      "actual_state_sha256": "49845b253c4b0e32be5a8fc5ebf0c4228e6cf63a9cb6ebf80265ac1a7cf7b090",
+      "all_parameters_frozen": true
+    }
+  },
+  "validation_plans_sha256": "155541e28c5c4bdbe32fe0d7d7da1c587d6a97edac848775b90e5f0e45e27808",
+  "encoder_state_sha256": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+  "legacy_state_sha256": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+  "common_pipeline": {
+    "stage": "implementation_review_only_no_training",
+    "training_enabled": false,
+    "reference_commit": "ed1059ead7418362cfe79d616c55b574080e1948",
+    "pipeline_mode": "multi_late_shared",
+    "paths": [
+      "legacy_reference",
+      "single_candidate",
+      "multi_early",
+      "multi_late_shared"
+    ],
+    "candidate_generator": "A_structure_only",
+    "K": 4,
+    "H_max": 4,
+    "proposal_attempts": 256,
+    "proposal_seed": 2026113014,
+    "sampling_context": {
+      "phase": "synthetic_review",
+      "version": 1
+    },
+    "pool_replay_path": null,
+    "refinement_mode": "shared",
+    "feature_coordinate_conventions": {
+      "external": "zero-based original pixel centers,x/y; affine source->target; delta original pixels",
+      "feature": "index=(original_xy-offset_xy)/stride_xy; normalized=2*(index+0.5)/(feature_W,feature_H)-1",
+      "sampling": "bilinear,align_corners=False,padding=zeros; require complete native and feature-mask support; invalid slots compacted before sampling"
+    },
+    "stage_128_feature_source": "actual encoder layer4 output32channels,128x128 at native256; frozen old stride2 projection32->32",
+    "stage_256_feature_source": "actual modality input_adapter output16channels,256x256 before pooling; NEW16->32 projection UNTRAINED",
+    "stage_128_window": {
+      "radius_original_px": 16.0,
+      "spacing_original_px": 4.0,
+      "radius_feature_px": 8.0,
+      "spacing_feature_px": 2.0,
+      "positions": 81
+    },
+    "stage_256_window": {
+      "radius_original_px": 4.0,
+      "spacing_original_px": 1.0,
+      "radius_feature_px": 4.0,
+      "spacing_feature_px": 1.0,
+      "positions": 81
+    },
+    "refinement": {
+      "temperature": 0.1,
+      "continuous_residual_bound_px": 0.5,
+      "confidence_threshold": 0.5,
+      "chunk_candidates": 48,
+      "new_projection_seed": 2026113013,
+      "confidence_rule": "same frozen local residual/quality heads and sigmoid quality>=0.5 as existing locator; changed128/256 evidence distribution NOT validated",
+      "status": "new128->256 adaptation incomplete as a trained locator:256 projection untrained; no efficacy claim"
+    },
+    "coarse_support_radius": 8.0,
+    "hypothesis_dedup_distance": 2.0,
+    "coverage_grid": [
+      4,
+      4
+    ],
+    "coverage_definition": "fraction of native-source-valid occupied4x4 image cells containing at least one supporting unique query; fixed domain across coarse/128/256/final",
+    "candidate_selection_rule": "minimum current residual; exact residual ties: higher local_score,higher original structural_score,lower stable candidate_id",
+    "coarse_ranking_rule": "unique source support desc,source coverage desc,support residual median asc,proposal_id asc",
+    "final_ranking_rule": "same tuple on public256-refined candidate bank,final3px support radius,lower hypothesis_id final tie",
+    "final_ranking_support_radius_px": 3.0,
+    "hypothesis_numerics_from": "configs/candidate_relation_disambiguation.json:hypotheses; numerical checks and dedup helpers only,no model2 weights",
+    "final_estimator_config": "configs/matching_foundation.json:geometry,unchanged robust_affine and seed+1",
+    "backend_native_image_hw": [
+      256,
+      256
+    ],
+    "weights_and_freeze_manifest": {
+      "structure_checkpoint": "reports/os_continuation_diagnostic_20261126/run/last.pt",
+      "structure_sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+      "legacy_refiner_checkpoint": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+      "legacy_refiner_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+      "reuse": "128 projection from refiner optical/sar index1; residual and local quality heads frozen copies",
+      "new_parameters": "only modality-specific256 projections16->32 initialized from fixed seed; UNTRAINED,never updated",
+      "prohibited_weights": "no trained region R,no candidate graph/module2 checkpoint,no learned image-pair quality gate"
+    },
+    "resource_budget": {
+      "max_batch": 4,
+      "max_sources": 256,
+      "max_candidates": 4,
+      "max_hypotheses": 4,
+      "max_attempts": 256,
+      "new_paths_encoder_calls_per_preparation": 1
+    },
+    "sealed": "no real validation or OS final test/UBCv2; synthetic/regression/audit only; stop for code review"
+  },
+  "hypothesis_numerics": {
+    "max_hypotheses": 4,
+    "max_attempts": 256,
+    "uniform_exploration": 0.25,
+    "global_seed": 2026113001,
+    "min_unique_support": 4,
+    "support_radius_px": 8.0,
+    "coverage_grid": [
+      4,
+      4
+    ],
+    "cell_support_cap": 4,
+    "dedup_radius_px": 2.0,
+    "dedup_grid": [
+      3,
+      3
+    ],
+    "min_pair_distance_normalized": 1e-06,
+    "min_triangle_area_normalized": 1e-05,
+    "rank_relative_tolerance": 1e-08,
+    "max_condition": 1000000.0,
+    "min_linear_singular_normalized": 1e-06,
+    "max_sources": 256,
+    "max_batch": 16
+  },
+  "geometry_backend": {
+    "model": "affine development only",
+    "proposal_trials": 4096,
+    "coarse_threshold_px": 12.0,
+    "hypotheses": 8,
+    "diversity_px": 4.0,
+    "minimum_source_triangle_area": 32.0,
+    "minimum_linear_singular": 0.1,
+    "maximum_linear_singular": 10.0,
+    "fine_geometry_sigma_px": 4.0,
+    "selection_gate_px": 8.0,
+    "hypothesis_relative_margin": 0.01,
+    "final_trials": 2048,
+    "final_threshold_px": 3.0,
+    "minimum_inliers": 6,
+    "minimum_source_bbox_area_fraction": 0.05,
+    "irls_iterations": 3,
+    "seed": 2026112901
+  },
+  "sampler_context": {
+    "phase": "synthetic_review",
+    "version": 1
+  },
+  "execution": {
+    "device": "cuda:6",
+    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "cpu_threads": 2,
+    "dtype": "float32",
+    "amp": false,
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "optimizer_foreach": false,
+    "optimizer_fused": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "gpu_backward_or_resume_bitwise_claim": false
+  },
+  "locator_config_differences": "adaptation mode label only; all inference structure/windows/quality policy identical",
+  "single_pool_contract": "same canonical A bank; single consumes zero hypotheses,early/late reproduce identical common pool",
+  "no_optimizer": true,
+  "no_backward": true,
+  "OS_final_test": false,
+  "UBCv2": false
+}

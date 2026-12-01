@@ -1,0 +1,33 @@
+{
+  "commit": "0b8ded3654d366e3ada0e136868548055e5ed2e3",
+  "base": "5304d39ff266e5442da78a1e595baa4feb9a4434",
+  "verified_before_any_write": true,
+  "files": [
+    {
+      "path": "configs/shared_locator_nine_validation.json",
+      "already_present": true,
+      "sha256": "6fb287bf97b4bd1910e2e7bf2ab4f996ee6741d2cbbfdc4fc374af65237e4a05"
+    },
+    {
+      "path": "docs/shared_locator_nine_validation.md",
+      "already_present": false,
+      "sha256": "044f467f567e7ba4833fb1af962883458e7b10f247154dce2d19368c357c7e08"
+    },
+    {
+      "path": "scripts/evaluate_shared_locator_nine.py",
+      "already_present": true,
+      "sha256": "67fd99ece89876fd75680e3171a1c2f4de0c18bb2022f2d98a98c3522e374a24"
+    },
+    {
+      "path": "sdgm/locator_validation_metrics.py",
+      "already_present": true,
+      "sha256": "697a215503d2659aeca36608f978268c92dbabd71785599a7c8b35990d1f79df"
+    },
+    {
+      "path": "tests/test_deferred_nine_validation.py",
+      "already_present": true,
+      "sha256": "f500bf1c7f1b688c9dd0b75a7f1bce332f63b78c547c69fdca9fa0c35529554b"
+    }
+  ],
+  "worktree_clean": true
+}

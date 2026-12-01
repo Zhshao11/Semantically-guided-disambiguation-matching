@@ -1,0 +1,18 @@
+{
+  "completed": true,
+  "phase": "run",
+  "pairs": 952,
+  "attempts": 8568,
+  "expected_nine": 9,
+  "all_nine_candidate_pool_equal": true,
+  "early_late_pool_equal": true,
+  "single_does_not_consume_hypotheses": true,
+  "all_parameters_buffers_unchanged": true,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training": false,
+  "OS_final_test": false,
+  "UBCv2": false,
+  "elapsed_evaluation_seconds": 1566.4868742249673,
+  "timing_scope": "evaluation wall incl untimed diagnostic/reference-pool work and writes;per-route full inference in per_pair.jsonl"
+}
