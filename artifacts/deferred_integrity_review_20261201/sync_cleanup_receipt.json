@@ -1,0 +1,26 @@
+[
+  {
+    "path": "deferred_pipeline.py",
+    "sha256": "20507876d2598d0170da225d2932b68739939149b1ede65a864431a96487b4c5",
+    "disposition": "reports/deferred_integrity_review_20261201/accidental_sync_root/deferred_pipeline.py",
+    "origin": "this task initial rsync destination error; absent at initial clean tree;preserved,not discarded"
+  },
+  {
+    "path": "deferred_replay.py",
+    "sha256": "e1259b8f1d5e448d23dfbc67c749268da1116d326996e481ca7b7744c5523f8e",
+    "disposition": "reports/deferred_integrity_review_20261201/accidental_sync_root/deferred_replay.py",
+    "origin": "this task initial rsync destination error; absent at initial clean tree;preserved,not discarded"
+  },
+  {
+    "path": "test_deferred_pipeline.py",
+    "sha256": "84d0595e49730123ac57ef01dd53ff3bb077925895783f4b2d39f69311503f36",
+    "disposition": "reports/deferred_integrity_review_20261201/accidental_sync_root/test_deferred_pipeline.py",
+    "origin": "this task initial rsync destination error; absent at initial clean tree;preserved,not discarded"
+  },
+  {
+    "path": "test_deferred_replay.py",
+    "sha256": "487118611bba920ca8357ba8f4556425ffde0a71b8484cdfd1cd75a308dc3739",
+    "disposition": "reports/deferred_integrity_review_20261201/accidental_sync_root/test_deferred_replay.py",
+    "origin": "this task initial rsync destination error; absent at initial clean tree;preserved,not discarded"
+  }
+]

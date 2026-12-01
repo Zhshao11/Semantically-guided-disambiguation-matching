@@ -20,13 +20,18 @@ from sdgm.coarse import StructuralRetriever
 from sdgm.continuation_diagnostics import state_digest
 from sdgm.deferred_pipeline import prepare_matching,make_pool,run_prepared,run_images,synchronize
 from sdgm.deferred_refinement import SharedTwoScaleLocator
-from sdgm.deferred_replay import save_replay,load_replay,save_trace
+from sdgm.deferred_replay import save_replay,load_verified_replay,save_trace
+from sdgm.deferred_identity import build_runtime_context,actual_weights
 from sdgm.io import save_json
 from sdgm.local_refinement import LocalEvidenceRefiner
 from sdgm.raw_lineage import sha256_file
 
 
 def audit(config_path,output,device,repetitions):
+    # Enforced boundary, including any indirectly called helper.
+    def forbidden_optimizer(*args,**kwargs):raise RuntimeError('Review forbids creating optimizers')
+    torch.optim.Optimizer.__init__=forbidden_optimizer
+    if repetitions<1:raise ValueError('At least one measured repetition required')
     cfg=json.loads(Path(config_path).read_text())
     if cfg['training_enabled'] or cfg['refinement_mode']!='shared':raise ValueError('Audit allows only no-training shared mode')
     out=Path(output)
@@ -40,21 +45,23 @@ def audit(config_path,output,device,repetitions):
     model=StructuralRetriever(.1,image_hw=(256,256)).to(device)
     model.load_state_dict(torch.load(w['structure_checkpoint'],map_location='cpu',weights_only=False)['model']);model.requires_grad_(False).eval()
     legacy=LocalEvidenceRefiner(f['refiner']).to(device)
-    legacy.load_state_dict(torch.load(w['legacy_refiner_checkpoint'],map_location='cpu',weights_only=False)['head']);legacy.eval()
+    legacy.load_state_dict(torch.load(w['legacy_refiner_checkpoint'],map_location='cpu',weights_only=False)['head']);legacy.requires_grad_(False).eval()
     # Legacy A never uses context; no context/region/module2 weight is loaded.
     context=nn.Identity().to(device).eval();projection=None
     locator=SharedTwoScaleLocator(legacy,cfg).to(device).eval()
     modules=dict(structure=model,legacy_locator=legacy,new_shared_locator=locator)
     before={k:state_digest(m.state_dict()) for k,m in modules.items()}
-    input_weights=dict(structure=w['structure_sha256'],legacy_locator=w['legacy_refiner_sha256'],locator_state_sha256=before['new_shared_locator'],
+    input_weights=actual_weights(model,legacy,locator)
+    provenance=dict(structure_checkpoint_sha256=w['structure_sha256'],legacy_checkpoint_sha256=w['legacy_refiner_sha256'],
         new256_projection_status='UNTRAINED fixed random seed;not written as checkpoint',new256_projection_seed=cfg['refinement']['new_projection_seed'])
     optical=torch.randn(1,1,256,256,device=device);sar=torch.roll(optical,shifts=(2,4),dims=(-2,-1))
     ss=torch.ones_like(optical,dtype=torch.bool);ts=ss.clone();ss[:,:,75:90,95:115]=False;ts[:,:,140:160,70:100]=False
     ss[:,:,:6,100:180]=False;ts[:,:,-7:,140:200]=False
     prepared=prepare_matching(model,locator,optical,sar,ss,ts,['synthetic_random_rolled'],cfg)
     pool=make_pool(prepared,cfg,numerical_source,cfg['sampling_context'])
-    save_replay(out/'synthetic_input_pool.npz',prepared,pool,cfg,input_weights,cfg['sampling_context'])
-    reload,rpool,_=load_replay(out/'synthetic_input_pool.npz',device,expected_config=cfg,expected_weights=input_weights)
+    expected=build_runtime_context(model,legacy,locator,prepared.images,prepared.bank.sample_ids,cfg,numerical_source,f)
+    save_replay(out/'synthetic_input_pool.npz',prepared,pool,cfg,input_weights,cfg['sampling_context'],runtime_context=expected,numerics=numerical_source,foundation_config=f)
+    reload,rpool,_=load_verified_replay(out/'synthetic_input_pool.npz',expected,device)
     reuse={}
     for mode in ['single_candidate','multi_early','multi_late_shared']:
         result=run_prepared(prepared,locator,mode,cfg,numerical_source,f['geometry'],pool=pool,sampling_context=cfg['sampling_context'])
@@ -64,26 +71,36 @@ def audit(config_path,output,device,repetitions):
         save_trace(out/(mode+'_trace.npz'),result)
         reuse[mode]=dict(exact_replay=True,refinement_candidates128=result['refinement_candidates128'],refinement_candidates256=result['refinement_candidates256'],
             backend_calls=result['backend_calls'],final_valid=result['final_valid'].tolist(),failure_reason=result['failure_reason'])
+    shared_preparation=dict(**prepared.metadata,source_valid=int(prepared.bank.source_valid.sum()),
+        candidate_valid=int(prepared.bank.effective_valid.sum()),hypothesis_count=int(pool.hypothesis_valid.sum()),pool_diagnostics=list(pool.diagnostics))
+    # Release archive/shared-run buffers before standalone resource measurement.
+    del prepared,reload,rpool,pool,result,replay
+    synchronize(device)
     # Complete independently executed calls, each includes ONE encoding, coarse
     # retrieval, CPU sampling where used, all refinement/fits and resampling.
     performance={}
     for mode in cfg['paths']:
-        run_images(model,context,legacy,projection,locator,optical,sar,ss,ts,['synthetic_random_rolled'],cfg,numerical_source,f,mode=mode)
+        for _ in range(3):
+            run_images(model,context,legacy,projection,locator,optical,sar,ss,ts,['synthetic_random_rolled'],cfg,numerical_source,f,mode=mode)
+        synchronize(device)
         if device.type=='cuda':torch.cuda.reset_peak_memory_stats(device)
         baseline=torch.cuda.memory_allocated(device)/2**20 if device.type=='cuda' else None
-        times=[];last=None
+        times=[];last_info=None
         for _ in range(repetitions):
             result,timing=run_images(model,context,legacy,projection,locator,optical,sar,ss,ts,['synthetic_random_rolled'],cfg,numerical_source,f,mode=mode)
-            times.append(timing['complete_wall_seconds']);last=result
+            times.append(timing['complete_wall_seconds'])
+            last_info=dict(candidate_refinements128=result.get('refinement_candidates128'),candidate_refinements256=result.get('refinement_candidates256'),
+                final_fit_calls=result.get('backend_calls',1))
+            del result
         peak=torch.cuda.max_memory_allocated(device)/2**20 if device.type=='cuda' else None
-        performance[mode]=dict(warmup=1,repetitions=repetitions,complete_seconds=times,mean_complete_seconds=float(np.mean(times)),
+        performance[mode]=dict(warmup=3,repetitions=repetitions,complete_seconds=times,mean_complete_seconds=float(np.mean(times)),
             peak_cuda_allocated_mib=peak,cuda_resident_baseline_mib=baseline,
             peak_increment_above_resident_mib=peak-baseline if peak is not None else None,
             includes_encoding_candidates_cpu_sampling_refinement_all_backend_calls_resampling=True,
-            candidate_refinements128=last.get('refinement_candidates128'),candidate_refinements256=last.get('refinement_candidates256'),
-            final_fit_calls=last.get('backend_calls',1),
+            **last_info,
             note='legacy actual64/128;new actual128/256 withUNTRAINED256 projection;unequal candidate/fit budgets disclosed,not fairness claim')
-        del result,last
+        del last_info
+        synchronize(device)
     # Meaningful backward through actual new256 projection on synthetic data;
     # absolutely no optimizer/step. Former copied weights are frozen.
     locator.zero_grad(set_to_none=True)
@@ -113,16 +130,18 @@ def audit(config_path,output,device,repetitions):
     save_json(out/'analytic_example.json',dict(case='coarse wrong+28 affine wins tie;translated nonperiodic true+4 descriptors',
         status='analytic test fixture with residual zero/local quality forcedpass;NOT pretrained model or data accuracy result',outcomes=outcomes))
     render_analytic(out,example,outcomes)
-    save_json(out/'audit.json',dict(passed=True,device=str(device),python=platform.python_version(),torch=torch.__version__,input_weights=input_weights,
+    save_json(out/'audit.json',dict(passed=True,device=str(device),python=platform.python_version(),torch=torch.__version__,input_weights=input_weights,checkpoint_provenance=provenance,
+        input_shape=[1,1,256,256],source_queries=len(model.source_pixel_xy),
+        candidate_budget=4,hypothesis_budget=4,cpu_threads=torch.get_num_threads(),
+        gpu_name=torch.cuda.get_device_name(device) if device.type=='cuda' else None,
         frozen_before=before,frozen_after={k:state_digest(m.state_dict()) for k,m in modules.items()},
         new256_projection_parameter_count=sum(p.numel() for p in locator.projection256.parameters()),new256_projection_status='UNTRAINED',
         new256_optical_synthetic_backward_finite=True,new256_optical_gradient_norm=float(torch.sqrt(sum(g.double().square().sum() for g in gradient))),
         optimizer_created=False,optimizer_updates=0,training_started=False,new_training_checkpoint_written=False,
         validation_dataset_read=False,OS_test_evaluated=False,UBC_evaluated=False,model2_weights_loaded=False,region_weights_loaded=False,
-        shared_preparation=dict(**prepared.metadata,source_valid=int(prepared.bank.source_valid.sum()),candidate_valid=int(prepared.bank.effective_valid.sum()),
-            hypothesis_count=int(pool.hypothesis_valid.sum()),pool_diagnostics=list(pool.diagnostics)),reuse=reuse,performance=performance,
+        shared_preparation=shared_preparation,reuse=reuse,performance=performance,
         rss_highwater_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/(1024 if platform.system()=='Linux' else 1024**2),
-        memory_scope='absolute allocator peak incl resident frozen models/features;baseline and incremental peak shown;synthetic input not dataset throughput',
+        memory_scope='standalone inference absolute allocator peak includes all loaded frozen modules and raw synthetic inputs;shared/archive/output buffers released before measurement and each repeated output released;baseline and incremental peak shown;not dataset throughput',
         unavailable_pretraining='No pretrained256 matcher found;new projection NOT trained;old learned local heads transferred to new evidence distribution unvalidated'))
     save_json(out/'locked_config.json',cfg)
     save_json(out/'source_hashes.json',{str(p):sha256_file(p) for pattern in ['sdgm/deferred*.py','scripts/audit_deferred_refinement.py','tests/*deferred*.py','configs/deferred_refinement_review.json'] for p in Path('.').glob(pattern)})

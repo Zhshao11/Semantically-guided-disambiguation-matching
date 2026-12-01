@@ -35,6 +35,8 @@ def _np(value):return value.detach().cpu().numpy()
 @torch.no_grad()
 def uniform_hypothesis_pool(bank,config,numerics,context,replay=None):
     bank.validate();b,n,k=bank.candidate_valid.shape
+    if config['K']!=4 or config['H_max']!=4 or not 1<=config['proposal_attempts']<=256:
+        raise ValueError('Only K4,H4,and at most256 attempts supported; no truncation')
     if replay is not None:
         # Replay is exact slots/order/identities. No reweighting, sorting,
         # resampling or dedup; numerical affine validation only.

@@ -1,0 +1,110 @@
+...F...........F........F                                                [100%]
+=================================== FAILURES ===================================
+__________ test_unsupported_old_format_and_nonfinite_valid_data_fail ___________
+
+tmp_path = PosixPath('/tmp/pytest-of-zzvr/pytest-120/test_unsupported_old_format_an0')
+
+    def test_unsupported_old_format_and_nonfinite_valid_data_fail(tmp_path):
+        prepared,pool=analytic_prepared();path=tmp_path/'x.npz';save_replay(path,prepared,pool,CONFIG,{},{});meta=json.loads(path.with_suffix('.json').read_text());meta['schema']='deferred_shared_replay_v1';path.with_suffix('.json').write_text(json.dumps(meta))
+        with pytest.raises(ValueError,match='Unsupported replay format'):load_replay(path)
+>       bad=copy.copy(prepared);bad_bank=copy.copy(bad.bank);bad_bank.candidate_xy_coarse=bad_bank.candidate_xy_coarse.clone();bad_bank.candidate_xy_coarse[0,0,0]=float('nan');bad.bank=bad_bank
+
+tests/test_deferred_replay.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = CandidateBank(source_xy=tensor([[[ 45.,  45.],
+         [ 95.,  45.],
+         [145.,  45.],
+         [195.,  45.],
+  ...ue, True, True, True, True, True, True, True, True, True,
+         True, True, True, True]]), sample_ids=('analytic',))
+name = 'candidate_xy_coarse'
+value = tensor([[[[ 73.,  45.],
+          [ 45.,  45.],
+          [ 45.,  73.],
+          [ 21.,  21.]],
+
+         [[123.,  45...     [121., 171.]],
+
+         [[223., 195.],
+          [195., 195.],
+          [195., 223.],
+          [171., 171.]]]])
+
+>   ???
+E   dataclasses.FrozenInstanceError: cannot assign to field 'candidate_xy_coarse'
+
+<string>:4: FrozenInstanceError
+______ test_configured_archive_replay_checks_identity_and_skips_encoding _______
+
+tmp_path = PosixPath('/tmp/pytest-of-zzvr/pytest-120/test_configured_archive_replay0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x71ea1a3e2c50>
+
+    def test_configured_archive_replay_checks_identity_and_skips_encoding(tmp_path,monkeypatch):
+        from sdgm.continuation_diagnostics import state_digest
+        prepared,pool=analytic_prepared();m,c=locator();path=tmp_path/'full.npz'
+        save_replay(path,prepared,pool,c,{'locator_state_sha256':state_digest(m.state_dict())},{'fixed':1})
+        replay_config=copy.deepcopy(c);replay_config['pool_replay_path']=str(path)
+        monkeypatch.setattr(pipeline,'exposed_pyramid',lambda *a:pytest.fail('No re-encoding during exact replay'))
+        im=prepared.images
+>       r,t=pipeline.run_images(None,None,None,None,m,im['optical'],im['sar'],im['source_support'],im['target_support'],['analytic'],replay_config,NUMERICS,FOUNDATION,mode='multi_late_shared')
+
+tests/test_deferred_pipeline.py:189: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/home/zzvr/miniconda3/envs/compared/lib/python3.10/site-packages/torch/utils/_contextlib.py:124: in decorate_context
+    return func(*args, **kwargs)
+sdgm/deferred_pipeline.py:211: in run_images
+    prepared,pool,receipt=load_replay(config['pool_replay_path'],optical.device,expected_config=canonical,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+path = PosixPath('/tmp/pytest-of-zzvr/pytest-120/test_configured_archive_replay0/full.npz')
+device = device(type='cpu')
+expected_config = {'stage': 'implementation_review_only_no_training', 'training_enabled': False, 'reference_commit': 'ed1059ead7418362cfe79d616c55b574080e1948', 'pipeline_mode': 'multi_late_shared', ...}
+expected_weights = {'locator_state_sha256': 'f8b821511b77d2000aa3c7630bfb55de64ca1070309fdfcecde4b94addd3b9a8'}
+expected_sample_ids = ['analytic']
+expected_sampling_context = {'phase': 'synthetic_review', 'version': 1}
+expected_image_hw = None, expected_feature_geometry = None
+expected_weight_manifest = None
+
+    def load_replay(path,device='cpu',expected_config=None,expected_weights=None,expected_sample_ids=None,expected_sampling_context=None,expected_image_hw=None,expected_feature_geometry=None,expected_weight_manifest=None):
+        path=Path(path);metadata=json.loads(path.with_suffix('.json').read_text())
+        if metadata.get('schema')!=REPLAY_VERSION:
+            raise ValueError('Unsupported replay format version; legacy replay is not valid for formal comparison')
+        if metadata.get('metadata_sha256')!=_metadata_digest(metadata):
+            raise ValueError('Replay metadata integrity digest mismatch')
+        if hashlib.sha256(path.read_bytes()).hexdigest()!=metadata.get('archive_sha256'):
+            raise ValueError('Replay archive/schema hash mismatch')
+        if expected_config is not None and metadata['config']!=expected_config:raise ValueError('Replay configuration identity mismatch')
+        if expected_weights is not None and metadata['weight_manifest']!=expected_weights:raise ValueError('Replay weight identity mismatch')
+        if expected_weight_manifest is not None and metadata['weight_manifest']!=expected_weight_manifest:raise ValueError('Replay actual parameter identity mismatch')
+        if expected_sample_ids is not None and list(metadata['sample_ids'])!=list(expected_sample_ids):raise ValueError('Replay sample identity mismatch')
+>       if expected_sampling_context is not None and metadata['sampling_context']!=expected_sampling_context:raise ValueError('Replay sampling context mismatch')
+E       ValueError: Replay sampling context mismatch
+
+sdgm/deferred_replay.py:83: ValueError
+_________ test_output_distinguishes_fit_eligibility_and_robust_inliers _________
+
+    def test_output_distinguishes_fit_eligibility_and_robust_inliers():
+        prepared,pool=analytic_prepared(shift=(4.,0.),random_field=True);m,c=locator()
+        result=pipeline.run_prepared(prepared,m,'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'],pool=pool,sampling_context={})
+        assert result['fit_eligible'].shape==result['selected_valid'].shape==result['robust_inlier_mask'].shape
+>       assert torch.equal(result['fit_eligible'],result['selected_valid'])
+E       assert False
+E        +  where False = <built-in method equal of type object at 0x71ea76ce5f40>(tensor([[False, False, False, False, False, False, False, False, False, False,\n         False, False, False, False, False, False]]), tensor([[True, True, True, True, True, True, True, True, True, True, True, True,\n         True, True, True, True]]))
+E        +    where <built-in method equal of type object at 0x71ea76ce5f40> = torch.equal
+
+tests/test_deferred_pipeline.py:276: AssertionError
+=============================== warnings summary ===============================
+../../../../home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14
+  /home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_deferred_replay.py::test_unsupported_old_format_and_nonfinite_valid_data_fail
+FAILED tests/test_deferred_pipeline.py::test_configured_archive_replay_checks_identity_and_skips_encoding
+FAILED tests/test_deferred_pipeline.py::test_output_distinguishes_fit_eligibility_and_robust_inliers
+3 failed, 22 passed, 1 warning in 8.60s

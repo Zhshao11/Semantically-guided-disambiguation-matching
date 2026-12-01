@@ -88,3 +88,13 @@ def test_collinear_duplicate_and_near_singular_proposals_consume_budget():
     singular=pool.hypothesis_affine_coarse.clone();singular[:,:,1,:]=0
     replay=HypothesisBank(singular,torch.tensor([[True,False,False,False]]),torch.tensor([[3,-1,-1,-1]]),({},))
     with pytest.raises(ValueError,match='Degenerate'):uniform_hypothesis_pool(b,CONFIG,NUMERICS,{},replay)
+
+
+@pytest.mark.parametrize('b,n',[(5,16),(1,257)])
+def test_batch_and_source_bounds_explicitly_reject_overflow(b,n):
+    from sdgm.deferred_contracts import CandidateBank
+    source=torch.zeros(b,n,2);xy=torch.zeros(b,n,4,2)
+    bank=CandidateBank(source,torch.ones(b,n,dtype=torch.bool),xy,torch.ones(b,n,4),
+        torch.ones(b,n,4,dtype=torch.bool),torch.arange(4).expand(b,n,4),
+        (256,256),(256,256),torch.ones(b,16,dtype=torch.bool),tuple(str(i) for i in range(b)))
+    with pytest.raises(ValueError,match='resource'):bank.validate()

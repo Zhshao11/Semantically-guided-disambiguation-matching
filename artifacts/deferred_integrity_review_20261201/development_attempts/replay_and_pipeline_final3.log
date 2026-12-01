@@ -1,0 +1,70 @@
+...F...........F.........                                                [100%]
+=================================== FAILURES ===================================
+__________ test_unsupported_old_format_and_nonfinite_valid_data_fail ___________
+
+tmp_path = PosixPath('/tmp/pytest-of-zzvr/pytest-121/test_unsupported_old_format_an0')
+
+    def test_unsupported_old_format_and_nonfinite_valid_data_fail(tmp_path):
+        prepared,pool=analytic_prepared();path=tmp_path/'x.npz';save_replay(path,prepared,pool,CONFIG,{},{});meta=json.loads(path.with_suffix('.json').read_text());meta['schema']='deferred_shared_replay_v1';path.with_suffix('.json').write_text(json.dumps(meta))
+        with pytest.raises(ValueError,match='Unsupported replay format'):load_replay(path)
+>       bad=copy.copy(prepared);bad_bank=copy.copy(bad.bank);bad_bank.candidate_xy_coarse=bad_bank.candidate_xy_coarse.clone();bad_bank.candidate_xy_coarse[0,0,0]=float('nan');bad.bank=bad_bank
+
+tests/test_deferred_replay.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = CandidateBank(source_xy=tensor([[[ 45.,  45.],
+         [ 95.,  45.],
+         [145.,  45.],
+         [195.,  45.],
+  ...ue, True, True, True, True, True, True, True, True, True,
+         True, True, True, True]]), sample_ids=('analytic',))
+name = 'candidate_xy_coarse'
+value = tensor([[[[ 73.,  45.],
+          [ 45.,  45.],
+          [ 45.,  73.],
+          [ 21.,  21.]],
+
+         [[123.,  45...     [121., 171.]],
+
+         [[223., 195.],
+          [195., 195.],
+          [195., 223.],
+          [171., 171.]]]])
+
+>   ???
+E   dataclasses.FrozenInstanceError: cannot assign to field 'candidate_xy_coarse'
+
+<string>:4: FrozenInstanceError
+______ test_configured_archive_replay_checks_identity_and_skips_encoding _______
+
+tmp_path = PosixPath('/tmp/pytest-of-zzvr/pytest-121/test_configured_archive_replay0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x76c96950be80>
+
+    def test_configured_archive_replay_checks_identity_and_skips_encoding(tmp_path,monkeypatch):
+        from sdgm.continuation_diagnostics import state_digest
+        prepared,pool=analytic_prepared();m,c=locator();path=tmp_path/'full.npz';c=copy.deepcopy(c);c['sampling_context']={'fixed':1}
+        save_replay(path,prepared,pool,c,{'locator_state_sha256':state_digest(m.state_dict())},{'fixed':1})
+        replay_config=copy.deepcopy(c);replay_config['pool_replay_path']=str(path)
+        monkeypatch.setattr(pipeline,'exposed_pyramid',lambda *a:pytest.fail('No re-encoding during exact replay'))
+        im=prepared.images
+        r,t=pipeline.run_images(None,None,None,None,m,im['optical'],im['sar'],im['source_support'],im['target_support'],['analytic'],replay_config,NUMERICS,FOUNDATION,mode='multi_late_shared')
+        assert r['final_valid'].any()
+>       with pytest.raises(ValueError,match='IDs'):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'IDs'
+E         Actual message: 'Replay sample identity mismatch'
+
+tests/test_deferred_pipeline.py:191: AssertionError
+=============================== warnings summary ===============================
+../../../../home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14
+  /home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_deferred_replay.py::test_unsupported_old_format_and_nonfinite_valid_data_fail
+FAILED tests/test_deferred_pipeline.py::test_configured_archive_replay_checks_identity_and_skips_encoding
+2 failed, 23 passed, 1 warning in 7.60s

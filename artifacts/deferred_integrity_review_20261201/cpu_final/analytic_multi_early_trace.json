@@ -1,0 +1,185 @@
+{
+  "pipeline_mode": "multi_early",
+  "failure_reason": [
+    "ok"
+  ],
+  "failure_stage": [
+    "none"
+  ],
+  "counts": {
+    "coarse_candidates": [
+      64
+    ],
+    "after128": [
+      16
+    ],
+    "after256": [
+      16
+    ],
+    "fit_correspondences": [
+      16
+    ],
+    "robust_inliers": [
+      8
+    ]
+  },
+  "mask_semantics": "fit_eligible_alias;not final robust inlier mask",
+  "branch_results": [
+    [
+      {
+        "hypothesis_slot": 0,
+        "hypothesis_id": 10,
+        "backend_seed": 2026112902,
+        "selected_candidate_ids": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ],
+        "fit_selected_source_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "backend": {
+          "valid": true,
+          "reason": "ok",
+          "matrix": [
+            [
+              1.0082440510469317,
+              0.02803163308536293,
+              23.609176559448343
+            ],
+            [
+              0.00691205004523775,
+              1.0488729809929345,
+              -6.104694328308113
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inliers": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "inlier_count": 8,
+          "inlier_rmse": 1.3914525789745997,
+          "source_bbox_area_fraction": 0.34602075815200806
+        },
+        "fit_eligible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "robust_inlier_mask": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "robust_inlier_available": true,
+        "selected_count": 16,
+        "refined_selected_count": 16,
+        "confidence_rejected_count": 0,
+        "fit_correspondence_count": 16,
+        "robust_inlier_count": 8,
+        "failure_stage": "none",
+        "failure_reason": "ok",
+        "final_score": {
+          "unique_support": 8,
+          "source_coverage": 0.5,
+          "median_residual_px": 1.1659394650917392,
+          "stable_id": 10
+        }
+      }
+    ]
+  ],
+  "events": [
+    "hypothesis_pool",
+    "global_early_selection_before128",
+    "refine128",
+    "refine256",
+    "frozen_local_residual_quality",
+    "final_fits_and_competition"
+  ],
+  "backend_calls": 1,
+  "refinement_candidates128": 16,
+  "refinement_candidates256": 16,
+  "timings": {
+    "hypothesis_pool": 0.0007038499461486936,
+    "refine128": 0.0047445379896089435,
+    "refine256": 0.010798790026456118,
+    "frozen_local_residual_quality": 0.003758498001843691,
+    "final_fits_and_competition": 0.005356584093533456,
+    "post_preparation_total": 0.027376179001294076
+  },
+  "locator_status": "256 projection UNTRAINED;128 projection/residual/local quality frozen reused;new128/256 distribution unvalidated",
+  "archive_sha256": "4ed7fb018ff091d4b0622c290a094218c76f8166d49ae87c22d9932373b1718d"
+}

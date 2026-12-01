@@ -14,7 +14,7 @@ from sdgm.coarse import StructuralRetriever,spatial_candidates
 from sdgm.context_descriptors import ContextDescriptorHead,orthogonal_projection
 from sdgm.local_refinement import LocalEvidenceRefiner
 from sdgm.matching_foundation import run_matching
-from deferred_test_helpers import CONFIG,FOUNDATION,NUMERICS,locator,analytic_prepared
+from deferred_test_helpers import CONFIG,FOUNDATION,NUMERICS,locator,analytic_prepared,runtime_fixture
 
 
 def test_single_and_early_select_before128_late_only_selects_after256():
@@ -180,16 +180,16 @@ def test_fewer_than_four_spatially_separate_targets_leave_invalid_unique_slots()
 
 
 def test_configured_archive_replay_checks_identity_and_skips_encoding(tmp_path,monkeypatch):
-    from sdgm.continuation_diagnostics import state_digest
     prepared,pool=analytic_prepared();m,c=locator();path=tmp_path/'full.npz'
-    save_replay(path,prepared,pool,c,{'locator_state_sha256':state_digest(m.state_dict())},{'fixed':1})
+    model,legacy,expected=runtime_fixture(prepared,m,c)
+    save_replay(path,prepared,pool,c,expected['weights'],c['sampling_context'],runtime_context=expected)
     replay_config=copy.deepcopy(c);replay_config['pool_replay_path']=str(path)
     monkeypatch.setattr(pipeline,'exposed_pyramid',lambda *a:pytest.fail('No re-encoding during exact replay'))
     im=prepared.images
-    r,t=pipeline.run_images(None,None,None,None,m,im['optical'],im['sar'],im['source_support'],im['target_support'],['analytic'],replay_config,NUMERICS,FOUNDATION,mode='multi_late_shared')
-    assert r['final_valid'].any()
-    with pytest.raises(ValueError,match='IDs'):
-        pipeline.run_images(None,None,None,None,m,im['optical'],im['sar'],im['source_support'],im['target_support'],['wrong'],replay_config,NUMERICS,FOUNDATION,mode='multi_late_shared')
+    def call(ids):
+        return pipeline.run_images(model,None,legacy,None,m,im['optical'],im['sar'],im['source_support'],im['target_support'],ids,replay_config,NUMERICS,FOUNDATION,mode='multi_late_shared')
+    r,t=call(['analytic']);assert r['final_valid'].any()
+    with pytest.raises(ValueError,match='context.sample_ids'):call(['wrong'])
 
 
 def test_modified_diagnostic_gt_cannot_change_inference_or_saved_states():
@@ -236,10 +236,88 @@ def test_zero_source_queries_explicit_failure_not_identity_success(mode):
 
 def test_archive_legacy_replay_calls_true_old_path_with_saved_images(tmp_path,monkeypatch):
     from sdgm.deferred_replay import replay_path
-    prepared,pool=analytic_prepared();path=tmp_path/'four.npz';save_replay(path,prepared,pool,CONFIG,{},{});calls=[]
+    prepared,pool=analytic_prepared();m,c=locator();model,legacy,expected=runtime_fixture(prepared,m,c)
+    path=tmp_path/'four.npz';save_replay(path,prepared,pool,c,expected['weights'],c['sampling_context'],runtime_context=expected);calls=[]
     def original(*args):calls.append(args);return {'authentic_old_path':True}
     monkeypatch.setattr(pipeline,'legacy_reference',original)
-    r=replay_path(path,None,None,None,None,None,CONFIG,NUMERICS,FOUNDATION,'legacy_reference',expected_weights={})
+    r=replay_path(path,model,None,legacy,None,m,c,NUMERICS,FOUNDATION,'legacy_reference',current_images=prepared.images,sample_ids=prepared.bank.sample_ids)
     assert r['authentic_old_path'] and len(calls)==1
     torch.testing.assert_close(calls[0][4],prepared.images['optical'],atol=0,rtol=0)
     torch.testing.assert_close(calls[0][6],prepared.images['source_support'],atol=0,rtol=0)
+
+
+def test_output_distinguishes_fit_eligibility_and_robust_inliers():
+    prepared,pool=analytic_prepared(shift=(4.,0.),random_field=True);m,c=locator()
+    result=pipeline.run_prepared(prepared,m,'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'],pool=pool,sampling_context={})
+    assert result['fit_eligible'].shape==result['selected_valid'].shape==result['robust_inlier_mask'].shape
+    assert torch.equal(result['fit_eligible'],result['selected_valid'])
+    assert (result['robust_inlier_mask']<=result['fit_eligible']).all()
+    assert result['selected_valid_semantics'].startswith('fit_eligible')
+
+
+def test_winner_backend_inliers_not_last_branch_and_failed_selection_diagnostics(monkeypatch):
+    prepared,pool=analytic_prepared();m,c=locator();seen=[]
+    def controlled_fit(bank,coordinates,valid,confidence,selected,batch,estimator_config,threshold):
+        eligible=torch.ones(16,dtype=torch.bool);inlier=np.zeros(16,bool)
+        # First/true +4 wins with zero residual and its own distinct inlier mask.
+        true=len(seen)==0;inlier[:8 if true else 12]=True
+        seen.append(1)
+        matrix=[[1.,0.,4. if true else 120.],[0.,1.,0.]]
+        return dict(valid=True,reason='ok',matrix=matrix,inliers=inlier.tolist()),eligible
+    monkeypatch.setattr(pipeline,'_fit',controlled_fit)
+    r=pipeline.run_prepared(prepared,m,'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'],pool=pool)
+    assert r['selected_hypothesis_id'].item()==10
+    assert r['robust_inlier_available'].item() and r['robust_inlier_mask'].sum()==8
+    def failed(*args,**kwargs):
+        return dict(valid=False,reason='controlled_failure',matrix=None,inliers=[]),torch.ones(16,dtype=torch.bool)
+    monkeypatch.setattr(pipeline,'_fit',failed)
+    r=pipeline.run_prepared(prepared,m,'single_candidate',c,NUMERICS,FOUNDATION['geometry'])
+    assert not r['final_valid'].any() and r['selected_candidate_id'].ge(0).all()
+    assert r['fit_eligible'].all() and not r['robust_inlier_available'].any()
+    assert r['branch_results'][0][0]['failure_reason']=='controlled_failure'
+
+
+def test_controlled_locator_preserves_explanations_until256_and_can_change_competition():
+    # A workflow counterexample only, not evidence about real images/weights.
+    prepared,pool=analytic_prepared();m,c=locator();calls=[]
+    class Controlled:
+        status='CONTROLLED_TEST_DOUBLE_NOT_IMAGE_EVIDENCE'
+        def refine_stage(self,source,centers,valid,*args,stage,**kwargs):
+            calls.append((stage,int(valid.sum())))
+            xy=centers.clone();delta=torch.zeros_like(xy)
+            if stage=='128':delta[:,:,1,0]=4.
+            else:
+                index=torch.arange(centers.shape[1],dtype=centers.dtype)
+                delta[0,:,0,0]=torch.sin(index*1.7)*1.5
+                delta[0,:,0,1]=torch.cos(index*2.1)*1.5
+            delta=torch.where(valid[...,None],delta,0.);xy=xy+delta
+            return dict(refined_xy=xy,delta_xy=delta,refined_valid=valid.clone(),local_score=valid.float()*.99,
+                diagnostics=dict(sampled_candidates=int(valid.sum()),query_centers=centers.clone()))
+        def finish(self,first,second,target):return second
+    r=pipeline.run_prepared(prepared,Controlled(),'multi_early',c,NUMERICS,FOUNDATION['geometry'],pool=pool)
+    assert calls==[('128',16),('256',16)] and r['selected_hypothesis_id'].item()==10
+    calls.clear()
+    r=pipeline.run_prepared(prepared,Controlled(),'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'],pool=pool)
+    assert calls==[('128',64),('256',64)] and r['selected_hypothesis_id'].item()==20
+    assert r['events'].index('late_selection_after256')>r['events'].index('refine256')
+    assert r['hypothesis_valid'].equal(pool.hypothesis_valid)
+
+
+@pytest.mark.parametrize('key,value',[('K',3),('H_max',5),('proposal_attempts',257)])
+def test_resource_limits_fail_without_truncation(key,value):
+    prepared,pool=analytic_prepared();m,c=locator();c[key]=value
+    with pytest.raises(ValueError,match='K4,H4'):pipeline.make_pool(prepared,c,NUMERICS,{})
+    with pytest.raises(ValueError,match='K4,H4'):pipeline.run_prepared(prepared,m,'multi_late_shared',c,NUMERICS,FOUNDATION['geometry'])
+
+
+def test_run_images_legacy_replay_cannot_bypass_current_context_validation(tmp_path,monkeypatch):
+    prepared,pool=analytic_prepared();m,c=locator();model,legacy,expected=runtime_fixture(prepared,m,c)
+    path=tmp_path/'legacy_context.npz';save_replay(path,prepared,pool,c,expected['weights'],c['sampling_context'],runtime_context=expected)
+    c['pool_replay_path']=str(path);calls=[]
+    def original(*args):calls.append(1);return dict(authentic=True)
+    monkeypatch.setattr(pipeline,'legacy_reference',original)
+    im=prepared.images
+    def call(ids):return pipeline.run_images(model,None,legacy,None,m,im['optical'],im['sar'],im['source_support'],im['target_support'],ids,c,NUMERICS,FOUNDATION,mode='legacy_reference')
+    assert call(['analytic'])[0]['authentic']
+    with pytest.raises(ValueError,match='sample_ids'):call(['wrong'])
+    assert calls==[1]

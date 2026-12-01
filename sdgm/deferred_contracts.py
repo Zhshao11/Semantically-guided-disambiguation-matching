@@ -1,5 +1,6 @@
 """Immutable candidate/hypothesis identity and explicit feature pixel geometry."""
 from dataclasses import dataclass
+import math
 
 import torch
 
@@ -12,6 +13,12 @@ class FeatureGeometry:
     offset_xy: tuple
 
     def __post_init__(self):
+        if any(len(v)!=2 for v in [self.image_hw,self.feature_hw,self.stride_xy,self.offset_xy]):
+            raise ValueError('Geometry entries require two dimensions')
+        if any(not math.isfinite(v) for v in self.image_hw+self.feature_hw+self.stride_xy+self.offset_xy):
+            raise ValueError('Nonfinite feature geometry')
+        if any(type(v) is not int for v in self.image_hw+self.feature_hw):
+            raise ValueError('Image/feature sizes must be integers')
         if any(v<=0 for v in self.image_hw+self.feature_hw+self.stride_xy):
             raise ValueError('Positive image/feature dimensions and stride required')
 

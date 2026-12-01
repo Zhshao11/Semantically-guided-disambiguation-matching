@@ -71,3 +71,18 @@ def analytic_prepared(n=16,shift=(2.25,-1.5),random_field=False):
     pool_valid=torch.tensor([[True,True,False,False]])
     pool=HypothesisBank(affine,pool_valid,torch.tensor([[10,20,-1,-1]]),(dict(fixed_analytic_fixture=True),))
     return prepared,pool
+
+
+def runtime_fixture(prepared,locator_model,config):
+    """Current synthetic caller/model contract, independently of any archive."""
+    from torch import nn
+    from sdgm.deferred_identity import build_runtime_context
+    class EncoderContract(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.register_buffer('source_pixel_xy',prepared.bank.source_xy[0].clone())
+            self.register_buffer('fixture_weight',torch.tensor([1.234]))
+            self.image_hw=(256,256);self.feature_hw=(32,32);self.temperature=.1
+    model=EncoderContract();legacy=LocalEvidenceRefiner(FOUNDATION['refiner']).requires_grad_(False).eval()
+    context=build_runtime_context(model,legacy,locator_model,prepared.images,prepared.bank.sample_ids,config,NUMERICS,FOUNDATION)
+    return model,legacy,context

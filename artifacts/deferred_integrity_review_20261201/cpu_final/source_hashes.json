@@ -1,0 +1,15 @@
+{
+  "sdgm/deferred_geometry.py": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+  "sdgm/deferred_pipeline.py": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+  "sdgm/deferred_identity.py": "5e852a25fc310d1f14d024e41c2ad604f19aa74278a2b7697a29c12c169d6d9e",
+  "sdgm/deferred_replay.py": "1617bea4cbdf4c17a65bcd9b850a09a440cd1537182175cb514d4ac932ee2fda",
+  "sdgm/deferred_refinement.py": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+  "sdgm/deferred_contracts.py": "be6e811e554923b5cfeeab5408f9b57d8a46a788325e9ed6497e04813838d016",
+  "scripts/audit_deferred_refinement.py": "d67fb7f4f88f7f36be1f5359d70f2e1c2cf69f5abb7f66e7d43b967339d8008d",
+  "tests/deferred_test_helpers.py": "be95bb1f889975a2f700ae80a59e06a449c029461f349733b875c9f009b38fcb",
+  "tests/test_deferred_pipeline.py": "7b7aec4815bbdad3ad3ea8270d0e5f1774c893f89ad47cea25fa64475efa1e00",
+  "tests/test_deferred_replay.py": "eddfcad716d90685f213d515bcd724e00af18ccc4beca65185b3f87aabbfa181",
+  "tests/test_deferred_geometry.py": "c182eb158daa6106f812349995ebd6ee02b2cd0ef5b00911f23476844c8ea87a",
+  "tests/test_deferred_refinement.py": "b1dbcdf7b843126de7b3af03e5e477ec9cafd185c4751d1966710c90071e764d",
+  "configs/deferred_refinement_review.json": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54"
+}

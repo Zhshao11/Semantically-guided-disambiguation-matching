@@ -130,7 +130,8 @@ def run_prepared(prepared,locator,mode,config,numerics,estimator_config,*,pool=N
     selected_hyp_id=torch.full((b,),-1,device=device,dtype=torch.long)
     final_affine=torch.eye(3,device=device,dtype=bank.source_xy.dtype)[:2].expand(b,2,3).clone()
     final_ok=torch.zeros(b,device=device,dtype=torch.bool);failure=[];records=[];selected_ids=torch.full((b,n),-1,device=device,dtype=torch.long)
-    fit_calls=0;selected_valid=torch.zeros(b,n,device=device,dtype=torch.bool)
+    robust_available=torch.zeros(b,device=device,dtype=torch.bool);failure_stage=[]
+    fit_calls=0;selected_valid=torch.zeros(b,n,device=device,dtype=torch.bool);fit_eligible=torch.zeros(b,n,device=device,dtype=torch.bool);robust_inliers=torch.zeros(b,n,device=device,dtype=torch.bool)
     synchronize(device);fit_start=time.perf_counter()
     for batch in range(b):
         candidates=[]
@@ -151,6 +152,18 @@ def run_prepared(prepared,locator,mode,config,numerics,estimator_config,*,pool=N
             record=dict(hypothesis_slot=h,hypothesis_id=hid,backend_seed=estimator_config['seed']+1,
                 selected_candidate_ids=torch.where(slots[batch]>=0,bank.candidate_id[batch].gather(-1,slots[batch].clamp_min(0)[:,None]).squeeze(-1),-torch.ones_like(slots[batch])).cpu().tolist(),
                 fit_selected_source_mask=eligible.cpu().tolist(),backend=fit)
+            compact_inliers=fit.get('inliers')
+            inliers_available=(compact_inliers is not None and len(compact_inliers)==int(eligible.sum()) and len(compact_inliers)>0)
+            mapped_inliers=torch.zeros(n,device=device,dtype=torch.bool)
+            if inliers_available:
+                mapped_inliers[eligible]=torch.as_tensor(compact_inliers,device=device,dtype=torch.bool)
+            picked=(slots[batch]>=0)&bank.source_valid[batch]
+            usable=picked&second['refined_valid'][batch,torch.arange(n,device=device),slots[batch].clamp_min(0)]
+            record.update(fit_eligible=eligible.cpu().tolist(),robust_inlier_mask=mapped_inliers.cpu().tolist() if inliers_available else None,
+                robust_inlier_available=inliers_available,selected_count=int(picked.sum()),refined_selected_count=int(usable.sum()),
+                confidence_rejected_count=int((usable&~eligible).sum()),fit_correspondence_count=int(eligible.sum()),
+                robust_inlier_count=int(mapped_inliers.sum()) if inliers_available else None,
+                failure_stage='none' if fit['valid'] else 'final_fit',failure_reason=fit['reason'])
             if fit['valid']:
                 matrix=np.asarray(fit['matrix'])[:2]
                 stats=support_tuple(matrix,np.where(bank.source_valid[batch].cpu().numpy()[...,None],bank.source_xy[batch].cpu().numpy(),0.),second['refined_xy'][batch].cpu().numpy(),
@@ -160,13 +173,25 @@ def run_prepared(prepared,locator,mode,config,numerics,estimator_config,*,pool=N
                 if h>=0:
                     final_matrices[batch,h]=torch.as_tensor(matrix,device=device,dtype=final_matrices.dtype);final_valid[batch,h]=True
                     final_scores[batch,h]=final_scores.new_tensor([stats['unique_support'],stats['source_coverage'],stats['median_residual_px']])
-                candidates.append((stats['rank_key'],matrix,hid,slots[batch].clone(),eligible.clone()))
+                candidates.append((stats['rank_key'],matrix,hid,slots[batch].clone(),eligible.clone(),mapped_inliers,inliers_available))
             batch_records.append(record)
         if candidates:
-            _,matrix,hid,slots,accepted=min(candidates,key=lambda x:x[0]);final_affine[batch]=torch.as_tensor(matrix,device=device,dtype=final_affine.dtype);final_ok[batch]=True;selected_hyp_id[batch]=hid
-            selected_ids[batch]=torch.where(accepted,bank.candidate_id[batch].gather(-1,slots.clamp_min(0)[:,None]).squeeze(-1),-torch.ones_like(slots));selected_valid[batch]=accepted
-            failure.append('ok')
-        else:failure.append('no_valid_coarse_hypothesis' if mode!='single_candidate' and not pool.hypothesis_valid[batch].any() else 'all_final_fits_failed')
+            _,matrix,hid,slots,accepted,inliers,available=min(candidates,key=lambda x:x[0])
+            final_affine[batch]=torch.as_tensor(matrix,device=device,dtype=final_affine.dtype);final_ok[batch]=True;selected_hyp_id[batch]=hid
+            selected_ids[batch]=torch.where(slots>=0,bank.candidate_id[batch].gather(-1,slots.clamp_min(0)[:,None]).squeeze(-1),-torch.ones_like(slots))
+            selected_valid[batch]=accepted;fit_eligible[batch]=accepted
+            robust_inliers[batch]=inliers;robust_available[batch]=available
+            failure.append('ok');failure_stage.append('none')
+        else:
+            failure.append('no_valid_coarse_hypothesis' if mode!='single_candidate' and not pool.hypothesis_valid[batch].any() else 'all_final_fits_failed')
+            failure_stage.append('coarse_hypothesis' if failure[-1]=='no_valid_coarse_hypothesis' else 'final_fit')
+            # Single/early have an unambiguous selected branch even on failure.
+            # Late has no winning branch: inspect each branch_results entry.
+            if len(branches)==1:
+                slots=branches[0][1][batch]
+                selected_ids[batch]=torch.where(slots>=0,bank.candidate_id[batch].gather(-1,slots.clamp_min(0)[:,None]).squeeze(-1),-torch.ones_like(slots))
+                selected_valid[batch]=eligible;fit_eligible[batch]=eligible
+                robust_inliers[batch]=mapped_inliers;robust_available[batch]=inliers_available
         records.append(batch_records)
     synchronize(device);timings['final_fits_and_competition']=time.perf_counter()-fit_start
     events.append('final_fits_and_competition')
@@ -184,6 +209,12 @@ def run_prepared(prepared,locator,mode,config,numerics,estimator_config,*,pool=N
         stage128=first,stage256=second,support_coarse=coarse_state,support128=state128,support256=state256,
         hypothesis_affine_final=final_matrices,hypothesis_final_valid=final_valid,hypothesis_final_score=final_scores,
         selected_hypothesis_id=selected_hyp_id,selected_candidate_id=selected_ids,selected_valid=selected_valid,
+        refined_valid=second['refined_valid'],fit_eligible=fit_eligible,robust_inlier_mask=robust_inliers,
+        robust_inlier_available=robust_available,failure_stage=failure_stage,
+        counts=dict(coarse_candidates=bank.effective_valid.sum((1,2)),after128=first['refined_valid'].sum((1,2)),
+            after256=second['refined_valid'].sum((1,2)),fit_correspondences=fit_eligible.sum(1),
+            robust_inliers=torch.where(robust_available,robust_inliers.sum(1),-torch.ones(b,device=device,dtype=torch.long))),
+        selected_valid_semantics='fit_eligible_alias;not final robust inlier mask',
         final_affine=final_affine,final_valid=final_ok,failure_reason=failure,branch_results=records,
         registered_sar=registered,registered_valid=registered_valid,backend_calls=fit_calls,
         refinement_candidates128=first['diagnostics']['sampled_candidates'],refinement_candidates256=second['diagnostics']['sampled_candidates'],
@@ -198,21 +229,20 @@ def legacy_reference(model,context,legacy_locator,projection,optical,sar,source_
 @torch.no_grad()
 def run_images(model,context,legacy_locator,projection,locator,optical,sar,source_support,target_support,sample_ids,config,numerics,foundation_config,*,mode=None,replay=None):
     mode=mode or config['pipeline_mode'];synchronize(optical.device);start=time.perf_counter()
+    prepared=None
+    if config.get('pool_replay_path'):
+        from .deferred_replay import load_verified_replay
+        from .deferred_identity import build_runtime_context
+        images=dict(optical=optical,sar=sar,source_support=source_support,target_support=target_support)
+        expected=build_runtime_context(model,legacy_locator,locator,images,sample_ids,config,numerics,foundation_config)
+        prepared,pool,receipt=load_verified_replay(config['pool_replay_path'],expected,optical.device)
+        if replay is not None:raise ValueError('Supply either archive replay or explicit hypothesis bank')
+        replay=pool
     if mode=='legacy_reference':
+        # Archive checking does not alter the authentic old mathematical path.
         result=legacy_reference(model,context,legacy_locator,projection,optical,sar,source_support,target_support,foundation_config)
     else:
-        if config.get('pool_replay_path'):
-            from .deferred_replay import load_replay
-            from .continuation_diagnostics import state_digest
-            canonical={**config,'pool_replay_path':None}
-            prepared,pool,receipt=load_replay(config['pool_replay_path'],optical.device,expected_config=canonical)
-            if receipt['weight_manifest'].get('locator_state_sha256')!=state_digest(locator.state_dict()):raise ValueError('Replay locator weights changed')
-            if list(prepared.bank.sample_ids)!=list(sample_ids):raise ValueError('Replay sample IDs changed')
-            for key,tensor in [('optical',optical),('sar',sar),('source_support',source_support),('target_support',target_support)]:
-                if not torch.equal(prepared.images[key],tensor):raise ValueError('Replay input image/mask changed:'+key)
-            if replay is not None:raise ValueError('Supply either archive replay or explicit hypothesis bank')
-            replay=pool
-        else:
+        if prepared is None:
             prepared=prepare_matching(model,locator,optical,sar,source_support,target_support,sample_ids,config)
         result=run_prepared(prepared,locator,mode,config,numerics,foundation_config['geometry'],pool=replay,sampling_context=config['sampling_context'])
         result['preparation_metadata']=prepared.metadata
