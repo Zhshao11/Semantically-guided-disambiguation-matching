@@ -38,6 +38,47 @@ def training_guard(cfg):
     validate_config(cfg)
 
 
+def paired_step(models,optimizers,args,truth,loss_config,gradient_clip):
+    """One jointly decided A/B update, shared by formal entry and smoke.
+
+    No counters/sampler are advanced here. No-supervision probes therefore
+    exercise the same skip branch, without calling either optimizer.step.
+    """
+    import torch
+    from sdgm.continuation_diagnostics import state_digest
+    from sdgm.deferred_locator_training import supervised_loss,candidate_diagnostics
+    rows={};skips=[];pending=[]
+    for name,module in models.items():
+        module.train();optimizers[name].zero_grad(set_to_none=True)
+        output=module(**args)
+        loss,detail=supervised_loss(output,truth['gt_xy'],truth['gt_valid'],loss_config)
+        diagnostic=candidate_diagnostics(output,args['candidate_xy'],args['candidate_valid'],truth['gt_xy'],truth['gt_valid'],detail,loss_config['positive_radius_px'])
+        skips.append(detail['skip_update']);pending.append((name,module,loss))
+        applicable=(detail['labels']['256']['reachable'] & output['stage128']['refined_valid'] & output['stage256']['refined_valid'])
+        rows[name]=dict(loss=float(loss.detach()),loss_components=detail['loss_components'],
+            residual_applicable_candidates=int(applicable.sum()),
+            output_sha256=state_digest({key:output[key] for key in ['delta128','xy128','delta256','refined_xy','refined_valid','local_quality']}),
+            **diagnostic['summary'])
+    if len(set(skips))!=1:raise RuntimeError('Paired reachable supervision diverged; stop without updates')
+    norms={}
+    if not skips[0]:
+        for name,module,loss in pending:
+            loss.backward()
+            trainable={n:p for n,p in module.named_parameters() if p.requires_grad}
+            if any(p.grad is not None and not torch.isfinite(p.grad).all() for p in trainable.values()):
+                raise FloatingPointError('Nonfinite adapter gradient: '+name)
+            if any(p.grad is None for p in module.projection256.parameters()):
+                raise RuntimeError('Missing supervised projection gradient: '+name)
+            if module.adaptation_mode=='projection256_and_residual' and rows[name]['residual_applicable_candidates']:
+                if any(p.grad is None for p in module.residual.parameters()):
+                    raise RuntimeError('Missing B residual gradient with applicable supervision')
+            rows[name]['parameter_gradients']={n:dict(present=p.grad is not None,
+                norm=float(p.grad.double().norm()) if p.grad is not None else None) for n,p in trainable.items()}
+            norms[name]=float(torch.nn.utils.clip_grad_norm_(module.trainable_parameters(),gradient_clip,error_if_nonfinite=True))
+        for optimizer in optimizers.values():optimizer.step()
+    return rows,skips[0],norms
+
+
 class Schedule:
     """Private, serializable paired data/query sampler. No global RNG consumption."""
     def __init__(self,length,batch_size,queries,seed):
@@ -110,7 +151,8 @@ def runtime(cfg,device):
         'sdgm/deferred_locator_adaptation.py','sdgm/deferred_locator_training.py',
         'sdgm/deferred_locator_protocol.py','scripts/train_deferred_locator.py','sdgm/deferred_refinement.py',
         'sdgm/coarse.py','sdgm/local_refinement.py','sdgm/os_family_data.py',
-        'sdgm/raw_tiles.py','sdgm/geometry.py','sdgm/deferred_contracts.py']
+        'sdgm/raw_tiles.py','sdgm/geometry.py','sdgm/deferred_contracts.py',
+        'sdgm/locator_training_history.py']
     return pipeline,model,legacy,dataset,{p:sha256_file(p) for p in sources}
 
 
@@ -152,13 +194,9 @@ def train(cfg,device_name,resume=False):
         progress=saved['progress'];schedule_sha=saved['schedule_sha256'];schedule.load_state_dict(saved['schedule']);_restore_rng(saved['rng'])
         if (any(type(v) is not int or v<0 for v in progress.values()) or
             progress['iterations']!=progress['optimizer_updates']+progress['skipped_updates']):raise ValueError('Invalid update counters')
-        # A checkpoint is committed only after its log is flushed. Remove an
-        # interrupted trailing record, never silently accept a missing history.
-        logpath=root/'training.jsonl';rows=[json.loads(line) for line in logpath.read_text().splitlines() if line.strip()]
-        keep=[r for r in rows if r['iterations']<=progress['iterations']]
-        if len(keep)!=progress['iterations'] or [r['iterations'] for r in keep]!=list(range(1,progress['iterations']+1)):
-            raise ValueError('Resume log/checkpoint history inconsistent')
-        logpath.write_text(''.join(json.dumps(r,allow_nan=False)+'\n' for r in keep))
+        from sdgm.locator_training_history import recover_training_history
+        recovery=recover_training_history(root/'training.jsonl',progress,schedule_sha)
+        (root/'resume_history_receipt.json').write_text(json.dumps(recovery,indent=2)+'\n')
     root.mkdir(parents=True,exist_ok=True)
     (root/'locked_protocol.json').write_text(json.dumps(cfg,indent=2)+'\n')
     (root/'parameter_contract.json').write_text(json.dumps({k:m.parameter_contract() for k,m in models.items()},indent=2)+'\n')
@@ -190,38 +228,17 @@ def train(cfg,device_name,resume=False):
             epoch,indices,query=schedule.next();data.set_epoch(epoch)
             batch={k:v.to(device) if isinstance(v,torch.Tensor) else v for k,v in default_collate([data[i] for i in indices]).items()}
             args,truth=frozen_inputs(model,batch,query.to(device))
-            rows={};skips=[]
-            # Check both branches before either step. Reachability depends only
-            # on common frozen128 query centers, not a learned output gate.
-            pending=[]
-            for name,m in models.items():
-                m.train();optimizers[name].zero_grad(set_to_none=True)
-                output=m(**args);loss,detail=supervised_loss(output,truth['gt_xy'],truth['gt_valid'],cfg['loss'])
-                diagnostic=candidate_diagnostics(output,args['candidate_xy'],args['candidate_valid'],truth['gt_xy'],truth['gt_valid'],detail,cfg['loss']['positive_radius_px'])
-                skips.append(detail['skip_update']);pending.append((name,m,loss,detail))
-                rows[name]=dict(loss=float(loss.detach()),loss_components=detail['loss_components'],**diagnostic['summary'])
-            if len(set(skips))!=1:raise RuntimeError('Paired reachable supervision diverged; stop without updates')
-            norms={}
-            if not skips[0]:
-                for name,m,loss,detail in pending:
-                    loss.backward()
-                    grads=[p.grad for p in m.trainable_parameters()]
-                    if any(g is not None and not torch.isfinite(g).all() for g in grads):raise FloatingPointError('Nonfinite adapter gradient: '+name)
-                    if any(p.grad is None for p in m.projection256.parameters()):raise RuntimeError('Missing supervised projection gradient: '+name)
-                    rows[name]['parameter_gradients']={n:dict(present=p.grad is not None,norm=float(p.grad.double().norm()) if p.grad is not None else None) for n,p in m.named_parameters() if p.requires_grad}
-                    norms[name]=float(torch.nn.utils.clip_grad_norm_(m.trainable_parameters(),t['gradient_clip'],error_if_nonfinite=True))
-                for optimizer in optimizers.values():optimizer.step()
-                progress['optimizer_updates']+=1
+            rows,skipped,norms=paired_step(models,optimizers,args,truth,cfg['loss'],t['gradient_clip'])
+            if not skipped:progress['optimizer_updates']+=1
             else:progress['skipped_updates']+=1
             progress['iterations']+=1
             event=dict(epoch=epoch,indices=indices,sample_ids=batch['id'],family_ids=batch['family_id'],query_indices=query.tolist(),
                 transform_seeds=[data.transform_record(i)['transform_seed'] for i in indices],
                 candidate_digest=state_digest(dict(xy=args['candidate_xy'],valid=args['candidate_valid'],ids=truth['candidate_id'])))
             schedule_sha=hashlib.sha256((schedule_sha+digest_json(event)).encode()).hexdigest()
-            row=dict(**progress,skipped_update=skips[0],modes=rows,gradient_norms=norms,
+            row=dict(**progress,skipped_update=skipped,modes=rows,gradient_norms=norms,
                 schedule=event,schedule_sha256=schedule_sha)
             log.write(json.dumps(row,allow_nan=False)+'\n')
-            del pending,output,loss,detail
             if progress['iterations']%t['checkpoint_every_iterations']==0 or progress['optimizer_updates']==t['budget']['target']:
                 checkpoint(log);print(json.dumps(dict(**progress,schedule_sha256=schedule_sha)),flush=True)
     audit_frozen()

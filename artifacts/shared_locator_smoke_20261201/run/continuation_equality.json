@@ -1,0 +1,18 @@
+{
+  "bitwise_equal": true,
+  "model_optimizer_sampler_progress_rng_schedule_chain": true,
+  "all_logged_losses_outputs_gradients_and_schedule_bytewise_equal": true,
+  "final_outputs_bytewise_equal": true,
+  "device": "cpu",
+  "deterministic_algorithms": true,
+  "cpu_threads": 2,
+  "tolerance_used": false,
+  "main_updates_per_mode": 100,
+  "replayed_tail_updates_per_mode": {
+    "projection256_only": 50,
+    "projection256_and_residual": 50
+  },
+  "replay_from_actual_update": 50,
+  "interrupted_tail_complete_rows_removed": 2,
+  "interrupted_tail_half_json_removed": true
+}

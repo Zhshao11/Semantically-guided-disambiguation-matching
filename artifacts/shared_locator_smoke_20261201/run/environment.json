@@ -1,0 +1,18 @@
+{
+  "python": "3.10.20",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6",
+  "cuda_runtime": "12.8",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "main_device": "cpu",
+  "main_deterministic_algorithms": true,
+  "main_cpu_threads": 2,
+  "gpu_resource_device": "cuda:6",
+  "gpu_resource_deterministic": false,
+  "configured_CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "optimizer_backend": {
+    "foreach": false,
+    "fused": false
+  },
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8457C"
+}

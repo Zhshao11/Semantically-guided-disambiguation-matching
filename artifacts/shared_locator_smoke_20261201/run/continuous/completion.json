@@ -1,0 +1,42 @@
+{
+  "progress": {
+    "iterations": 100,
+    "optimizer_updates": 100,
+    "skipped_updates": 0
+  },
+  "optimizer_step_calls": {
+    "projection256_only": 100,
+    "projection256_and_residual": 100
+  },
+  "elapsed_seconds": 93.14248218492139,
+  "frozen_before": {
+    "encoder": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "legacy": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "projection256_only.projection128": "981853597fc8c8dc7530cbc5724e2c8344d50d5bf2bada301718422416327245",
+    "projection256_only.quality": "e603010e4e1a18c678626ca2aef5f79b6056446cb91449dded304d4d10570aa8",
+    "projection256_only.residual": "59a609f28f6431371aa6b3da88fe717802cfe4d6b3e00f77ca2ceda4c87a53c1",
+    "projection256_and_residual.projection128": "981853597fc8c8dc7530cbc5724e2c8344d50d5bf2bada301718422416327245",
+    "projection256_and_residual.quality": "e603010e4e1a18c678626ca2aef5f79b6056446cb91449dded304d4d10570aa8"
+  },
+  "frozen_after": {
+    "encoder": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "legacy": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0",
+    "projection256_only.projection128": "981853597fc8c8dc7530cbc5724e2c8344d50d5bf2bada301718422416327245",
+    "projection256_only.quality": "e603010e4e1a18c678626ca2aef5f79b6056446cb91449dded304d4d10570aa8",
+    "projection256_only.residual": "59a609f28f6431371aa6b3da88fe717802cfe4d6b3e00f77ca2ceda4c87a53c1",
+    "projection256_and_residual.projection128": "981853597fc8c8dc7530cbc5724e2c8344d50d5bf2bada301718422416327245",
+    "projection256_and_residual.quality": "e603010e4e1a18c678626ca2aef5f79b6056446cb91449dded304d4d10570aa8"
+  },
+  "initial_parameter_sha256": {
+    "projection256_only": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e",
+    "projection256_and_residual": "6688c1b6635d12c0652960310415f85e705c74cac7c7637f0dbd87a321cccb4e"
+  },
+  "final_parameter_sha256": {
+    "projection256_only": "4ed0787bf87322fe3e8af3c40d50d2b768b1156c5c74920fbf4131298b9f5e11",
+    "projection256_and_residual": "bfc20fd2edecffd49b49432616e1ab631ccef34baaca49acab1c7532d32909c0"
+  },
+  "artificial_probe": true,
+  "natural_skips": 0,
+  "cpu_process_rss_highwater_mib": 2673.328125,
+  "resource_scope": "entire CPU smoke process including cached train arrays, models, actual backward, AdamW state and checkpoints"
+}

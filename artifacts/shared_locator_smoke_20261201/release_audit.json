@@ -1,0 +1,85 @@
+{
+  "review_base": "8e6e5cb919df474bd652e5731ccd5d562cb28133",
+  "initial_local_clean": true,
+  "initial_remote_head": "8e6e5cb919df474bd652e5731ccd5d562cb28133",
+  "post_base_user_changes": [],
+  "unchanged_math_and_formal_config": [
+    {
+      "path": "configs/deferred_locator_training.json",
+      "base_sha256": "820ca10cc59c1b7b2bb9453a1a9c560cb875857ad8715eedf11006f2f88c29c6",
+      "current_sha256": "820ca10cc59c1b7b2bb9453a1a9c560cb875857ad8715eedf11006f2f88c29c6",
+      "unchanged": true
+    },
+    {
+      "path": "configs/deferred_refinement_review.json",
+      "base_sha256": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+      "current_sha256": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_locator_adaptation.py",
+      "base_sha256": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+      "current_sha256": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_locator_training.py",
+      "base_sha256": "1729fcdbf1c13e3c767e9561518f5ba4afa731fa870272cfd42e044da44293e3",
+      "current_sha256": "1729fcdbf1c13e3c767e9561518f5ba4afa731fa870272cfd42e044da44293e3",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_locator_protocol.py",
+      "base_sha256": "09055d09ebb04a25ffd76c0c6eced7941fec4e1abcac87d9e79c20a05e1a7513",
+      "current_sha256": "09055d09ebb04a25ffd76c0c6eced7941fec4e1abcac87d9e79c20a05e1a7513",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_refinement.py",
+      "base_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "current_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_pipeline.py",
+      "base_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "current_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/coarse.py",
+      "base_sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "current_sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/local_refinement.py",
+      "base_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "current_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/multicandidate_geometry.py",
+      "base_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "current_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "unchanged": true
+    }
+  ],
+  "formal_training_authorized": false,
+  "formal_optimizer_updates": 0,
+  "main_smoke_updates_per_mode": 100,
+  "resume_replay_updates_per_mode": 50,
+  "GPU_resource_updates_per_mode": 3,
+  "optimizer_total_actual_updates_per_mode": 153,
+  "artificial_probe_updates": 0,
+  "cpu_resume_bitwise": true,
+  "cuda_deterministic_backward": false,
+  "validation_or_sealed_dataset_evaluated": false,
+  "code_sha256": {
+    "scripts/train_deferred_locator.py": "88712e8a45dc86fff2844b91450f753635e9a4f351517442caa751eb949f5310",
+    "scripts/smoke_deferred_locator.py": "57384636faeecdabf305bd318a6a77107fd4582e37408b40cbef71a424563e04",
+    "sdgm/locator_training_history.py": "bc806ecf74b39a005bb1bcf36eb0d47c553e72eace76906a6d0a5ccb04ede2f6",
+    "tests/test_deferred_locator_history.py": "3087271929f6e906c177c9089ee2ea3081c8461ac77e649e7b30761e50d59b61",
+    "configs/deferred_locator_smoke.json": "d933ce1c8be0e7a5814e15334a1124d43b16ec3c9fedd520017397a69c9b0313"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "completed": true,
+  "main_optimizer_updates_per_mode": 100,
+  "main_iterations": 100,
+  "natural_skipped_updates": 0,
+  "artificial_skip_probes": 1,
+  "artificial_probe_optimizer_updates": 0,
+  "resume_verification_extra_updates_per_mode": {
+    "projection256_only": 50,
+    "projection256_and_residual": 50
+  },
+  "gpu_resource_extra_updates_per_mode": {
+    "projection256_only": 3,
+    "projection256_and_residual": 3
+  },
+  "deterministic_CPU_continuation_bitwise_equal": true,
+  "CUDA_deterministic_backward_supported": false,
+  "parameters_updated_as_prescribed": true,
+  "frozen_parameters_and_buffers_unchanged": true,
+  "formal_training_authorized": false,
+  "formal_budget_consumed": 0,
+  "smoke_weights_for_formal_initialization": false,
+  "only_train_subset_used": true,
+  "validation_read": false,
+  "sealed_test": false,
+  "cpu_main_elapsed_seconds": 93.14248218492139,
+  "cpu_replay_elapsed_seconds": 45.22977861308027
+}

@@ -1,0 +1,454 @@
+{
+  "projection256_only": {
+    "parameters": {
+      "projection128.optical.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection128.optical.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection128.sar.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection128.sar.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection256.optical.weight": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.1295985721471221,
+        "delta_max": 0.014418475329875946,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 2.363284776617035
+      },
+      "projection256.optical.bias": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.05285178974973529,
+        "delta_max": 0.017098188400268555,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 2.5921993967969588
+      },
+      "projection256.sar.weight": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.1493315972335603,
+        "delta_max": 0.01648832857608795,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 3.6726168183259857
+      },
+      "projection256.sar.bias": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.06602245518080105,
+        "delta_max": 0.01714804768562317,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 1.0201485451137713
+      },
+      "residual.0.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "residual.0.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "residual.2.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "residual.2.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "quality.0.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "quality.0.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "quality.2.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "quality.2.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      }
+    },
+    "groups": {
+      "projection256.optical": {
+        "changed_parameters": 2,
+        "delta_l2": 0.13996107166752844,
+        "gradient_positive_records": 200
+      },
+      "projection256.sar": {
+        "changed_parameters": 2,
+        "delta_l2": 0.1632755049614827,
+        "gradient_positive_records": 200
+      },
+      "residual": {
+        "changed_parameters": 0,
+        "delta_l2": 0.0,
+        "gradient_positive_records": 0
+      },
+      "projection128": {
+        "changed_parameters": 0,
+        "delta_l2": 0.0,
+        "gradient_positive_records": 0
+      },
+      "quality": {
+        "changed_parameters": 0,
+        "delta_l2": 0.0,
+        "gradient_positive_records": 0
+      }
+    },
+    "applicable_residual_batches": 100,
+    "controlled_applicable_training_batch": {
+      "epoch": 1,
+      "indices": [
+        3,
+        21
+      ],
+      "original_train_indices": [
+        805,
+        4827
+      ],
+      "sample_ids": [
+        "OSdataset/256/train/1727",
+        "OSdataset/256/train/5404"
+      ],
+      "family_ids": [
+        "OSF-2809f548bfe1650f",
+        "OSF-1ab685b65a0d8e7d"
+      ],
+      "query_indices": [
+        69,
+        134,
+        138,
+        53,
+        98,
+        49,
+        96,
+        50,
+        103,
+        30,
+        56,
+        142,
+        65,
+        32,
+        70,
+        4,
+        41,
+        64,
+        14,
+        137,
+        129,
+        91,
+        40,
+        68
+      ],
+      "transform_seeds": [
+        13742496037661737030,
+        4748456504780106496
+      ],
+      "candidate_digest": "75f5a77648f90238c254d4a0e9646f7eda727e181db85587b939c59e2447d58f"
+    }
+  },
+  "projection256_and_residual": {
+    "parameters": {
+      "projection128.optical.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection128.optical.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection128.sar.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection128.sar.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "projection256.optical.weight": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.12965750684928679,
+        "delta_max": 0.014381840825080872,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 2.364396855942887
+      },
+      "projection256.optical.bias": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.05283859985503874,
+        "delta_max": 0.017118975520133972,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 2.5774146943152543
+      },
+      "projection256.sar.weight": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.14945852528824896,
+        "delta_max": 0.016481943428516388,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 3.654748604081367
+      },
+      "projection256.sar.bias": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.06581153603472696,
+        "delta_max": 0.01713193953037262,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 1.0343291215006316
+      },
+      "residual.0.weight": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.13599545017765738,
+        "delta_max": 0.006062760949134827,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 0.08524163395008261
+      },
+      "residual.0.bias": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.0142164075756979,
+        "delta_max": 0.003980978508479893,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 0.03905366266450097
+      },
+      "residual.2.weight": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.06265103117629088,
+        "delta_max": 0.012362278997898102,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 0.052036036891767216
+      },
+      "residual.2.bias": {
+        "trainable": true,
+        "changed": true,
+        "delta_l2": 0.002414041813280353,
+        "delta_max": 0.0023756768787279725,
+        "finite_gradient_records": 100,
+        "nonzero_gradient_records": 100,
+        "maximum_gradient_norm": 0.1067630651013169
+      },
+      "quality.0.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "quality.0.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "quality.2.weight": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      },
+      "quality.2.bias": {
+        "trainable": false,
+        "changed": false,
+        "delta_l2": 0.0,
+        "delta_max": 0.0,
+        "finite_gradient_records": 0,
+        "nonzero_gradient_records": 0,
+        "maximum_gradient_norm": null
+      }
+    },
+    "groups": {
+      "projection256.optical": {
+        "changed_parameters": 2,
+        "delta_l2": 0.14001066644014573,
+        "gradient_positive_records": 200
+      },
+      "projection256.sar": {
+        "changed_parameters": 2,
+        "delta_l2": 0.1633064881031624,
+        "gradient_positive_records": 200
+      },
+      "residual": {
+        "changed_parameters": 4,
+        "delta_l2": 0.15042555640153335,
+        "gradient_positive_records": 400
+      },
+      "projection128": {
+        "changed_parameters": 0,
+        "delta_l2": 0.0,
+        "gradient_positive_records": 0
+      },
+      "quality": {
+        "changed_parameters": 0,
+        "delta_l2": 0.0,
+        "gradient_positive_records": 0
+      }
+    },
+    "applicable_residual_batches": 100,
+    "controlled_applicable_training_batch": {
+      "epoch": 1,
+      "indices": [
+        3,
+        21
+      ],
+      "original_train_indices": [
+        805,
+        4827
+      ],
+      "sample_ids": [
+        "OSdataset/256/train/1727",
+        "OSdataset/256/train/5404"
+      ],
+      "family_ids": [
+        "OSF-2809f548bfe1650f",
+        "OSF-1ab685b65a0d8e7d"
+      ],
+      "query_indices": [
+        69,
+        134,
+        138,
+        53,
+        98,
+        49,
+        96,
+        50,
+        103,
+        30,
+        56,
+        142,
+        65,
+        32,
+        70,
+        4,
+        41,
+        64,
+        14,
+        137,
+        129,
+        91,
+        40,
+        68
+      ],
+      "transform_seeds": [
+        13742496037661737030,
+        4748456504780106496
+      ],
+      "candidate_digest": "75f5a77648f90238c254d4a0e9646f7eda727e181db85587b939c59e2447d58f"
+    }
+  }
+}

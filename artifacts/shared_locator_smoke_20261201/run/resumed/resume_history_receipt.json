@@ -1,0 +1,13 @@
+{
+  "verified_progress": {
+    "iterations": 50,
+    "optimizer_updates": 50,
+    "skipped_updates": 0
+  },
+  "verified_schedule_sha256": "2617709a0fc7296ae8e2d1b79bc25fdfc09e671dee64bb0e1cfd4f493fae470c",
+  "committed_records": 50,
+  "discarded_complete_records": 2,
+  "discarded_final_partial_json": true,
+  "discarded_bytes": 13137,
+  "tail_backup": "reports/shared_locator_smoke_20261201/run/resumed/training.jsonl.uncommitted_700f4a20fe64872313aae56fe977d5c09c60452d013fd03976e531dc3c254890.bin"
+}

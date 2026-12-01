@@ -1,0 +1,15 @@
+{
+  "artificial_probe": true,
+  "gt_supervision_only_cleared": true,
+  "optimizer_step_calls": {
+    "projection256_only": 0,
+    "projection256_and_residual": 0
+  },
+  "sampler_and_progress_and_optimizer_and_model_and_rng_bitwise_unchanged": true,
+  "counted_in_main_iterations": false,
+  "natural_skip": false,
+  "losses": {
+    "projection256_only": 0.0,
+    "projection256_and_residual": 0.0
+  }
+}
