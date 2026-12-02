@@ -1,0 +1,13 @@
+{
+  "configs/u_late_stage_diagnostic.json": "e94db4ccadf8654349e6a8a9d721c6637c28299b21d9ab420e8ccad206f95209",
+  "configs/shared_locator_nine_validation.json": "6fb287bf97b4bd1910e2e7bf2ab4f996ee6741d2cbbfdc4fc374af65237e4a05",
+  "configs/matching_foundation.json": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+  "reports/os_continuation_diagnostic_20261126/validation_transforms.jsonl": "155541e28c5c4bdbe32fe0d7d7da1c587d6a97edac848775b90e5f0e45e27808",
+  "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+  "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "scripts/replay_legacy_anchor.py": "357b5012e9749ced808fce9526954cf23c0d606f42bcb7988837c83b7617cfd3",
+  "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+  "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+  "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+  "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825"
+}

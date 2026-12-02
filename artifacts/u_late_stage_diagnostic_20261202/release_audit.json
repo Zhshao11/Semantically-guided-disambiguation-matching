@@ -1,0 +1,81 @@
+{
+  "diagnostic_code_commit": "c0c16668bed2e8d88483b6b3b1562289b8142fc2",
+  "review_base": "1784fd84dd7872985c765cd5e87d96bcb39ac0f8",
+  "unchanged_algorithm_and_nine_code": [
+    {
+      "path": "sdgm/deferred_pipeline.py",
+      "base_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "current_sha256": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_refinement.py",
+      "base_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "current_sha256": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_locator_adaptation.py",
+      "base_sha256": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+      "current_sha256": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/deferred_geometry.py",
+      "base_sha256": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+      "current_sha256": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/matching_foundation.py",
+      "base_sha256": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+      "current_sha256": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/local_refinement.py",
+      "base_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "current_sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "unchanged": true
+    },
+    {
+      "path": "sdgm/multicandidate_geometry.py",
+      "base_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "current_sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "unchanged": true
+    },
+    {
+      "path": "configs/shared_locator_nine_validation.json",
+      "base_sha256": "6fb287bf97b4bd1910e2e7bf2ab4f996ee6741d2cbbfdc4fc374af65237e4a05",
+      "current_sha256": "6fb287bf97b4bd1910e2e7bf2ab4f996ee6741d2cbbfdc4fc374af65237e4a05",
+      "unchanged": true
+    }
+  ],
+  "new_files_sha256": {
+    "configs/u_late_stage_diagnostic.json": "e94db4ccadf8654349e6a8a9d721c6637c28299b21d9ab420e8ccad206f95209",
+    "scripts/replay_legacy_anchor.py": "357b5012e9749ced808fce9526954cf23c0d606f42bcb7988837c83b7617cfd3",
+    "scripts/diagnose_u_late_stages.py": "9c1cc0e9ab96e1f59a1bde6f7d269f6de87470075af821003e262d2f6ef9688a",
+    "scripts/summarize_u_late_stages.py": "0aa946f1c59f52ed60f5bcefb0e0c4b581ee9b4114c61daaa9c5073104b80ae3",
+    "sdgm/locator_stage_intervention.py": "4278cc7b4450e9498d5261612062da286545fd412c4e2bcf6e7a6f3f03a52227",
+    "sdgm/locator_stage_evidence.py": "8f4ae1589eb57930f4a5f008f8b430708e8938dd03cdca815893eddf00521b4a",
+    "tests/test_deferred_stage_diagnostic.py": "bde87ea24dfee1fc24e3bb3e2a58c770a439f8233f7d7540aeee3508ead64c34"
+  },
+  "old_anchor_successes": 379,
+  "old_anchor_pairs": 952,
+  "old_anchor_reproduced": true,
+  "stage_pairs": 952,
+  "interventions": [
+    "coarse_passthrough",
+    "only128",
+    "full128_256"
+  ],
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training": false,
+  "thresholds_tuned": false,
+  "full_u_late_exact_replay": true,
+  "zero_delta_roundtrip_max_px": 0.0,
+  "OS_final_test": false,
+  "UBCv2": false,
+  "interpretation": "diagnostic interventions and independent old anchor;not deployable performance"
+}

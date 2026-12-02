@@ -1,0 +1,72 @@
+{
+  "actual_checkpoint_files": {
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
+  },
+  "actual_state_sha256": {
+    "model": "5dd7c5eef06d1eff95d19bbebc13ddf0bf0bf65b76d991b678d787c373cde6a2",
+    "locator": "890d9bade7fb8af27f060bcfbd5336067a76bd961d3dd61f329fba21e7a01fa0"
+  },
+  "input_hw": [
+    256,
+    256
+  ],
+  "source_xy_sha256": "936405580fd31730ba0be3fb1f7885173edcd8c4ad57dd4109462ba8b040bdcb",
+  "source_count": 144,
+  "candidates": "original A4,NMS24px,all1024 targets,raw structural scores",
+  "feature_scales": "old actual64 then128;new U path actual128 then256",
+  "quality_policy": "old local_probability >=.5 in old selection;actual quality weights in backend",
+  "coarse_geometry": {
+    "model": "affine development only",
+    "proposal_trials": 4096,
+    "coarse_threshold_px": 12.0,
+    "hypotheses": 8,
+    "diversity_px": 4.0,
+    "minimum_source_triangle_area": 32.0,
+    "minimum_linear_singular": 0.1,
+    "maximum_linear_singular": 10.0,
+    "fine_geometry_sigma_px": 4.0,
+    "selection_gate_px": 8.0,
+    "hypothesis_relative_margin": 0.01,
+    "final_trials": 2048,
+    "final_threshold_px": 3.0,
+    "minimum_inliers": 6,
+    "minimum_source_bbox_area_fraction": 0.05,
+    "irls_iterations": 3,
+    "seed": 2026112901
+  },
+  "refiner": {
+    "feature_scales": [
+      4,
+      2
+    ],
+    "channels": [
+      64,
+      32
+    ],
+    "projection_dim": 32,
+    "stage1_radius_px": 16,
+    "stage1_spacing_px": 4,
+    "stage2_radius_px": 4,
+    "stage2_spacing_px": 1,
+    "temperature": 0.1,
+    "continuous_residual_bound_px": 0.5,
+    "confidence_threshold": 0.5,
+    "chunk_queries": 48,
+    "interpretation": "local evidence from actual stride4/stride2 feature maps, learned soft coordinates plus bounded fine residual; no claim of native base-label precision"
+  },
+  "number_of_old_coarse_hypotheses_max": 8,
+  "proposal_trials": 4096,
+  "source_candidate_semantics": "independent system anchor,not single-factor contrast",
+  "context_weights_used": false,
+  "context_reason": "method A never calls context;Identity is unused eval-only argument",
+  "execution": {
+    "device": "cuda:6",
+    "cpu_threads": 4,
+    "cudnn_benchmark": false,
+    "cudnn_tf32": true,
+    "cudnn_deterministic": false,
+    "matmul_tf32": false
+  },
+  "metric": "same17x17 original-pixel source probes,GT target native valid,RMSE<=3px,all952 incl rejection"
+}

@@ -1,0 +1,19 @@
+{
+  "completed": true,
+  "reproduced": true,
+  "pairs": 952,
+  "successes": 379,
+  "success_rate": 0.39810924369747897,
+  "reference_successes": 379,
+  "operational_failures": 39,
+  "success_mismatches": 0,
+  "operational_valid_mismatches": 0,
+  "max_abs_rmse_difference": 0.0,
+  "all_gt_inputs_match_history": true,
+  "elapsed_seconds": 116.29970572199818,
+  "parameters_buffers_unchanged": true,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "OS_final_test": false,
+  "UBCv2": false
+}

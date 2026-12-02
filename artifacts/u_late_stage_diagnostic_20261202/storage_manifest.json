@@ -1,0 +1,28 @@
+{
+  "total_stage_pairs": 952,
+  "archives": [
+    {
+      "archive": "stages_pair_states_part01.tar.gz",
+      "files": 320,
+      "sha256": "67e6ab36fd8561381b7a9213dc87c498689218fa1c207da7f8a8be063723ff07",
+      "restore": "extract all parts into stages/ to restore pair_states/*.npz",
+      "type": "offline per-candidate states,not feature-complete replayv2"
+    },
+    {
+      "archive": "stages_pair_states_part02.tar.gz",
+      "files": 320,
+      "sha256": "0453b5a3752a2768fd3e9c5a5c0bedc6fe7677c3e4e9d0c3527eee135074e6b0",
+      "restore": "extract all parts into stages/ to restore pair_states/*.npz",
+      "type": "offline per-candidate states,not feature-complete replayv2"
+    },
+    {
+      "archive": "stages_pair_states_part03.tar.gz",
+      "files": 312,
+      "sha256": "4755f09612c5e32976e1f2e20386fdacefc9082d3d6eb67ec1ff551ecba26082",
+      "restore": "extract all parts into stages/ to restore pair_states/*.npz",
+      "type": "offline per-candidate states,not feature-complete replayv2"
+    }
+  ],
+  "per_pair_json_compression": "lossless gzip",
+  "per_pair_raw_sha256": "703299c23e0edf71c2d935bf5a4f7140834a6691d5c824200f6b4a449ad332ec"
+}

@@ -1,0 +1,18 @@
+{
+  "completed": true,
+  "phase": "run",
+  "pairs": 952,
+  "routes": 3,
+  "full_path_exactly_matches_archived_U_late": true,
+  "coarse_and_hypothesis_identities_unchanged": true,
+  "zero_delta_output_bitwise_unchanged": true,
+  "max_coordinate_roundtrip_error_px": 0.0,
+  "original_geometric_mask_preserved_in_direct": true,
+  "normal_masks_not_restored": true,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training": false,
+  "OS_final_test": false,
+  "UBCv2": false,
+  "elapsed_seconds": 496.6204741949987
+}
