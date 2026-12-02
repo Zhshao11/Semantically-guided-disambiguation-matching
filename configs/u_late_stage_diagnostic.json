@@ -1,0 +1,48 @@
+{
+  "schema": "u_late_stage_diagnostic_v1",
+  "review_base": "1784fd84dd7872985c765cd5e87d96bcb39ac0f8",
+  "diagnostic_authorized": true,
+  "training_authorized": false,
+  "nine_config": "configs/shared_locator_nine_validation.json",
+  "fixed_nine_root": "reports/shared_locator_nine_validation_20261201",
+  "old_config": "configs/matching_foundation.json",
+  "old_history_root": "reports/matching_foundation_20261129",
+  "old_history_csv_sha256": "c0b2717243687295f1ec4553c764eaffa62c86c5600e50f45b9b740095bbb816",
+  "old_history_transforms_sha256": "8ad22f378383447c7b1484b6096c6da51495402f9586ed713f232e39b02dcaa7",
+  "old_reference_successes": 379,
+  "old_reference_pairs": 952,
+  "interventions": [
+    "coarse_passthrough",
+    "only128",
+    "full128_256"
+  ],
+  "mask_policy": "passthrough preserves original geometric candidate_valid;only128 preserves actual128 valid;full uses actual128/256 support validity;never restore masks in normal stages",
+  "coordinate_roundtrip_tolerance_px": 1e-05,
+  "zero_delta_requires_bitwise_equal_output": true,
+  "thresholds_px": [
+    3.0,
+    4.0,
+    8.0
+  ],
+  "response_gt_neighborhood_px": 3.0,
+  "response_tie_atol": 1e-06,
+  "spatial_grid": [
+    4,
+    4
+  ],
+  "response_policy": "valid discrete local samples only;cosine and normalized softmax;GT3px mass is diagnostic only;max-location tie count and nearest/farthest peak distance recorded",
+  "image_coordinate_units": "original_pixel_centers",
+  "quality_policy": "diagnostic_only_neutral_fit_weight",
+  "use_fixed_archived_hypothesis_pool": true,
+  "new_proposals_in_stage_diagnostic": false,
+  "old_anchor_independent_system": true,
+  "old_numeric_policy": "historical runtime CPUthreads4,cudnn.benchmarkFalse,legacy default cudnn_tf32True,cudnn_deterministicFalse,matmul_tf32False;no AMP",
+  "stage_numeric_policy": "same as fixed nine validation (cuda6,noAMP/noTF32,2threads)",
+  "output": "reports/u_late_stage_diagnostic_20261202",
+  "bootstrap": {
+    "seed": 2026120201,
+    "replicates": 2000,
+    "unit": "whole family;paired pair-weighted"
+  },
+  "sealed": "no OS final test,UBCv2,no training,no parameter/threshold changes;interventions are not deployable methods"
+}
