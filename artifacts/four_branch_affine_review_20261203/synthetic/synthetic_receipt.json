@@ -1,0 +1,307 @@
+{
+  "mode": "SYNTHETIC SEMANTICS-DISABLED ABLATION; random untrained new module",
+  "git_revision_at_execution": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "implementation_source_sha256": {
+    "sdgm/four_branch_affine.py": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+    "sdgm/four_branch_entry.py": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
+    "sdgm/four_branch_evaluation.py": "cb81adc45ee1d50e48566a338e85862189d711f66014f6562afc6507baf47899",
+    "sdgm/four_branch_geometry.py": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
+    "sdgm/four_branch_loss.py": "cf75e363104befa8643c5d41108f41111b660a1572d478ef95780eef7cf06622",
+    "sdgm/four_branch_semantics.py": "db69d0baeb92d69c1bce8902b3c3856437bd4169bf137a7998191d517153f3d4",
+    "configs/four_branch_affine.json": "a7f8d3bdee051babef9707b98b85ae43dcb98bf8df90186bb54b1771854accb3",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/scripts/review_four_branch_affine.py": "0353f49e8ca0de7a9dd53d2b9c7791acb0589d8a8cc8b6864f63d067ab9ab06d",
+    "tests/test_four_branch_affine.py": "bf6c38764583daf35f3067e3790be96cf302cbae885589945508bb069e0186d2"
+  },
+  "torch_version": "2.15.0",
+  "seed": 20261203,
+  "optimizer_construction_attempts": 0,
+  "optimizer_updates": 0,
+  "real_training": false,
+  "validation_access": false,
+  "state_sha256_before": "662951c05d4c50104c59e241ff8abaad8f0a9447d2675a02876edd7041765442",
+  "state_sha256_after": "662951c05d4c50104c59e241ff8abaad8f0a9447d2675a02876edd7041765442",
+  "state_unchanged": true,
+  "total_loss": 5.014223098754883,
+  "losses": {
+    "distillation": 0.0,
+    "auxiliary": 1.023594617843628,
+    "initial_selection": 0.8483694791793823,
+    "final_selection": 0.8785160779953003,
+    "geometry": 2.2637429237365723
+  },
+  "output_shapes": {
+    "edge_features": [
+      2,
+      16,
+      4,
+      128
+    ],
+    "explicit_evidence": [
+      2,
+      16,
+      4,
+      3
+    ],
+    "semantic_available": [
+      2,
+      16,
+      4
+    ],
+    "initial_logits": [
+      2,
+      4,
+      16,
+      5
+    ],
+    "final_logits": [
+      2,
+      4,
+      16,
+      5
+    ],
+    "final_prob": [
+      2,
+      4,
+      16,
+      5
+    ],
+    "selected_candidate": [
+      2,
+      4,
+      16
+    ],
+    "selected_valid": [
+      2,
+      4,
+      16
+    ],
+    "selected_weight": [
+      2,
+      4,
+      16
+    ],
+    "affine_soft": [
+      2,
+      4,
+      2,
+      3
+    ],
+    "affine_hard": [
+      2,
+      4,
+      2,
+      3
+    ],
+    "soft_valid": [
+      2,
+      4
+    ],
+    "hard_valid": [
+      2,
+      4
+    ]
+  },
+  "diagnostics": {
+    "branches": [
+      {
+        "branch": 1,
+        "source_denominator": 32,
+        "reject_fraction": 0.0,
+        "soft_validity_rate": 1.0,
+        "hard_validity_rate": 1.0,
+        "selection_entropy_nats": 1.5838468074798584,
+        "wins": 2,
+        "win_fraction": 1.0
+      },
+      {
+        "branch": 2,
+        "source_denominator": 32,
+        "reject_fraction": 0.0,
+        "soft_validity_rate": 1.0,
+        "hard_validity_rate": 1.0,
+        "selection_entropy_nats": 1.5917549133300781,
+        "wins": 0,
+        "win_fraction": 0.0
+      },
+      {
+        "branch": 3,
+        "source_denominator": 32,
+        "reject_fraction": 0.0,
+        "soft_validity_rate": 1.0,
+        "hard_validity_rate": 1.0,
+        "selection_entropy_nats": 1.5978004932403564,
+        "wins": 0,
+        "win_fraction": 0.0
+      },
+      {
+        "branch": 4,
+        "source_denominator": 32,
+        "reject_fraction": 0.0,
+        "soft_validity_rate": 1.0,
+        "hard_validity_rate": 1.0,
+        "selection_entropy_nats": 1.5919055938720703,
+        "wins": 0,
+        "win_fraction": 0.0
+      }
+    ],
+    "pairwise": [
+      {
+        "branches": [
+          1,
+          2
+        ],
+        "edge_overlap": [
+          1.0,
+          1.0
+        ],
+        "edge_overlap_available": [
+          true,
+          true
+        ],
+        "transform_rmse_px": [
+          1.926885344216628e-14,
+          2.2173029307264742e-14
+        ],
+        "transform_available": [
+          true,
+          true
+        ]
+      },
+      {
+        "branches": [
+          1,
+          3
+        ],
+        "edge_overlap": [
+          1.0,
+          1.0
+        ],
+        "edge_overlap_available": [
+          true,
+          true
+        ],
+        "transform_rmse_px": [
+          1.797642400540622e-14,
+          2.7094164670498772e-14
+        ],
+        "transform_available": [
+          true,
+          true
+        ]
+      },
+      {
+        "branches": [
+          1,
+          4
+        ],
+        "edge_overlap": [
+          1.0,
+          1.0
+        ],
+        "edge_overlap_available": [
+          true,
+          true
+        ],
+        "transform_rmse_px": [
+          2.6247257126436685e-14,
+          1.5129554323146958e-14
+        ],
+        "transform_available": [
+          true,
+          true
+        ]
+      },
+      {
+        "branches": [
+          2,
+          3
+        ],
+        "edge_overlap": [
+          1.0,
+          1.0
+        ],
+        "edge_overlap_available": [
+          true,
+          true
+        ],
+        "transform_rmse_px": [
+          2.911890844395085e-14,
+          2.393404645741893e-14
+        ],
+        "transform_available": [
+          true,
+          true
+        ]
+      },
+      {
+        "branches": [
+          2,
+          4
+        ],
+        "edge_overlap": [
+          1.0,
+          1.0
+        ],
+        "edge_overlap_available": [
+          true,
+          true
+        ],
+        "transform_rmse_px": [
+          2.0386304343689435e-14,
+          2.873143172415663e-14
+        ],
+        "transform_available": [
+          true,
+          true
+        ]
+      },
+      {
+        "branches": [
+          3,
+          4
+        ],
+        "edge_overlap": [
+          1.0,
+          1.0
+        ],
+        "edge_overlap_available": [
+          true,
+          true
+        ],
+        "transform_rmse_px": [
+          2.2762441781796553e-14,
+          3.806036729183148e-14
+        ],
+        "transform_available": [
+          true,
+          true
+        ]
+      }
+    ],
+    "gradients": {
+      "initial_logit_gradient_norm": [
+        0.6027383804321289,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_logit_gradient_norm": [
+        0.5302093029022217,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "query_gradient_norm": [
+        0.019379673525691032,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "definition": "per branch logits/query rows; shared parameters cannot be attributed independently"
+    },
+    "repeated_transform_fraction": 1.0,
+    "repeat_threshold_px": 2.0,
+    "branch_idle_risk": "best-branch supervision may leave branches idle; not solved by this implementation"
+  },
+  "warning": "Synthetic table verifies format only; not measured real-data performance"
+}
