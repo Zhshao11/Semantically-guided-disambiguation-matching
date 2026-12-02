@@ -1,0 +1,7034 @@
+{
+  "completed": true,
+  "denominators": {
+    "sources": 116953,
+    "slots": 467812
+  },
+  "all_geometric_groups": {
+    "all": 548352,
+    "complete": 369080,
+    "incomplete": 179272
+  },
+  "group_metrics": {
+    "all": {
+      "3.0": {
+        "slots": 467812,
+        "sources_with_group_slot": 116953,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 19052,
+        "coarse_source_hits": 19052,
+        "only128_hits": 13201,
+        "only128_source_hits": 13201,
+        "incomplete128_zero_hits": 18858,
+        "incomplete128_zero_source_hits": 18858,
+        "coarse_valid": 467812,
+        "only128_valid": 467812,
+        "incomplete128_zero_valid": 467812
+      },
+      "4.0": {
+        "slots": 467812,
+        "sources_with_group_slot": 116953,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 30797,
+        "coarse_source_hits": 30797,
+        "only128_hits": 21735,
+        "only128_source_hits": 21735,
+        "incomplete128_zero_hits": 30480,
+        "incomplete128_zero_source_hits": 30480,
+        "coarse_valid": 467812,
+        "only128_valid": 467812,
+        "incomplete128_zero_valid": 467812
+      },
+      "8.0": {
+        "slots": 467812,
+        "sources_with_group_slot": 116953,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 70313,
+        "coarse_source_hits": 70313,
+        "only128_hits": 58152,
+        "only128_source_hits": 58152,
+        "incomplete128_zero_hits": 70001,
+        "incomplete128_zero_source_hits": 70001,
+        "coarse_valid": 467812,
+        "only128_valid": 467812,
+        "incomplete128_zero_valid": 467812
+      }
+    },
+    "complete": {
+      "3.0": {
+        "slots": 352328,
+        "sources_with_group_slot": 98093,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 12661,
+        "coarse_source_hits": 12661,
+        "only128_hits": 12467,
+        "only128_source_hits": 12467,
+        "incomplete128_zero_hits": 12467,
+        "incomplete128_zero_source_hits": 12467,
+        "coarse_valid": 352328,
+        "only128_valid": 352328,
+        "incomplete128_zero_valid": 352328
+      },
+      "4.0": {
+        "slots": 352328,
+        "sources_with_group_slot": 98093,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 20766,
+        "coarse_source_hits": 20766,
+        "only128_hits": 20449,
+        "only128_source_hits": 20449,
+        "incomplete128_zero_hits": 20449,
+        "incomplete128_zero_source_hits": 20449,
+        "coarse_valid": 352328,
+        "only128_valid": 352328,
+        "incomplete128_zero_valid": 352328
+      },
+      "8.0": {
+        "slots": 352328,
+        "sources_with_group_slot": 98093,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 49248,
+        "coarse_source_hits": 49248,
+        "only128_hits": 48936,
+        "only128_source_hits": 48936,
+        "incomplete128_zero_hits": 48936,
+        "incomplete128_zero_source_hits": 48936,
+        "coarse_valid": 352328,
+        "only128_valid": 352328,
+        "incomplete128_zero_valid": 352328
+      }
+    },
+    "incomplete": {
+      "3.0": {
+        "slots": 115484,
+        "sources_with_group_slot": 39946,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 6391,
+        "coarse_source_hits": 6391,
+        "only128_hits": 734,
+        "only128_source_hits": 734,
+        "incomplete128_zero_hits": 6391,
+        "incomplete128_zero_source_hits": 6391,
+        "coarse_valid": 115484,
+        "only128_valid": 115484,
+        "incomplete128_zero_valid": 115484
+      },
+      "4.0": {
+        "slots": 115484,
+        "sources_with_group_slot": 39946,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 10031,
+        "coarse_source_hits": 10031,
+        "only128_hits": 1286,
+        "only128_source_hits": 1286,
+        "incomplete128_zero_hits": 10031,
+        "incomplete128_zero_source_hits": 10031,
+        "coarse_valid": 115484,
+        "only128_valid": 115484,
+        "incomplete128_zero_valid": 115484
+      },
+      "8.0": {
+        "slots": 115484,
+        "sources_with_group_slot": 39946,
+        "fixed_all_sources": 116953,
+        "coarse_hits": 21065,
+        "coarse_source_hits": 21065,
+        "only128_hits": 9216,
+        "only128_source_hits": 9216,
+        "incomplete128_zero_hits": 21065,
+        "incomplete128_zero_source_hits": 21065,
+        "coarse_valid": 115484,
+        "only128_valid": 115484,
+        "incomplete128_zero_valid": 115484
+      }
+    }
+  },
+  "slot_transitions": {
+    "all": {
+      "coarse_to_only128": {
+        "3.0": {
+          "denominator": 467812,
+          "old_hits": 19052,
+          "new_hits": 13201,
+          "retained": 10868,
+          "lost": 8184,
+          "added": 2333,
+          "unchanged_miss": 446427,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 2333
+        },
+        "4.0": {
+          "denominator": 467812,
+          "old_hits": 30797,
+          "new_hits": 21735,
+          "retained": 19113,
+          "lost": 11684,
+          "added": 2622,
+          "unchanged_miss": 434393,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 2622
+        },
+        "8.0": {
+          "denominator": 467812,
+          "old_hits": 70313,
+          "new_hits": 58152,
+          "retained": 56402,
+          "lost": 13911,
+          "added": 1750,
+          "unchanged_miss": 395749,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1750
+        }
+      },
+      "only128_to_fallback": {
+        "3.0": {
+          "denominator": 467812,
+          "old_hits": 13201,
+          "new_hits": 18858,
+          "retained": 12662,
+          "lost": 539,
+          "added": 6196,
+          "unchanged_miss": 448415,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 6196
+        },
+        "4.0": {
+          "denominator": 467812,
+          "old_hits": 21735,
+          "new_hits": 30480,
+          "retained": 21046,
+          "lost": 689,
+          "added": 9434,
+          "unchanged_miss": 436643,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 9434
+        },
+        "8.0": {
+          "denominator": 467812,
+          "old_hits": 58152,
+          "new_hits": 70001,
+          "retained": 57609,
+          "lost": 543,
+          "added": 12392,
+          "unchanged_miss": 397268,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 12392
+        }
+      },
+      "coarse_to_fallback": {
+        "3.0": {
+          "denominator": 467812,
+          "old_hits": 19052,
+          "new_hits": 18858,
+          "retained": 17064,
+          "lost": 1988,
+          "added": 1794,
+          "unchanged_miss": 446966,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1794
+        },
+        "4.0": {
+          "denominator": 467812,
+          "old_hits": 30797,
+          "new_hits": 30480,
+          "retained": 28547,
+          "lost": 2250,
+          "added": 1933,
+          "unchanged_miss": 435082,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1933
+        },
+        "8.0": {
+          "denominator": 467812,
+          "old_hits": 70313,
+          "new_hits": 70001,
+          "retained": 68794,
+          "lost": 1519,
+          "added": 1207,
+          "unchanged_miss": 396292,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1207
+        }
+      }
+    },
+    "complete": {
+      "coarse_to_only128": {
+        "3.0": {
+          "denominator": 352328,
+          "old_hits": 12661,
+          "new_hits": 12467,
+          "retained": 10673,
+          "lost": 1988,
+          "added": 1794,
+          "unchanged_miss": 337873,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1794
+        },
+        "4.0": {
+          "denominator": 352328,
+          "old_hits": 20766,
+          "new_hits": 20449,
+          "retained": 18516,
+          "lost": 2250,
+          "added": 1933,
+          "unchanged_miss": 329629,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1933
+        },
+        "8.0": {
+          "denominator": 352328,
+          "old_hits": 49248,
+          "new_hits": 48936,
+          "retained": 47729,
+          "lost": 1519,
+          "added": 1207,
+          "unchanged_miss": 301873,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1207
+        }
+      },
+      "only128_to_fallback": {
+        "3.0": {
+          "denominator": 352328,
+          "old_hits": 12467,
+          "new_hits": 12467,
+          "retained": 12467,
+          "lost": 0,
+          "added": 0,
+          "unchanged_miss": 339861,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 0
+        },
+        "4.0": {
+          "denominator": 352328,
+          "old_hits": 20449,
+          "new_hits": 20449,
+          "retained": 20449,
+          "lost": 0,
+          "added": 0,
+          "unchanged_miss": 331879,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 0
+        },
+        "8.0": {
+          "denominator": 352328,
+          "old_hits": 48936,
+          "new_hits": 48936,
+          "retained": 48936,
+          "lost": 0,
+          "added": 0,
+          "unchanged_miss": 303392,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 0
+        }
+      },
+      "coarse_to_fallback": {
+        "3.0": {
+          "denominator": 352328,
+          "old_hits": 12661,
+          "new_hits": 12467,
+          "retained": 10673,
+          "lost": 1988,
+          "added": 1794,
+          "unchanged_miss": 337873,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1794
+        },
+        "4.0": {
+          "denominator": 352328,
+          "old_hits": 20766,
+          "new_hits": 20449,
+          "retained": 18516,
+          "lost": 2250,
+          "added": 1933,
+          "unchanged_miss": 329629,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1933
+        },
+        "8.0": {
+          "denominator": 352328,
+          "old_hits": 49248,
+          "new_hits": 48936,
+          "retained": 47729,
+          "lost": 1519,
+          "added": 1207,
+          "unchanged_miss": 301873,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 1207
+        }
+      }
+    },
+    "incomplete": {
+      "coarse_to_only128": {
+        "3.0": {
+          "denominator": 115484,
+          "old_hits": 6391,
+          "new_hits": 734,
+          "retained": 195,
+          "lost": 6196,
+          "added": 539,
+          "unchanged_miss": 108554,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 539
+        },
+        "4.0": {
+          "denominator": 115484,
+          "old_hits": 10031,
+          "new_hits": 1286,
+          "retained": 597,
+          "lost": 9434,
+          "added": 689,
+          "unchanged_miss": 104764,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 689
+        },
+        "8.0": {
+          "denominator": 115484,
+          "old_hits": 21065,
+          "new_hits": 9216,
+          "retained": 8673,
+          "lost": 12392,
+          "added": 543,
+          "unchanged_miss": 93876,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 543
+        }
+      },
+      "only128_to_fallback": {
+        "3.0": {
+          "denominator": 115484,
+          "old_hits": 734,
+          "new_hits": 6391,
+          "retained": 195,
+          "lost": 539,
+          "added": 6196,
+          "unchanged_miss": 108554,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 6196
+        },
+        "4.0": {
+          "denominator": 115484,
+          "old_hits": 1286,
+          "new_hits": 10031,
+          "retained": 597,
+          "lost": 689,
+          "added": 9434,
+          "unchanged_miss": 104764,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 9434
+        },
+        "8.0": {
+          "denominator": 115484,
+          "old_hits": 9216,
+          "new_hits": 21065,
+          "retained": 8673,
+          "lost": 543,
+          "added": 12392,
+          "unchanged_miss": 93876,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 12392
+        }
+      },
+      "coarse_to_fallback": {
+        "3.0": {
+          "denominator": 115484,
+          "old_hits": 6391,
+          "new_hits": 6391,
+          "retained": 6391,
+          "lost": 0,
+          "added": 0,
+          "unchanged_miss": 109093,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 0
+        },
+        "4.0": {
+          "denominator": 115484,
+          "old_hits": 10031,
+          "new_hits": 10031,
+          "retained": 10031,
+          "lost": 0,
+          "added": 0,
+          "unchanged_miss": 105453,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 0
+        },
+        "8.0": {
+          "denominator": 115484,
+          "old_hits": 21065,
+          "new_hits": 21065,
+          "retained": 21065,
+          "lost": 0,
+          "added": 0,
+          "unchanged_miss": 94419,
+          "added_due_restored_validity": 0,
+          "added_with_previously_valid_coordinate": 0
+        }
+      }
+    }
+  },
+  "source_transitions": {
+    "all": {
+      "3.0": {
+        "denominator": 116953,
+        "old_hits": 13201,
+        "new_hits": 18858,
+        "retained": 12662,
+        "lost": 539,
+        "added": 6196,
+        "unchanged_miss": 97556
+      },
+      "4.0": {
+        "denominator": 116953,
+        "old_hits": 21735,
+        "new_hits": 30480,
+        "retained": 21046,
+        "lost": 689,
+        "added": 9434,
+        "unchanged_miss": 85784
+      },
+      "8.0": {
+        "denominator": 116953,
+        "old_hits": 58152,
+        "new_hits": 70001,
+        "retained": 57609,
+        "lost": 543,
+        "added": 12392,
+        "unchanged_miss": 46409
+      }
+    },
+    "complete": {
+      "3.0": {
+        "denominator": 116953,
+        "old_hits": 12467,
+        "new_hits": 12467,
+        "retained": 12467,
+        "lost": 0,
+        "added": 0,
+        "unchanged_miss": 104486
+      },
+      "4.0": {
+        "denominator": 116953,
+        "old_hits": 20449,
+        "new_hits": 20449,
+        "retained": 20449,
+        "lost": 0,
+        "added": 0,
+        "unchanged_miss": 96504
+      },
+      "8.0": {
+        "denominator": 116953,
+        "old_hits": 48936,
+        "new_hits": 48936,
+        "retained": 48936,
+        "lost": 0,
+        "added": 0,
+        "unchanged_miss": 68017
+      }
+    },
+    "incomplete": {
+      "3.0": {
+        "denominator": 116953,
+        "old_hits": 734,
+        "new_hits": 6391,
+        "retained": 195,
+        "lost": 539,
+        "added": 6196,
+        "unchanged_miss": 110023
+      },
+      "4.0": {
+        "denominator": 116953,
+        "old_hits": 1286,
+        "new_hits": 10031,
+        "retained": 597,
+        "lost": 689,
+        "added": 9434,
+        "unchanged_miss": 106233
+      },
+      "8.0": {
+        "denominator": 116953,
+        "old_hits": 9216,
+        "new_hits": 21065,
+        "retained": 8673,
+        "lost": 543,
+        "added": 12392,
+        "unchanged_miss": 95345
+      }
+    }
+  },
+  "validity": {
+    "normal_valid": 467812,
+    "fallback_valid": 467812,
+    "restored": 0,
+    "lost": 0,
+    "all_geometric_restored": 0,
+    "all_geometric_lost": 0
+  },
+  "valid_sample_count_histogram": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    13,
+    154,
+    55,
+    89,
+    372,
+    656,
+    2641,
+    748,
+    1027,
+    1111,
+    662,
+    1676,
+    729,
+    1127,
+    1239,
+    406,
+    1769,
+    1360,
+    1210,
+    3303,
+    5824,
+    5589,
+    5245,
+    7387,
+    5482,
+    6227,
+    56487,
+    3021,
+    2550,
+    4089,
+    3060,
+    3342,
+    4421,
+    3015,
+    3276,
+    8954,
+    2477,
+    1480,
+    599,
+    174,
+    57,
+    11,
+    8,
+    3,
+    25872,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    6,
+    2,
+    0,
+    6,
+    2,
+    7,
+    7,
+    14,
+    224,
+    369080
+  ],
+  "registration": [
+    {
+      "intervention": "coarse",
+      "pairs": 952,
+      "successes": 202,
+      "rate": 0.21218487394957983,
+      "failure_stage": {
+        "valid_transform_rmse_above3": 750,
+        "success": 202
+      },
+      "fit_eligible": 137088,
+      "backend_calls": 3808
+    },
+    {
+      "intervention": "only128",
+      "pairs": 952,
+      "successes": 48,
+      "rate": 0.05042016806722689,
+      "failure_stage": {
+        "valid_transform_rmse_above3": 904,
+        "success": 48
+      },
+      "fit_eligible": 137088,
+      "backend_calls": 3808
+    },
+    {
+      "intervention": "incomplete128_zero",
+      "pairs": 952,
+      "successes": 231,
+      "rate": 0.2426470588235294,
+      "failure_stage": {
+        "valid_transform_rmse_above3": 721,
+        "success": 231
+      },
+      "fit_eligible": 137088,
+      "backend_calls": 3808
+    }
+  ],
+  "registration_pairing": {
+    "pairs": 952,
+    "families": 238,
+    "old_success": 48,
+    "new_success": 231,
+    "added_successes": 191,
+    "lost_successes": 8,
+    "difference_pp": 19.222689075630253,
+    "interval95_pp": [
+      16.596638655462183,
+      22.058823529411764
+    ],
+    "added_sample_ids": [
+      "OSdataset/256/val/102",
+      "OSdataset/256/val/112",
+      "OSdataset/256/val/113",
+      "OSdataset/256/val/115",
+      "OSdataset/256/val/116",
+      "OSdataset/256/val/119",
+      "OSdataset/256/val/120",
+      "OSdataset/256/val/132",
+      "OSdataset/256/val/133",
+      "OSdataset/256/val/134",
+      "OSdataset/256/val/138",
+      "OSdataset/256/val/141",
+      "OSdataset/256/val/146",
+      "OSdataset/256/val/15",
+      "OSdataset/256/val/154",
+      "OSdataset/256/val/16",
+      "OSdataset/256/val/160",
+      "OSdataset/256/val/161",
+      "OSdataset/256/val/166",
+      "OSdataset/256/val/169",
+      "OSdataset/256/val/172",
+      "OSdataset/256/val/176",
+      "OSdataset/256/val/177",
+      "OSdataset/256/val/186",
+      "OSdataset/256/val/187",
+      "OSdataset/256/val/199",
+      "OSdataset/256/val/20",
+      "OSdataset/256/val/212",
+      "OSdataset/256/val/216",
+      "OSdataset/256/val/223",
+      "OSdataset/256/val/229",
+      "OSdataset/256/val/232",
+      "OSdataset/256/val/235",
+      "OSdataset/256/val/237",
+      "OSdataset/256/val/252",
+      "OSdataset/256/val/255",
+      "OSdataset/256/val/27",
+      "OSdataset/256/val/28",
+      "OSdataset/256/val/284",
+      "OSdataset/256/val/293",
+      "OSdataset/256/val/295",
+      "OSdataset/256/val/309",
+      "OSdataset/256/val/321",
+      "OSdataset/256/val/322",
+      "OSdataset/256/val/324",
+      "OSdataset/256/val/33",
+      "OSdataset/256/val/338",
+      "OSdataset/256/val/34",
+      "OSdataset/256/val/342",
+      "OSdataset/256/val/351",
+      "OSdataset/256/val/352",
+      "OSdataset/256/val/353",
+      "OSdataset/256/val/367",
+      "OSdataset/256/val/371",
+      "OSdataset/256/val/373",
+      "OSdataset/256/val/377",
+      "OSdataset/256/val/379",
+      "OSdataset/256/val/383",
+      "OSdataset/256/val/384",
+      "OSdataset/256/val/41",
+      "OSdataset/256/val/416",
+      "OSdataset/256/val/42",
+      "OSdataset/256/val/420",
+      "OSdataset/256/val/421",
+      "OSdataset/256/val/422",
+      "OSdataset/256/val/426",
+      "OSdataset/256/val/428",
+      "OSdataset/256/val/44",
+      "OSdataset/256/val/443",
+      "OSdataset/256/val/453",
+      "OSdataset/256/val/454",
+      "OSdataset/256/val/455",
+      "OSdataset/256/val/46",
+      "OSdataset/256/val/462",
+      "OSdataset/256/val/463",
+      "OSdataset/256/val/465",
+      "OSdataset/256/val/467",
+      "OSdataset/256/val/47",
+      "OSdataset/256/val/480",
+      "OSdataset/256/val/483",
+      "OSdataset/256/val/484",
+      "OSdataset/256/val/491",
+      "OSdataset/256/val/492",
+      "OSdataset/256/val/495",
+      "OSdataset/256/val/502",
+      "OSdataset/256/val/503",
+      "OSdataset/256/val/504",
+      "OSdataset/256/val/505",
+      "OSdataset/256/val/51",
+      "OSdataset/256/val/511",
+      "OSdataset/256/val/516",
+      "OSdataset/256/val/521",
+      "OSdataset/256/val/524",
+      "OSdataset/256/val/530",
+      "OSdataset/256/val/539",
+      "OSdataset/256/val/54",
+      "OSdataset/256/val/541",
+      "OSdataset/256/val/543",
+      "OSdataset/256/val/549",
+      "OSdataset/256/val/55",
+      "OSdataset/256/val/551",
+      "OSdataset/256/val/554",
+      "OSdataset/256/val/560",
+      "OSdataset/256/val/567",
+      "OSdataset/256/val/568",
+      "OSdataset/256/val/57",
+      "OSdataset/256/val/571",
+      "OSdataset/256/val/573",
+      "OSdataset/256/val/582",
+      "OSdataset/256/val/587",
+      "OSdataset/256/val/593",
+      "OSdataset/256/val/595",
+      "OSdataset/256/val/597",
+      "OSdataset/256/val/601",
+      "OSdataset/256/val/603",
+      "OSdataset/256/val/610",
+      "OSdataset/256/val/619",
+      "OSdataset/256/val/622",
+      "OSdataset/256/val/624",
+      "OSdataset/256/val/628",
+      "OSdataset/256/val/63",
+      "OSdataset/256/val/631",
+      "OSdataset/256/val/632",
+      "OSdataset/256/val/639",
+      "OSdataset/256/val/644",
+      "OSdataset/256/val/650",
+      "OSdataset/256/val/651",
+      "OSdataset/256/val/652",
+      "OSdataset/256/val/654",
+      "OSdataset/256/val/662",
+      "OSdataset/256/val/665",
+      "OSdataset/256/val/666",
+      "OSdataset/256/val/669",
+      "OSdataset/256/val/672",
+      "OSdataset/256/val/68",
+      "OSdataset/256/val/70",
+      "OSdataset/256/val/700",
+      "OSdataset/256/val/705",
+      "OSdataset/256/val/707",
+      "OSdataset/256/val/712",
+      "OSdataset/256/val/73",
+      "OSdataset/256/val/732",
+      "OSdataset/256/val/739",
+      "OSdataset/256/val/748",
+      "OSdataset/256/val/753",
+      "OSdataset/256/val/754",
+      "OSdataset/256/val/755",
+      "OSdataset/256/val/760",
+      "OSdataset/256/val/77",
+      "OSdataset/256/val/78",
+      "OSdataset/256/val/789",
+      "OSdataset/256/val/79",
+      "OSdataset/256/val/792",
+      "OSdataset/256/val/797",
+      "OSdataset/256/val/800",
+      "OSdataset/256/val/803",
+      "OSdataset/256/val/808",
+      "OSdataset/256/val/814",
+      "OSdataset/256/val/832",
+      "OSdataset/256/val/839",
+      "OSdataset/256/val/84",
+      "OSdataset/256/val/841",
+      "OSdataset/256/val/847",
+      "OSdataset/256/val/848",
+      "OSdataset/256/val/85",
+      "OSdataset/256/val/852",
+      "OSdataset/256/val/857",
+      "OSdataset/256/val/859",
+      "OSdataset/256/val/86",
+      "OSdataset/256/val/865",
+      "OSdataset/256/val/878",
+      "OSdataset/256/val/879",
+      "OSdataset/256/val/883",
+      "OSdataset/256/val/887",
+      "OSdataset/256/val/895",
+      "OSdataset/256/val/897",
+      "OSdataset/256/val/903",
+      "OSdataset/256/val/909",
+      "OSdataset/256/val/91",
+      "OSdataset/256/val/913",
+      "OSdataset/256/val/923",
+      "OSdataset/256/val/929",
+      "OSdataset/256/val/930",
+      "OSdataset/256/val/933",
+      "OSdataset/256/val/937",
+      "OSdataset/256/val/938",
+      "OSdataset/256/val/941",
+      "OSdataset/256/val/944",
+      "OSdataset/256/val/95",
+      "OSdataset/256/val/951",
+      "OSdataset/256/val/99"
+    ],
+    "lost_sample_ids": [
+      "OSdataset/256/val/11",
+      "OSdataset/256/val/387",
+      "OSdataset/256/val/494",
+      "OSdataset/256/val/514",
+      "OSdataset/256/val/598",
+      "OSdataset/256/val/602",
+      "OSdataset/256/val/716",
+      "OSdataset/256/val/868"
+    ],
+    "family_rows": [
+      {
+        "family_id": "OSF-c97f24f88f0d9f82",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2a29151f33ba815e",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-7573424c184394da",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-929a3ca47f0e9ec5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4c39ec5279e27d1a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7cf0ebd34e73701d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8ff3fbd760cee685",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e2278a92e861e01b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-202487d48c122f91",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-564af5df67bfb0e3",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-dfe1b7b2f2990578",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4fd24c6cfeb9028b",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 4,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1c56d18c85ead4af",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 3,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-693b0c0f1b12c957",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2f0fe8f4504801ac",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d10dfcaac2a77f68",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-426e5a43ba89950f",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-89f24eb4df38abf8",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9a58f0f4659474a0",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-37ac05787a82518c",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7f0b1224c3afeb05",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5994b0dc59415642",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-47477032307d3689",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ad023548bf597d1f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-94012a639f204386",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a61a514687001845",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-981ace557e4c54a9",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6ce102db1daf7b09",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6baafec782f697b6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6c9df3eb7bfcff0c",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-47243e5b5937bed1",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1b2187e4db25ea3f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ec77ef806db776c4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-da57e7ac08c60447",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6fc872fa30298717",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-76f06fb34efb70c6",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8c50d4d64f0b3dc8",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6affd40081e70090",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-05148c3e872f4ff9",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e0c827296173bd9a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b8efb0c4133a6604",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-266b31f20f16e002",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-eb883d01b96221be",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6d3eb4af6d8eb814",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c08cdc2892acfcf6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-82ca29ded81778cd",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b91c0e87f089a749",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4daa8556f4258e77",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-824e69221bdf8e27",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-18d2aa3887c3a1a2",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3235f8080418ac57",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-79793c63f39fb0ca",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4ff6b3f579eb4cfa",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f1ab2fc8b3b1ec82",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8868ca9c8e98ec99",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-64c57c199c645b83",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-07e98293162b142b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3edb5a205159bd5f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e9c9c2457e159df7",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4d11e99d06dfd0f8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-563983cb4f7014ed",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-644b1e992e776efc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-555656411d9ab15b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ddd8159238725622",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5b9bfdae3b36d38a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-aa6bf707459c0fbd",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-501132e1bf147d6e",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3ca9702f855907d2",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a777f726d044cdee",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1a951e3604470555",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8fe128798da288b3",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4cf270323ffe60af",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 3,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e1988b456265a95c",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-de21194f259ee219",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e0f0278099b6f7b7",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4808690199aa3948",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8ef95b32430ed759",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-48c52238f063f4cc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ab2b5932b5e64d4d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-914320db04c323bd",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 3,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4d3409befa103a62",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3f33e11bed57eb5f",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-3c550307c2a22df1",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2930337f27ed3beb",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c677464c2bda6f0d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8c5b43ab60d3aa67",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-bfefe1d25cb044e5",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7e0b27f8a28d783b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2ac354447b8d6ae9",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1eeb2b6c93c472d9",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-26a2135907df05f5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-aa57354390e710b5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-566617b82ebe6fa4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-12b61cad1ccc4e5f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3253d8530ff74129",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-83c597d0ffca4574",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5210c386f066d085",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ad9021777e9e5178",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a52095a295b7aba8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-82f96eabce73855c",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-86587481c2ba3d5b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-db5550d5d5f61181",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ac455550c4611e99",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a4e3040f900562ed",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 3,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0c33edbff2933db4",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ea98793bf47452ec",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-24abcc848510cdad",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b0e68c77bc3870c8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-86470d437b28a484",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ac5db1dd235d933a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-fd0ff651607169d5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3ff6ecae33e59ccd",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-67f65f525f4d65b6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-93b4990f8555ca81",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-aadba0d32d62cf8f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f964ecfd68aea58a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-71d4bd7ed36e94ea",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7b64c334bc3a02c4",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-48359dd0583d0d0d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-af089325e270a109",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7cb5d970275bc848",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7d0e5de8905cf926",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-bdd726b53a1ada2f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ee71f5a3e90ae529",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-dd7eb79184c6528a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ee516a06ab41e9c1",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5013481691e35ab1",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-47a39f5461b0e78f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2d16080914b82461",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1401bd90ac3a6242",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c530fcba6a4e9703",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9fe3b53e36839f65",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a062e766642fe25c",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3bfc6a0bbaa7b636",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-45a8fbaa64df9a2a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f847dee751056eb4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f3faa57c3e2d3c38",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-28c6ca543b72f711",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-91bf78b833c47193",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c600abcc91915618",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b6fcc5a1cf6eb6d6",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-30898604d4a07649",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 2,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-5e1c1e4fe4ea7a4c",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b13fc651199dc51e",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b8aa5b9768ed515b",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0d9ae5a5aaf9f6c4",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3fa69c9241f8a2f6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-425a96ffce6f0f9a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-00b781cc517ed5d9",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e83abef8050adbeb",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7a5a78efb36abd84",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-470f17ef0c72dbdf",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-18fc2b3c7e2b73eb",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 3,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-90416eedd26bac58",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-301a30e7851278cf",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4d2807c62e9b3449",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-fc923129d350992d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3021eb945cffe061",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-bf9b7804d83e9cbf",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0b1395534e796ff4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ddc2ed19e6d2b44b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-94dba02431ac6038",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6a3c1b152f7d5333",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c1816561d7e33d3d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-90ba527bbf2b9f89",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-48ec54ecda2cfa5c",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f4a177913459e5f4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f294c1c113b3c647",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-51be04cc8b8a0049",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d1c2aff7744c6ae5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c4aa021d201d3e92",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-382966ffd002dd00",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f93308854d4e15ee",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-bfcf2d293030f523",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-70cc549f12fdce00",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1d24f02bdbb544b3",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-71ece36cf6fade46",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-aa44614b3b26a81e",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 3,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2c51a00354ddb345",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f26de8a6f5aaead0",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b50418dcdc5ef735",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8aa02b0dd552d3d8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5da9ec4b3a449ba4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9d5827879b53cfa9",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-68c319f4a4d78a70",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-01088a65497724ec",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-18cd7961e1e2cbcc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-468b609a12b68afc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0592086b7c920160",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2152c2c78f43f110",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7a0398cd0c141846",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b2a92c7d48cfa6f0",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f60e5afb4cbc2246",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6fab9a93478a6a32",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ffae8d1950d0bc4b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2bd732cf6ff77049",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a98d1e03556a443f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7b2c25e7e4da7de8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-af582e364dc3b2b2",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-fe94b96ef2b6ace6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3d6c53fb5e3cc95e",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6c10a3de286394eb",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d1af55d6f3df8487",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-cd9872efba58a4da",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d39a2c41ac62ef51",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9434e7bab74c0b23",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8300a0615a7c664b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-57c421de44d62395",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1915de9d829ad641",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8b3a269195c48a8e",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f7fb8535b6b1c8d4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-29c152c0171a2177",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ed5f8c5e12d5f037",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0cc9b3a4c97b3dc6",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d784fa9a85944022",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-189e6bd1ec90a37d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0b96c00f222148d8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a817aea866f8c4d0",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-cc12d27a2e8aaa39",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e2c52b844463ae95",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4a588ddbca35dbc7",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5d6be184dbbec066",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a55dee521302a8ca",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e90f9a123327ab82",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-709a90838f2f65c5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-269d7ca3d93157b3",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-fbd8b73b80a7669e",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b391266fc09407bf",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-796f3e80957a1b91",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-727a86d75b9baacc",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8696e258ea2f8284",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f9751071f03e939e",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6abd7bea691be194",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-cd38487896cc78a6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-871811eaf3ce0fde",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1a4569c6e6cb4009",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-912935c4fc85cb84",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ca7844e8787ee662",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      }
+    ],
+    "bootstrap_seed": 2026120201,
+    "bootstrap_replicates": 2000,
+    "interpretation": "conditional family-sampling uncertainty for ONE paired training seed;unadjusted intervals across predeclared comparisons;not training-seed stability or geographic independence"
+  },
+  "secondary_comparison_to_coarse": {
+    "pairs": 952,
+    "families": 238,
+    "old_success": 202,
+    "new_success": 231,
+    "added_successes": 85,
+    "lost_successes": 56,
+    "difference_pp": 3.046218487394958,
+    "interval95_pp": [
+      0.5225840336134456,
+      5.35976890756301
+    ],
+    "added_sample_ids": [
+      "OSdataset/256/val/102",
+      "OSdataset/256/val/107",
+      "OSdataset/256/val/119",
+      "OSdataset/256/val/133",
+      "OSdataset/256/val/14",
+      "OSdataset/256/val/161",
+      "OSdataset/256/val/169",
+      "OSdataset/256/val/17",
+      "OSdataset/256/val/172",
+      "OSdataset/256/val/177",
+      "OSdataset/256/val/187",
+      "OSdataset/256/val/189",
+      "OSdataset/256/val/199",
+      "OSdataset/256/val/229",
+      "OSdataset/256/val/232",
+      "OSdataset/256/val/247",
+      "OSdataset/256/val/252",
+      "OSdataset/256/val/255",
+      "OSdataset/256/val/280",
+      "OSdataset/256/val/284",
+      "OSdataset/256/val/295",
+      "OSdataset/256/val/33",
+      "OSdataset/256/val/348",
+      "OSdataset/256/val/351",
+      "OSdataset/256/val/352",
+      "OSdataset/256/val/371",
+      "OSdataset/256/val/373",
+      "OSdataset/256/val/377",
+      "OSdataset/256/val/379",
+      "OSdataset/256/val/383",
+      "OSdataset/256/val/384",
+      "OSdataset/256/val/405",
+      "OSdataset/256/val/41",
+      "OSdataset/256/val/42",
+      "OSdataset/256/val/426",
+      "OSdataset/256/val/428",
+      "OSdataset/256/val/453",
+      "OSdataset/256/val/47",
+      "OSdataset/256/val/470",
+      "OSdataset/256/val/491",
+      "OSdataset/256/val/503",
+      "OSdataset/256/val/511",
+      "OSdataset/256/val/521",
+      "OSdataset/256/val/541",
+      "OSdataset/256/val/549",
+      "OSdataset/256/val/55",
+      "OSdataset/256/val/554",
+      "OSdataset/256/val/560",
+      "OSdataset/256/val/601",
+      "OSdataset/256/val/622",
+      "OSdataset/256/val/63",
+      "OSdataset/256/val/631",
+      "OSdataset/256/val/632",
+      "OSdataset/256/val/639",
+      "OSdataset/256/val/650",
+      "OSdataset/256/val/651",
+      "OSdataset/256/val/662",
+      "OSdataset/256/val/666",
+      "OSdataset/256/val/669",
+      "OSdataset/256/val/70",
+      "OSdataset/256/val/700",
+      "OSdataset/256/val/707",
+      "OSdataset/256/val/753",
+      "OSdataset/256/val/754",
+      "OSdataset/256/val/755",
+      "OSdataset/256/val/760",
+      "OSdataset/256/val/78",
+      "OSdataset/256/val/79",
+      "OSdataset/256/val/792",
+      "OSdataset/256/val/800",
+      "OSdataset/256/val/839",
+      "OSdataset/256/val/841",
+      "OSdataset/256/val/847",
+      "OSdataset/256/val/85",
+      "OSdataset/256/val/852",
+      "OSdataset/256/val/865",
+      "OSdataset/256/val/879",
+      "OSdataset/256/val/883",
+      "OSdataset/256/val/897",
+      "OSdataset/256/val/913",
+      "OSdataset/256/val/928",
+      "OSdataset/256/val/930",
+      "OSdataset/256/val/933",
+      "OSdataset/256/val/937",
+      "OSdataset/256/val/941"
+    ],
+    "lost_sample_ids": [
+      "OSdataset/256/val/129",
+      "OSdataset/256/val/152",
+      "OSdataset/256/val/159",
+      "OSdataset/256/val/163",
+      "OSdataset/256/val/167",
+      "OSdataset/256/val/192",
+      "OSdataset/256/val/226",
+      "OSdataset/256/val/227",
+      "OSdataset/256/val/25",
+      "OSdataset/256/val/268",
+      "OSdataset/256/val/302",
+      "OSdataset/256/val/325",
+      "OSdataset/256/val/335",
+      "OSdataset/256/val/340",
+      "OSdataset/256/val/357",
+      "OSdataset/256/val/358",
+      "OSdataset/256/val/376",
+      "OSdataset/256/val/425",
+      "OSdataset/256/val/43",
+      "OSdataset/256/val/441",
+      "OSdataset/256/val/456",
+      "OSdataset/256/val/475",
+      "OSdataset/256/val/478",
+      "OSdataset/256/val/479",
+      "OSdataset/256/val/485",
+      "OSdataset/256/val/49",
+      "OSdataset/256/val/494",
+      "OSdataset/256/val/496",
+      "OSdataset/256/val/536",
+      "OSdataset/256/val/558",
+      "OSdataset/256/val/592",
+      "OSdataset/256/val/602",
+      "OSdataset/256/val/614",
+      "OSdataset/256/val/626",
+      "OSdataset/256/val/638",
+      "OSdataset/256/val/649",
+      "OSdataset/256/val/668",
+      "OSdataset/256/val/679",
+      "OSdataset/256/val/687",
+      "OSdataset/256/val/741",
+      "OSdataset/256/val/744",
+      "OSdataset/256/val/791",
+      "OSdataset/256/val/798",
+      "OSdataset/256/val/812",
+      "OSdataset/256/val/813",
+      "OSdataset/256/val/817",
+      "OSdataset/256/val/827",
+      "OSdataset/256/val/83",
+      "OSdataset/256/val/845",
+      "OSdataset/256/val/866",
+      "OSdataset/256/val/868",
+      "OSdataset/256/val/896",
+      "OSdataset/256/val/901",
+      "OSdataset/256/val/902",
+      "OSdataset/256/val/952",
+      "OSdataset/256/val/96"
+    ],
+    "family_rows": [
+      {
+        "family_id": "OSF-c97f24f88f0d9f82",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2a29151f33ba815e",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7573424c184394da",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-929a3ca47f0e9ec5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4c39ec5279e27d1a",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7cf0ebd34e73701d",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8ff3fbd760cee685",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 3,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e2278a92e861e01b",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-202487d48c122f91",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-564af5df67bfb0e3",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-dfe1b7b2f2990578",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-4fd24c6cfeb9028b",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 4,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1c56d18c85ead4af",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 3,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-693b0c0f1b12c957",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2f0fe8f4504801ac",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d10dfcaac2a77f68",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-426e5a43ba89950f",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-89f24eb4df38abf8",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9a58f0f4659474a0",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-37ac05787a82518c",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-7f0b1224c3afeb05",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-5994b0dc59415642",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-47477032307d3689",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ad023548bf597d1f",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-94012a639f204386",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a61a514687001845",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-981ace557e4c54a9",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6ce102db1daf7b09",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-6baafec782f697b6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6c9df3eb7bfcff0c",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-47243e5b5937bed1",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1b2187e4db25ea3f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ec77ef806db776c4",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-da57e7ac08c60447",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6fc872fa30298717",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-76f06fb34efb70c6",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8c50d4d64f0b3dc8",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6affd40081e70090",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 0,
+        "added": 0,
+        "lost": 2
+      },
+      {
+        "family_id": "OSF-05148c3e872f4ff9",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e0c827296173bd9a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b8efb0c4133a6604",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-266b31f20f16e002",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-eb883d01b96221be",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6d3eb4af6d8eb814",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c08cdc2892acfcf6",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 2,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-82ca29ded81778cd",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b91c0e87f089a749",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4daa8556f4258e77",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-824e69221bdf8e27",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-18d2aa3887c3a1a2",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3235f8080418ac57",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-79793c63f39fb0ca",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4ff6b3f579eb4cfa",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f1ab2fc8b3b1ec82",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8868ca9c8e98ec99",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-64c57c199c645b83",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-07e98293162b142b",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3edb5a205159bd5f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e9c9c2457e159df7",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-4d11e99d06dfd0f8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-563983cb4f7014ed",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-644b1e992e776efc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-555656411d9ab15b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ddd8159238725622",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 3,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5b9bfdae3b36d38a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-aa6bf707459c0fbd",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-501132e1bf147d6e",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3ca9702f855907d2",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-a777f726d044cdee",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-1a951e3604470555",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8fe128798da288b3",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4cf270323ffe60af",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 3,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e1988b456265a95c",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-de21194f259ee219",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 0,
+        "added": 0,
+        "lost": 2
+      },
+      {
+        "family_id": "OSF-e0f0278099b6f7b7",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4808690199aa3948",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8ef95b32430ed759",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-48c52238f063f4cc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ab2b5932b5e64d4d",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-914320db04c323bd",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 3,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4d3409befa103a62",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3f33e11bed57eb5f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3c550307c2a22df1",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2930337f27ed3beb",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c677464c2bda6f0d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8c5b43ab60d3aa67",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-bfefe1d25cb044e5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7e0b27f8a28d783b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2ac354447b8d6ae9",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 3,
+        "added": 2,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-1eeb2b6c93c472d9",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-26a2135907df05f5",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-aa57354390e710b5",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-566617b82ebe6fa4",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 2,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-12b61cad1ccc4e5f",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3253d8530ff74129",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-83c597d0ffca4574",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5210c386f066d085",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-ad9021777e9e5178",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a52095a295b7aba8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-82f96eabce73855c",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-86587481c2ba3d5b",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 3,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-db5550d5d5f61181",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ac455550c4611e99",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a4e3040f900562ed",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 3,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0c33edbff2933db4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ea98793bf47452ec",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-24abcc848510cdad",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 1,
+        "added": 0,
+        "lost": 2
+      },
+      {
+        "family_id": "OSF-b0e68c77bc3870c8",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-86470d437b28a484",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-ac5db1dd235d933a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-fd0ff651607169d5",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-3ff6ecae33e59ccd",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 1,
+        "added": 0,
+        "lost": 2
+      },
+      {
+        "family_id": "OSF-67f65f525f4d65b6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-93b4990f8555ca81",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-aadba0d32d62cf8f",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 3,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f964ecfd68aea58a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-71d4bd7ed36e94ea",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7b64c334bc3a02c4",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-48359dd0583d0d0d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-af089325e270a109",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7cb5d970275bc848",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7d0e5de8905cf926",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-bdd726b53a1ada2f",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ee71f5a3e90ae529",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-dd7eb79184c6528a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ee516a06ab41e9c1",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5013481691e35ab1",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-47a39f5461b0e78f",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2d16080914b82461",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1401bd90ac3a6242",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-c530fcba6a4e9703",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9fe3b53e36839f65",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a062e766642fe25c",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3bfc6a0bbaa7b636",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-45a8fbaa64df9a2a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f847dee751056eb4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f3faa57c3e2d3c38",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-28c6ca543b72f711",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-91bf78b833c47193",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-c600abcc91915618",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b6fcc5a1cf6eb6d6",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-30898604d4a07649",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-5e1c1e4fe4ea7a4c",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b13fc651199dc51e",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b8aa5b9768ed515b",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0d9ae5a5aaf9f6c4",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-3fa69c9241f8a2f6",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-425a96ffce6f0f9a",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-00b781cc517ed5d9",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-e83abef8050adbeb",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 2,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7a5a78efb36abd84",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-470f17ef0c72dbdf",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-18fc2b3c7e2b73eb",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 3,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-90416eedd26bac58",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-301a30e7851278cf",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 3,
+        "added": 2,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-4d2807c62e9b3449",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-fc923129d350992d",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-3021eb945cffe061",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-bf9b7804d83e9cbf",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0b1395534e796ff4",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-ddc2ed19e6d2b44b",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-94dba02431ac6038",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6a3c1b152f7d5333",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-c1816561d7e33d3d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-90ba527bbf2b9f89",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-48ec54ecda2cfa5c",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f4a177913459e5f4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f294c1c113b3c647",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-51be04cc8b8a0049",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d1c2aff7744c6ae5",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-c4aa021d201d3e92",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-382966ffd002dd00",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f93308854d4e15ee",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-bfcf2d293030f523",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-70cc549f12fdce00",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1d24f02bdbb544b3",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-71ece36cf6fade46",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-aa44614b3b26a81e",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 3,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2c51a00354ddb345",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f26de8a6f5aaead0",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b50418dcdc5ef735",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 0,
+        "added": 0,
+        "lost": 2
+      },
+      {
+        "family_id": "OSF-8aa02b0dd552d3d8",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5da9ec4b3a449ba4",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9d5827879b53cfa9",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 3,
+        "added": 3,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-68c319f4a4d78a70",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-01088a65497724ec",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-18cd7961e1e2cbcc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-468b609a12b68afc",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0592086b7c920160",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 3,
+        "added": 2,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2152c2c78f43f110",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7a0398cd0c141846",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b2a92c7d48cfa6f0",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f60e5afb4cbc2246",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6fab9a93478a6a32",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-ffae8d1950d0bc4b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-2bd732cf6ff77049",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-a98d1e03556a443f",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-7b2c25e7e4da7de8",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-af582e364dc3b2b2",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-fe94b96ef2b6ace6",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-3d6c53fb5e3cc95e",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-6c10a3de286394eb",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-d1af55d6f3df8487",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-cd9872efba58a4da",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 0,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-d39a2c41ac62ef51",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-9434e7bab74c0b23",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8300a0615a7c664b",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-57c421de44d62395",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1915de9d829ad641",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 1,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-8b3a269195c48a8e",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f7fb8535b6b1c8d4",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-29c152c0171a2177",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ed5f8c5e12d5f037",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0cc9b3a4c97b3dc6",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-d784fa9a85944022",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 1,
+        "lost": 2
+      },
+      {
+        "family_id": "OSF-189e6bd1ec90a37d",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-0b96c00f222148d8",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a817aea866f8c4d0",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-cc12d27a2e8aaa39",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-e2c52b844463ae95",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-4a588ddbca35dbc7",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-5d6be184dbbec066",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-a55dee521302a8ca",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-e90f9a123327ab82",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-709a90838f2f65c5",
+        "pairs": 4,
+        "old_success": 3,
+        "new_success": 1,
+        "added": 0,
+        "lost": 2
+      },
+      {
+        "family_id": "OSF-269d7ca3d93157b3",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-fbd8b73b80a7669e",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 1,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-b391266fc09407bf",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-796f3e80957a1b91",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-727a86d75b9baacc",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 2,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-8696e258ea2f8284",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-f9751071f03e939e",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-6abd7bea691be194",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      },
+      {
+        "family_id": "OSF-cd38487896cc78a6",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 1,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-871811eaf3ce0fde",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-1a4569c6e6cb4009",
+        "pairs": 4,
+        "old_success": 1,
+        "new_success": 2,
+        "added": 1,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-912935c4fc85cb84",
+        "pairs": 4,
+        "old_success": 0,
+        "new_success": 0,
+        "added": 0,
+        "lost": 0
+      },
+      {
+        "family_id": "OSF-ca7844e8787ee662",
+        "pairs": 4,
+        "old_success": 2,
+        "new_success": 1,
+        "added": 0,
+        "lost": 1
+      }
+    ],
+    "bootstrap_seed": 2026120201,
+    "bootstrap_replicates": 2000,
+    "interpretation": "conditional family-sampling uncertainty for ONE paired training seed;unadjusted intervals across predeclared comparisons;not training-seed stability or geographic independence"
+  },
+  "expected_pairs_and_families": {
+    "pairs": 952,
+    "families": 238
+  },
+  "errors": {
+    "all": {
+      "coarse": {
+        "count": 467812,
+        "mean": 59.66215065698419,
+        "median": 46.083096904639945,
+        "p95": 154.92304878039445
+      },
+      "only128": {
+        "count": 467812,
+        "mean": 59.753676713923696,
+        "median": 46.11320956171767,
+        "p95": 154.83120374641612
+      },
+      "incomplete128_zero": {
+        "count": 467812,
+        "mean": 59.67051028182497,
+        "median": 46.08637750643307,
+        "p95": 154.96959519525925
+      }
+    },
+    "complete": {
+      "coarse": {
+        "count": 352328,
+        "mean": 59.96848876757528,
+        "median": 48.34014315372056,
+        "p95": 152.09525389463184
+      },
+      "only128": {
+        "count": 352328,
+        "mean": 59.979588461088206,
+        "median": 48.33847835273074,
+        "p95": 152.16961480752636
+      },
+      "incomplete128_zero": {
+        "count": 352328,
+        "mean": 59.979588461088206,
+        "median": 48.33847835273074,
+        "p95": 152.16961480752636
+      }
+    },
+    "incomplete": {
+      "coarse": {
+        "count": 115484,
+        "mean": 58.72754938037157,
+        "median": 39.56961180594645,
+        "p95": 184.6444001919536
+      },
+      "only128": {
+        "count": 115484,
+        "mean": 59.06444674219623,
+        "median": 39.73773154974954,
+        "p95": 182.12203714991094
+      },
+      "incomplete128_zero": {
+        "count": 115484,
+        "mean": 58.72754938037157,
+        "median": 39.56961180594645,
+        "p95": 184.6444001919536
+      }
+    }
+  },
+  "same_slot_delta": {
+    "all": {
+      "count": 467812,
+      "mean": -0.08316643209870753,
+      "median": 0.0,
+      "p95": 1.1569944721793213
+    },
+    "complete": {
+      "count": 352328,
+      "mean": 0.0,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "incomplete": {
+      "count": 115484,
+      "mean": -0.33689736182467334,
+      "median": -0.412792600208153,
+      "p95": 6.34430627249355
+    }
+  },
+  "spatial4x4": {
+    "source": {
+      "all": {
+        "denominator": [
+          [
+            22184,
+            30000,
+            29992,
+            22404
+          ],
+          [
+            30004,
+            34272,
+            34272,
+            30292
+          ],
+          [
+            30080,
+            34272,
+            34272,
+            30296
+          ],
+          [
+            22400,
+            30268,
+            30208,
+            22596
+          ]
+        ],
+        "sample_count_sum": [
+          [
+            1485502,
+            2135843,
+            2137110,
+            1458069
+          ],
+          [
+            2141918,
+            2773764,
+            2773698,
+            2144281
+          ],
+          [
+            2152038,
+            2773876,
+            2774126,
+            2149309
+          ],
+          [
+            1495059,
+            2140381,
+            2138361,
+            1460825
+          ]
+        ],
+        "coarse": {
+          "3.0": [
+            [
+              1320,
+              1136,
+              1126,
+              1334
+            ],
+            [
+              1328,
+              978,
+              888,
+              1360
+            ],
+            [
+              1336,
+              1022,
+              989,
+              1295
+            ],
+            [
+              1298,
+              1158,
+              1139,
+              1345
+            ]
+          ],
+          "4.0": [
+            [
+              2084,
+              1850,
+              1842,
+              2089
+            ],
+            [
+              2133,
+              1652,
+              1490,
+              2180
+            ],
+            [
+              2130,
+              1644,
+              1610,
+              2144
+            ],
+            [
+              2048,
+              1887,
+              1859,
+              2155
+            ]
+          ],
+          "8.0": [
+            [
+              4110,
+              4316,
+              4321,
+              4209
+            ],
+            [
+              4772,
+              4317,
+              4077,
+              4870
+            ],
+            [
+              4809,
+              4309,
+              4165,
+              4852
+            ],
+            [
+              4215,
+              4369,
+              4363,
+              4239
+            ]
+          ]
+        },
+        "only128": {
+          "3.0": [
+            [
+              622,
+              819,
+              773,
+              643
+            ],
+            [
+              932,
+              975,
+              887,
+              906
+            ],
+            [
+              921,
+              985,
+              982,
+              921
+            ],
+            [
+              652,
+              798,
+              752,
+              633
+            ]
+          ],
+          "4.0": [
+            [
+              1023,
+              1324,
+              1303,
+              1042
+            ],
+            [
+              1469,
+              1646,
+              1458,
+              1505
+            ],
+            [
+              1476,
+              1629,
+              1602,
+              1530
+            ],
+            [
+              1045,
+              1336,
+              1267,
+              1080
+            ]
+          ],
+          "8.0": [
+            [
+              2735,
+              3516,
+              3531,
+              2959
+            ],
+            [
+              3858,
+              4284,
+              4055,
+              4044
+            ],
+            [
+              3824,
+              4282,
+              4156,
+              4036
+            ],
+            [
+              2778,
+              3550,
+              3590,
+              2954
+            ]
+          ]
+        },
+        "incomplete128_zero": {
+          "3.0": [
+            [
+              1304,
+              1150,
+              1103,
+              1328
+            ],
+            [
+              1320,
+              975,
+              887,
+              1343
+            ],
+            [
+              1313,
+              985,
+              982,
+              1295
+            ],
+            [
+              1281,
+              1144,
+              1121,
+              1327
+            ]
+          ],
+          "4.0": [
+            [
+              2067,
+              1824,
+              1849,
+              2055
+            ],
+            [
+              2093,
+              1646,
+              1458,
+              2157
+            ],
+            [
+              2091,
+              1629,
+              1602,
+              2120
+            ],
+            [
+              2031,
+              1885,
+              1837,
+              2136
+            ]
+          ],
+          "8.0": [
+            [
+              4103,
+              4286,
+              4301,
+              4192
+            ],
+            [
+              4779,
+              4284,
+              4055,
+              4823
+            ],
+            [
+              4773,
+              4282,
+              4156,
+              4826
+            ],
+            [
+              4201,
+              4353,
+              4360,
+              4227
+            ]
+          ]
+        }
+      },
+      "complete": {
+        "denominator": [
+          [
+            13039,
+            20829,
+            20902,
+            11742
+          ],
+          [
+            20921,
+            34205,
+            34195,
+            20504
+          ],
+          [
+            21104,
+            34201,
+            34213,
+            20630
+          ],
+          [
+            13090,
+            20549,
+            20493,
+            11711
+          ]
+        ],
+        "sample_count_sum": [
+          [
+            1056159,
+            1687149,
+            1693062,
+            951102
+          ],
+          [
+            1694601,
+            2770605,
+            2769795,
+            1660824
+          ],
+          [
+            1709424,
+            2770281,
+            2771253,
+            1671030
+          ],
+          [
+            1060290,
+            1664469,
+            1659933,
+            948591
+          ]
+        ],
+        "coarse": {
+          "3.0": [
+            [
+              561,
+              779,
+              764,
+              548
+            ],
+            [
+              890,
+              978,
+              888,
+              880
+            ],
+            [
+              903,
+              1022,
+              989,
+              853
+            ],
+            [
+              577,
+              772,
+              722,
+              535
+            ]
+          ],
+          "4.0": [
+            [
+              899,
+              1287,
+              1238,
+              892
+            ],
+            [
+              1429,
+              1652,
+              1490,
+              1443
+            ],
+            [
+              1445,
+              1644,
+              1610,
+              1432
+            ],
+            [
+              919,
+              1264,
+              1212,
+              910
+            ]
+          ],
+          "8.0": [
+            [
+              1855,
+              2964,
+              2950,
+              1884
+            ],
+            [
+              3208,
+              4317,
+              4077,
+              3264
+            ],
+            [
+              3303,
+              4309,
+              4165,
+              3252
+            ],
+            [
+              1934,
+              2952,
+              2925,
+              1889
+            ]
+          ]
+        },
+        "only128": {
+          "3.0": [
+            [
+              545,
+              793,
+              741,
+              542
+            ],
+            [
+              882,
+              975,
+              887,
+              863
+            ],
+            [
+              880,
+              985,
+              982,
+              853
+            ],
+            [
+              560,
+              758,
+              704,
+              517
+            ]
+          ],
+          "4.0": [
+            [
+              882,
+              1261,
+              1245,
+              858
+            ],
+            [
+              1389,
+              1646,
+              1458,
+              1420
+            ],
+            [
+              1406,
+              1629,
+              1602,
+              1408
+            ],
+            [
+              902,
+              1262,
+              1190,
+              891
+            ]
+          ],
+          "8.0": [
+            [
+              1848,
+              2934,
+              2930,
+              1867
+            ],
+            [
+              3215,
+              4284,
+              4055,
+              3217
+            ],
+            [
+              3267,
+              4282,
+              4156,
+              3226
+            ],
+            [
+              1920,
+              2936,
+              2922,
+              1877
+            ]
+          ]
+        },
+        "incomplete128_zero": {
+          "3.0": [
+            [
+              545,
+              793,
+              741,
+              542
+            ],
+            [
+              882,
+              975,
+              887,
+              863
+            ],
+            [
+              880,
+              985,
+              982,
+              853
+            ],
+            [
+              560,
+              758,
+              704,
+              517
+            ]
+          ],
+          "4.0": [
+            [
+              882,
+              1261,
+              1245,
+              858
+            ],
+            [
+              1389,
+              1646,
+              1458,
+              1420
+            ],
+            [
+              1406,
+              1629,
+              1602,
+              1408
+            ],
+            [
+              902,
+              1262,
+              1190,
+              891
+            ]
+          ],
+          "8.0": [
+            [
+              1848,
+              2934,
+              2930,
+              1867
+            ],
+            [
+              3215,
+              4284,
+              4055,
+              3217
+            ],
+            [
+              3267,
+              4282,
+              4156,
+              3226
+            ],
+            [
+              1920,
+              2936,
+              2922,
+              1877
+            ]
+          ]
+        }
+      },
+      "incomplete": {
+        "denominator": [
+          [
+            9145,
+            9171,
+            9090,
+            10662
+          ],
+          [
+            9083,
+            67,
+            77,
+            9788
+          ],
+          [
+            8976,
+            71,
+            59,
+            9666
+          ],
+          [
+            9310,
+            9719,
+            9715,
+            10885
+          ]
+        ],
+        "sample_count_sum": [
+          [
+            429343,
+            448694,
+            444048,
+            506967
+          ],
+          [
+            447317,
+            3159,
+            3903,
+            483457
+          ],
+          [
+            442614,
+            3595,
+            2873,
+            478279
+          ],
+          [
+            434769,
+            475912,
+            478428,
+            512234
+          ]
+        ],
+        "coarse": {
+          "3.0": [
+            [
+              759,
+              357,
+              362,
+              786
+            ],
+            [
+              438,
+              0,
+              0,
+              480
+            ],
+            [
+              433,
+              0,
+              0,
+              442
+            ],
+            [
+              721,
+              386,
+              417,
+              810
+            ]
+          ],
+          "4.0": [
+            [
+              1185,
+              563,
+              604,
+              1197
+            ],
+            [
+              704,
+              0,
+              0,
+              737
+            ],
+            [
+              685,
+              0,
+              0,
+              712
+            ],
+            [
+              1129,
+              623,
+              647,
+              1245
+            ]
+          ],
+          "8.0": [
+            [
+              2255,
+              1352,
+              1371,
+              2325
+            ],
+            [
+              1564,
+              0,
+              0,
+              1606
+            ],
+            [
+              1506,
+              0,
+              0,
+              1600
+            ],
+            [
+              2281,
+              1417,
+              1438,
+              2350
+            ]
+          ]
+        },
+        "only128": {
+          "3.0": [
+            [
+              77,
+              26,
+              32,
+              101
+            ],
+            [
+              50,
+              0,
+              0,
+              43
+            ],
+            [
+              41,
+              0,
+              0,
+              68
+            ],
+            [
+              92,
+              40,
+              48,
+              116
+            ]
+          ],
+          "4.0": [
+            [
+              141,
+              63,
+              58,
+              184
+            ],
+            [
+              80,
+              0,
+              0,
+              85
+            ],
+            [
+              70,
+              0,
+              0,
+              122
+            ],
+            [
+              143,
+              74,
+              77,
+              189
+            ]
+          ],
+          "8.0": [
+            [
+              887,
+              582,
+              601,
+              1092
+            ],
+            [
+              643,
+              0,
+              0,
+              827
+            ],
+            [
+              557,
+              0,
+              0,
+              810
+            ],
+            [
+              858,
+              614,
+              668,
+              1077
+            ]
+          ]
+        },
+        "incomplete128_zero": {
+          "3.0": [
+            [
+              759,
+              357,
+              362,
+              786
+            ],
+            [
+              438,
+              0,
+              0,
+              480
+            ],
+            [
+              433,
+              0,
+              0,
+              442
+            ],
+            [
+              721,
+              386,
+              417,
+              810
+            ]
+          ],
+          "4.0": [
+            [
+              1185,
+              563,
+              604,
+              1197
+            ],
+            [
+              704,
+              0,
+              0,
+              737
+            ],
+            [
+              685,
+              0,
+              0,
+              712
+            ],
+            [
+              1129,
+              623,
+              647,
+              1245
+            ]
+          ],
+          "8.0": [
+            [
+              2255,
+              1352,
+              1371,
+              2325
+            ],
+            [
+              1564,
+              0,
+              0,
+              1606
+            ],
+            [
+              1506,
+              0,
+              0,
+              1600
+            ],
+            [
+              2281,
+              1417,
+              1438,
+              2350
+            ]
+          ]
+        }
+      }
+    },
+    "gt_target": {
+      "all": {
+        "denominator": [
+          [
+            26876,
+            30704,
+            30924,
+            26484
+          ],
+          [
+            30680,
+            29576,
+            29420,
+            30376
+          ],
+          [
+            30724,
+            29412,
+            29692,
+            30520
+          ],
+          [
+            26424,
+            30028,
+            30184,
+            25788
+          ]
+        ],
+        "sample_count_sum": [
+          [
+            1749523,
+            2245797,
+            2267561,
+            1681196
+          ],
+          [
+            2248918,
+            2393641,
+            2381117,
+            2204117
+          ],
+          [
+            2259999,
+            2380199,
+            2403288,
+            2220036
+          ],
+          [
+            1713453,
+            2176483,
+            2190734,
+            1618098
+          ]
+        ],
+        "coarse": {
+          "3.0": [
+            [
+              1493,
+              1126,
+              1105,
+              1494
+            ],
+            [
+              1285,
+              864,
+              793,
+              1290
+            ],
+            [
+              1298,
+              913,
+              864,
+              1314
+            ],
+            [
+              1414,
+              1192,
+              1101,
+              1506
+            ]
+          ],
+          "4.0": [
+            [
+              2377,
+              1866,
+              1792,
+              2333
+            ],
+            [
+              2051,
+              1448,
+              1337,
+              2111
+            ],
+            [
+              2075,
+              1496,
+              1425,
+              2137
+            ],
+            [
+              2283,
+              1890,
+              1805,
+              2371
+            ]
+          ],
+          "8.0": [
+            [
+              4853,
+              4356,
+              4308,
+              4805
+            ],
+            [
+              4762,
+              3758,
+              3640,
+              4700
+            ],
+            [
+              4760,
+              3795,
+              3682,
+              4783
+            ],
+            [
+              4783,
+              4328,
+              4333,
+              4667
+            ]
+          ]
+        },
+        "only128": {
+          "3.0": [
+            [
+              692,
+              856,
+              791,
+              673
+            ],
+            [
+              948,
+              866,
+              783,
+              932
+            ],
+            [
+              931,
+              866,
+              858,
+              980
+            ],
+            [
+              669,
+              904,
+              791,
+              661
+            ]
+          ],
+          "4.0": [
+            [
+              1146,
+              1398,
+              1327,
+              1119
+            ],
+            [
+              1503,
+              1440,
+              1321,
+              1521
+            ],
+            [
+              1539,
+              1459,
+              1424,
+              1622
+            ],
+            [
+              1086,
+              1407,
+              1326,
+              1097
+            ]
+          ],
+          "8.0": [
+            [
+              3196,
+              3663,
+              3626,
+              3339
+            ],
+            [
+              3962,
+              3739,
+              3628,
+              4027
+            ],
+            [
+              3934,
+              3766,
+              3671,
+              4051
+            ],
+            [
+              3114,
+              3607,
+              3651,
+              3178
+            ]
+          ]
+        },
+        "incomplete128_zero": {
+          "3.0": [
+            [
+              1478,
+              1137,
+              1061,
+              1491
+            ],
+            [
+              1271,
+              866,
+              783,
+              1297
+            ],
+            [
+              1272,
+              866,
+              858,
+              1305
+            ],
+            [
+              1403,
+              1196,
+              1090,
+              1484
+            ]
+          ],
+          "4.0": [
+            [
+              2360,
+              1833,
+              1774,
+              2324
+            ],
+            [
+              2030,
+              1440,
+              1321,
+              2074
+            ],
+            [
+              2052,
+              1459,
+              1424,
+              2129
+            ],
+            [
+              2264,
+              1882,
+              1773,
+              2341
+            ]
+          ],
+          "8.0": [
+            [
+              4835,
+              4326,
+              4283,
+              4775
+            ],
+            [
+              4754,
+              3739,
+              3628,
+              4680
+            ],
+            [
+              4728,
+              3766,
+              3671,
+              4749
+            ],
+            [
+              4773,
+              4311,
+              4325,
+              4658
+            ]
+          ]
+        }
+      },
+      "complete": {
+        "denominator": [
+          [
+            14371,
+            23046,
+            23435,
+            12713
+          ],
+          [
+            23124,
+            29517,
+            29355,
+            22144
+          ],
+          [
+            23380,
+            29342,
+            29637,
+            22382
+          ],
+          [
+            13949,
+            21916,
+            22040,
+            11977
+          ]
+        ],
+        "sample_count_sum": [
+          [
+            1164051,
+            1866726,
+            1898235,
+            1029753
+          ],
+          [
+            1873044,
+            2390877,
+            2377755,
+            1793664
+          ],
+          [
+            1893780,
+            2376702,
+            2400597,
+            1812942
+          ],
+          [
+            1129869,
+            1775196,
+            1785240,
+            970137
+          ]
+        ],
+        "coarse": {
+          "3.0": [
+            [
+              650,
+              803,
+              781,
+              615
+            ],
+            [
+              912,
+              864,
+              793,
+              870
+            ],
+            [
+              896,
+              913,
+              864,
+              905
+            ],
+            [
+              617,
+              844,
+              741,
+              593
+            ]
+          ],
+          "4.0": [
+            [
+              1054,
+              1344,
+              1256,
+              998
+            ],
+            [
+              1441,
+              1448,
+              1337,
+              1454
+            ],
+            [
+              1463,
+              1496,
+              1425,
+              1486
+            ],
+            [
+              1008,
+              1322,
+              1251,
+              983
+            ]
+          ],
+          "8.0": [
+            [
+              2229,
+              3145,
+              3090,
+              2175
+            ],
+            [
+              3385,
+              3758,
+              3640,
+              3261
+            ],
+            [
+              3424,
+              3795,
+              3682,
+              3339
+            ],
+            [
+              2204,
+              3050,
+              3034,
+              2037
+            ]
+          ]
+        },
+        "only128": {
+          "3.0": [
+            [
+              635,
+              814,
+              737,
+              612
+            ],
+            [
+              898,
+              866,
+              783,
+              877
+            ],
+            [
+              870,
+              866,
+              858,
+              896
+            ],
+            [
+              606,
+              848,
+              730,
+              571
+            ]
+          ],
+          "4.0": [
+            [
+              1037,
+              1311,
+              1238,
+              989
+            ],
+            [
+              1420,
+              1440,
+              1321,
+              1417
+            ],
+            [
+              1440,
+              1459,
+              1424,
+              1478
+            ],
+            [
+              989,
+              1314,
+              1219,
+              953
+            ]
+          ],
+          "8.0": [
+            [
+              2211,
+              3115,
+              3065,
+              2145
+            ],
+            [
+              3377,
+              3739,
+              3628,
+              3241
+            ],
+            [
+              3392,
+              3766,
+              3671,
+              3305
+            ],
+            [
+              2194,
+              3033,
+              3026,
+              2028
+            ]
+          ]
+        },
+        "incomplete128_zero": {
+          "3.0": [
+            [
+              635,
+              814,
+              737,
+              612
+            ],
+            [
+              898,
+              866,
+              783,
+              877
+            ],
+            [
+              870,
+              866,
+              858,
+              896
+            ],
+            [
+              606,
+              848,
+              730,
+              571
+            ]
+          ],
+          "4.0": [
+            [
+              1037,
+              1311,
+              1238,
+              989
+            ],
+            [
+              1420,
+              1440,
+              1321,
+              1417
+            ],
+            [
+              1440,
+              1459,
+              1424,
+              1478
+            ],
+            [
+              989,
+              1314,
+              1219,
+              953
+            ]
+          ],
+          "8.0": [
+            [
+              2211,
+              3115,
+              3065,
+              2145
+            ],
+            [
+              3377,
+              3739,
+              3628,
+              3241
+            ],
+            [
+              3392,
+              3766,
+              3671,
+              3305
+            ],
+            [
+              2194,
+              3033,
+              3026,
+              2028
+            ]
+          ]
+        }
+      },
+      "incomplete": {
+        "denominator": [
+          [
+            12505,
+            7658,
+            7489,
+            13771
+          ],
+          [
+            7556,
+            59,
+            65,
+            8232
+          ],
+          [
+            7344,
+            70,
+            55,
+            8138
+          ],
+          [
+            12475,
+            8112,
+            8144,
+            13811
+          ]
+        ],
+        "sample_count_sum": [
+          [
+            585472,
+            379071,
+            369326,
+            651443
+          ],
+          [
+            375874,
+            2764,
+            3362,
+            410453
+          ],
+          [
+            366219,
+            3497,
+            2691,
+            407094
+          ],
+          [
+            583584,
+            401287,
+            405494,
+            647961
+          ]
+        ],
+        "coarse": {
+          "3.0": [
+            [
+              843,
+              323,
+              324,
+              879
+            ],
+            [
+              373,
+              0,
+              0,
+              420
+            ],
+            [
+              402,
+              0,
+              0,
+              409
+            ],
+            [
+              797,
+              348,
+              360,
+              913
+            ]
+          ],
+          "4.0": [
+            [
+              1323,
+              522,
+              536,
+              1335
+            ],
+            [
+              610,
+              0,
+              0,
+              657
+            ],
+            [
+              612,
+              0,
+              0,
+              651
+            ],
+            [
+              1275,
+              568,
+              554,
+              1388
+            ]
+          ],
+          "8.0": [
+            [
+              2624,
+              1211,
+              1218,
+              2630
+            ],
+            [
+              1377,
+              0,
+              0,
+              1439
+            ],
+            [
+              1336,
+              0,
+              0,
+              1444
+            ],
+            [
+              2579,
+              1278,
+              1299,
+              2630
+            ]
+          ]
+        },
+        "only128": {
+          "3.0": [
+            [
+              57,
+              42,
+              54,
+              61
+            ],
+            [
+              50,
+              0,
+              0,
+              55
+            ],
+            [
+              61,
+              0,
+              0,
+              84
+            ],
+            [
+              63,
+              56,
+              61,
+              90
+            ]
+          ],
+          "4.0": [
+            [
+              109,
+              87,
+              89,
+              130
+            ],
+            [
+              83,
+              0,
+              0,
+              104
+            ],
+            [
+              99,
+              0,
+              0,
+              144
+            ],
+            [
+              97,
+              93,
+              107,
+              144
+            ]
+          ],
+          "8.0": [
+            [
+              985,
+              548,
+              561,
+              1194
+            ],
+            [
+              585,
+              0,
+              0,
+              786
+            ],
+            [
+              542,
+              0,
+              0,
+              746
+            ],
+            [
+              920,
+              574,
+              625,
+              1150
+            ]
+          ]
+        },
+        "incomplete128_zero": {
+          "3.0": [
+            [
+              843,
+              323,
+              324,
+              879
+            ],
+            [
+              373,
+              0,
+              0,
+              420
+            ],
+            [
+              402,
+              0,
+              0,
+              409
+            ],
+            [
+              797,
+              348,
+              360,
+              913
+            ]
+          ],
+          "4.0": [
+            [
+              1323,
+              522,
+              536,
+              1335
+            ],
+            [
+              610,
+              0,
+              0,
+              657
+            ],
+            [
+              612,
+              0,
+              0,
+              651
+            ],
+            [
+              1275,
+              568,
+              554,
+              1388
+            ]
+          ],
+          "8.0": [
+            [
+              2624,
+              1211,
+              1218,
+              2630
+            ],
+            [
+              1377,
+              0,
+              0,
+              1439
+            ],
+            [
+              1336,
+              0,
+              0,
+              1444
+            ],
+            [
+              2579,
+              1278,
+              1299,
+              2630
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "mechanism": {
+    "complete": {
+      "all_original_slots": 369080,
+      "available": 369080,
+      "no_valid_samples": 0,
+      "pre_output_mask": {
+        "count": 369080,
+        "actual_magnitude_px": {
+          "count": 369080,
+          "mean": 0.769261447387013,
+          "median": 0.6444928646087646,
+          "p95": 1.8197784483432766
+        },
+        "flat_centroid_magnitude_px": {
+          "count": 369080,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vector_difference_px": {
+          "count": 369080,
+          "mean": 0.7692614472481633,
+          "median": 0.644492867008349,
+          "p95": 1.8197784157581378
+        },
+        "actual_mean_xy_px": [
+          0.009125384502112865,
+          -0.014533721841871738
+        ],
+        "flat_centroid_mean_xy_px": [
+          0.0,
+          0.0
+        ],
+        "both_nonzero_count": 0,
+        "undefined_direction_count": 369080,
+        "cosine_direction": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "same_halfplane_count": 0,
+        "opposite_halfplane_count": 0,
+        "zero_dot_count": 0,
+        "actual_projection_on_centroid_px": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "actual_to_centroid_magnitude_ratio": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "magnitude_pearson_r": null,
+        "numeric_zero_epsilon_px": 1e-06
+      },
+      "applied_output": {
+        "count": 369080,
+        "actual_magnitude_px": {
+          "count": 369080,
+          "mean": 0.769261448105138,
+          "median": 0.6444947123527527,
+          "p95": 1.819782757759094
+        },
+        "flat_centroid_magnitude_px": {
+          "count": 369080,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vector_difference_px": {
+          "count": 369080,
+          "mean": 0.7692614481334813,
+          "median": 0.6444947009655232,
+          "p95": 1.819782744397918
+        },
+        "actual_mean_xy_px": [
+          0.009125401265919209,
+          -0.01453370414674282
+        ],
+        "flat_centroid_mean_xy_px": [
+          0.0,
+          0.0
+        ],
+        "both_nonzero_count": 0,
+        "undefined_direction_count": 369080,
+        "cosine_direction": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "same_halfplane_count": 0,
+        "opposite_halfplane_count": 0,
+        "zero_dot_count": 0,
+        "actual_projection_on_centroid_px": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "actual_to_centroid_magnitude_ratio": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "magnitude_pearson_r": null,
+        "numeric_zero_epsilon_px": 1e-06
+      }
+    },
+    "incomplete": {
+      "all_original_slots": 179272,
+      "available": 179272,
+      "no_valid_samples": 0,
+      "pre_output_mask": {
+        "count": 179272,
+        "actual_magnitude_px": {
+          "count": 179272,
+          "mean": 6.8958447424552105,
+          "median": 7.5224010944366455,
+          "p95": 9.705507802963256
+        },
+        "flat_centroid_magnitude_px": {
+          "count": 179272,
+          "mean": 7.447038474250699,
+          "median": 8.0,
+          "p95": 10.0
+        },
+        "vector_difference_px": {
+          "count": 179272,
+          "mean": 1.134674814507622,
+          "median": 0.8977565693186985,
+          "p95": 2.900197617673868
+        },
+        "actual_mean_xy_px": [
+          -0.06921709328889847,
+          -0.06613261997699738
+        ],
+        "flat_centroid_mean_xy_px": [
+          -0.18566107471323215,
+          -0.024153626274164272
+        ],
+        "both_nonzero_count": 179272,
+        "undefined_direction_count": 0,
+        "cosine_direction": {
+          "count": 179272,
+          "mean": 0.98880091810342,
+          "median": 0.9974342088264463,
+          "p95": 0.9999801111534504
+        },
+        "same_halfplane_count": 179091,
+        "opposite_halfplane_count": 181,
+        "zero_dot_count": 0,
+        "actual_projection_on_centroid_px": {
+          "count": 179272,
+          "mean": 6.840642274912363,
+          "median": 7.471959114074707,
+          "p95": 9.658079250694191
+        },
+        "actual_to_centroid_magnitude_ratio": {
+          "count": 179272,
+          "mean": 0.9295992810681045,
+          "median": 0.9575468005293154,
+          "p95": 1.0988375544548032
+        },
+        "magnitude_pearson_r": 0.8750569781366151,
+        "numeric_zero_epsilon_px": 1e-06
+      },
+      "applied_output": {
+        "count": 179272,
+        "actual_magnitude_px": {
+          "count": 179272,
+          "mean": 6.895844743537028,
+          "median": 7.522400856018066,
+          "p95": 9.705508327484129
+        },
+        "flat_centroid_magnitude_px": {
+          "count": 179272,
+          "mean": 7.447038474250699,
+          "median": 8.0,
+          "p95": 10.0
+        },
+        "vector_difference_px": {
+          "count": 179272,
+          "mean": 1.13467480927091,
+          "median": 0.8977551960427821,
+          "p95": 2.9001961538163004
+        },
+        "actual_mean_xy_px": [
+          -0.06921669095754623,
+          -0.06613259017467499
+        ],
+        "flat_centroid_mean_xy_px": [
+          -0.18566107471323215,
+          -0.024153626274164272
+        ],
+        "both_nonzero_count": 179272,
+        "undefined_direction_count": 0,
+        "cosine_direction": {
+          "count": 179272,
+          "mean": 0.988800919271806,
+          "median": 0.9974341484787541,
+          "p95": 0.9999800910466183
+        },
+        "same_halfplane_count": 179091,
+        "opposite_halfplane_count": 181,
+        "zero_dot_count": 0,
+        "actual_projection_on_centroid_px": {
+          "count": 179272,
+          "mean": 6.840642276915874,
+          "median": 7.47195839881897,
+          "p95": 9.658082685189072
+        },
+        "actual_to_centroid_magnitude_ratio": {
+          "count": 179272,
+          "mean": 0.9295992828305505,
+          "median": 0.9575467823648167,
+          "p95": 1.0988372862339018
+        },
+        "magnitude_pearson_r": 0.8750569774893628,
+        "numeric_zero_epsilon_px": 1e-06
+      }
+    }
+  },
+  "mirror_occlusion": {
+    "count": 369080,
+    "population": "every original geometric81-valid window; same cached cosine logits and temperature; noGT",
+    "left_shift_x_px": {
+      "count": 369080,
+      "mean": -7.9918707751578815,
+      "median": -7.988805861843048,
+      "p95": -7.006630980776658
+    },
+    "right_shift_x_px": {
+      "count": 369080,
+      "mean": 7.977579647431681,
+      "median": 7.980848967812282,
+      "p95": 8.959485356803018
+    },
+    "left_readout_x_px": {
+      "count": 369080,
+      "mean": -7.982745319892759,
+      "median": -7.99157759037154,
+      "p95": -7.332512049568542
+    },
+    "right_readout_x_px": {
+      "count": 369080,
+      "mean": 7.9867051026968054,
+      "median": 7.993188146391368,
+      "p95": 8.615254875621895
+    },
+    "right_minus_left_x_px": {
+      "count": 369080,
+      "mean": 15.96945042258957,
+      "median": 15.989421568443447,
+      "p95": 17.008124789228575
+    },
+    "left_shift_toward_kept_side": 369080,
+    "right_shift_toward_kept_side": 369080,
+    "left_xy_change_px": {
+      "count": 369080,
+      "mean": 8.004500286222019,
+      "median": 7.998631428653264,
+      "p95": 9.00033938436758
+    },
+    "right_xy_change_px": {
+      "count": 369080,
+      "mean": 7.9901333000589885,
+      "median": 7.990553101189718,
+      "p95": 8.977453451931074
+    },
+    "left_mean_delta_xy": [
+      -7.982745319892745,
+      -0.01365567027594399
+    ],
+    "right_mean_delta_xy": [
+      7.986705102696929,
+      -0.016434375848402127
+    ],
+    "interpretation": "controlled cached-distribution perturbation; does not establish real boundary performance"
+  },
+  "independent_cached_readout_max_error_px": 9.440471632871095e-06,
+  "bootstrap": {
+    "seed": 2026120201,
+    "replicates": 2000
+  },
+  "population_note": "evaluation: same fixed GT-supported initial slots and source denominator; mechanism: ALL original geometric slots, noGT filter; group source populations overlap",
+  "optimizer_updates": 0,
+  "training": false,
+  "no256_requery": true,
+  "OS_final_test": false,
+  "UBCv2": false,
+  "inference_does_not_use_GT": true,
+  "intervention_does_not_isolate_cause_of_missing_support": true
+}

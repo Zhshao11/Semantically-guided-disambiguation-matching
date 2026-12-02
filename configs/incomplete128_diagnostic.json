@@ -1,0 +1,36 @@
+{
+  "schema": "incomplete128_diagnostic_v1",
+  "base_commit": "528c167159629d7936c8d7dfcf49721943c025e5",
+  "nine_config": "configs/shared_locator_nine_validation.json",
+  "prior_stage_root": "reports/u_late_stage_diagnostic_20261202/stages",
+  "prior_sha256": {
+    "pair_state_files.json": "b51a86ff2a2861ea9d6f6ba83755140e477cfdd097c50fcb8df82cef54f6b041",
+    "per_pair.json": "703299c23e0edf71c2d935bf5a4f7140834a6691d5c824200f6b4a449ad332ec",
+    "completion.json": "721a341f753dca948cc980956e80620f2949f4d0f19d2483d77f7d788d9f704b"
+  },
+  "output": "reports/incomplete128_diagnostic_20261202",
+  "incomplete_rule": "original normal128 valid query samples <81; all original geometric slots; no GT selection",
+  "quality_policy": "unchanged diagnostic only;neutral fit weights",
+  "thresholds_px": [
+    3.0,
+    4.0,
+    8.0
+  ],
+  "mask_policy": "incomplete keeps original geometry;complete keeps normal128 support;report restored validity separately",
+  "occlusion": {
+    "population": "all original81-valid-sample complete windows; no GT selection",
+    "keep_left": "offset_x<=0; center column retained",
+    "keep_right": "offset_x>=0; center column retained",
+    "same_original_cosine_logits": true,
+    "temperature": "unchanged current128 temperature",
+    "model_rerun": false,
+    "purpose": "cached readout sensitivity;not real boundary performance"
+  },
+  "numeric_vector_epsilon_px": 1e-06,
+  "bootstrap": {
+    "seed": 2026120201,
+    "replicates": 2000
+  },
+  "training": false,
+  "sealed_tests": true
+}

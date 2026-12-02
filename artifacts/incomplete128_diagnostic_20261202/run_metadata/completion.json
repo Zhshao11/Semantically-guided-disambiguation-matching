@@ -1,0 +1,18 @@
+{
+  "completed": true,
+  "phase": "full952",
+  "pairs": 952,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training": false,
+  "no_256_query_for_fallback": true,
+  "original_candidate_and_pool_unchanged": true,
+  "normal_128_matches_archived": true,
+  "elapsed_seconds": 354.0343153529975,
+  "OS_final_test": false,
+  "UBCv2": false,
+  "normal_only128_backend_matches_prior": true,
+  "full_query_support_response_unchanged": true,
+  "numeric_readout_tolerance_px": 5e-05,
+  "not_deployable_performance_claim": true
+}

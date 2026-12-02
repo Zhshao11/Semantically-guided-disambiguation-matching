@@ -1,0 +1,13 @@
+{
+  "base_commit": "528c167159629d7936c8d7dfcf49721943c025e5",
+  "response_pairs": 952,
+  "all_local_npz_sha256_verified": true,
+  "local_full_cache": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/incomplete128_diagnostic_20261202/raw_run/run",
+  "server_full_cache": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/incomplete128_diagnostic_20261202/run",
+  "raw_cache_bytes": 343069292,
+  "git_contains": "code,protocol,results,summary,actual weight audit,input identities,per-pair result and full-cache SHA256 manifest;full responses stored local/server",
+  "optimizer_updates": 0,
+  "training": false,
+  "OS_final_test": false,
+  "UBCv2": false
+}

@@ -1,0 +1,11 @@
+{
+  "configs/incomplete128_diagnostic.json": "33c89e3955b4f63b75026614b9b4973c7331db0e1bec0fa18fc76cd869f68135",
+  "configs/shared_locator_nine_validation.json": "6fb287bf97b4bd1910e2e7bf2ab4f996ee6741d2cbbfdc4fc374af65237e4a05",
+  "scripts/diagnose_incomplete_window.py": "3d91ea29629ce84f2f16b0d0f9c62c060aaa0c7d119ad08412fa12a6f4316137",
+  "sdgm/incomplete_window_diagnostic.py": "32e4ecd98946b71a35e62d7592a93383ebd5837bee2fad2840d5f09af632bec2",
+  "sdgm/locator_stage_intervention.py": "4278cc7b4450e9498d5261612062da286545fd412c4e2bcf6e7a6f3f03a52227",
+  "sdgm/deferred_pipeline.py": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+  "sdgm/deferred_locator_adaptation.py": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+  "sdgm/deferred_geometry.py": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+  "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca"
+}

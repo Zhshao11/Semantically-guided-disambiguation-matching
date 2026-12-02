@@ -1,0 +1,32 @@
+{
+  "base_commit": "528c167159629d7936c8d7dfcf49721943c025e5",
+  "original_mathematical_paths_unchanged": {
+    "sdgm/deferred_pipeline.py": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+    "sdgm/deferred_locator_adaptation.py": "48b6ae510f537c9b190e5b3a84e32f6318bb841fadc15c605ef743a8999757dc",
+    "sdgm/deferred_refinement.py": "cef83f77b40bed6ff1e7f080639ab983ee7a2ad21833c5ea2784a9a98e370902",
+    "sdgm/deferred_geometry.py": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+    "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+    "sdgm/locator_stage_intervention.py": "4278cc7b4450e9498d5261612062da286545fd412c4e2bcf6e7a6f3f03a52227",
+    "scripts/evaluate_shared_locator_nine.py": "67fd99ece89876fd75680e3171a1c2f4de0c18bb2022f2d98a98c3522e374a24"
+  },
+  "state_audit": "run_metadata/frozen_before_after.json",
+  "source_run_identity": "run_metadata/source_hashes.json",
+  "tests": {
+    "passed": 142,
+    "warnings": 1,
+    "seconds": 15.88,
+    "optimizer_guard": true
+  },
+  "training": false,
+  "optimizer_updates": 0,
+  "no_256_local_query": true,
+  "OS_final_test": false,
+  "UBCv2": false,
+  "initial_workspace_clean": true,
+  "user_changes_overwritten": false,
+  "first_test_failure": "Only old analytic-test fixture lacked actual-U input_valid diagnostic; fixed fixture, kept strict real contract",
+  "directory_note": "Full952 run originally named _pilot but no --pilot flag; renamed to run after completion; no extra model run"
+}
