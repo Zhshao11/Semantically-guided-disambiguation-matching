@@ -1,0 +1,18 @@
+{
+  "completed": true,
+  "phase": "full952",
+  "pairs": 952,
+  "original_and_zero_backend_exactly_reproduced": true,
+  "complete_windows_bitwise_unchanged": true,
+  "validity_unchanged": true,
+  "no_model_loaded": true,
+  "feature_queries": 0,
+  "stage256_queries": 0,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "training": false,
+  "OS_final_test": false,
+  "UBCv2": false,
+  "elapsed_seconds": 440.60054337600013,
+  "corrected_outside_hull_not_clipped": true
+}

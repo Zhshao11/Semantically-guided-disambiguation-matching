@@ -1,0 +1,5714 @@
+[
+  {
+    "pair_index": 0,
+    "sample_id": "OSdataset/256/val/1",
+    "path": "per_slot_metrics/0000.npz",
+    "sha256": "6c37169d01c24b631012b66b9004dffd473a0396585be0b94cca257863dc6ad6"
+  },
+  {
+    "pair_index": 1,
+    "sample_id": "OSdataset/256/val/10",
+    "path": "per_slot_metrics/0001.npz",
+    "sha256": "67d9dea0b13cca823101217add413892d3dc3fdb8569f841904b9555c9cb8fc0"
+  },
+  {
+    "pair_index": 2,
+    "sample_id": "OSdataset/256/val/100",
+    "path": "per_slot_metrics/0002.npz",
+    "sha256": "aff600e46bddfeff15e4a47ed9afc7b645a000a82efd77e0eb98fc16ab5ec1d7"
+  },
+  {
+    "pair_index": 3,
+    "sample_id": "OSdataset/256/val/101",
+    "path": "per_slot_metrics/0003.npz",
+    "sha256": "4eaca6197babc7a6561652dab47cd318345425a32732b727b353fdd2acccf7e3"
+  },
+  {
+    "pair_index": 4,
+    "sample_id": "OSdataset/256/val/102",
+    "path": "per_slot_metrics/0004.npz",
+    "sha256": "996ae97e131fe8c49598f84745a847734b2af8c6739b38a5ce8f2ea9b48c19af"
+  },
+  {
+    "pair_index": 5,
+    "sample_id": "OSdataset/256/val/103",
+    "path": "per_slot_metrics/0005.npz",
+    "sha256": "a8cd21e6b80a3ec9a9508e72df1d27d7f20bc06b99f2719455e0a2ff30b58841"
+  },
+  {
+    "pair_index": 6,
+    "sample_id": "OSdataset/256/val/104",
+    "path": "per_slot_metrics/0006.npz",
+    "sha256": "16b2c9993607b21798de9fc18a40c4a3e20b42519fb8b0626d4213680ae341fd"
+  },
+  {
+    "pair_index": 7,
+    "sample_id": "OSdataset/256/val/105",
+    "path": "per_slot_metrics/0007.npz",
+    "sha256": "944becea0a932451a1b4eaaa7719043def4fc5a231f1c815291d18f75f2196f4"
+  },
+  {
+    "pair_index": 8,
+    "sample_id": "OSdataset/256/val/106",
+    "path": "per_slot_metrics/0008.npz",
+    "sha256": "5d97c5b4d72f8ec5afa19af3f013ae10117ff06d55b4c195522dfe7e63aa5817"
+  },
+  {
+    "pair_index": 9,
+    "sample_id": "OSdataset/256/val/107",
+    "path": "per_slot_metrics/0009.npz",
+    "sha256": "f6ffadb883a92f485369039e0908a5bc14afed2e608b3d360be29d289aed943e"
+  },
+  {
+    "pair_index": 10,
+    "sample_id": "OSdataset/256/val/108",
+    "path": "per_slot_metrics/0010.npz",
+    "sha256": "aac7839ae4ea764198421c75a8916caf14ddc055b742f44093da27b03634cf41"
+  },
+  {
+    "pair_index": 11,
+    "sample_id": "OSdataset/256/val/109",
+    "path": "per_slot_metrics/0011.npz",
+    "sha256": "d91df79310c6e0132f7cb6dac5913b86e8ac01fbe9e51cd0bc433f8f443fe753"
+  },
+  {
+    "pair_index": 12,
+    "sample_id": "OSdataset/256/val/11",
+    "path": "per_slot_metrics/0012.npz",
+    "sha256": "62a9bc44b840a3c18812ebce9ccc17dfd69ac1a781a4f6bb53db69993668a313"
+  },
+  {
+    "pair_index": 13,
+    "sample_id": "OSdataset/256/val/110",
+    "path": "per_slot_metrics/0013.npz",
+    "sha256": "099e0cc75e42d9c65910de9cbbe0880b52245bdcc4b7f5b971feff92d8350b54"
+  },
+  {
+    "pair_index": 14,
+    "sample_id": "OSdataset/256/val/111",
+    "path": "per_slot_metrics/0014.npz",
+    "sha256": "273ed69cdf4a7edd278cb6e325b026d16a7242df73871a9a3f291719771e449c"
+  },
+  {
+    "pair_index": 15,
+    "sample_id": "OSdataset/256/val/112",
+    "path": "per_slot_metrics/0015.npz",
+    "sha256": "a21079ca0b6e8528086fc09c2a56abe590012100e0939738e672191e823c30c3"
+  },
+  {
+    "pair_index": 16,
+    "sample_id": "OSdataset/256/val/113",
+    "path": "per_slot_metrics/0016.npz",
+    "sha256": "e12f25037a1436601bc09f360233d5d16ed89492e414c2a696431234cbf56e7c"
+  },
+  {
+    "pair_index": 17,
+    "sample_id": "OSdataset/256/val/114",
+    "path": "per_slot_metrics/0017.npz",
+    "sha256": "da66a1840ace70cf6c5bd049f9765b0f1ff097682ccb046a5308513d1de15e74"
+  },
+  {
+    "pair_index": 18,
+    "sample_id": "OSdataset/256/val/115",
+    "path": "per_slot_metrics/0018.npz",
+    "sha256": "af57a2d1e9882e930f0500fdceaba63a46f6e1fdf75ccc3933283f228194b22b"
+  },
+  {
+    "pair_index": 19,
+    "sample_id": "OSdataset/256/val/116",
+    "path": "per_slot_metrics/0019.npz",
+    "sha256": "731e4a27350292e634fb0cdacf80b7de16a1e28f48ff7d82ba8a5109041dc403"
+  },
+  {
+    "pair_index": 20,
+    "sample_id": "OSdataset/256/val/117",
+    "path": "per_slot_metrics/0020.npz",
+    "sha256": "4ca21645d002d0e624f873cb2f26a166d5ff64e954d081bcefbdd3714f7f4033"
+  },
+  {
+    "pair_index": 21,
+    "sample_id": "OSdataset/256/val/118",
+    "path": "per_slot_metrics/0021.npz",
+    "sha256": "36d744c88ce4bc60198eaff4c3cdba0cc6a1ebdd51f8d1fdfc330e1a2ba45a56"
+  },
+  {
+    "pair_index": 22,
+    "sample_id": "OSdataset/256/val/119",
+    "path": "per_slot_metrics/0022.npz",
+    "sha256": "4113bc7e521b7ba8a5518b2189d6ba5e479da83c837bd04fb314149f4a019964"
+  },
+  {
+    "pair_index": 23,
+    "sample_id": "OSdataset/256/val/12",
+    "path": "per_slot_metrics/0023.npz",
+    "sha256": "cc18c85b58638fbda225e27337daa4fd30556da77d59e22dd5a96cf08f306fc6"
+  },
+  {
+    "pair_index": 24,
+    "sample_id": "OSdataset/256/val/120",
+    "path": "per_slot_metrics/0024.npz",
+    "sha256": "e9dc173b0f3980ee3d57a6f41ed68979c9c7239eb54ba1dc82c4b45dc938c90f"
+  },
+  {
+    "pair_index": 25,
+    "sample_id": "OSdataset/256/val/121",
+    "path": "per_slot_metrics/0025.npz",
+    "sha256": "3f438378b01a7b5d364d3258d73c5ca60222be4cc84ec24359eb1d5f0256fdaf"
+  },
+  {
+    "pair_index": 26,
+    "sample_id": "OSdataset/256/val/122",
+    "path": "per_slot_metrics/0026.npz",
+    "sha256": "9c485017d8ef13af8603aad3f1d3dc02e1aa260899a2189bdd110f0501a194d1"
+  },
+  {
+    "pair_index": 27,
+    "sample_id": "OSdataset/256/val/123",
+    "path": "per_slot_metrics/0027.npz",
+    "sha256": "c07ae489be84519aa978c75ff187426ab051c14654428069c50c0e3f651f0372"
+  },
+  {
+    "pair_index": 28,
+    "sample_id": "OSdataset/256/val/124",
+    "path": "per_slot_metrics/0028.npz",
+    "sha256": "4aa5f66349adbf542436b5a7976b1f20e6d42baae731a76cf142c5d49ebd0cf2"
+  },
+  {
+    "pair_index": 29,
+    "sample_id": "OSdataset/256/val/125",
+    "path": "per_slot_metrics/0029.npz",
+    "sha256": "e686261dee65a991907a79dd96f5cab787980991fdadf74b8a5100369178dfd3"
+  },
+  {
+    "pair_index": 30,
+    "sample_id": "OSdataset/256/val/126",
+    "path": "per_slot_metrics/0030.npz",
+    "sha256": "c7c307c8aab5b31fd9a70957edfc37dc19a6c3c9c7898d8d8b058371d82e38ed"
+  },
+  {
+    "pair_index": 31,
+    "sample_id": "OSdataset/256/val/127",
+    "path": "per_slot_metrics/0031.npz",
+    "sha256": "faa6dba60e20a2b5d8efd855269e35c8b123f749e42740c6458eeaaa1f30180f"
+  },
+  {
+    "pair_index": 32,
+    "sample_id": "OSdataset/256/val/128",
+    "path": "per_slot_metrics/0032.npz",
+    "sha256": "43ad303f65450f6b418575256bb427819a9e82a5c36e6042f2d7dedaefdbba17"
+  },
+  {
+    "pair_index": 33,
+    "sample_id": "OSdataset/256/val/129",
+    "path": "per_slot_metrics/0033.npz",
+    "sha256": "0f4986db7bd8436048c5e47643058e419400f45a49ce55aedef9290c2dbfe518"
+  },
+  {
+    "pair_index": 34,
+    "sample_id": "OSdataset/256/val/13",
+    "path": "per_slot_metrics/0034.npz",
+    "sha256": "1d7f428c5519e34d36bae12ae41edb07a33b7fb1ae892e5cf34cf20e2dab963c"
+  },
+  {
+    "pair_index": 35,
+    "sample_id": "OSdataset/256/val/130",
+    "path": "per_slot_metrics/0035.npz",
+    "sha256": "7367c444f8e3e8e815217d01d1d1f255fcdd37795e7d5739734be62e934a9242"
+  },
+  {
+    "pair_index": 36,
+    "sample_id": "OSdataset/256/val/131",
+    "path": "per_slot_metrics/0036.npz",
+    "sha256": "ea5502bbfbe50f58dfedba81387e01550448b3a70c85924ba0e2948de6d13a08"
+  },
+  {
+    "pair_index": 37,
+    "sample_id": "OSdataset/256/val/132",
+    "path": "per_slot_metrics/0037.npz",
+    "sha256": "97f8b9d4128e305bcc0a11919169e4980eb38c5809abe2fc3d37c053baa8e74e"
+  },
+  {
+    "pair_index": 38,
+    "sample_id": "OSdataset/256/val/133",
+    "path": "per_slot_metrics/0038.npz",
+    "sha256": "4c3a5c40a76fab5c62dc4e624a5f159a97effab56ff999ffa578d29537ffc00b"
+  },
+  {
+    "pair_index": 39,
+    "sample_id": "OSdataset/256/val/134",
+    "path": "per_slot_metrics/0039.npz",
+    "sha256": "06b196e2cbf4d8b109a5e6ea52b25e534a023d81e5f942c6d47dbece56a42d6d"
+  },
+  {
+    "pair_index": 40,
+    "sample_id": "OSdataset/256/val/135",
+    "path": "per_slot_metrics/0040.npz",
+    "sha256": "fafaaf7b49516776796dab26875dad0580672b6531a6ab17d6016e2d8e9f8d91"
+  },
+  {
+    "pair_index": 41,
+    "sample_id": "OSdataset/256/val/136",
+    "path": "per_slot_metrics/0041.npz",
+    "sha256": "f61a928824e32130984bda3e7a3375e3841523d98da018c37af9f2b11b0d2d38"
+  },
+  {
+    "pair_index": 42,
+    "sample_id": "OSdataset/256/val/137",
+    "path": "per_slot_metrics/0042.npz",
+    "sha256": "664fd7852f65e2330cc8f2f41e4232dccf3ee9bc92739ccb04f330859c35c5b9"
+  },
+  {
+    "pair_index": 43,
+    "sample_id": "OSdataset/256/val/138",
+    "path": "per_slot_metrics/0043.npz",
+    "sha256": "4fd832781268d5fe988590d22a8b09a5eb8568916f93ebe4a1f4d36e779b6dc2"
+  },
+  {
+    "pair_index": 44,
+    "sample_id": "OSdataset/256/val/139",
+    "path": "per_slot_metrics/0044.npz",
+    "sha256": "84d56f156a4323bc3fc9125c574250e780194068f951880bbd997d4eea462cfa"
+  },
+  {
+    "pair_index": 45,
+    "sample_id": "OSdataset/256/val/14",
+    "path": "per_slot_metrics/0045.npz",
+    "sha256": "a6891582000ac3272db9b64ccc66c2f7d9eb7732164be438d94ed35ddd2da697"
+  },
+  {
+    "pair_index": 46,
+    "sample_id": "OSdataset/256/val/140",
+    "path": "per_slot_metrics/0046.npz",
+    "sha256": "4bd15919bd9fd75c9c48bd95a594b271cb052f6ae00ef3ea2fd4f06767400cb6"
+  },
+  {
+    "pair_index": 47,
+    "sample_id": "OSdataset/256/val/141",
+    "path": "per_slot_metrics/0047.npz",
+    "sha256": "41dc472b5c72e232b6f0e7a2800242560888f33f841590df6f368f1efb5c804d"
+  },
+  {
+    "pair_index": 48,
+    "sample_id": "OSdataset/256/val/142",
+    "path": "per_slot_metrics/0048.npz",
+    "sha256": "9693bb0d1788673a095b9a255dc5fb40bb55b197295274515756affd8150a6c4"
+  },
+  {
+    "pair_index": 49,
+    "sample_id": "OSdataset/256/val/143",
+    "path": "per_slot_metrics/0049.npz",
+    "sha256": "82825b8b8fda1af732be67cc0cb8a235825d882e7b8cc08322d8c5113889f0d3"
+  },
+  {
+    "pair_index": 50,
+    "sample_id": "OSdataset/256/val/144",
+    "path": "per_slot_metrics/0050.npz",
+    "sha256": "c3e3706bb4b7e91e1232d682145919d7be8139c911732b1723769b262f1077ed"
+  },
+  {
+    "pair_index": 51,
+    "sample_id": "OSdataset/256/val/145",
+    "path": "per_slot_metrics/0051.npz",
+    "sha256": "e4a11d249b3beaa7b19df0e352f8c2552fd7b9e451e89a0c25fbcdd367b121b2"
+  },
+  {
+    "pair_index": 52,
+    "sample_id": "OSdataset/256/val/146",
+    "path": "per_slot_metrics/0052.npz",
+    "sha256": "9792b760f2be7b6bddbcd9834b01b510103a9a9564d258c5e4e064b53509e21b"
+  },
+  {
+    "pair_index": 53,
+    "sample_id": "OSdataset/256/val/147",
+    "path": "per_slot_metrics/0053.npz",
+    "sha256": "8ccb36d259fb6fcf67c5f5cbf438d2a4cdb4766b40000bf8f3f5caa63a44bb9d"
+  },
+  {
+    "pair_index": 54,
+    "sample_id": "OSdataset/256/val/148",
+    "path": "per_slot_metrics/0054.npz",
+    "sha256": "a52f2f1d5f97c601bdfa1096e797decfbbea35ae3e2c6f563aa2f6f06883a643"
+  },
+  {
+    "pair_index": 55,
+    "sample_id": "OSdataset/256/val/149",
+    "path": "per_slot_metrics/0055.npz",
+    "sha256": "f479d6b5441f2fc466b23128388f455fa0f9a879569374442f2c68713c5dbc61"
+  },
+  {
+    "pair_index": 56,
+    "sample_id": "OSdataset/256/val/15",
+    "path": "per_slot_metrics/0056.npz",
+    "sha256": "646dbe7d1cb9f3312cde3059b6db39370f2158e6f207285dcda22713a6ea457a"
+  },
+  {
+    "pair_index": 57,
+    "sample_id": "OSdataset/256/val/150",
+    "path": "per_slot_metrics/0057.npz",
+    "sha256": "ecae2b08cea3c1e05c7815d5a5b13aee525a86ce714d3943fa0b16b57f3949d4"
+  },
+  {
+    "pair_index": 58,
+    "sample_id": "OSdataset/256/val/151",
+    "path": "per_slot_metrics/0058.npz",
+    "sha256": "d852c74dcae38b40b93ec09e4cdab0690d29d936e23ba8ef8d4a0c3c217c919a"
+  },
+  {
+    "pair_index": 59,
+    "sample_id": "OSdataset/256/val/152",
+    "path": "per_slot_metrics/0059.npz",
+    "sha256": "3d1c73f5e2396508fa42b8b56e6042a9564841a5b00c5b0e1ad2bfcaeb11fea7"
+  },
+  {
+    "pair_index": 60,
+    "sample_id": "OSdataset/256/val/153",
+    "path": "per_slot_metrics/0060.npz",
+    "sha256": "222a580aa79097f0468d7eeb35f9c4b12846dbbeda55b0db5c907a427754ab31"
+  },
+  {
+    "pair_index": 61,
+    "sample_id": "OSdataset/256/val/154",
+    "path": "per_slot_metrics/0061.npz",
+    "sha256": "31d094cee67bfb2109e582b3b6ffa5cb816726368fc7c7994e5a7cf4e7831de1"
+  },
+  {
+    "pair_index": 62,
+    "sample_id": "OSdataset/256/val/155",
+    "path": "per_slot_metrics/0062.npz",
+    "sha256": "d09c38bae58b4801a707139c9cb15345cc4a69ae1fc54d55ed3a569406790421"
+  },
+  {
+    "pair_index": 63,
+    "sample_id": "OSdataset/256/val/156",
+    "path": "per_slot_metrics/0063.npz",
+    "sha256": "5958cc69d36b55df255891a53ca8249b7d07d78eef31caf021752d9acd250b73"
+  },
+  {
+    "pair_index": 64,
+    "sample_id": "OSdataset/256/val/157",
+    "path": "per_slot_metrics/0064.npz",
+    "sha256": "8e203846688e90c316cc969f08759eff2d222712952357907b84128cfd4eabd9"
+  },
+  {
+    "pair_index": 65,
+    "sample_id": "OSdataset/256/val/158",
+    "path": "per_slot_metrics/0065.npz",
+    "sha256": "e5d3c9225e0a4307891a774020fa20282dfbb2c0768bd8c6e20082c167f32100"
+  },
+  {
+    "pair_index": 66,
+    "sample_id": "OSdataset/256/val/159",
+    "path": "per_slot_metrics/0066.npz",
+    "sha256": "f65be850ab5772c3cf55b53ff2ecfc8256050440b0bac6edf41c9ee2beac2e01"
+  },
+  {
+    "pair_index": 67,
+    "sample_id": "OSdataset/256/val/16",
+    "path": "per_slot_metrics/0067.npz",
+    "sha256": "4ee3f3def805f0fef37f2784f04b88ec570ba199546fb7e96e4c194e3c8876c6"
+  },
+  {
+    "pair_index": 68,
+    "sample_id": "OSdataset/256/val/160",
+    "path": "per_slot_metrics/0068.npz",
+    "sha256": "a0d4e8b1fb4bfd71b0a300c63f78a756c0f15e4eb6f9c84e21d04f590507d7a8"
+  },
+  {
+    "pair_index": 69,
+    "sample_id": "OSdataset/256/val/161",
+    "path": "per_slot_metrics/0069.npz",
+    "sha256": "e7fed3d5bbdf29078f6c96181f2035b38acbe6f1b63d545c220faf0d56283531"
+  },
+  {
+    "pair_index": 70,
+    "sample_id": "OSdataset/256/val/162",
+    "path": "per_slot_metrics/0070.npz",
+    "sha256": "a3c5781374d5fdcf2419b0db737f4bfecb27995d6aeaba7ecc0917b843f13e24"
+  },
+  {
+    "pair_index": 71,
+    "sample_id": "OSdataset/256/val/163",
+    "path": "per_slot_metrics/0071.npz",
+    "sha256": "4b359f9d407bee0339a14112ad457fd755f270f8c6221f9909b88fecbbe25a93"
+  },
+  {
+    "pair_index": 72,
+    "sample_id": "OSdataset/256/val/164",
+    "path": "per_slot_metrics/0072.npz",
+    "sha256": "46f76ad27372bcc394712fb98a98e8cb628f25421f6e6a62a8f3abe5947ba3ba"
+  },
+  {
+    "pair_index": 73,
+    "sample_id": "OSdataset/256/val/165",
+    "path": "per_slot_metrics/0073.npz",
+    "sha256": "e6e869188fe693329ff0941d93eb00181b9162a9adf0685748a6ae19d81b592c"
+  },
+  {
+    "pair_index": 74,
+    "sample_id": "OSdataset/256/val/166",
+    "path": "per_slot_metrics/0074.npz",
+    "sha256": "711c9cc4b4a818edacb450e284aa9a489b713e01d082351861c5de9af04a4462"
+  },
+  {
+    "pair_index": 75,
+    "sample_id": "OSdataset/256/val/167",
+    "path": "per_slot_metrics/0075.npz",
+    "sha256": "5415f011871e6b400fa3ff9cade61ff29d3d01b2b751cae6578f17dedcb56806"
+  },
+  {
+    "pair_index": 76,
+    "sample_id": "OSdataset/256/val/168",
+    "path": "per_slot_metrics/0076.npz",
+    "sha256": "c23bf56a121d55c65e2f32215bf806762f58bff827e48d9a31b56020c2914e32"
+  },
+  {
+    "pair_index": 77,
+    "sample_id": "OSdataset/256/val/169",
+    "path": "per_slot_metrics/0077.npz",
+    "sha256": "d0b15383a1a8fd4177c5859336a22c153eca64b1400d7e6f1e64cc308f847804"
+  },
+  {
+    "pair_index": 78,
+    "sample_id": "OSdataset/256/val/17",
+    "path": "per_slot_metrics/0078.npz",
+    "sha256": "d5c896be65bcd93e94995500fcbffd75d9eedd2304b968bd37f9df5e4165aa11"
+  },
+  {
+    "pair_index": 79,
+    "sample_id": "OSdataset/256/val/170",
+    "path": "per_slot_metrics/0079.npz",
+    "sha256": "a19b5e6f3da70656c0544be32bf8b41327e33c4ded0a6549f31f89efd42c7670"
+  },
+  {
+    "pair_index": 80,
+    "sample_id": "OSdataset/256/val/171",
+    "path": "per_slot_metrics/0080.npz",
+    "sha256": "83cff2d3934a04f1e5e891e0d6a655a2a3b8638cbf7f44c65ef59e9133ddb5d7"
+  },
+  {
+    "pair_index": 81,
+    "sample_id": "OSdataset/256/val/172",
+    "path": "per_slot_metrics/0081.npz",
+    "sha256": "8b7b30b7989e97eae3a876e042dee6af1ca953907e535f7c295b1714993f8016"
+  },
+  {
+    "pair_index": 82,
+    "sample_id": "OSdataset/256/val/173",
+    "path": "per_slot_metrics/0082.npz",
+    "sha256": "a937bfbb1c288f2da166709c622b26f110866b970dd49be904ff21c5e3efdd28"
+  },
+  {
+    "pair_index": 83,
+    "sample_id": "OSdataset/256/val/174",
+    "path": "per_slot_metrics/0083.npz",
+    "sha256": "3fa226fe0c00d5ba35e15187c3ec722606162db5a59298775220634a12992330"
+  },
+  {
+    "pair_index": 84,
+    "sample_id": "OSdataset/256/val/175",
+    "path": "per_slot_metrics/0084.npz",
+    "sha256": "d6c9978d964525ab07fb773073570a18a14b9e58e7766a12dee544e529b81d8e"
+  },
+  {
+    "pair_index": 85,
+    "sample_id": "OSdataset/256/val/176",
+    "path": "per_slot_metrics/0085.npz",
+    "sha256": "e925c2efd062c00496164c03c28baffa02da5b959f1693626167d36e3bd4cd80"
+  },
+  {
+    "pair_index": 86,
+    "sample_id": "OSdataset/256/val/177",
+    "path": "per_slot_metrics/0086.npz",
+    "sha256": "88295c0002cc63a76e7a898ee2c40498682abb72e9c94ae51e0bc2e07ab5a15c"
+  },
+  {
+    "pair_index": 87,
+    "sample_id": "OSdataset/256/val/178",
+    "path": "per_slot_metrics/0087.npz",
+    "sha256": "d16030cdbcaa75f517460cb5286c0cc9022e6b2dd3c046f02bcec91359418f4e"
+  },
+  {
+    "pair_index": 88,
+    "sample_id": "OSdataset/256/val/179",
+    "path": "per_slot_metrics/0088.npz",
+    "sha256": "04645854d0329585f76517a7f946fa1503a97b5936faeea03eba564f5d9fb5af"
+  },
+  {
+    "pair_index": 89,
+    "sample_id": "OSdataset/256/val/18",
+    "path": "per_slot_metrics/0089.npz",
+    "sha256": "d5485b0e76d55336ff69bb0784b3e308d00046f473a0d6d6f0bec5642c9df952"
+  },
+  {
+    "pair_index": 90,
+    "sample_id": "OSdataset/256/val/180",
+    "path": "per_slot_metrics/0090.npz",
+    "sha256": "2e87abd358d7d32c9b34f642fcb8cc7721a18181b4bbe64f5dc4eaa0d507ffbb"
+  },
+  {
+    "pair_index": 91,
+    "sample_id": "OSdataset/256/val/181",
+    "path": "per_slot_metrics/0091.npz",
+    "sha256": "6c078743356f9d4364c49b411ff2cc5e29c1d2f6ce48cf86597de064d976fd66"
+  },
+  {
+    "pair_index": 92,
+    "sample_id": "OSdataset/256/val/182",
+    "path": "per_slot_metrics/0092.npz",
+    "sha256": "00a1069d5ab1b75530ad85bebbe41ab6991ee7e885058a01edbe069d0be525d6"
+  },
+  {
+    "pair_index": 93,
+    "sample_id": "OSdataset/256/val/183",
+    "path": "per_slot_metrics/0093.npz",
+    "sha256": "18560bb1519103cdd418072ec90ff09553dea055d47317e44922d26da8d71b5f"
+  },
+  {
+    "pair_index": 94,
+    "sample_id": "OSdataset/256/val/184",
+    "path": "per_slot_metrics/0094.npz",
+    "sha256": "624879c43af9ef402745ad7bf908dbcbc7d6a5fc913b23d8844bf48c9ba71624"
+  },
+  {
+    "pair_index": 95,
+    "sample_id": "OSdataset/256/val/185",
+    "path": "per_slot_metrics/0095.npz",
+    "sha256": "02e9995f4a0d7f2e256886f07808f04d6226d02ce4007691db3366cb1c0e6657"
+  },
+  {
+    "pair_index": 96,
+    "sample_id": "OSdataset/256/val/186",
+    "path": "per_slot_metrics/0096.npz",
+    "sha256": "2fab0eec3cebc9bc311221cb9989d78d365796dba3df354e45f2d48a613b260a"
+  },
+  {
+    "pair_index": 97,
+    "sample_id": "OSdataset/256/val/187",
+    "path": "per_slot_metrics/0097.npz",
+    "sha256": "4150d50e2aaf61b879ef43d90e30abef48c9a6d47d477039f05a066efd310bd3"
+  },
+  {
+    "pair_index": 98,
+    "sample_id": "OSdataset/256/val/188",
+    "path": "per_slot_metrics/0098.npz",
+    "sha256": "0b0b81a0f22d58def4d388a7cd22da49384240795dc05686fd617f9bf103a59b"
+  },
+  {
+    "pair_index": 99,
+    "sample_id": "OSdataset/256/val/189",
+    "path": "per_slot_metrics/0099.npz",
+    "sha256": "611e408208e82d93d457b99a46b5be346966d64f0090a256b9ce36bda00f365d"
+  },
+  {
+    "pair_index": 100,
+    "sample_id": "OSdataset/256/val/19",
+    "path": "per_slot_metrics/0100.npz",
+    "sha256": "c812e386533fa8d0515d3c6eb6685436ea7016a59bb2a02e541362032c7a1d13"
+  },
+  {
+    "pair_index": 101,
+    "sample_id": "OSdataset/256/val/190",
+    "path": "per_slot_metrics/0101.npz",
+    "sha256": "fc2edbb5d1b4d78c04d6ae8e07fd9bd48a3948a560ad1110e9edd115911fdb5d"
+  },
+  {
+    "pair_index": 102,
+    "sample_id": "OSdataset/256/val/191",
+    "path": "per_slot_metrics/0102.npz",
+    "sha256": "e42c3b99c36d2b82231077d0f75f0598c4e6e349471e2484b801141a32ebc9cd"
+  },
+  {
+    "pair_index": 103,
+    "sample_id": "OSdataset/256/val/192",
+    "path": "per_slot_metrics/0103.npz",
+    "sha256": "544166ce9a64fe69de19840e9150ecb4cf491acfaf6aac788429a9f67038d03d"
+  },
+  {
+    "pair_index": 104,
+    "sample_id": "OSdataset/256/val/193",
+    "path": "per_slot_metrics/0104.npz",
+    "sha256": "b64721fdb243a62f5b85921f7d70b0ba929342e002e67a2893e2eca9de318f7f"
+  },
+  {
+    "pair_index": 105,
+    "sample_id": "OSdataset/256/val/194",
+    "path": "per_slot_metrics/0105.npz",
+    "sha256": "a41d03bbcf5998ef2c66958828ad352e3e361a8beb5710f6551c1387cbd5b357"
+  },
+  {
+    "pair_index": 106,
+    "sample_id": "OSdataset/256/val/195",
+    "path": "per_slot_metrics/0106.npz",
+    "sha256": "97c2436c076c0f8664a73dda575835f7a723b62692a4ec4c27b03999eda74998"
+  },
+  {
+    "pair_index": 107,
+    "sample_id": "OSdataset/256/val/196",
+    "path": "per_slot_metrics/0107.npz",
+    "sha256": "e004ff5c22ddefbe22dde48dd16afe7a34c982ec9caf7d4af25777ff17d88492"
+  },
+  {
+    "pair_index": 108,
+    "sample_id": "OSdataset/256/val/197",
+    "path": "per_slot_metrics/0108.npz",
+    "sha256": "5bb98c6fe4c012b394b480c0db9179213ab7a4b4b03e458cf434849f73ff5cb6"
+  },
+  {
+    "pair_index": 109,
+    "sample_id": "OSdataset/256/val/198",
+    "path": "per_slot_metrics/0109.npz",
+    "sha256": "48cd212c697b411e472a2fdf23cd2a664258b5cd3f83b1a774ac4a795ea345ce"
+  },
+  {
+    "pair_index": 110,
+    "sample_id": "OSdataset/256/val/199",
+    "path": "per_slot_metrics/0110.npz",
+    "sha256": "c9121b89a1a72b9c4e5018214c8431ca2456819f301455bccfc9576081076092"
+  },
+  {
+    "pair_index": 111,
+    "sample_id": "OSdataset/256/val/2",
+    "path": "per_slot_metrics/0111.npz",
+    "sha256": "873f2c1a105df06d8c3f5eddce76efd2fba836c5b24d3bc87becab10b4b30218"
+  },
+  {
+    "pair_index": 112,
+    "sample_id": "OSdataset/256/val/20",
+    "path": "per_slot_metrics/0112.npz",
+    "sha256": "31511ff2f704f21e3f0a714319f171ff833808b1abc702045e4ca168f9c6013c"
+  },
+  {
+    "pair_index": 113,
+    "sample_id": "OSdataset/256/val/200",
+    "path": "per_slot_metrics/0113.npz",
+    "sha256": "7d711817f35ca7c179dd102344387076fdf968b36fef2f54b9077a8568af1e31"
+  },
+  {
+    "pair_index": 114,
+    "sample_id": "OSdataset/256/val/201",
+    "path": "per_slot_metrics/0114.npz",
+    "sha256": "c7579b9addae2cb1a7c073a674eb27d3d4324deeb61bed2ba97c4822121474ec"
+  },
+  {
+    "pair_index": 115,
+    "sample_id": "OSdataset/256/val/202",
+    "path": "per_slot_metrics/0115.npz",
+    "sha256": "e5c11d1e08c188129644e2e29d793a9d2d26be5631233597633f86c135012127"
+  },
+  {
+    "pair_index": 116,
+    "sample_id": "OSdataset/256/val/203",
+    "path": "per_slot_metrics/0116.npz",
+    "sha256": "410914f506c871c90698bb7b29f4d2272a8a5849a9fc704a7c0c7d1486fd87c6"
+  },
+  {
+    "pair_index": 117,
+    "sample_id": "OSdataset/256/val/204",
+    "path": "per_slot_metrics/0117.npz",
+    "sha256": "63dbbb0c35a5f15b7f859b4eb3884504e644dae0cca51eb9eded514377c93a2a"
+  },
+  {
+    "pair_index": 118,
+    "sample_id": "OSdataset/256/val/205",
+    "path": "per_slot_metrics/0118.npz",
+    "sha256": "c00b355ed7c058213cd0b6a87ceda2793964fb427bc0956335fbfcdb3afe044e"
+  },
+  {
+    "pair_index": 119,
+    "sample_id": "OSdataset/256/val/206",
+    "path": "per_slot_metrics/0119.npz",
+    "sha256": "606e562de53108a1d9d3b45c59f93fab9c786b15c5fb7d8042bcb1bca353fab6"
+  },
+  {
+    "pair_index": 120,
+    "sample_id": "OSdataset/256/val/207",
+    "path": "per_slot_metrics/0120.npz",
+    "sha256": "4727d040e3d09c1e13178be97abbae05e5cfdd3664e44aef1bb8daf0277fc2a7"
+  },
+  {
+    "pair_index": 121,
+    "sample_id": "OSdataset/256/val/208",
+    "path": "per_slot_metrics/0121.npz",
+    "sha256": "07f9586b997adb1b67c9d09f5799deacc97f3408af3eee6812e584892e6dfede"
+  },
+  {
+    "pair_index": 122,
+    "sample_id": "OSdataset/256/val/209",
+    "path": "per_slot_metrics/0122.npz",
+    "sha256": "37241c81d9053f61ecbb85b309c2790263f89c17f9b5e983029994703eb5e10b"
+  },
+  {
+    "pair_index": 123,
+    "sample_id": "OSdataset/256/val/21",
+    "path": "per_slot_metrics/0123.npz",
+    "sha256": "3101b6d805aec4afd1f1dec7667efbc3202fa7ee2954dab8eb215adaa4475ca1"
+  },
+  {
+    "pair_index": 124,
+    "sample_id": "OSdataset/256/val/210",
+    "path": "per_slot_metrics/0124.npz",
+    "sha256": "a2599c4ec6ef339206a961138bc0873e545510a470873213a36f9572ced67d22"
+  },
+  {
+    "pair_index": 125,
+    "sample_id": "OSdataset/256/val/211",
+    "path": "per_slot_metrics/0125.npz",
+    "sha256": "efc9371b099130f451cd039c231dbd10c267f9ae9b02dcd2e5670dd9d4d9c53f"
+  },
+  {
+    "pair_index": 126,
+    "sample_id": "OSdataset/256/val/212",
+    "path": "per_slot_metrics/0126.npz",
+    "sha256": "d739b721e307a832470aff7e4a4bad17c5b717931fb9ee4bfd3f922cdf0eb760"
+  },
+  {
+    "pair_index": 127,
+    "sample_id": "OSdataset/256/val/213",
+    "path": "per_slot_metrics/0127.npz",
+    "sha256": "b8ccbaa5a456a92e7a187fdd0e6002909333fe28e3c331b359ed7411870b7baf"
+  },
+  {
+    "pair_index": 128,
+    "sample_id": "OSdataset/256/val/214",
+    "path": "per_slot_metrics/0128.npz",
+    "sha256": "4d403ed97887a89ca7c88edfef05101a110b468f2c0d6988c722419f6fff122a"
+  },
+  {
+    "pair_index": 129,
+    "sample_id": "OSdataset/256/val/215",
+    "path": "per_slot_metrics/0129.npz",
+    "sha256": "d7ff1e5500857177f566f06e83765d882e732b13806362517856bbd6857a58d8"
+  },
+  {
+    "pair_index": 130,
+    "sample_id": "OSdataset/256/val/216",
+    "path": "per_slot_metrics/0130.npz",
+    "sha256": "798fa6a1a46d96a493bf632a7525bcff4f5a83728913a8ab8f6556f1744cf7ba"
+  },
+  {
+    "pair_index": 131,
+    "sample_id": "OSdataset/256/val/217",
+    "path": "per_slot_metrics/0131.npz",
+    "sha256": "8c7fe051485f6fc22f346888a91a94990014bd75da28df309eb1dcd0fdd4e319"
+  },
+  {
+    "pair_index": 132,
+    "sample_id": "OSdataset/256/val/218",
+    "path": "per_slot_metrics/0132.npz",
+    "sha256": "56eda0df16fafefd6638f76ce88e78ba8f32f20645957484716d998706ee74c8"
+  },
+  {
+    "pair_index": 133,
+    "sample_id": "OSdataset/256/val/219",
+    "path": "per_slot_metrics/0133.npz",
+    "sha256": "ca105f7cd11f3e8a4178aa5cd1f49d3eb80acfa6447c02cc3d6518dc474b31b7"
+  },
+  {
+    "pair_index": 134,
+    "sample_id": "OSdataset/256/val/22",
+    "path": "per_slot_metrics/0134.npz",
+    "sha256": "b7f2cccd4849d5a71af35f291e3366dbf4f9a7fbd2821c79da4b193faaa260fc"
+  },
+  {
+    "pair_index": 135,
+    "sample_id": "OSdataset/256/val/220",
+    "path": "per_slot_metrics/0135.npz",
+    "sha256": "c035c1f9e281d7e4db729080f57d48deee450068a14568e098eab19ef33a4919"
+  },
+  {
+    "pair_index": 136,
+    "sample_id": "OSdataset/256/val/221",
+    "path": "per_slot_metrics/0136.npz",
+    "sha256": "c2c8d7a0c8dc9ed43d33568896e6780868ffee2deb2bc774a3003c62d70f5a7d"
+  },
+  {
+    "pair_index": 137,
+    "sample_id": "OSdataset/256/val/222",
+    "path": "per_slot_metrics/0137.npz",
+    "sha256": "cb1601e22f542cdf5d036d8c7f32f2af8402b6aab2dda15b4ca9cff30fa117cd"
+  },
+  {
+    "pair_index": 138,
+    "sample_id": "OSdataset/256/val/223",
+    "path": "per_slot_metrics/0138.npz",
+    "sha256": "8e30214322278668f53bb75993c13205c8c6ceb96d6620756e338b9ff40cb713"
+  },
+  {
+    "pair_index": 139,
+    "sample_id": "OSdataset/256/val/224",
+    "path": "per_slot_metrics/0139.npz",
+    "sha256": "694d63aafac924ace77803670c3204ad936d0a29b830d2e723510259c68c2817"
+  },
+  {
+    "pair_index": 140,
+    "sample_id": "OSdataset/256/val/225",
+    "path": "per_slot_metrics/0140.npz",
+    "sha256": "323dbb5309ccf574e1c9faa1d69fc32b62ca188cd409e79f675c0269887417a2"
+  },
+  {
+    "pair_index": 141,
+    "sample_id": "OSdataset/256/val/226",
+    "path": "per_slot_metrics/0141.npz",
+    "sha256": "42dac38e6dc2dce7dfe4f3317d68d46192e747cccf61defd3567c21a6b7bacaf"
+  },
+  {
+    "pair_index": 142,
+    "sample_id": "OSdataset/256/val/227",
+    "path": "per_slot_metrics/0142.npz",
+    "sha256": "1e11d208e9d4b9e51fb33edff41059d44c3ffefc8f85ea1787db9aa330b3cf97"
+  },
+  {
+    "pair_index": 143,
+    "sample_id": "OSdataset/256/val/228",
+    "path": "per_slot_metrics/0143.npz",
+    "sha256": "e5ecafb493b9cb4f2d18b07a8645abb81c9162553afc7da6e80655ce23688bad"
+  },
+  {
+    "pair_index": 144,
+    "sample_id": "OSdataset/256/val/229",
+    "path": "per_slot_metrics/0144.npz",
+    "sha256": "c3075cceb1ed98c88c28db05a88386ef85b89dc09420e255ec9340c882a65833"
+  },
+  {
+    "pair_index": 145,
+    "sample_id": "OSdataset/256/val/23",
+    "path": "per_slot_metrics/0145.npz",
+    "sha256": "e213136a16520eefcff49ab2920fc3830639426a5aa27d60fec232756cc6e7c6"
+  },
+  {
+    "pair_index": 146,
+    "sample_id": "OSdataset/256/val/230",
+    "path": "per_slot_metrics/0146.npz",
+    "sha256": "a79e50d089eeda482d7e0d2b38bcbbeea995352bb3f7aff5e9f0aabc57d036b6"
+  },
+  {
+    "pair_index": 147,
+    "sample_id": "OSdataset/256/val/231",
+    "path": "per_slot_metrics/0147.npz",
+    "sha256": "2554bc411b1f45efbb7d0ff2767128e43e38ed2d382c4e02a3e7995354532151"
+  },
+  {
+    "pair_index": 148,
+    "sample_id": "OSdataset/256/val/232",
+    "path": "per_slot_metrics/0148.npz",
+    "sha256": "375d171933d55cb911053e029d85d8691454f4d41c151bf821c0155b13400f06"
+  },
+  {
+    "pair_index": 149,
+    "sample_id": "OSdataset/256/val/233",
+    "path": "per_slot_metrics/0149.npz",
+    "sha256": "79e8cd83dec7cfaebdbb34380a65e8d83d12b67daa085d759bdb25b4b90bd114"
+  },
+  {
+    "pair_index": 150,
+    "sample_id": "OSdataset/256/val/234",
+    "path": "per_slot_metrics/0150.npz",
+    "sha256": "68bc0070631aa3ee1f5e90cb609d5e63f9c74e5248242ea4f0986169ab25d199"
+  },
+  {
+    "pair_index": 151,
+    "sample_id": "OSdataset/256/val/235",
+    "path": "per_slot_metrics/0151.npz",
+    "sha256": "7c0369d971384424c653407a8b9d2ba614440d293b82ed934da94fdb9fb57f45"
+  },
+  {
+    "pair_index": 152,
+    "sample_id": "OSdataset/256/val/236",
+    "path": "per_slot_metrics/0152.npz",
+    "sha256": "7d0abb5d2187cc2f690fed32de60209363988434f62ad7ef46db7697044948c6"
+  },
+  {
+    "pair_index": 153,
+    "sample_id": "OSdataset/256/val/237",
+    "path": "per_slot_metrics/0153.npz",
+    "sha256": "614e13e78ea7186aa641c9001974a70cbaac321400f616fcd6d5292063ce75b1"
+  },
+  {
+    "pair_index": 154,
+    "sample_id": "OSdataset/256/val/238",
+    "path": "per_slot_metrics/0154.npz",
+    "sha256": "96f89ada13e6768e9042a4d506273bc9d5b2ac5dd9ab8f897bff8fb007b3d80c"
+  },
+  {
+    "pair_index": 155,
+    "sample_id": "OSdataset/256/val/239",
+    "path": "per_slot_metrics/0155.npz",
+    "sha256": "932df0737f2b4db8d2d534073cd627d28c166eca9b210b2e370eebc6ecae2df4"
+  },
+  {
+    "pair_index": 156,
+    "sample_id": "OSdataset/256/val/24",
+    "path": "per_slot_metrics/0156.npz",
+    "sha256": "ec16513e324d2c81e0fabb3af0c45ce64372790d0e1e10339c97b411631a00a0"
+  },
+  {
+    "pair_index": 157,
+    "sample_id": "OSdataset/256/val/240",
+    "path": "per_slot_metrics/0157.npz",
+    "sha256": "0d060d7970d0bd8fdeab9364da8ae4fb11fd9f92973fbf2cda4982fdbb028166"
+  },
+  {
+    "pair_index": 158,
+    "sample_id": "OSdataset/256/val/241",
+    "path": "per_slot_metrics/0158.npz",
+    "sha256": "0de18387387eba4221c103f99966fe23c0507bc79b8b080d8e826d42cdb72d07"
+  },
+  {
+    "pair_index": 159,
+    "sample_id": "OSdataset/256/val/242",
+    "path": "per_slot_metrics/0159.npz",
+    "sha256": "231abc48b72ca47771cb0c916be2272dc41b2c7e038d599e4579d05e87c0878a"
+  },
+  {
+    "pair_index": 160,
+    "sample_id": "OSdataset/256/val/243",
+    "path": "per_slot_metrics/0160.npz",
+    "sha256": "87b2b61767b549e6775502ed7778d45e85d796ddd13c8c58288c86ef5ee003d3"
+  },
+  {
+    "pair_index": 161,
+    "sample_id": "OSdataset/256/val/244",
+    "path": "per_slot_metrics/0161.npz",
+    "sha256": "42f04d9f1e52f5c38cccf95d5918c9b09695afd632332b475d3d3e2812574c6b"
+  },
+  {
+    "pair_index": 162,
+    "sample_id": "OSdataset/256/val/245",
+    "path": "per_slot_metrics/0162.npz",
+    "sha256": "90484066ae96de704154fef849ea08a5083f7075e0dcc08d313bbe0e825e7264"
+  },
+  {
+    "pair_index": 163,
+    "sample_id": "OSdataset/256/val/246",
+    "path": "per_slot_metrics/0163.npz",
+    "sha256": "a76c15bead7e18e56bb60e1d52fa987b3d8dbdce942fb8c95e2b055edfd685cf"
+  },
+  {
+    "pair_index": 164,
+    "sample_id": "OSdataset/256/val/247",
+    "path": "per_slot_metrics/0164.npz",
+    "sha256": "a6e9b8fbdc29efe1286f6dac1f102268388180a3529643eb82522f8f004ce288"
+  },
+  {
+    "pair_index": 165,
+    "sample_id": "OSdataset/256/val/248",
+    "path": "per_slot_metrics/0165.npz",
+    "sha256": "9b4afd29ac5b1f0036cd6039e886c0ee42c46bd0414cd759f08fc67f382983be"
+  },
+  {
+    "pair_index": 166,
+    "sample_id": "OSdataset/256/val/249",
+    "path": "per_slot_metrics/0166.npz",
+    "sha256": "15cc90782d3615a7519fc2853566ba7b43cf047485165eae75ea4c39a157097a"
+  },
+  {
+    "pair_index": 167,
+    "sample_id": "OSdataset/256/val/25",
+    "path": "per_slot_metrics/0167.npz",
+    "sha256": "2b682aed788df30ce63623825c20358cb1741fe856902cf46040a79183cb66b8"
+  },
+  {
+    "pair_index": 168,
+    "sample_id": "OSdataset/256/val/250",
+    "path": "per_slot_metrics/0168.npz",
+    "sha256": "393100329ef766a4469edbf3eb1a628a9d189c2cafc4a5adf74a8b29f99be7c1"
+  },
+  {
+    "pair_index": 169,
+    "sample_id": "OSdataset/256/val/251",
+    "path": "per_slot_metrics/0169.npz",
+    "sha256": "bdc15733fc597f3aa871f4ed5ce416a7e246ead8396667e9970d566c586f8b55"
+  },
+  {
+    "pair_index": 170,
+    "sample_id": "OSdataset/256/val/252",
+    "path": "per_slot_metrics/0170.npz",
+    "sha256": "3a26b79c80e437c48cc9801ce4f1a503337e42f8c41468921f13c4727eb006b3"
+  },
+  {
+    "pair_index": 171,
+    "sample_id": "OSdataset/256/val/253",
+    "path": "per_slot_metrics/0171.npz",
+    "sha256": "83f73c9a44e2f61cb9bb5e0e49f5940d302ff1a3a987d42be8d227c32aa814d3"
+  },
+  {
+    "pair_index": 172,
+    "sample_id": "OSdataset/256/val/254",
+    "path": "per_slot_metrics/0172.npz",
+    "sha256": "949f1d68cf125f12bb96316b06dd4644d66a03fca75b93c6158442d308b2ecb7"
+  },
+  {
+    "pair_index": 173,
+    "sample_id": "OSdataset/256/val/255",
+    "path": "per_slot_metrics/0173.npz",
+    "sha256": "c583bbfabec23f677b43925a2049cba69e9c76e458f7d4a82df75fa9b62a988f"
+  },
+  {
+    "pair_index": 174,
+    "sample_id": "OSdataset/256/val/256",
+    "path": "per_slot_metrics/0174.npz",
+    "sha256": "892467deb9e8571c5f7c3ad489bca913dcd1517ba221dcb243f247234093a3fc"
+  },
+  {
+    "pair_index": 175,
+    "sample_id": "OSdataset/256/val/257",
+    "path": "per_slot_metrics/0175.npz",
+    "sha256": "02319e1b051676b4e567d41a1f1ef6f19ecb5a672c93d865bca0bb744f165643"
+  },
+  {
+    "pair_index": 176,
+    "sample_id": "OSdataset/256/val/258",
+    "path": "per_slot_metrics/0176.npz",
+    "sha256": "91e8dd88849abe8fbd69c719cf9eb257719c55558d3213eaace45988e9f233ff"
+  },
+  {
+    "pair_index": 177,
+    "sample_id": "OSdataset/256/val/259",
+    "path": "per_slot_metrics/0177.npz",
+    "sha256": "16fe67a2b2a126c531fb1b103877f00fe0f6246ba2bc5cb172be3eb841cfbf16"
+  },
+  {
+    "pair_index": 178,
+    "sample_id": "OSdataset/256/val/26",
+    "path": "per_slot_metrics/0178.npz",
+    "sha256": "0966b1fc1d75f297cbfa16cbb58563a4acc362f0827c7f77de25fe729edc73c9"
+  },
+  {
+    "pair_index": 179,
+    "sample_id": "OSdataset/256/val/260",
+    "path": "per_slot_metrics/0179.npz",
+    "sha256": "d416e494d08db79bef57d6fe5fcc2b6196a91b3348488e854631f7212725916e"
+  },
+  {
+    "pair_index": 180,
+    "sample_id": "OSdataset/256/val/261",
+    "path": "per_slot_metrics/0180.npz",
+    "sha256": "c4a681f7953f8a83346a5e3ced52f1692bb28c550b14fc70455510b4f0089080"
+  },
+  {
+    "pair_index": 181,
+    "sample_id": "OSdataset/256/val/262",
+    "path": "per_slot_metrics/0181.npz",
+    "sha256": "c3c12a8da532c4ca13d4170b795c78b29f2fe5d71b17ae592ec78eb204749877"
+  },
+  {
+    "pair_index": 182,
+    "sample_id": "OSdataset/256/val/263",
+    "path": "per_slot_metrics/0182.npz",
+    "sha256": "595694e14384b76ca124210e1af5df42cf64969111553b422b067caaaea863fe"
+  },
+  {
+    "pair_index": 183,
+    "sample_id": "OSdataset/256/val/264",
+    "path": "per_slot_metrics/0183.npz",
+    "sha256": "baa1f1f2451cc06d41b740d47ed2706127ea4ea64704b23a5863c216440e18bd"
+  },
+  {
+    "pair_index": 184,
+    "sample_id": "OSdataset/256/val/265",
+    "path": "per_slot_metrics/0184.npz",
+    "sha256": "a1cb3927205877c4e955649e229ddbd67c3a10e4a91a9b7fa3199a7965c6c97d"
+  },
+  {
+    "pair_index": 185,
+    "sample_id": "OSdataset/256/val/266",
+    "path": "per_slot_metrics/0185.npz",
+    "sha256": "9f28b7a7123544e693de08465302211acc89fd4e689040436215b569b7e8040a"
+  },
+  {
+    "pair_index": 186,
+    "sample_id": "OSdataset/256/val/267",
+    "path": "per_slot_metrics/0186.npz",
+    "sha256": "f465dc15f5f37fd3130c2bfca19155c61ed5cc6c8c00808ed689cadfca509156"
+  },
+  {
+    "pair_index": 187,
+    "sample_id": "OSdataset/256/val/268",
+    "path": "per_slot_metrics/0187.npz",
+    "sha256": "f553406c5c401ae03b818b6915729687febcdeaaf682d8d4c20bdd4c933bc2b7"
+  },
+  {
+    "pair_index": 188,
+    "sample_id": "OSdataset/256/val/269",
+    "path": "per_slot_metrics/0188.npz",
+    "sha256": "82f2f97e9a1e6b0834a5a04bf050104235faf369d8b0384c92172f6631378199"
+  },
+  {
+    "pair_index": 189,
+    "sample_id": "OSdataset/256/val/27",
+    "path": "per_slot_metrics/0189.npz",
+    "sha256": "29ec16dbbf1f2ee509d7ffbedf2ca6cd54ec45ac3d4428f90141b67b0651e83a"
+  },
+  {
+    "pair_index": 190,
+    "sample_id": "OSdataset/256/val/270",
+    "path": "per_slot_metrics/0190.npz",
+    "sha256": "8948d9df9c6f2f16ce28da267fdfdee3d1fdcf273c6bb774a35227ed7a699f68"
+  },
+  {
+    "pair_index": 191,
+    "sample_id": "OSdataset/256/val/271",
+    "path": "per_slot_metrics/0191.npz",
+    "sha256": "fb65e604325f2bf403f30b4b398f8fbacb344acd21aada977e3cd7bfaa5007a0"
+  },
+  {
+    "pair_index": 192,
+    "sample_id": "OSdataset/256/val/272",
+    "path": "per_slot_metrics/0192.npz",
+    "sha256": "8ae999b9b83c4b5dee357a248a8201f2b2b5dab703b17811d4c369b8483092c0"
+  },
+  {
+    "pair_index": 193,
+    "sample_id": "OSdataset/256/val/273",
+    "path": "per_slot_metrics/0193.npz",
+    "sha256": "9df077f76107bfbfd7a267735f1d4b0214a6ea099ed5e668c9d2b646a7aa3ca4"
+  },
+  {
+    "pair_index": 194,
+    "sample_id": "OSdataset/256/val/274",
+    "path": "per_slot_metrics/0194.npz",
+    "sha256": "7146e196274b825d21dff91a627fdcdb7c4cdaff8be0c820857f7be0d964f93b"
+  },
+  {
+    "pair_index": 195,
+    "sample_id": "OSdataset/256/val/275",
+    "path": "per_slot_metrics/0195.npz",
+    "sha256": "ca931c26d8c8448628a02263627d5a66b22708f9cf1af1b883c7922906618dfa"
+  },
+  {
+    "pair_index": 196,
+    "sample_id": "OSdataset/256/val/276",
+    "path": "per_slot_metrics/0196.npz",
+    "sha256": "29337f0615ba90146834a2812af351e53612b1a57d4145c8cde0466daf0a5270"
+  },
+  {
+    "pair_index": 197,
+    "sample_id": "OSdataset/256/val/277",
+    "path": "per_slot_metrics/0197.npz",
+    "sha256": "5b8acdf79cf9e904b449a67b1de8c7005408eb09374bfba054d574e5a369a2d9"
+  },
+  {
+    "pair_index": 198,
+    "sample_id": "OSdataset/256/val/278",
+    "path": "per_slot_metrics/0198.npz",
+    "sha256": "92e4741280177b275a5db6e0534068dcc2514eb1376f9734606fa65058ad2da4"
+  },
+  {
+    "pair_index": 199,
+    "sample_id": "OSdataset/256/val/279",
+    "path": "per_slot_metrics/0199.npz",
+    "sha256": "e137d826221400d00d001a0a8b410139701a93ada0598023fee8babaf4d184dc"
+  },
+  {
+    "pair_index": 200,
+    "sample_id": "OSdataset/256/val/28",
+    "path": "per_slot_metrics/0200.npz",
+    "sha256": "38170831842da8b704c8fdc00f0c4c564854fa3e5201b0eb2ad54e148e40f532"
+  },
+  {
+    "pair_index": 201,
+    "sample_id": "OSdataset/256/val/280",
+    "path": "per_slot_metrics/0201.npz",
+    "sha256": "0b5332f9ceca3e20a6847be0adc5747d173ffb31f7a2a6746256e3bfa3aa539e"
+  },
+  {
+    "pair_index": 202,
+    "sample_id": "OSdataset/256/val/281",
+    "path": "per_slot_metrics/0202.npz",
+    "sha256": "cc833c37527a9a5d2f08b2dfff8edb330ca49aaafea766bcd05abce0e7e4d708"
+  },
+  {
+    "pair_index": 203,
+    "sample_id": "OSdataset/256/val/282",
+    "path": "per_slot_metrics/0203.npz",
+    "sha256": "b63722eda351c350906bb08771e797d236ff9fc4662f47fa3bbdd19bcbed263e"
+  },
+  {
+    "pair_index": 204,
+    "sample_id": "OSdataset/256/val/283",
+    "path": "per_slot_metrics/0204.npz",
+    "sha256": "bdd168f8247c6a177e16c0defadfcbfc76fcdb1f0add37a6f71c4e6778ce57a9"
+  },
+  {
+    "pair_index": 205,
+    "sample_id": "OSdataset/256/val/284",
+    "path": "per_slot_metrics/0205.npz",
+    "sha256": "5666a8115e04e935f85bfbcebd2532259fd8f5163248c4400870cb96e186c815"
+  },
+  {
+    "pair_index": 206,
+    "sample_id": "OSdataset/256/val/285",
+    "path": "per_slot_metrics/0206.npz",
+    "sha256": "9ec7c8b2454b2f29bbc18e9d176d8277aab4c216610717baa4f48535543289ba"
+  },
+  {
+    "pair_index": 207,
+    "sample_id": "OSdataset/256/val/286",
+    "path": "per_slot_metrics/0207.npz",
+    "sha256": "e00bac1dd99870c2d2a38ba2c10cf5d575733270b23c8580daab896cac3ea886"
+  },
+  {
+    "pair_index": 208,
+    "sample_id": "OSdataset/256/val/287",
+    "path": "per_slot_metrics/0208.npz",
+    "sha256": "287a8408b00d0246d120c39b97116322877a438b38c3c9ae0361371ba59a26f6"
+  },
+  {
+    "pair_index": 209,
+    "sample_id": "OSdataset/256/val/288",
+    "path": "per_slot_metrics/0209.npz",
+    "sha256": "23ce2943c14a0514fc9a8839790deda705b8dbca3ceff839138abda4baf0d039"
+  },
+  {
+    "pair_index": 210,
+    "sample_id": "OSdataset/256/val/289",
+    "path": "per_slot_metrics/0210.npz",
+    "sha256": "730c27de08798e05867bfe5d40cc7ef9027ddef98642e09b99f8f9338882a25e"
+  },
+  {
+    "pair_index": 211,
+    "sample_id": "OSdataset/256/val/29",
+    "path": "per_slot_metrics/0211.npz",
+    "sha256": "cb0399659a1a57442074a64535601e57a26c47ec51db67b6038b876291116ea6"
+  },
+  {
+    "pair_index": 212,
+    "sample_id": "OSdataset/256/val/290",
+    "path": "per_slot_metrics/0212.npz",
+    "sha256": "491e63675e136a66d1e8ccf2d73dc8243f2a1e4816d792b272e491c7b8fb2f0d"
+  },
+  {
+    "pair_index": 213,
+    "sample_id": "OSdataset/256/val/291",
+    "path": "per_slot_metrics/0213.npz",
+    "sha256": "9ce123d3a076d6589a68feb8931b919fd93bfdee591a762a915a2f99ce85a67a"
+  },
+  {
+    "pair_index": 214,
+    "sample_id": "OSdataset/256/val/292",
+    "path": "per_slot_metrics/0214.npz",
+    "sha256": "b9daf22c49f8a4b59579e94bf2c122eff5f767c7bf93098cf7cf2932cf54cf34"
+  },
+  {
+    "pair_index": 215,
+    "sample_id": "OSdataset/256/val/293",
+    "path": "per_slot_metrics/0215.npz",
+    "sha256": "02a82bc37d003f6cc7bf871debdbdec16ad8153085a2f011603c889612216eac"
+  },
+  {
+    "pair_index": 216,
+    "sample_id": "OSdataset/256/val/294",
+    "path": "per_slot_metrics/0216.npz",
+    "sha256": "ea6e064aac5c9d05142cdd7f6841e2986fa1db81898302d688ea55b508d24f41"
+  },
+  {
+    "pair_index": 217,
+    "sample_id": "OSdataset/256/val/295",
+    "path": "per_slot_metrics/0217.npz",
+    "sha256": "00bef05d394d9d440b5e8815b17f020ab2e29ea6d4bdbe35a03b00be3c385be5"
+  },
+  {
+    "pair_index": 218,
+    "sample_id": "OSdataset/256/val/296",
+    "path": "per_slot_metrics/0218.npz",
+    "sha256": "94b8fdf71ce84960cd92fd9fbd0561e7b5d644d11c02d73c326acccb91ff4c55"
+  },
+  {
+    "pair_index": 219,
+    "sample_id": "OSdataset/256/val/297",
+    "path": "per_slot_metrics/0219.npz",
+    "sha256": "aa3843f639b979cf14317131a273e5191d0bb5625177b3b8c9b3f7f9c423ca89"
+  },
+  {
+    "pair_index": 220,
+    "sample_id": "OSdataset/256/val/298",
+    "path": "per_slot_metrics/0220.npz",
+    "sha256": "c2849d9f08b71a3b72a807a359959ccbd728ea31acc835654c3e74795897a8c7"
+  },
+  {
+    "pair_index": 221,
+    "sample_id": "OSdataset/256/val/299",
+    "path": "per_slot_metrics/0221.npz",
+    "sha256": "94b7390b6270f8ebd2b252f90396b4ae73491d7747e57aa4029ecc60405dc730"
+  },
+  {
+    "pair_index": 222,
+    "sample_id": "OSdataset/256/val/3",
+    "path": "per_slot_metrics/0222.npz",
+    "sha256": "a61f5750de96d263f644dca48f0b587c49cee0750db2e12fb79db2b49ec3a76e"
+  },
+  {
+    "pair_index": 223,
+    "sample_id": "OSdataset/256/val/30",
+    "path": "per_slot_metrics/0223.npz",
+    "sha256": "be6032ab37a691ab0c703653920bd4c04b9ff7fec62129c4206ccaf8f6073976"
+  },
+  {
+    "pair_index": 224,
+    "sample_id": "OSdataset/256/val/300",
+    "path": "per_slot_metrics/0224.npz",
+    "sha256": "b34e1626252e06a4649d512fa294aae5ee8bb0bb1ca814663362d42e8e48341b"
+  },
+  {
+    "pair_index": 225,
+    "sample_id": "OSdataset/256/val/301",
+    "path": "per_slot_metrics/0225.npz",
+    "sha256": "a300d744da00432d50928d59670a5c09d9ad2889914366d231be32f4b1f13309"
+  },
+  {
+    "pair_index": 226,
+    "sample_id": "OSdataset/256/val/302",
+    "path": "per_slot_metrics/0226.npz",
+    "sha256": "207f3b75f11089bb8dae11c486567fc651e46f7060f6b4b0b76559a3e2a4e097"
+  },
+  {
+    "pair_index": 227,
+    "sample_id": "OSdataset/256/val/303",
+    "path": "per_slot_metrics/0227.npz",
+    "sha256": "edb8402ab0068c5e2bc671b381a742120b4fa53d62cc4b6f3db63fa9836e8e3b"
+  },
+  {
+    "pair_index": 228,
+    "sample_id": "OSdataset/256/val/304",
+    "path": "per_slot_metrics/0228.npz",
+    "sha256": "87c9de9cc3aed0e899237bcfdb5d54a0d4b47a532f8a85e09154cb1eaf31fd9b"
+  },
+  {
+    "pair_index": 229,
+    "sample_id": "OSdataset/256/val/305",
+    "path": "per_slot_metrics/0229.npz",
+    "sha256": "fe72cc602f5d686d3adbca61b010d4bd6304db2537605ea8910fd5d33595bd69"
+  },
+  {
+    "pair_index": 230,
+    "sample_id": "OSdataset/256/val/306",
+    "path": "per_slot_metrics/0230.npz",
+    "sha256": "4d1b83a5db235b23f3a3153dfb05c5233c99e746175c771fc94bf1fa3c2c051e"
+  },
+  {
+    "pair_index": 231,
+    "sample_id": "OSdataset/256/val/307",
+    "path": "per_slot_metrics/0231.npz",
+    "sha256": "d21ef6f5b9fca0944913aec8f8078ee326976d8eb71cb3f4dec9d2ad006213a5"
+  },
+  {
+    "pair_index": 232,
+    "sample_id": "OSdataset/256/val/308",
+    "path": "per_slot_metrics/0232.npz",
+    "sha256": "bf0f0764426ed9019a1585e3884bbd8f057070d9c4561d809a919c2e406ba5b7"
+  },
+  {
+    "pair_index": 233,
+    "sample_id": "OSdataset/256/val/309",
+    "path": "per_slot_metrics/0233.npz",
+    "sha256": "71dd89eee08e386e668b839d940db4093450565d8a007be872e79c0e9195594c"
+  },
+  {
+    "pair_index": 234,
+    "sample_id": "OSdataset/256/val/31",
+    "path": "per_slot_metrics/0234.npz",
+    "sha256": "b8be292874c59428c5ea001b49fefd94e198539c850e5d3df5b3d8bdedfa27ad"
+  },
+  {
+    "pair_index": 235,
+    "sample_id": "OSdataset/256/val/310",
+    "path": "per_slot_metrics/0235.npz",
+    "sha256": "1819c539b14cebb70d388928febe11612b1d42ac2266efedd23deb57e6799292"
+  },
+  {
+    "pair_index": 236,
+    "sample_id": "OSdataset/256/val/311",
+    "path": "per_slot_metrics/0236.npz",
+    "sha256": "694aa9000a4c99feea39d75ecbae20ae887a7e5781f2230eff16f89e0cecdcc1"
+  },
+  {
+    "pair_index": 237,
+    "sample_id": "OSdataset/256/val/312",
+    "path": "per_slot_metrics/0237.npz",
+    "sha256": "b710625838b323c982ed61cb0a5595d0f7b69321890d4ec0ec379d24f2be1b64"
+  },
+  {
+    "pair_index": 238,
+    "sample_id": "OSdataset/256/val/313",
+    "path": "per_slot_metrics/0238.npz",
+    "sha256": "a43a2396fb2c6482d38105b7a48e3e6162c5283a9e852ffad5eaee2c86ece77d"
+  },
+  {
+    "pair_index": 239,
+    "sample_id": "OSdataset/256/val/314",
+    "path": "per_slot_metrics/0239.npz",
+    "sha256": "86e527185322f62bb53ef14a3fce5fabe17f0913c3261ff5a6305e0bd41a26a7"
+  },
+  {
+    "pair_index": 240,
+    "sample_id": "OSdataset/256/val/315",
+    "path": "per_slot_metrics/0240.npz",
+    "sha256": "2e4532384603695b4b6cc614b2866f91af9b76eee88c9af9dcbd5fff8598f010"
+  },
+  {
+    "pair_index": 241,
+    "sample_id": "OSdataset/256/val/316",
+    "path": "per_slot_metrics/0241.npz",
+    "sha256": "12abfeaae33aa8ebff76d8c558f72ff7fbd3777934f282807ba9cc6d2828512e"
+  },
+  {
+    "pair_index": 242,
+    "sample_id": "OSdataset/256/val/317",
+    "path": "per_slot_metrics/0242.npz",
+    "sha256": "a107730ed64490da7a9dcf9e7b1be7baad9a4582f8d3a6d0466e430124ee01bc"
+  },
+  {
+    "pair_index": 243,
+    "sample_id": "OSdataset/256/val/318",
+    "path": "per_slot_metrics/0243.npz",
+    "sha256": "86a73fd2c766b685fbe2792571674bebfe765bb5e54338c901852294e5f04b81"
+  },
+  {
+    "pair_index": 244,
+    "sample_id": "OSdataset/256/val/319",
+    "path": "per_slot_metrics/0244.npz",
+    "sha256": "e2f2575a6a1aff06cc12b842ab25edf0afcc59c6ce9ad5c487e7a7e8f83532cb"
+  },
+  {
+    "pair_index": 245,
+    "sample_id": "OSdataset/256/val/32",
+    "path": "per_slot_metrics/0245.npz",
+    "sha256": "b07cb1538cb40d4697227af8ab17d77521b6965e0362f730cfc2d3afc72a2773"
+  },
+  {
+    "pair_index": 246,
+    "sample_id": "OSdataset/256/val/320",
+    "path": "per_slot_metrics/0246.npz",
+    "sha256": "33aa91b03d10094b56bccca7d375c80273a873ffd765d71aa80e49d578b84e37"
+  },
+  {
+    "pair_index": 247,
+    "sample_id": "OSdataset/256/val/321",
+    "path": "per_slot_metrics/0247.npz",
+    "sha256": "8425c3bdd02fba7a08385a00885f22c7d7038f7fdf93caf6fc3d222fccfdedaa"
+  },
+  {
+    "pair_index": 248,
+    "sample_id": "OSdataset/256/val/322",
+    "path": "per_slot_metrics/0248.npz",
+    "sha256": "308ba824b894fa24044dd3004f7e7deeee10a710c2f20d9cff8ce0dfe98ca629"
+  },
+  {
+    "pair_index": 249,
+    "sample_id": "OSdataset/256/val/323",
+    "path": "per_slot_metrics/0249.npz",
+    "sha256": "372066ccf9a928462fe60ccfd0895518be7fc9bdbbf0ddbbaec4c02ff56e5e54"
+  },
+  {
+    "pair_index": 250,
+    "sample_id": "OSdataset/256/val/324",
+    "path": "per_slot_metrics/0250.npz",
+    "sha256": "103d22cf66250a490418e0462565ebe08ca3867243574c1213426b8e9495f23e"
+  },
+  {
+    "pair_index": 251,
+    "sample_id": "OSdataset/256/val/325",
+    "path": "per_slot_metrics/0251.npz",
+    "sha256": "4298bfabf1207ec89865d9025e50f216f50169d9d78ad96637036c3badc43f77"
+  },
+  {
+    "pair_index": 252,
+    "sample_id": "OSdataset/256/val/326",
+    "path": "per_slot_metrics/0252.npz",
+    "sha256": "a24af56a80bded650d9f1cc734db7a53eff0d220f084282af691f0a03389a75c"
+  },
+  {
+    "pair_index": 253,
+    "sample_id": "OSdataset/256/val/327",
+    "path": "per_slot_metrics/0253.npz",
+    "sha256": "d7128773583821535320dfaba1e64ab687ac9011a5bbaff26a79aed9ed15b234"
+  },
+  {
+    "pair_index": 254,
+    "sample_id": "OSdataset/256/val/328",
+    "path": "per_slot_metrics/0254.npz",
+    "sha256": "55b3704e63204301ed79d1474544ea05d81a347ce134ad8560266f24750e765f"
+  },
+  {
+    "pair_index": 255,
+    "sample_id": "OSdataset/256/val/329",
+    "path": "per_slot_metrics/0255.npz",
+    "sha256": "392acc893349b88ad451b09d247dfa99cbea36ab915faef11f4156ab0500ab86"
+  },
+  {
+    "pair_index": 256,
+    "sample_id": "OSdataset/256/val/33",
+    "path": "per_slot_metrics/0256.npz",
+    "sha256": "56bf9663d1c3dd0925908e97e7085c94dc9a7d7581473fc70aa611643f040450"
+  },
+  {
+    "pair_index": 257,
+    "sample_id": "OSdataset/256/val/330",
+    "path": "per_slot_metrics/0257.npz",
+    "sha256": "364463306869e60d0febaa727e1bfd5283e12d4b857106129c9ac16b8f6b2145"
+  },
+  {
+    "pair_index": 258,
+    "sample_id": "OSdataset/256/val/331",
+    "path": "per_slot_metrics/0258.npz",
+    "sha256": "0fb3c0f7d40f4f8b5a271e90cc9ecaffb7b0f6996b1afc2e768726ede662cbfe"
+  },
+  {
+    "pair_index": 259,
+    "sample_id": "OSdataset/256/val/332",
+    "path": "per_slot_metrics/0259.npz",
+    "sha256": "915badf3206c4b72aa030df704af70e30a5ea9531e06477ced87abd0a1b4df84"
+  },
+  {
+    "pair_index": 260,
+    "sample_id": "OSdataset/256/val/333",
+    "path": "per_slot_metrics/0260.npz",
+    "sha256": "7dd6f2d16b1489f01c92cd71f563875deb27bf8879332745a27d5be83d2f3823"
+  },
+  {
+    "pair_index": 261,
+    "sample_id": "OSdataset/256/val/334",
+    "path": "per_slot_metrics/0261.npz",
+    "sha256": "41af80f30574835f167519e435a8ac17cdbfcb2316a9fa8ebf3b2e1b623558a3"
+  },
+  {
+    "pair_index": 262,
+    "sample_id": "OSdataset/256/val/335",
+    "path": "per_slot_metrics/0262.npz",
+    "sha256": "abaa8e5ed584417ec278482989d9649b4c256f0b9694ee801b86dd6318f64c90"
+  },
+  {
+    "pair_index": 263,
+    "sample_id": "OSdataset/256/val/336",
+    "path": "per_slot_metrics/0263.npz",
+    "sha256": "cd86016c2d9885b7891a95373f492fc01b9fef06f31e45c5bde919374044f66f"
+  },
+  {
+    "pair_index": 264,
+    "sample_id": "OSdataset/256/val/337",
+    "path": "per_slot_metrics/0264.npz",
+    "sha256": "9eb2ad50475fe80e7db151398b4fb862c88971e0516575aa21bd21a6913ed258"
+  },
+  {
+    "pair_index": 265,
+    "sample_id": "OSdataset/256/val/338",
+    "path": "per_slot_metrics/0265.npz",
+    "sha256": "3a3068bcb92c84d99124fb5b1213d034dded9d726dd74a08da2b641bcb4c77ae"
+  },
+  {
+    "pair_index": 266,
+    "sample_id": "OSdataset/256/val/339",
+    "path": "per_slot_metrics/0266.npz",
+    "sha256": "28b46e96128ebac6e4b946e04a8f2347d4ed52924d9f479678b09ff843ce9de0"
+  },
+  {
+    "pair_index": 267,
+    "sample_id": "OSdataset/256/val/34",
+    "path": "per_slot_metrics/0267.npz",
+    "sha256": "b7551ad9ae4bb93d8a779b26b52015a1dfe903943c15793462ea6ca341806f55"
+  },
+  {
+    "pair_index": 268,
+    "sample_id": "OSdataset/256/val/340",
+    "path": "per_slot_metrics/0268.npz",
+    "sha256": "85dde8330c009f0885f2a0ec59fca3a2250499e13dbf6b25d273beba50ab2e0f"
+  },
+  {
+    "pair_index": 269,
+    "sample_id": "OSdataset/256/val/341",
+    "path": "per_slot_metrics/0269.npz",
+    "sha256": "4a52fed24242ae6f49b4963108b6dbb5bd9c0fc51198419b3d83d8ea731564a8"
+  },
+  {
+    "pair_index": 270,
+    "sample_id": "OSdataset/256/val/342",
+    "path": "per_slot_metrics/0270.npz",
+    "sha256": "bc59af2413b2a2aac99e1f772c9a7b247f05881dd55151f85277e1c5f6eac6f4"
+  },
+  {
+    "pair_index": 271,
+    "sample_id": "OSdataset/256/val/343",
+    "path": "per_slot_metrics/0271.npz",
+    "sha256": "15ef74573d145553a7a584ac7487e74bbcb9bf9bf4b662d661d9d4e91bea3266"
+  },
+  {
+    "pair_index": 272,
+    "sample_id": "OSdataset/256/val/344",
+    "path": "per_slot_metrics/0272.npz",
+    "sha256": "53c0071e50b7249abdfa91af55f5e714aa76c4c4ba4076178c2fadfca7f7f766"
+  },
+  {
+    "pair_index": 273,
+    "sample_id": "OSdataset/256/val/345",
+    "path": "per_slot_metrics/0273.npz",
+    "sha256": "54ae6582b7193a958ba19aae88d6b868944e73a6889a3dc38b24db64a47fff90"
+  },
+  {
+    "pair_index": 274,
+    "sample_id": "OSdataset/256/val/346",
+    "path": "per_slot_metrics/0274.npz",
+    "sha256": "15834eb8d20d2b23b65f4e71f93c0f834679d589be46dc1435e1c3aa55ebfb72"
+  },
+  {
+    "pair_index": 275,
+    "sample_id": "OSdataset/256/val/347",
+    "path": "per_slot_metrics/0275.npz",
+    "sha256": "6eef5a009401100c7bc01f89d34347983cb8bf935f1563aab3d147ae2257371e"
+  },
+  {
+    "pair_index": 276,
+    "sample_id": "OSdataset/256/val/348",
+    "path": "per_slot_metrics/0276.npz",
+    "sha256": "2a151ece3003cf18b46692a607d87127f529ca75ceb04c2644a00ce4aa5a3bbd"
+  },
+  {
+    "pair_index": 277,
+    "sample_id": "OSdataset/256/val/349",
+    "path": "per_slot_metrics/0277.npz",
+    "sha256": "e2e1c713419e47be4c4817688db77f2edebe3eefadac1ed39fbc5e144f04f47e"
+  },
+  {
+    "pair_index": 278,
+    "sample_id": "OSdataset/256/val/35",
+    "path": "per_slot_metrics/0278.npz",
+    "sha256": "a9741a6c7e06c572e26f6e35eaf7a3af42d7e0f29b40455a73e54adfdb9b68dd"
+  },
+  {
+    "pair_index": 279,
+    "sample_id": "OSdataset/256/val/350",
+    "path": "per_slot_metrics/0279.npz",
+    "sha256": "3baaaf34eecb295254687919c0017b0dc9c9289a0caa22203049666ef42edd24"
+  },
+  {
+    "pair_index": 280,
+    "sample_id": "OSdataset/256/val/351",
+    "path": "per_slot_metrics/0280.npz",
+    "sha256": "3c95b7724d8061671d81de42a86a3e4d5d813564fa30addc7036c56a56beb207"
+  },
+  {
+    "pair_index": 281,
+    "sample_id": "OSdataset/256/val/352",
+    "path": "per_slot_metrics/0281.npz",
+    "sha256": "06c1555038eff39b2043d2029d90bbbef5edbb7408be34177705b626b397f586"
+  },
+  {
+    "pair_index": 282,
+    "sample_id": "OSdataset/256/val/353",
+    "path": "per_slot_metrics/0282.npz",
+    "sha256": "0d2ad89268ce10d5294e61f38554620cc1b21290f51b6a32e1927634ed91be91"
+  },
+  {
+    "pair_index": 283,
+    "sample_id": "OSdataset/256/val/354",
+    "path": "per_slot_metrics/0283.npz",
+    "sha256": "07740d080b566406029073c1d9b146db8e19d1d42420712f5de586279bacfae7"
+  },
+  {
+    "pair_index": 284,
+    "sample_id": "OSdataset/256/val/355",
+    "path": "per_slot_metrics/0284.npz",
+    "sha256": "0d9afc845226a04e7da53f7be222f377ed5101f0b09817f6c0fd4847b02798dd"
+  },
+  {
+    "pair_index": 285,
+    "sample_id": "OSdataset/256/val/356",
+    "path": "per_slot_metrics/0285.npz",
+    "sha256": "44290bb42e34f11a2dd965e1ca05c61f6fe786242d9c258ebe8556fe80450eac"
+  },
+  {
+    "pair_index": 286,
+    "sample_id": "OSdataset/256/val/357",
+    "path": "per_slot_metrics/0286.npz",
+    "sha256": "9570754b6c8f9d7a004e17d0373578e4e9b859532b0521c838b9d90b6b5d0314"
+  },
+  {
+    "pair_index": 287,
+    "sample_id": "OSdataset/256/val/358",
+    "path": "per_slot_metrics/0287.npz",
+    "sha256": "7495eef4b3606b4a15df351b24fc0d2f6572dbdcdd06cd7debd0a4f98aaf6767"
+  },
+  {
+    "pair_index": 288,
+    "sample_id": "OSdataset/256/val/359",
+    "path": "per_slot_metrics/0288.npz",
+    "sha256": "b902b13f85a3195f1e8aad872b942ecf2a3d8e5f156813a33c9844971a4f295a"
+  },
+  {
+    "pair_index": 289,
+    "sample_id": "OSdataset/256/val/36",
+    "path": "per_slot_metrics/0289.npz",
+    "sha256": "2651260e47c542f462e1da1599a191204c7b06f8b5347e0cd952eaad14b3775b"
+  },
+  {
+    "pair_index": 290,
+    "sample_id": "OSdataset/256/val/360",
+    "path": "per_slot_metrics/0290.npz",
+    "sha256": "da6e7bfca63434c7696011d2a44f1725009ed474b03927a97ae6429f7cde0d47"
+  },
+  {
+    "pair_index": 291,
+    "sample_id": "OSdataset/256/val/361",
+    "path": "per_slot_metrics/0291.npz",
+    "sha256": "ab831d060c463c5e7057cc7e7c0ea2af9536455f6bd901b60c510a7600a1a985"
+  },
+  {
+    "pair_index": 292,
+    "sample_id": "OSdataset/256/val/362",
+    "path": "per_slot_metrics/0292.npz",
+    "sha256": "d70ddd0cd5caa0931cd034e37ef5e4a43fcdaa2224167e802775bf082f208513"
+  },
+  {
+    "pair_index": 293,
+    "sample_id": "OSdataset/256/val/363",
+    "path": "per_slot_metrics/0293.npz",
+    "sha256": "f73397b44262c1d2aba447516b8794ca745c27997caeef0a2c9c71b29a8a6f86"
+  },
+  {
+    "pair_index": 294,
+    "sample_id": "OSdataset/256/val/364",
+    "path": "per_slot_metrics/0294.npz",
+    "sha256": "67bd00d97812aac00dac60ed83589dcccceca2214a68d622ab3d78e16ff6c338"
+  },
+  {
+    "pair_index": 295,
+    "sample_id": "OSdataset/256/val/365",
+    "path": "per_slot_metrics/0295.npz",
+    "sha256": "34469aef5405a7425346f6259baab4020a4f4663743edd1d65ba3b2188182d41"
+  },
+  {
+    "pair_index": 296,
+    "sample_id": "OSdataset/256/val/366",
+    "path": "per_slot_metrics/0296.npz",
+    "sha256": "72b990253d11a5e9de2e2a461cce8d49bce47a38fa777b3da92614c7627e29eb"
+  },
+  {
+    "pair_index": 297,
+    "sample_id": "OSdataset/256/val/367",
+    "path": "per_slot_metrics/0297.npz",
+    "sha256": "eb5ec30d0b4fe20172b7da5b50c0aa350999f7852100535041a75b5b7514bd25"
+  },
+  {
+    "pair_index": 298,
+    "sample_id": "OSdataset/256/val/368",
+    "path": "per_slot_metrics/0298.npz",
+    "sha256": "a61dd3f2bcb22e676c77d1c73ef1a99a5826943fe6b80827afb7674d27815dfc"
+  },
+  {
+    "pair_index": 299,
+    "sample_id": "OSdataset/256/val/369",
+    "path": "per_slot_metrics/0299.npz",
+    "sha256": "142676928cfe09a4bc8433a0e9a56ac796db3f9076fba3782b3c6bf6508a88cd"
+  },
+  {
+    "pair_index": 300,
+    "sample_id": "OSdataset/256/val/37",
+    "path": "per_slot_metrics/0300.npz",
+    "sha256": "cdec3a0ad40d66b6d7d206b856646bd903772ec2985dc3c787770a2de1753637"
+  },
+  {
+    "pair_index": 301,
+    "sample_id": "OSdataset/256/val/370",
+    "path": "per_slot_metrics/0301.npz",
+    "sha256": "ad1418787542a95bd566f6bd49f7171105060618865fcd918b27d66061de5b65"
+  },
+  {
+    "pair_index": 302,
+    "sample_id": "OSdataset/256/val/371",
+    "path": "per_slot_metrics/0302.npz",
+    "sha256": "81072fe0de485e7e664d50b9f45def41183b74327a71ce40946c203136ae5425"
+  },
+  {
+    "pair_index": 303,
+    "sample_id": "OSdataset/256/val/372",
+    "path": "per_slot_metrics/0303.npz",
+    "sha256": "be798902e8a4758ed03bfda9c632096e5a53dea8a413b763017fbe84e1ee8b4b"
+  },
+  {
+    "pair_index": 304,
+    "sample_id": "OSdataset/256/val/373",
+    "path": "per_slot_metrics/0304.npz",
+    "sha256": "daa7a85fc137f2a0db401d5d16d835858ccf395ac5b92d9588ee131776b77e2a"
+  },
+  {
+    "pair_index": 305,
+    "sample_id": "OSdataset/256/val/374",
+    "path": "per_slot_metrics/0305.npz",
+    "sha256": "12ad2290707aecc49bad83b361567349d1f1f78e97312eb358e76b67cc381284"
+  },
+  {
+    "pair_index": 306,
+    "sample_id": "OSdataset/256/val/375",
+    "path": "per_slot_metrics/0306.npz",
+    "sha256": "a2b20c954a77d2c5a8b505ce43a2c61035de7e12253d500d4501217682f0f8a3"
+  },
+  {
+    "pair_index": 307,
+    "sample_id": "OSdataset/256/val/376",
+    "path": "per_slot_metrics/0307.npz",
+    "sha256": "ec5b6eb57f24e834a4a0209ccd6da26656bb4cf136aa6c7b99895c7643ea6d87"
+  },
+  {
+    "pair_index": 308,
+    "sample_id": "OSdataset/256/val/377",
+    "path": "per_slot_metrics/0308.npz",
+    "sha256": "684a70c41488c6e253e97c4b8fe4c1741a00d4aa4628e773f4a4677f56882520"
+  },
+  {
+    "pair_index": 309,
+    "sample_id": "OSdataset/256/val/378",
+    "path": "per_slot_metrics/0309.npz",
+    "sha256": "755b3ad52edebaf199c717b08389e0d52abee424213a3f893dc776eb00f375f7"
+  },
+  {
+    "pair_index": 310,
+    "sample_id": "OSdataset/256/val/379",
+    "path": "per_slot_metrics/0310.npz",
+    "sha256": "7778c968d249720a825348983a997dffa9ab565149246b9900eca9cab9e96e37"
+  },
+  {
+    "pair_index": 311,
+    "sample_id": "OSdataset/256/val/38",
+    "path": "per_slot_metrics/0311.npz",
+    "sha256": "c432209c69d52ce99dda2165cf483ef475fbed208bc9a78d229ffac1bf068519"
+  },
+  {
+    "pair_index": 312,
+    "sample_id": "OSdataset/256/val/380",
+    "path": "per_slot_metrics/0312.npz",
+    "sha256": "dba1d1af20a7acca36b0fef9fc127c51180fb5a0b8ad8a2931b4da5f01245293"
+  },
+  {
+    "pair_index": 313,
+    "sample_id": "OSdataset/256/val/381",
+    "path": "per_slot_metrics/0313.npz",
+    "sha256": "4cacdae4dee29a951eba2dbb62f827649f836eec2c18719cb08cc10be170885e"
+  },
+  {
+    "pair_index": 314,
+    "sample_id": "OSdataset/256/val/382",
+    "path": "per_slot_metrics/0314.npz",
+    "sha256": "d5cf9225ad6678c8878c0231b0007d415ba8677abbdc79a011f9f0e2578a8b7a"
+  },
+  {
+    "pair_index": 315,
+    "sample_id": "OSdataset/256/val/383",
+    "path": "per_slot_metrics/0315.npz",
+    "sha256": "72913a27efbd4f69e6d3ddbadb230f46826927534a1bec6eb8e18e3bc044d8c5"
+  },
+  {
+    "pair_index": 316,
+    "sample_id": "OSdataset/256/val/384",
+    "path": "per_slot_metrics/0316.npz",
+    "sha256": "c04f1369f2a379212ec04e368cdbbac155924a6547ffea1a888d5fac8afe54f9"
+  },
+  {
+    "pair_index": 317,
+    "sample_id": "OSdataset/256/val/385",
+    "path": "per_slot_metrics/0317.npz",
+    "sha256": "9eb00fd001c98551bb616b58076ce7515b431305cbb8371ed402cc486d2f1398"
+  },
+  {
+    "pair_index": 318,
+    "sample_id": "OSdataset/256/val/386",
+    "path": "per_slot_metrics/0318.npz",
+    "sha256": "fb19a2541de5566c18b7492890716f1e17ab3ea2fb3078b29575125916c0508b"
+  },
+  {
+    "pair_index": 319,
+    "sample_id": "OSdataset/256/val/387",
+    "path": "per_slot_metrics/0319.npz",
+    "sha256": "b7229574a3746d0f44a381b42d69eb4982377841c283c337ace8659ae7753acf"
+  },
+  {
+    "pair_index": 320,
+    "sample_id": "OSdataset/256/val/388",
+    "path": "per_slot_metrics/0320.npz",
+    "sha256": "0d8867ee9d28a430a8d3de8677376c144093f89a1deffbe013aa5fb996d24be5"
+  },
+  {
+    "pair_index": 321,
+    "sample_id": "OSdataset/256/val/389",
+    "path": "per_slot_metrics/0321.npz",
+    "sha256": "d42804f8511a8034c8e42998c7ae34931540c39e95eafb7686139167bd344b40"
+  },
+  {
+    "pair_index": 322,
+    "sample_id": "OSdataset/256/val/39",
+    "path": "per_slot_metrics/0322.npz",
+    "sha256": "e15c56d3006003a87100caa591b389bfd91f359f221ce15a25e37e2a3d3be95b"
+  },
+  {
+    "pair_index": 323,
+    "sample_id": "OSdataset/256/val/390",
+    "path": "per_slot_metrics/0323.npz",
+    "sha256": "24ad207a98d49c0584facc90fca17303b3738ca3bd02dd28a0bccf6e6ad0c1b4"
+  },
+  {
+    "pair_index": 324,
+    "sample_id": "OSdataset/256/val/391",
+    "path": "per_slot_metrics/0324.npz",
+    "sha256": "81d39bbc4e4d2252d17fdef8b88d6d24273a0f7dc892ce6541ea59989820b02d"
+  },
+  {
+    "pair_index": 325,
+    "sample_id": "OSdataset/256/val/392",
+    "path": "per_slot_metrics/0325.npz",
+    "sha256": "39afabeb0bdd7ecc3fc634a40f6cdecdaffa003b92b9a03a93a2ab3c62dfe7a7"
+  },
+  {
+    "pair_index": 326,
+    "sample_id": "OSdataset/256/val/393",
+    "path": "per_slot_metrics/0326.npz",
+    "sha256": "6634556d50dfcfd9f69b9a9a7c2430820076866d18a76da88072b9578c11e246"
+  },
+  {
+    "pair_index": 327,
+    "sample_id": "OSdataset/256/val/394",
+    "path": "per_slot_metrics/0327.npz",
+    "sha256": "2fce6f6fed4665f21a506b63fa96675394eaedd261616b967d6b4b6e9620b825"
+  },
+  {
+    "pair_index": 328,
+    "sample_id": "OSdataset/256/val/395",
+    "path": "per_slot_metrics/0328.npz",
+    "sha256": "c7e54cad2a57961332f8aa0c2ba0b6e16d6ba907b0c519e03ee62f904de7181c"
+  },
+  {
+    "pair_index": 329,
+    "sample_id": "OSdataset/256/val/396",
+    "path": "per_slot_metrics/0329.npz",
+    "sha256": "e6ad1b8675a1636a3efe04c1a662526625550f2e0e692bc9a0c94fc9c554e498"
+  },
+  {
+    "pair_index": 330,
+    "sample_id": "OSdataset/256/val/397",
+    "path": "per_slot_metrics/0330.npz",
+    "sha256": "cc03042f1684531d4506c7dbdd42cf2b5477ae95008b1856c30a02a71a3c7b39"
+  },
+  {
+    "pair_index": 331,
+    "sample_id": "OSdataset/256/val/398",
+    "path": "per_slot_metrics/0331.npz",
+    "sha256": "db8e3efeaaeec197d7cd415fa62ddc214abe8d221b36ff10d754d53482055877"
+  },
+  {
+    "pair_index": 332,
+    "sample_id": "OSdataset/256/val/399",
+    "path": "per_slot_metrics/0332.npz",
+    "sha256": "cbb81d18eedeefbe20d8564e72c71e861ff402dc8f9f53fff715a86083c0e9cd"
+  },
+  {
+    "pair_index": 333,
+    "sample_id": "OSdataset/256/val/4",
+    "path": "per_slot_metrics/0333.npz",
+    "sha256": "d90a618831193b692d1a19e3d9f3f4982a137079e7e32553afce32b4ea3993ec"
+  },
+  {
+    "pair_index": 334,
+    "sample_id": "OSdataset/256/val/40",
+    "path": "per_slot_metrics/0334.npz",
+    "sha256": "6c98fb4a3e7fc50154b12e9c87a1663a5624b62036b391f08717e5a2cc6ebbe5"
+  },
+  {
+    "pair_index": 335,
+    "sample_id": "OSdataset/256/val/400",
+    "path": "per_slot_metrics/0335.npz",
+    "sha256": "f058a9ff3d6e1a37aa7147e8a319ee3ce746f5189b0678d40f03c57ed15f0967"
+  },
+  {
+    "pair_index": 336,
+    "sample_id": "OSdataset/256/val/401",
+    "path": "per_slot_metrics/0336.npz",
+    "sha256": "58aa5e79ac173861ea74a5a0c9a23323dc5242643e8174f6006cac287078cb76"
+  },
+  {
+    "pair_index": 337,
+    "sample_id": "OSdataset/256/val/402",
+    "path": "per_slot_metrics/0337.npz",
+    "sha256": "699d86c4458ca3455cb1f393ad8f1d52a99b613cb323bfa9c41bbecb8609f271"
+  },
+  {
+    "pair_index": 338,
+    "sample_id": "OSdataset/256/val/403",
+    "path": "per_slot_metrics/0338.npz",
+    "sha256": "d195faafed9141ed8ccb18896bda904dab9571332d8e35413431ad3fc9a7e4f8"
+  },
+  {
+    "pair_index": 339,
+    "sample_id": "OSdataset/256/val/404",
+    "path": "per_slot_metrics/0339.npz",
+    "sha256": "9b9f55036a8b8e73d48a03ee841d3f07097c969990717aa42a5aa078516663f8"
+  },
+  {
+    "pair_index": 340,
+    "sample_id": "OSdataset/256/val/405",
+    "path": "per_slot_metrics/0340.npz",
+    "sha256": "739284808e7c4f29f4ac77ac407a9f1fb50bf10d66123ded09e8678b9a2371a4"
+  },
+  {
+    "pair_index": 341,
+    "sample_id": "OSdataset/256/val/406",
+    "path": "per_slot_metrics/0341.npz",
+    "sha256": "57130ad6c24f1ee6a1da9e7cdc00a64659f5f4b55c0a994a22f65996888f187f"
+  },
+  {
+    "pair_index": 342,
+    "sample_id": "OSdataset/256/val/407",
+    "path": "per_slot_metrics/0342.npz",
+    "sha256": "c9fb83845a38afe927cdb25126c698c8f416e5963f085c905c9bf2376c05acc6"
+  },
+  {
+    "pair_index": 343,
+    "sample_id": "OSdataset/256/val/408",
+    "path": "per_slot_metrics/0343.npz",
+    "sha256": "cd52df7c2a7e7ffa9c08cd7d462b744b6d73671b99761aebf1ea267927f48392"
+  },
+  {
+    "pair_index": 344,
+    "sample_id": "OSdataset/256/val/409",
+    "path": "per_slot_metrics/0344.npz",
+    "sha256": "5f5289cd15944adde98d5b321ba79cd2afebaabd64be42fb1d7784d385330d68"
+  },
+  {
+    "pair_index": 345,
+    "sample_id": "OSdataset/256/val/41",
+    "path": "per_slot_metrics/0345.npz",
+    "sha256": "4fe426d8708645013f2ab760ef4093987735a16e74e9b2faa86e4e94a0bc786b"
+  },
+  {
+    "pair_index": 346,
+    "sample_id": "OSdataset/256/val/410",
+    "path": "per_slot_metrics/0346.npz",
+    "sha256": "d29fbf1bf6bc4d40d9c4cb882d0521a79afb7d4a2de8fd2c4cd52105b0240391"
+  },
+  {
+    "pair_index": 347,
+    "sample_id": "OSdataset/256/val/411",
+    "path": "per_slot_metrics/0347.npz",
+    "sha256": "9ace3f25cf1897a90c0e3ff1e9ffe53043bde366708c6188d45a88b451d83936"
+  },
+  {
+    "pair_index": 348,
+    "sample_id": "OSdataset/256/val/412",
+    "path": "per_slot_metrics/0348.npz",
+    "sha256": "addbf42650b60381fd9f292cdcfeefa1048613ae3eb3924b7527e0618dc73ade"
+  },
+  {
+    "pair_index": 349,
+    "sample_id": "OSdataset/256/val/413",
+    "path": "per_slot_metrics/0349.npz",
+    "sha256": "599c57f69f7e3423497aa59809a28b4ecbb98c49224cede08b984aed4d05a9b0"
+  },
+  {
+    "pair_index": 350,
+    "sample_id": "OSdataset/256/val/414",
+    "path": "per_slot_metrics/0350.npz",
+    "sha256": "0048f04f720abb7cd3702169c381432225dcf3c6d533e103c30afc9b5a3afda1"
+  },
+  {
+    "pair_index": 351,
+    "sample_id": "OSdataset/256/val/415",
+    "path": "per_slot_metrics/0351.npz",
+    "sha256": "5667b76cdca16398c7c34fa0cf6dea4ff9f1f43f0f5bf5b4161e1ef0c3815c33"
+  },
+  {
+    "pair_index": 352,
+    "sample_id": "OSdataset/256/val/416",
+    "path": "per_slot_metrics/0352.npz",
+    "sha256": "ec8a148ee6892330b7467091fd0c275ba7e26273184a409c58c8cf93902ebf3a"
+  },
+  {
+    "pair_index": 353,
+    "sample_id": "OSdataset/256/val/417",
+    "path": "per_slot_metrics/0353.npz",
+    "sha256": "84c95e15f7898368b81160114ec718b89a2a1647968111d79387796e228c62a6"
+  },
+  {
+    "pair_index": 354,
+    "sample_id": "OSdataset/256/val/418",
+    "path": "per_slot_metrics/0354.npz",
+    "sha256": "ebf3cce3b36b495f3600015a3af28a9fd1a300f7bf2fdd70eb7bba0429391481"
+  },
+  {
+    "pair_index": 355,
+    "sample_id": "OSdataset/256/val/419",
+    "path": "per_slot_metrics/0355.npz",
+    "sha256": "196c093a262f9e32236b18af2e8df612033618098162402bfebb894bc38ed286"
+  },
+  {
+    "pair_index": 356,
+    "sample_id": "OSdataset/256/val/42",
+    "path": "per_slot_metrics/0356.npz",
+    "sha256": "34264cda9de0a7026dd25c7a657e27763e2ff98e5db4bb8373a8f831b36140a8"
+  },
+  {
+    "pair_index": 357,
+    "sample_id": "OSdataset/256/val/420",
+    "path": "per_slot_metrics/0357.npz",
+    "sha256": "eaca793b6014e1945b7ee9989ff218a04a9b8d9de9071bf6b90b8329fe9171a1"
+  },
+  {
+    "pair_index": 358,
+    "sample_id": "OSdataset/256/val/421",
+    "path": "per_slot_metrics/0358.npz",
+    "sha256": "d86591f5cd994f8acf4bc645b3728cd292a5d8e2c8a45106de6ac629b1c4d889"
+  },
+  {
+    "pair_index": 359,
+    "sample_id": "OSdataset/256/val/422",
+    "path": "per_slot_metrics/0359.npz",
+    "sha256": "34e61985fb104c9d98d52ffa976f79532d63fb600778eb5eabb6ed29eee97a17"
+  },
+  {
+    "pair_index": 360,
+    "sample_id": "OSdataset/256/val/423",
+    "path": "per_slot_metrics/0360.npz",
+    "sha256": "8cd673e540fe0b306b4927e2c2b4922adebdfd0fbb1c091b20533ba74fbcacca"
+  },
+  {
+    "pair_index": 361,
+    "sample_id": "OSdataset/256/val/424",
+    "path": "per_slot_metrics/0361.npz",
+    "sha256": "62bb7492976dcc4e1a35ce64b799f8c1a1c3f34a9b55913ce58150e73f7a2b15"
+  },
+  {
+    "pair_index": 362,
+    "sample_id": "OSdataset/256/val/425",
+    "path": "per_slot_metrics/0362.npz",
+    "sha256": "4f7087fafa33ec46da928989610d52ede29351c9dca830edd10bd4ca94927a00"
+  },
+  {
+    "pair_index": 363,
+    "sample_id": "OSdataset/256/val/426",
+    "path": "per_slot_metrics/0363.npz",
+    "sha256": "1505dbcfc0470fb4ab850dae01faaa41253bd25b9bbf5afeb97dee944d5e97de"
+  },
+  {
+    "pair_index": 364,
+    "sample_id": "OSdataset/256/val/427",
+    "path": "per_slot_metrics/0364.npz",
+    "sha256": "c02e77e0a5a6ab88905f307379e051ee9fef127be0cd5984c7ae08661fdf0c31"
+  },
+  {
+    "pair_index": 365,
+    "sample_id": "OSdataset/256/val/428",
+    "path": "per_slot_metrics/0365.npz",
+    "sha256": "4b5fdaa97fdd30d1f5c55531ebc5c6d2c8126a57dcc0f5bf5e7c776b721b51e9"
+  },
+  {
+    "pair_index": 366,
+    "sample_id": "OSdataset/256/val/429",
+    "path": "per_slot_metrics/0366.npz",
+    "sha256": "d4be67ef422558b527761ca755af886ab43d5d043e621e3a7daf9eb996ee0dde"
+  },
+  {
+    "pair_index": 367,
+    "sample_id": "OSdataset/256/val/43",
+    "path": "per_slot_metrics/0367.npz",
+    "sha256": "60e3a185a0e2f32bc1eb98d1631dd41d82ae51e9b6a453bbd3199ff5356b3c94"
+  },
+  {
+    "pair_index": 368,
+    "sample_id": "OSdataset/256/val/430",
+    "path": "per_slot_metrics/0368.npz",
+    "sha256": "ae3ffa192faa16e0495baf5f69fadb936935fbd8b14e3add7fdeeefe77975792"
+  },
+  {
+    "pair_index": 369,
+    "sample_id": "OSdataset/256/val/431",
+    "path": "per_slot_metrics/0369.npz",
+    "sha256": "f1d3c64bc51c484677a6ba288d5eecbc92c08d1b762ec6a0eafa1c95abebccbd"
+  },
+  {
+    "pair_index": 370,
+    "sample_id": "OSdataset/256/val/432",
+    "path": "per_slot_metrics/0370.npz",
+    "sha256": "5ae791b39dfca4c35226f4f4a7b3d872d935f55f96fa078521e681ce42ac17fb"
+  },
+  {
+    "pair_index": 371,
+    "sample_id": "OSdataset/256/val/433",
+    "path": "per_slot_metrics/0371.npz",
+    "sha256": "f4df8c9088d75ce74da147ba89eb0d413c413ee0af0f2225af91091a06adef26"
+  },
+  {
+    "pair_index": 372,
+    "sample_id": "OSdataset/256/val/434",
+    "path": "per_slot_metrics/0372.npz",
+    "sha256": "ca946f14e412b528b795a485ad598f8e5b992da77229e93ef7fa47b10f3a7d3e"
+  },
+  {
+    "pair_index": 373,
+    "sample_id": "OSdataset/256/val/435",
+    "path": "per_slot_metrics/0373.npz",
+    "sha256": "8279a62e68381fa865676314135972a1ca791796ec49fdf391c2fe8f658bdbb6"
+  },
+  {
+    "pair_index": 374,
+    "sample_id": "OSdataset/256/val/436",
+    "path": "per_slot_metrics/0374.npz",
+    "sha256": "b40a91ce40d77884da427d77a2424601709c7cda3e8e76aa5a94fd45e2f5063b"
+  },
+  {
+    "pair_index": 375,
+    "sample_id": "OSdataset/256/val/437",
+    "path": "per_slot_metrics/0375.npz",
+    "sha256": "d3e72a4b450a936210fc943d060d086ef187669317b91881c62f52004f8e884f"
+  },
+  {
+    "pair_index": 376,
+    "sample_id": "OSdataset/256/val/438",
+    "path": "per_slot_metrics/0376.npz",
+    "sha256": "2c286527bf13b52e392759ff2abd9031c8e048c0d84fa6adc781fa1a3c5cb71d"
+  },
+  {
+    "pair_index": 377,
+    "sample_id": "OSdataset/256/val/439",
+    "path": "per_slot_metrics/0377.npz",
+    "sha256": "5bcf259afbecf53fef967e4738ed2d3b224fe5e5687b7907cabe0b168b306486"
+  },
+  {
+    "pair_index": 378,
+    "sample_id": "OSdataset/256/val/44",
+    "path": "per_slot_metrics/0378.npz",
+    "sha256": "37d7678ef5a151a1cf2304f18d38eb41190116e2c5b30853652ba88ca842e002"
+  },
+  {
+    "pair_index": 379,
+    "sample_id": "OSdataset/256/val/440",
+    "path": "per_slot_metrics/0379.npz",
+    "sha256": "e0e048bd416e633e64b2791205d7cd828f36eeecfd182b539355de05f9add2c8"
+  },
+  {
+    "pair_index": 380,
+    "sample_id": "OSdataset/256/val/441",
+    "path": "per_slot_metrics/0380.npz",
+    "sha256": "150311ecf7ad16e162547e6e395b8cb5d608283a08c9eaecdb4a05dc38290515"
+  },
+  {
+    "pair_index": 381,
+    "sample_id": "OSdataset/256/val/442",
+    "path": "per_slot_metrics/0381.npz",
+    "sha256": "fca479cbd9170dd73b34021c848e17c30f1c742aec356f158823e85b160bb373"
+  },
+  {
+    "pair_index": 382,
+    "sample_id": "OSdataset/256/val/443",
+    "path": "per_slot_metrics/0382.npz",
+    "sha256": "1c1f6937cf0bf515fbc0ec01dc3381753e516e275e16f2028e723cd36743faee"
+  },
+  {
+    "pair_index": 383,
+    "sample_id": "OSdataset/256/val/444",
+    "path": "per_slot_metrics/0383.npz",
+    "sha256": "93d1ff3cb5a83edf7a5252a7e63d95998e30d97d352e1c3433343f988e8cfa4b"
+  },
+  {
+    "pair_index": 384,
+    "sample_id": "OSdataset/256/val/445",
+    "path": "per_slot_metrics/0384.npz",
+    "sha256": "5fbe3ded407ef67efa712d3fd5df5357f2c63bce36f744912d746c8cf84d2f45"
+  },
+  {
+    "pair_index": 385,
+    "sample_id": "OSdataset/256/val/446",
+    "path": "per_slot_metrics/0385.npz",
+    "sha256": "c75ac5728535730ea8e58683ae3519a9a7d2fbe57bb8d9864d9c064875be992a"
+  },
+  {
+    "pair_index": 386,
+    "sample_id": "OSdataset/256/val/447",
+    "path": "per_slot_metrics/0386.npz",
+    "sha256": "2f86e1e14dd28ef507522c7a9abcef9ed2a198954d521c66d3b1bfaec171b2b1"
+  },
+  {
+    "pair_index": 387,
+    "sample_id": "OSdataset/256/val/448",
+    "path": "per_slot_metrics/0387.npz",
+    "sha256": "168a071cd550cd93f3ea90a041e5e27fb9a7080899802b08d64aee5af18e07dc"
+  },
+  {
+    "pair_index": 388,
+    "sample_id": "OSdataset/256/val/449",
+    "path": "per_slot_metrics/0388.npz",
+    "sha256": "e46c72cd42513119cea06b4b8835dac273c2869aae3c45399e15f3bdaf8079a3"
+  },
+  {
+    "pair_index": 389,
+    "sample_id": "OSdataset/256/val/45",
+    "path": "per_slot_metrics/0389.npz",
+    "sha256": "2deb9f9b313ce0eb34d5f50aac2d92303edd3c0a8d95d20ac9ef6704ffa894ae"
+  },
+  {
+    "pair_index": 390,
+    "sample_id": "OSdataset/256/val/450",
+    "path": "per_slot_metrics/0390.npz",
+    "sha256": "85c44522d0778223ac9382101e66d25749912c9adfc639ad47c8fa8f1545f047"
+  },
+  {
+    "pair_index": 391,
+    "sample_id": "OSdataset/256/val/451",
+    "path": "per_slot_metrics/0391.npz",
+    "sha256": "f1c3bd0eb243d4ed8cab42df1bc175c4d18c84c2137ea726f385da210dbc0e55"
+  },
+  {
+    "pair_index": 392,
+    "sample_id": "OSdataset/256/val/452",
+    "path": "per_slot_metrics/0392.npz",
+    "sha256": "3b47baf0fff89b7cebe1e7f402bf2519b81aac4ac8502b14e0c4fb0564b3bf48"
+  },
+  {
+    "pair_index": 393,
+    "sample_id": "OSdataset/256/val/453",
+    "path": "per_slot_metrics/0393.npz",
+    "sha256": "9dbf8fd8fde737432b26ed046f899a964d726c7db9ed476981bb2fc86e9a17e2"
+  },
+  {
+    "pair_index": 394,
+    "sample_id": "OSdataset/256/val/454",
+    "path": "per_slot_metrics/0394.npz",
+    "sha256": "4197a24fc1e0107d26d49355c68f00ce0154ad79ee967175e2358a2fe492e37b"
+  },
+  {
+    "pair_index": 395,
+    "sample_id": "OSdataset/256/val/455",
+    "path": "per_slot_metrics/0395.npz",
+    "sha256": "de267423029167dcc2d52b0fe9777519140efad88caa0a3acc25ce1826f6b1df"
+  },
+  {
+    "pair_index": 396,
+    "sample_id": "OSdataset/256/val/456",
+    "path": "per_slot_metrics/0396.npz",
+    "sha256": "c1e33be31e5a3636f414ec2605d495d85f757a8b76a10055167ccbb302eaeef7"
+  },
+  {
+    "pair_index": 397,
+    "sample_id": "OSdataset/256/val/457",
+    "path": "per_slot_metrics/0397.npz",
+    "sha256": "21918fad9b618c8102f2ef1dd1cba2742e7987eaa76a17e72b0dbe74417a07d8"
+  },
+  {
+    "pair_index": 398,
+    "sample_id": "OSdataset/256/val/458",
+    "path": "per_slot_metrics/0398.npz",
+    "sha256": "4721920579aa0e26ac05373fb541a40670b4a7b39498ac913dde3313c4a76a92"
+  },
+  {
+    "pair_index": 399,
+    "sample_id": "OSdataset/256/val/459",
+    "path": "per_slot_metrics/0399.npz",
+    "sha256": "4a5b59f97b0dcfa7e35a7b6733f6b53bac737ae2ec96379413f7e4cab18b348b"
+  },
+  {
+    "pair_index": 400,
+    "sample_id": "OSdataset/256/val/46",
+    "path": "per_slot_metrics/0400.npz",
+    "sha256": "82e73e26529fab8a3bb0e6de75c53653fd2b8df8b12b63a5fb037f2000b42aff"
+  },
+  {
+    "pair_index": 401,
+    "sample_id": "OSdataset/256/val/460",
+    "path": "per_slot_metrics/0401.npz",
+    "sha256": "e7df92e020a216f0aa54b5c743c8156851981a0649fe8607e84766475b407b57"
+  },
+  {
+    "pair_index": 402,
+    "sample_id": "OSdataset/256/val/461",
+    "path": "per_slot_metrics/0402.npz",
+    "sha256": "7dd0862faa895f141c9a4e93cef5d4e511a14eb6981173dda0e9c2450f218e15"
+  },
+  {
+    "pair_index": 403,
+    "sample_id": "OSdataset/256/val/462",
+    "path": "per_slot_metrics/0403.npz",
+    "sha256": "daf2b1ae1c01fa92388afd46c057c9e970829ca81e68551375d7cbbf6c890ec9"
+  },
+  {
+    "pair_index": 404,
+    "sample_id": "OSdataset/256/val/463",
+    "path": "per_slot_metrics/0404.npz",
+    "sha256": "92fe25aba92fe3590dd58257a21a4cdf2aeaf419280bd5b7d652e1198d7ca2c3"
+  },
+  {
+    "pair_index": 405,
+    "sample_id": "OSdataset/256/val/464",
+    "path": "per_slot_metrics/0405.npz",
+    "sha256": "98802af75f1198658fb8a9642a66965b08172735e091e58bd45f24c450280eb1"
+  },
+  {
+    "pair_index": 406,
+    "sample_id": "OSdataset/256/val/465",
+    "path": "per_slot_metrics/0406.npz",
+    "sha256": "a0dfc145cd57a2aafd9844cae052ed3b9258a21e9c7aa5a83ba5f18d52d55b0c"
+  },
+  {
+    "pair_index": 407,
+    "sample_id": "OSdataset/256/val/466",
+    "path": "per_slot_metrics/0407.npz",
+    "sha256": "bef2e81a94802ae336e3c81a29f8c22493ece40bbd9ce35f9787a7d2e26d399a"
+  },
+  {
+    "pair_index": 408,
+    "sample_id": "OSdataset/256/val/467",
+    "path": "per_slot_metrics/0408.npz",
+    "sha256": "d077b6c4526a73225af6202e56bf0556b2870c76716a001a39017c29efc85a55"
+  },
+  {
+    "pair_index": 409,
+    "sample_id": "OSdataset/256/val/468",
+    "path": "per_slot_metrics/0409.npz",
+    "sha256": "5043f2e498b90b54983830f3bcd001d0eb8d51a2c8d501ef3953c0d894cd4cf9"
+  },
+  {
+    "pair_index": 410,
+    "sample_id": "OSdataset/256/val/469",
+    "path": "per_slot_metrics/0410.npz",
+    "sha256": "15b050e57115fd05929320ed444cf1760923190739257b220688393c4f705133"
+  },
+  {
+    "pair_index": 411,
+    "sample_id": "OSdataset/256/val/47",
+    "path": "per_slot_metrics/0411.npz",
+    "sha256": "9bcc218ac35aa3362e0abd53050b6e2fb649f9bbf7ce7c20e1ef3aaa278f0d68"
+  },
+  {
+    "pair_index": 412,
+    "sample_id": "OSdataset/256/val/470",
+    "path": "per_slot_metrics/0412.npz",
+    "sha256": "18b680cef1a867aca34d411907324dfcf6c185e069fbcf5f03f0307125e43090"
+  },
+  {
+    "pair_index": 413,
+    "sample_id": "OSdataset/256/val/471",
+    "path": "per_slot_metrics/0413.npz",
+    "sha256": "a1c722c6179f432fe760b7461854d11c0a668e1c7193ed1659a8bf598edffccd"
+  },
+  {
+    "pair_index": 414,
+    "sample_id": "OSdataset/256/val/472",
+    "path": "per_slot_metrics/0414.npz",
+    "sha256": "eebaa4d6a43131fcccbba75b069f1a7008157e22ec8ea203b80c94775471000e"
+  },
+  {
+    "pair_index": 415,
+    "sample_id": "OSdataset/256/val/473",
+    "path": "per_slot_metrics/0415.npz",
+    "sha256": "54cf1e6f4a4927dd7a613454ce7046ed894baf65f9839326d455e8326197d2db"
+  },
+  {
+    "pair_index": 416,
+    "sample_id": "OSdataset/256/val/474",
+    "path": "per_slot_metrics/0416.npz",
+    "sha256": "98bca23a4488d0c89add24398eca2a68ac9831d147eedbfa38b81fdb8b6018e7"
+  },
+  {
+    "pair_index": 417,
+    "sample_id": "OSdataset/256/val/475",
+    "path": "per_slot_metrics/0417.npz",
+    "sha256": "966e7951d4ee1019006f9ebe55c2eac8ed7a5809eb28a249537e06554f402124"
+  },
+  {
+    "pair_index": 418,
+    "sample_id": "OSdataset/256/val/476",
+    "path": "per_slot_metrics/0418.npz",
+    "sha256": "e925e176eaf48b2c9e8d9fb76bf4cdb30e8e22923d00839d48bcdfd552eac33d"
+  },
+  {
+    "pair_index": 419,
+    "sample_id": "OSdataset/256/val/477",
+    "path": "per_slot_metrics/0419.npz",
+    "sha256": "875e5fc5b4ae3bf882882a3702ca4dbc8a09c2da496722d71a71a2cd2e61f571"
+  },
+  {
+    "pair_index": 420,
+    "sample_id": "OSdataset/256/val/478",
+    "path": "per_slot_metrics/0420.npz",
+    "sha256": "c9b5bbae0df46de8b501be49d6e9fe5798426dc277184eb540ba76019a9dd67c"
+  },
+  {
+    "pair_index": 421,
+    "sample_id": "OSdataset/256/val/479",
+    "path": "per_slot_metrics/0421.npz",
+    "sha256": "f4a11d9a021df4494b7e29ebe43afd68b5e6aab8986ac223115fb0fed8d931cd"
+  },
+  {
+    "pair_index": 422,
+    "sample_id": "OSdataset/256/val/48",
+    "path": "per_slot_metrics/0422.npz",
+    "sha256": "fd65f4be650a8d52f415720eaea551752bb6000b7ed5e8578af0393e355c16ab"
+  },
+  {
+    "pair_index": 423,
+    "sample_id": "OSdataset/256/val/480",
+    "path": "per_slot_metrics/0423.npz",
+    "sha256": "ef0b59bfb9b6305d0a524ccd25b1425b21a179f375bb6cfd62119065d19e0ca1"
+  },
+  {
+    "pair_index": 424,
+    "sample_id": "OSdataset/256/val/481",
+    "path": "per_slot_metrics/0424.npz",
+    "sha256": "1d9ac873b2b8196b7b082af0d40532154e8bba767575839829aeb2cb4671a20e"
+  },
+  {
+    "pair_index": 425,
+    "sample_id": "OSdataset/256/val/482",
+    "path": "per_slot_metrics/0425.npz",
+    "sha256": "da81bfa083691d0ef0c5a1db7a8415956e92b8f1dfcaa6a22914a0098b9c8440"
+  },
+  {
+    "pair_index": 426,
+    "sample_id": "OSdataset/256/val/483",
+    "path": "per_slot_metrics/0426.npz",
+    "sha256": "9f6e6f268696063bd3c599f6dedf05dc330dd15a29d066d15596801fd4e008b6"
+  },
+  {
+    "pair_index": 427,
+    "sample_id": "OSdataset/256/val/484",
+    "path": "per_slot_metrics/0427.npz",
+    "sha256": "c37cc3dff2f280e856b8767974b74133f1ccda2283284faf836b76c10a6259ae"
+  },
+  {
+    "pair_index": 428,
+    "sample_id": "OSdataset/256/val/485",
+    "path": "per_slot_metrics/0428.npz",
+    "sha256": "84425cc21b4cf2c1dd6f5c4f3f410a1c52531352bfeb2c1b90a3c27c2b59decf"
+  },
+  {
+    "pair_index": 429,
+    "sample_id": "OSdataset/256/val/486",
+    "path": "per_slot_metrics/0429.npz",
+    "sha256": "ddeaf5c6c2a4f7cb23a886f0aa1a754f74e344cb7b8c0a979eff4eac7dc8943f"
+  },
+  {
+    "pair_index": 430,
+    "sample_id": "OSdataset/256/val/487",
+    "path": "per_slot_metrics/0430.npz",
+    "sha256": "ff558b92e523c94440b849eb557938f5fca874453e423a03d4afbf3091f6b910"
+  },
+  {
+    "pair_index": 431,
+    "sample_id": "OSdataset/256/val/488",
+    "path": "per_slot_metrics/0431.npz",
+    "sha256": "b15448e397354fa2b64979df47bcc87625ebdfaf8dc667764b36a635a5ef5643"
+  },
+  {
+    "pair_index": 432,
+    "sample_id": "OSdataset/256/val/489",
+    "path": "per_slot_metrics/0432.npz",
+    "sha256": "46467f5f21c4be2534d1641ee29618c212fddbe7d9f8ce38117ee6fc9d191618"
+  },
+  {
+    "pair_index": 433,
+    "sample_id": "OSdataset/256/val/49",
+    "path": "per_slot_metrics/0433.npz",
+    "sha256": "5d61fd619d17a8a2f74849cd4b8abacfdcf1f3f6861aff12cb0d994a3768dd3e"
+  },
+  {
+    "pair_index": 434,
+    "sample_id": "OSdataset/256/val/490",
+    "path": "per_slot_metrics/0434.npz",
+    "sha256": "a1b9242b0f6e54576bc4981eb97d42af187bc3f982feb7188213d19f30165723"
+  },
+  {
+    "pair_index": 435,
+    "sample_id": "OSdataset/256/val/491",
+    "path": "per_slot_metrics/0435.npz",
+    "sha256": "c0d7c08ebb04b7406fdc3a2deff5610def573a393892574bd4805c346fe68b07"
+  },
+  {
+    "pair_index": 436,
+    "sample_id": "OSdataset/256/val/492",
+    "path": "per_slot_metrics/0436.npz",
+    "sha256": "f0203cbcdfaac045da1bd67e539663487709d66acf3523d58783ee4628a45f07"
+  },
+  {
+    "pair_index": 437,
+    "sample_id": "OSdataset/256/val/493",
+    "path": "per_slot_metrics/0437.npz",
+    "sha256": "81ce5b0a1ed49b41930b95d2a487edd05f1a318d3b49caac500ff9ed2c619787"
+  },
+  {
+    "pair_index": 438,
+    "sample_id": "OSdataset/256/val/494",
+    "path": "per_slot_metrics/0438.npz",
+    "sha256": "65de15395d26bf70946cddf6789bffe6f82557541ac759d85280f013dc85b1d2"
+  },
+  {
+    "pair_index": 439,
+    "sample_id": "OSdataset/256/val/495",
+    "path": "per_slot_metrics/0439.npz",
+    "sha256": "2d07e410ba69b272ade5c043ced5e188e1bda94ecea6956879727f30588894da"
+  },
+  {
+    "pair_index": 440,
+    "sample_id": "OSdataset/256/val/496",
+    "path": "per_slot_metrics/0440.npz",
+    "sha256": "b9c86f015a2bd4b85455cb93082c9ea6da2a5bbc12ab0cc5f25b2908c3ac7146"
+  },
+  {
+    "pair_index": 441,
+    "sample_id": "OSdataset/256/val/497",
+    "path": "per_slot_metrics/0441.npz",
+    "sha256": "76252bff2779e5a8cb32888653320f9bb87b67b361e0b31e07a5b57258ab8004"
+  },
+  {
+    "pair_index": 442,
+    "sample_id": "OSdataset/256/val/498",
+    "path": "per_slot_metrics/0442.npz",
+    "sha256": "16c5b7577f424b78afc14e88679787d31738e2e64583abbbc5a33671818c249a"
+  },
+  {
+    "pair_index": 443,
+    "sample_id": "OSdataset/256/val/499",
+    "path": "per_slot_metrics/0443.npz",
+    "sha256": "80f9a2798e0b6a0b2fefc10faffdc2ff85117e75d81b3d98994ad7d1a28b3c2d"
+  },
+  {
+    "pair_index": 444,
+    "sample_id": "OSdataset/256/val/5",
+    "path": "per_slot_metrics/0444.npz",
+    "sha256": "c9a21d2a62f569371b87135862f528717076294cc59210c1699579d19ff411c9"
+  },
+  {
+    "pair_index": 445,
+    "sample_id": "OSdataset/256/val/50",
+    "path": "per_slot_metrics/0445.npz",
+    "sha256": "63ba62b43f56bebcb0bad151c9c1fa4a7d32a3547f35f7bef7d6d23273508c8b"
+  },
+  {
+    "pair_index": 446,
+    "sample_id": "OSdataset/256/val/500",
+    "path": "per_slot_metrics/0446.npz",
+    "sha256": "21f6e789d42ef22b0608cf4e83e870fb9067bb3920971422de114b8e65f0b681"
+  },
+  {
+    "pair_index": 447,
+    "sample_id": "OSdataset/256/val/501",
+    "path": "per_slot_metrics/0447.npz",
+    "sha256": "c99aaebbce8a1a35c6f112047e50f7f56327c5e1361dc3574205d58e53b70687"
+  },
+  {
+    "pair_index": 448,
+    "sample_id": "OSdataset/256/val/502",
+    "path": "per_slot_metrics/0448.npz",
+    "sha256": "26f0c8db792f9c1a870a745356562866595c372af7b7276828b6ff6ceb01b568"
+  },
+  {
+    "pair_index": 449,
+    "sample_id": "OSdataset/256/val/503",
+    "path": "per_slot_metrics/0449.npz",
+    "sha256": "329c5c60a568e999b5596f1bf5d85c259c7fecc72669e08367b2283538ba6885"
+  },
+  {
+    "pair_index": 450,
+    "sample_id": "OSdataset/256/val/504",
+    "path": "per_slot_metrics/0450.npz",
+    "sha256": "dfa48eeeed281282eb68fe5e40547d71fee627ae2d06bff3988f27bb244f5fbb"
+  },
+  {
+    "pair_index": 451,
+    "sample_id": "OSdataset/256/val/505",
+    "path": "per_slot_metrics/0451.npz",
+    "sha256": "673f396dd540da4e7bede85ff9678b8d12a47ed650f6bddaede7058b1c74490c"
+  },
+  {
+    "pair_index": 452,
+    "sample_id": "OSdataset/256/val/506",
+    "path": "per_slot_metrics/0452.npz",
+    "sha256": "edc2a2735f4d767b78df02df7e90ada640dad83fc098435045b8b321014bd527"
+  },
+  {
+    "pair_index": 453,
+    "sample_id": "OSdataset/256/val/507",
+    "path": "per_slot_metrics/0453.npz",
+    "sha256": "0853237f49c04c7174ecd4ffafa6ad9cc162c9e96acf75a35ae033690bbd6548"
+  },
+  {
+    "pair_index": 454,
+    "sample_id": "OSdataset/256/val/508",
+    "path": "per_slot_metrics/0454.npz",
+    "sha256": "4e46305ff8146a33b83a756962654cde8b369e183ce2416c5dbaa1d6b635b62f"
+  },
+  {
+    "pair_index": 455,
+    "sample_id": "OSdataset/256/val/509",
+    "path": "per_slot_metrics/0455.npz",
+    "sha256": "4dacfc1e1b8fce640658e2f47d1e2ede002ea7b1c50309aef7199bf78ab3717e"
+  },
+  {
+    "pair_index": 456,
+    "sample_id": "OSdataset/256/val/51",
+    "path": "per_slot_metrics/0456.npz",
+    "sha256": "5bbc8863ce7657799bd25551324a1dd859c1c8b15d917a4badbd6b5b1e92ab54"
+  },
+  {
+    "pair_index": 457,
+    "sample_id": "OSdataset/256/val/510",
+    "path": "per_slot_metrics/0457.npz",
+    "sha256": "1a2a5236ce27fefdb38f29c87b255900091daeb31057d0dee66522e8b13747b2"
+  },
+  {
+    "pair_index": 458,
+    "sample_id": "OSdataset/256/val/511",
+    "path": "per_slot_metrics/0458.npz",
+    "sha256": "42a8f129e35eff43ca36f659c1894eca3ca9af415fa422e97028053b896334b9"
+  },
+  {
+    "pair_index": 459,
+    "sample_id": "OSdataset/256/val/512",
+    "path": "per_slot_metrics/0459.npz",
+    "sha256": "1d433508068684edf4fa35e14f2686ffa7297e9a3b3cfaf896b74e001d9222ca"
+  },
+  {
+    "pair_index": 460,
+    "sample_id": "OSdataset/256/val/513",
+    "path": "per_slot_metrics/0460.npz",
+    "sha256": "487d9d3d14225c5bf496b49e9984d458ca2aa7a3dcda982e99347137020cee36"
+  },
+  {
+    "pair_index": 461,
+    "sample_id": "OSdataset/256/val/514",
+    "path": "per_slot_metrics/0461.npz",
+    "sha256": "6bd2564ebd415bb23b58c58c2e8cf8a793c05bd27cf80208b0bae0af0b2fcbbd"
+  },
+  {
+    "pair_index": 462,
+    "sample_id": "OSdataset/256/val/515",
+    "path": "per_slot_metrics/0462.npz",
+    "sha256": "4d74307590dd030bd24f3fc359bb9a4a62f6079feafec6cd70b3f3d123d7ede7"
+  },
+  {
+    "pair_index": 463,
+    "sample_id": "OSdataset/256/val/516",
+    "path": "per_slot_metrics/0463.npz",
+    "sha256": "7c3b4a6e33c5f37483f23c6db965b2bf479449997afdf6ad5b7363c356ccdc78"
+  },
+  {
+    "pair_index": 464,
+    "sample_id": "OSdataset/256/val/517",
+    "path": "per_slot_metrics/0464.npz",
+    "sha256": "7e570468ced5c3cb955147ce44549957395d33b0b41980bec94dedd68d42e449"
+  },
+  {
+    "pair_index": 465,
+    "sample_id": "OSdataset/256/val/518",
+    "path": "per_slot_metrics/0465.npz",
+    "sha256": "698543fd7ea0e12ef2ecd2c483c746289294be2e909ea248d602beb21131c6a9"
+  },
+  {
+    "pair_index": 466,
+    "sample_id": "OSdataset/256/val/519",
+    "path": "per_slot_metrics/0466.npz",
+    "sha256": "05ece5191d674d852b6deeafaac2983e037c7d796853aa28d49eafcbaa90c686"
+  },
+  {
+    "pair_index": 467,
+    "sample_id": "OSdataset/256/val/52",
+    "path": "per_slot_metrics/0467.npz",
+    "sha256": "a9e00289a58c609c3e0cdf931ffc56ed2df0fe60ce6ea7a1f3cf9d9a20075e11"
+  },
+  {
+    "pair_index": 468,
+    "sample_id": "OSdataset/256/val/520",
+    "path": "per_slot_metrics/0468.npz",
+    "sha256": "5b55d7e10fd7475d1e1079287448679826ccff8f02148550701e3d168a833213"
+  },
+  {
+    "pair_index": 469,
+    "sample_id": "OSdataset/256/val/521",
+    "path": "per_slot_metrics/0469.npz",
+    "sha256": "112f3dfdad78984f0fb3b40cfc18f0f9ca0fb31c3009126bf783c863720e43e9"
+  },
+  {
+    "pair_index": 470,
+    "sample_id": "OSdataset/256/val/522",
+    "path": "per_slot_metrics/0470.npz",
+    "sha256": "13fe4f30b0a3a27334b0e348489a8192698c200285ec6c2cc5911d5b5d9d35d6"
+  },
+  {
+    "pair_index": 471,
+    "sample_id": "OSdataset/256/val/523",
+    "path": "per_slot_metrics/0471.npz",
+    "sha256": "e906c96a5948a84956661510c75564bf05fe76cbf27537ca4f69c4fab3694ee2"
+  },
+  {
+    "pair_index": 472,
+    "sample_id": "OSdataset/256/val/524",
+    "path": "per_slot_metrics/0472.npz",
+    "sha256": "efd29f160967dd056ee97472cda9d1cc9b358387fa9dbe4f44da9ee4c99f208e"
+  },
+  {
+    "pair_index": 473,
+    "sample_id": "OSdataset/256/val/525",
+    "path": "per_slot_metrics/0473.npz",
+    "sha256": "e55b24839fc93711dccec171a89b9fcd0444bb3180244f89c4151d8d839a550c"
+  },
+  {
+    "pair_index": 474,
+    "sample_id": "OSdataset/256/val/526",
+    "path": "per_slot_metrics/0474.npz",
+    "sha256": "15489792665e13143e478e0dc5984be1a82290ad542ac4441915df9e06f55e25"
+  },
+  {
+    "pair_index": 475,
+    "sample_id": "OSdataset/256/val/527",
+    "path": "per_slot_metrics/0475.npz",
+    "sha256": "4a94b1cf1f6e3c90a9bd51a6b0275b4ec6ee52c075eb2b4cff8d0805ee3c2990"
+  },
+  {
+    "pair_index": 476,
+    "sample_id": "OSdataset/256/val/528",
+    "path": "per_slot_metrics/0476.npz",
+    "sha256": "c722a4a257b9081667e2c7a9597eb9b44864f46a058296ac2b1d3b8a7bb67cc3"
+  },
+  {
+    "pair_index": 477,
+    "sample_id": "OSdataset/256/val/529",
+    "path": "per_slot_metrics/0477.npz",
+    "sha256": "49deea3b11dd4ea3474c34e1b06bafdc06c494315c4e315b4a5794abff5b18fb"
+  },
+  {
+    "pair_index": 478,
+    "sample_id": "OSdataset/256/val/53",
+    "path": "per_slot_metrics/0478.npz",
+    "sha256": "0e469f250b2d846f1f0f14cba8a0dd2f766e1e8355fef4dc221102bcd1f1ed8b"
+  },
+  {
+    "pair_index": 479,
+    "sample_id": "OSdataset/256/val/530",
+    "path": "per_slot_metrics/0479.npz",
+    "sha256": "521c87a6b9668a193ff8b197d92ec05b7ecb1c1ab0f9baf6ffeb6dc06631236e"
+  },
+  {
+    "pair_index": 480,
+    "sample_id": "OSdataset/256/val/531",
+    "path": "per_slot_metrics/0480.npz",
+    "sha256": "09608605bb5d52a3ee2f2080f0ac354b40da51962d9d79ad49bb518f57aae866"
+  },
+  {
+    "pair_index": 481,
+    "sample_id": "OSdataset/256/val/532",
+    "path": "per_slot_metrics/0481.npz",
+    "sha256": "54bbbaa2eba98b914a7750c6b571e38bdb3c7b4aeb5281083caaf2dc840c6097"
+  },
+  {
+    "pair_index": 482,
+    "sample_id": "OSdataset/256/val/533",
+    "path": "per_slot_metrics/0482.npz",
+    "sha256": "3eacf4dcf12a666fb50228bd145bcd7ab40280de0be90418bfa4da3d68412448"
+  },
+  {
+    "pair_index": 483,
+    "sample_id": "OSdataset/256/val/534",
+    "path": "per_slot_metrics/0483.npz",
+    "sha256": "f9405b91a208915323106f63a5f18fa6216aba879734eba2706f5db2b8389496"
+  },
+  {
+    "pair_index": 484,
+    "sample_id": "OSdataset/256/val/535",
+    "path": "per_slot_metrics/0484.npz",
+    "sha256": "43f12b1d9dacbdf7ed29c7459c56f52aef09ff7469fc0d7fbf5f221f58e9512c"
+  },
+  {
+    "pair_index": 485,
+    "sample_id": "OSdataset/256/val/536",
+    "path": "per_slot_metrics/0485.npz",
+    "sha256": "faf3ef2844356b607b6279bd59ebdcbdefc676d68d3eab72ff7f899156576677"
+  },
+  {
+    "pair_index": 486,
+    "sample_id": "OSdataset/256/val/537",
+    "path": "per_slot_metrics/0486.npz",
+    "sha256": "080d2f6e749489f9db5dd0000b55f2cdc24b8f193f1389d295280ebf4da61992"
+  },
+  {
+    "pair_index": 487,
+    "sample_id": "OSdataset/256/val/538",
+    "path": "per_slot_metrics/0487.npz",
+    "sha256": "86e524af233e8fc9bd244e0fe6481e1e67381c322794fd30b2a7146df661d172"
+  },
+  {
+    "pair_index": 488,
+    "sample_id": "OSdataset/256/val/539",
+    "path": "per_slot_metrics/0488.npz",
+    "sha256": "6e3a5f0417e4dbde1b3a466298bafd8a4cc4955def4e7cbea85ca9dd9519ce74"
+  },
+  {
+    "pair_index": 489,
+    "sample_id": "OSdataset/256/val/54",
+    "path": "per_slot_metrics/0489.npz",
+    "sha256": "501b1373dc7c708a3216d6e0cb5106d8862d4c0b04a8f183f9d443b93b1bb479"
+  },
+  {
+    "pair_index": 490,
+    "sample_id": "OSdataset/256/val/540",
+    "path": "per_slot_metrics/0490.npz",
+    "sha256": "f2233cbcd87dc33a33c6002c7491e8293c50c63f4401958b93d26b25fce620e9"
+  },
+  {
+    "pair_index": 491,
+    "sample_id": "OSdataset/256/val/541",
+    "path": "per_slot_metrics/0491.npz",
+    "sha256": "7dbe2219f621244a51c9229a671210b69cfd7f390086d746f875c3d524248f01"
+  },
+  {
+    "pair_index": 492,
+    "sample_id": "OSdataset/256/val/542",
+    "path": "per_slot_metrics/0492.npz",
+    "sha256": "d62d798259b96d0af1284791f2b79e4cc1a416495f61fe0bd377657cfc4e2bcd"
+  },
+  {
+    "pair_index": 493,
+    "sample_id": "OSdataset/256/val/543",
+    "path": "per_slot_metrics/0493.npz",
+    "sha256": "04e7d7ab71c82f1caf897f26e3aa24e1da8c4a81540f305da3f7102cce38717e"
+  },
+  {
+    "pair_index": 494,
+    "sample_id": "OSdataset/256/val/544",
+    "path": "per_slot_metrics/0494.npz",
+    "sha256": "23c86edada2dd060d40fdf02898a10970d27620f8ccc1ff7b1abc0040791c4f3"
+  },
+  {
+    "pair_index": 495,
+    "sample_id": "OSdataset/256/val/545",
+    "path": "per_slot_metrics/0495.npz",
+    "sha256": "5e036227a00ed51cbd2f32076af0f2924b1a062219b0733f021c05acb023c02c"
+  },
+  {
+    "pair_index": 496,
+    "sample_id": "OSdataset/256/val/546",
+    "path": "per_slot_metrics/0496.npz",
+    "sha256": "e8fd4da63d2757ec8f626bd9b2927bf8f3d3b0c79a73a83d7a5944536c69707b"
+  },
+  {
+    "pair_index": 497,
+    "sample_id": "OSdataset/256/val/547",
+    "path": "per_slot_metrics/0497.npz",
+    "sha256": "09592a53877679693795ac13208972d0fa7f10b0e0ccb8dc40fe7553950fd24b"
+  },
+  {
+    "pair_index": 498,
+    "sample_id": "OSdataset/256/val/548",
+    "path": "per_slot_metrics/0498.npz",
+    "sha256": "efd5b15d3b90f7a23bed2b55ab7d9812b022625e77b552ef7f47e8b03ae9a9fb"
+  },
+  {
+    "pair_index": 499,
+    "sample_id": "OSdataset/256/val/549",
+    "path": "per_slot_metrics/0499.npz",
+    "sha256": "4bf8386271a67b747e70353382e2cec8521de158ab2ae6678b90c61a8f5e744b"
+  },
+  {
+    "pair_index": 500,
+    "sample_id": "OSdataset/256/val/55",
+    "path": "per_slot_metrics/0500.npz",
+    "sha256": "a67da1bbec5b8832c1b691fed9329c03d84933aeb65054dba0359acb1d7f14eb"
+  },
+  {
+    "pair_index": 501,
+    "sample_id": "OSdataset/256/val/550",
+    "path": "per_slot_metrics/0501.npz",
+    "sha256": "57d273345a62b979b4a198a712f0472caa822df3fb9a59ee4edecbe5da68096a"
+  },
+  {
+    "pair_index": 502,
+    "sample_id": "OSdataset/256/val/551",
+    "path": "per_slot_metrics/0502.npz",
+    "sha256": "dd9d92b784ec780aab157fd474c2a2fc2ff7db9a239c3aa4fc3ac34a36e62eed"
+  },
+  {
+    "pair_index": 503,
+    "sample_id": "OSdataset/256/val/552",
+    "path": "per_slot_metrics/0503.npz",
+    "sha256": "6e902096d945696adf091892ad111708d55df078f5f380af14037f40946b0993"
+  },
+  {
+    "pair_index": 504,
+    "sample_id": "OSdataset/256/val/553",
+    "path": "per_slot_metrics/0504.npz",
+    "sha256": "575b94fab842a1e0bfcfbcbd71511432417bd2a1bf7b73aa60ac21b0564a7f37"
+  },
+  {
+    "pair_index": 505,
+    "sample_id": "OSdataset/256/val/554",
+    "path": "per_slot_metrics/0505.npz",
+    "sha256": "5a0b78ff9ac6a8bee6c1b9dc95d02aea862c7d030cb654064317e15674d77e6f"
+  },
+  {
+    "pair_index": 506,
+    "sample_id": "OSdataset/256/val/555",
+    "path": "per_slot_metrics/0506.npz",
+    "sha256": "872726baeb34ce509ee047080d22589b41b7cbae20432dbea5e4a3f8ee0ad6e1"
+  },
+  {
+    "pair_index": 507,
+    "sample_id": "OSdataset/256/val/556",
+    "path": "per_slot_metrics/0507.npz",
+    "sha256": "38762a6688850f2f8e562a1be2f74dde5f88f3f5b594852340d2305676db6b05"
+  },
+  {
+    "pair_index": 508,
+    "sample_id": "OSdataset/256/val/557",
+    "path": "per_slot_metrics/0508.npz",
+    "sha256": "38a6a29565df254dc214e6d3b07e2a6d1db54cabfc3b209b7bbf5dd97e9ca28e"
+  },
+  {
+    "pair_index": 509,
+    "sample_id": "OSdataset/256/val/558",
+    "path": "per_slot_metrics/0509.npz",
+    "sha256": "8707a9e29e9b41a58140815befc366544933e65f9fa6a0ee47c4bebd21abc290"
+  },
+  {
+    "pair_index": 510,
+    "sample_id": "OSdataset/256/val/559",
+    "path": "per_slot_metrics/0510.npz",
+    "sha256": "7cfe10e645253515ad896187f4f6e9ed46166003817f3c242e76e45986694865"
+  },
+  {
+    "pair_index": 511,
+    "sample_id": "OSdataset/256/val/56",
+    "path": "per_slot_metrics/0511.npz",
+    "sha256": "cac48816e25df89c44faf858972c275181b9c18f179e6fedb2dee5347d3193ed"
+  },
+  {
+    "pair_index": 512,
+    "sample_id": "OSdataset/256/val/560",
+    "path": "per_slot_metrics/0512.npz",
+    "sha256": "75daef807743855da9f05bc54cec3627aae72aff6db8766752818544de47ea9a"
+  },
+  {
+    "pair_index": 513,
+    "sample_id": "OSdataset/256/val/561",
+    "path": "per_slot_metrics/0513.npz",
+    "sha256": "b9a8da05f2b84e117a5a5bf31c3117f2a2598c889fd3b73271a5df427bc6521f"
+  },
+  {
+    "pair_index": 514,
+    "sample_id": "OSdataset/256/val/562",
+    "path": "per_slot_metrics/0514.npz",
+    "sha256": "45a006ca3ffa519ab91eb86608ce61ebfb7c6e9f27d6aa3a92d6cc027266687c"
+  },
+  {
+    "pair_index": 515,
+    "sample_id": "OSdataset/256/val/563",
+    "path": "per_slot_metrics/0515.npz",
+    "sha256": "39b44619e10d8586f951aaea32d0f0c547a0934fb492a87cdb3abcecc9909572"
+  },
+  {
+    "pair_index": 516,
+    "sample_id": "OSdataset/256/val/564",
+    "path": "per_slot_metrics/0516.npz",
+    "sha256": "6372868161c748bf7d67fd19978fad46d1a3165a5bff181968348559e525cab3"
+  },
+  {
+    "pair_index": 517,
+    "sample_id": "OSdataset/256/val/565",
+    "path": "per_slot_metrics/0517.npz",
+    "sha256": "fd21a70257131517b70ee3395fd849d974417b45c72c8f1bba511d231aac24a1"
+  },
+  {
+    "pair_index": 518,
+    "sample_id": "OSdataset/256/val/566",
+    "path": "per_slot_metrics/0518.npz",
+    "sha256": "066348079fced665b2428c63d703f9765640972c3b236c4d69f9431797bdb4b4"
+  },
+  {
+    "pair_index": 519,
+    "sample_id": "OSdataset/256/val/567",
+    "path": "per_slot_metrics/0519.npz",
+    "sha256": "34611e2dc020fed7cafcf4ffb104fe7b23179f5c5b09de863479ea23156de0d6"
+  },
+  {
+    "pair_index": 520,
+    "sample_id": "OSdataset/256/val/568",
+    "path": "per_slot_metrics/0520.npz",
+    "sha256": "5df095e039921fa3cd0a1e9d26f081e08198b8b520803d2bf023fafbf47b727e"
+  },
+  {
+    "pair_index": 521,
+    "sample_id": "OSdataset/256/val/569",
+    "path": "per_slot_metrics/0521.npz",
+    "sha256": "48db0d8ece0918adea51fd04e53e580c669b6f7b5d624cea5ecfcd6e11ba3d47"
+  },
+  {
+    "pair_index": 522,
+    "sample_id": "OSdataset/256/val/57",
+    "path": "per_slot_metrics/0522.npz",
+    "sha256": "4c25e8e92cccde5551de4ed1818e3fb50e7aae12041e6701cb691ec7f4211972"
+  },
+  {
+    "pair_index": 523,
+    "sample_id": "OSdataset/256/val/570",
+    "path": "per_slot_metrics/0523.npz",
+    "sha256": "ff3c5a2719986d4b87778a0e6a3da8b2e70cc0620cdcd2611938eb0e9776e527"
+  },
+  {
+    "pair_index": 524,
+    "sample_id": "OSdataset/256/val/571",
+    "path": "per_slot_metrics/0524.npz",
+    "sha256": "ce31e8d24c4e8940366357ffc4d1362496ad85210b304af229a43187aad4d357"
+  },
+  {
+    "pair_index": 525,
+    "sample_id": "OSdataset/256/val/572",
+    "path": "per_slot_metrics/0525.npz",
+    "sha256": "93e640e6dcc722cd18d931bb2565c07c9212afac82a8989a14a27e0b82b188de"
+  },
+  {
+    "pair_index": 526,
+    "sample_id": "OSdataset/256/val/573",
+    "path": "per_slot_metrics/0526.npz",
+    "sha256": "41f6ab82329b59e9e6cfb4082c753cf68333121fd8509bf8df437abdafc25587"
+  },
+  {
+    "pair_index": 527,
+    "sample_id": "OSdataset/256/val/574",
+    "path": "per_slot_metrics/0527.npz",
+    "sha256": "bf68ae575befbf8fc81805fb2865f42a67c03dba692489f83ae1ffd3564d6333"
+  },
+  {
+    "pair_index": 528,
+    "sample_id": "OSdataset/256/val/575",
+    "path": "per_slot_metrics/0528.npz",
+    "sha256": "b33f36882bd6f77d9da98ea85f0f6c1a62127eec79ffd45495a3272785397959"
+  },
+  {
+    "pair_index": 529,
+    "sample_id": "OSdataset/256/val/576",
+    "path": "per_slot_metrics/0529.npz",
+    "sha256": "9660cbbbdbff0deb5e8df66b45cda8c5930c57fa5b3fd3efea68cbd9cc499237"
+  },
+  {
+    "pair_index": 530,
+    "sample_id": "OSdataset/256/val/577",
+    "path": "per_slot_metrics/0530.npz",
+    "sha256": "c11cf5eeb4ecee456772c5ff174e305de3f5f5d6f81c8139ef8ecd9b3e79853e"
+  },
+  {
+    "pair_index": 531,
+    "sample_id": "OSdataset/256/val/578",
+    "path": "per_slot_metrics/0531.npz",
+    "sha256": "7afff3e24a4a1d2a5074b0c57be0962967abbbc09bb9c216660c64dac9b37e2a"
+  },
+  {
+    "pair_index": 532,
+    "sample_id": "OSdataset/256/val/579",
+    "path": "per_slot_metrics/0532.npz",
+    "sha256": "d273b5a58df33cf3bab441de1c90b2a429f31201bc353c517a31ef4b82590499"
+  },
+  {
+    "pair_index": 533,
+    "sample_id": "OSdataset/256/val/58",
+    "path": "per_slot_metrics/0533.npz",
+    "sha256": "96ca01beae40d1732571de88a7243d4cf7d821aed052693f4583418563a0838c"
+  },
+  {
+    "pair_index": 534,
+    "sample_id": "OSdataset/256/val/580",
+    "path": "per_slot_metrics/0534.npz",
+    "sha256": "98204b754ec8b7ef7e8f5985188c8e57cf4150963d65393c7a0bcda82468d1c2"
+  },
+  {
+    "pair_index": 535,
+    "sample_id": "OSdataset/256/val/581",
+    "path": "per_slot_metrics/0535.npz",
+    "sha256": "7105cca3531fb9951b8e40fe05fe53a458f7156a5eabe04c0132b1f11dffbf2a"
+  },
+  {
+    "pair_index": 536,
+    "sample_id": "OSdataset/256/val/582",
+    "path": "per_slot_metrics/0536.npz",
+    "sha256": "b2de9e5381e6416a2a51b31b283a8cb546b121fa2b2f9a81ff678823901ac7f8"
+  },
+  {
+    "pair_index": 537,
+    "sample_id": "OSdataset/256/val/583",
+    "path": "per_slot_metrics/0537.npz",
+    "sha256": "f1b53bb08bafab9095119ad278b2deabab77b9b7faed5da0f9fdf589219340e0"
+  },
+  {
+    "pair_index": 538,
+    "sample_id": "OSdataset/256/val/584",
+    "path": "per_slot_metrics/0538.npz",
+    "sha256": "77cad9d41437d39de396d9b768f6eb59c7513c2e661d52229ac23a0e52a9b576"
+  },
+  {
+    "pair_index": 539,
+    "sample_id": "OSdataset/256/val/585",
+    "path": "per_slot_metrics/0539.npz",
+    "sha256": "06f88c65244bd0f543712422d7640a424db1baf5cdac12484fefc042b1cd0bca"
+  },
+  {
+    "pair_index": 540,
+    "sample_id": "OSdataset/256/val/586",
+    "path": "per_slot_metrics/0540.npz",
+    "sha256": "c9d75a7aed50fdf41c1f2526058f229422c8ef9d7071a26e434d9ebb7a070bf1"
+  },
+  {
+    "pair_index": 541,
+    "sample_id": "OSdataset/256/val/587",
+    "path": "per_slot_metrics/0541.npz",
+    "sha256": "b3561065eb80fa53c73774c2661e7469c877120bbc640dbb4315059df657c4a7"
+  },
+  {
+    "pair_index": 542,
+    "sample_id": "OSdataset/256/val/588",
+    "path": "per_slot_metrics/0542.npz",
+    "sha256": "92f9a1cfd53a631809e461c832138adcb65b0af9842dd1b904b89d045799540f"
+  },
+  {
+    "pair_index": 543,
+    "sample_id": "OSdataset/256/val/589",
+    "path": "per_slot_metrics/0543.npz",
+    "sha256": "8f0c3524b607182a34859bde69ebf08d53bae9d73c208a651e3d5d93bf9a7dac"
+  },
+  {
+    "pair_index": 544,
+    "sample_id": "OSdataset/256/val/59",
+    "path": "per_slot_metrics/0544.npz",
+    "sha256": "7febd808e2b819d10ab6ea9b790fc2033fb512715808de4fb7187315a83228c9"
+  },
+  {
+    "pair_index": 545,
+    "sample_id": "OSdataset/256/val/590",
+    "path": "per_slot_metrics/0545.npz",
+    "sha256": "0b44bbc656b053bc6c41461e33753b47746664cbd26f96a9f4da3820fffecbb1"
+  },
+  {
+    "pair_index": 546,
+    "sample_id": "OSdataset/256/val/591",
+    "path": "per_slot_metrics/0546.npz",
+    "sha256": "53d955a4564a51f326295e09013dea6f83f63ddf3433a873a785944f84158ac2"
+  },
+  {
+    "pair_index": 547,
+    "sample_id": "OSdataset/256/val/592",
+    "path": "per_slot_metrics/0547.npz",
+    "sha256": "e803ad1b32aec051be27f1eac2ca49d9f9ca27bfd4ee59bf6843783409287733"
+  },
+  {
+    "pair_index": 548,
+    "sample_id": "OSdataset/256/val/593",
+    "path": "per_slot_metrics/0548.npz",
+    "sha256": "184478bb9bfdd456887b86683c0cdb13e0e526aee3fbcdc610b7522fffdfb7c8"
+  },
+  {
+    "pair_index": 549,
+    "sample_id": "OSdataset/256/val/594",
+    "path": "per_slot_metrics/0549.npz",
+    "sha256": "745bd6ad47ef7b6b5fe5a80141c82aaeb9b437876d737c758553aad05881f4c1"
+  },
+  {
+    "pair_index": 550,
+    "sample_id": "OSdataset/256/val/595",
+    "path": "per_slot_metrics/0550.npz",
+    "sha256": "723ee99a803c297c38fa24b55bd1b49c3358f83ef005b21a1a750ac4c0606d3d"
+  },
+  {
+    "pair_index": 551,
+    "sample_id": "OSdataset/256/val/596",
+    "path": "per_slot_metrics/0551.npz",
+    "sha256": "8a8aa2de9d72240db703412c65ad0edb21f534956405098f19198235f28ea272"
+  },
+  {
+    "pair_index": 552,
+    "sample_id": "OSdataset/256/val/597",
+    "path": "per_slot_metrics/0552.npz",
+    "sha256": "7612fa26211e189d5972a5e75c7573cd26951d085f608f688c6aee6a02a32abb"
+  },
+  {
+    "pair_index": 553,
+    "sample_id": "OSdataset/256/val/598",
+    "path": "per_slot_metrics/0553.npz",
+    "sha256": "23fa69ca297232a93b10305fd9e4558108a5f59c28f88086d2a9532cf00d486f"
+  },
+  {
+    "pair_index": 554,
+    "sample_id": "OSdataset/256/val/599",
+    "path": "per_slot_metrics/0554.npz",
+    "sha256": "ca977e4754acc8ab5a91fefdadc7a826bb8b640e1920fe8f11503c77338d52ba"
+  },
+  {
+    "pair_index": 555,
+    "sample_id": "OSdataset/256/val/6",
+    "path": "per_slot_metrics/0555.npz",
+    "sha256": "6a1b3c6d4d75c4f34af26e8391610c8e1dbf40df42437e77e2ae7c0faa3c89ca"
+  },
+  {
+    "pair_index": 556,
+    "sample_id": "OSdataset/256/val/60",
+    "path": "per_slot_metrics/0556.npz",
+    "sha256": "50bfcf2a0b4402ee189af038d575b0f8373c6452c31e462aa388515006d11ee3"
+  },
+  {
+    "pair_index": 557,
+    "sample_id": "OSdataset/256/val/600",
+    "path": "per_slot_metrics/0557.npz",
+    "sha256": "1e337ae9603fe3a2d03e1e460cf8cf24637ae9e7a43de8e99c026674533dbe45"
+  },
+  {
+    "pair_index": 558,
+    "sample_id": "OSdataset/256/val/601",
+    "path": "per_slot_metrics/0558.npz",
+    "sha256": "490cb1248e4a67dd502c8d20f27f933f08b0fc9b3833a77be5de8d715cdf0641"
+  },
+  {
+    "pair_index": 559,
+    "sample_id": "OSdataset/256/val/602",
+    "path": "per_slot_metrics/0559.npz",
+    "sha256": "d2af5fe49d04db030c37a3e5246ccbcdcc9441be846a50488622e21fc7a7d8e7"
+  },
+  {
+    "pair_index": 560,
+    "sample_id": "OSdataset/256/val/603",
+    "path": "per_slot_metrics/0560.npz",
+    "sha256": "cb4596cee3c1477707a2df38bd776006e59fed299ed54d909c8963fc87598139"
+  },
+  {
+    "pair_index": 561,
+    "sample_id": "OSdataset/256/val/604",
+    "path": "per_slot_metrics/0561.npz",
+    "sha256": "21908be41dad1eb25c2e003bda9b6ce32739793c5f8ff5b34032df278735a782"
+  },
+  {
+    "pair_index": 562,
+    "sample_id": "OSdataset/256/val/605",
+    "path": "per_slot_metrics/0562.npz",
+    "sha256": "db7522a745c8c31fcdc3ae966cb0f1341fd8df36ac646e7e1dc4b213ac8c7906"
+  },
+  {
+    "pair_index": 563,
+    "sample_id": "OSdataset/256/val/606",
+    "path": "per_slot_metrics/0563.npz",
+    "sha256": "0daf2f04ec11ad3d029d237f974579195dad5472666f8a17a812fca27cc41c83"
+  },
+  {
+    "pair_index": 564,
+    "sample_id": "OSdataset/256/val/607",
+    "path": "per_slot_metrics/0564.npz",
+    "sha256": "1fdb90e83fa45c5550c884e99473814e2fb70c62cbd35aced8b3867878d52e50"
+  },
+  {
+    "pair_index": 565,
+    "sample_id": "OSdataset/256/val/608",
+    "path": "per_slot_metrics/0565.npz",
+    "sha256": "7a030f72b3ed077816e129016e1db7487d6319dd4f23034578ffe34e8a0e0248"
+  },
+  {
+    "pair_index": 566,
+    "sample_id": "OSdataset/256/val/609",
+    "path": "per_slot_metrics/0566.npz",
+    "sha256": "40e3ba52ec8223d6fc031246979dbc23f0c74341822219f17611da873109348c"
+  },
+  {
+    "pair_index": 567,
+    "sample_id": "OSdataset/256/val/61",
+    "path": "per_slot_metrics/0567.npz",
+    "sha256": "81201434365fd933306aa51c8a9e61e77d7037564b395ecd77e0b5e59cfe13f4"
+  },
+  {
+    "pair_index": 568,
+    "sample_id": "OSdataset/256/val/610",
+    "path": "per_slot_metrics/0568.npz",
+    "sha256": "f768d8d9b186426648cd6eaeb31ff8ade279cfeb2658c97297929859306f1f20"
+  },
+  {
+    "pair_index": 569,
+    "sample_id": "OSdataset/256/val/611",
+    "path": "per_slot_metrics/0569.npz",
+    "sha256": "84de76e2864dc5950eee0ad025b906836ecfae6baa51dd2fb5ac4a36d0535bb6"
+  },
+  {
+    "pair_index": 570,
+    "sample_id": "OSdataset/256/val/612",
+    "path": "per_slot_metrics/0570.npz",
+    "sha256": "a7cfc891ec68e31c7ca6ebd67c9a39dc8266f9b7fc6494a4eca9158579246a4a"
+  },
+  {
+    "pair_index": 571,
+    "sample_id": "OSdataset/256/val/613",
+    "path": "per_slot_metrics/0571.npz",
+    "sha256": "a6f93f02075f5ae8caea64282de18a66d505800f6f3154e3f896d677cb505604"
+  },
+  {
+    "pair_index": 572,
+    "sample_id": "OSdataset/256/val/614",
+    "path": "per_slot_metrics/0572.npz",
+    "sha256": "3355bf76e27bba3d1a066ddf33f9f850d752239abf4796d06a471d8c948073a4"
+  },
+  {
+    "pair_index": 573,
+    "sample_id": "OSdataset/256/val/615",
+    "path": "per_slot_metrics/0573.npz",
+    "sha256": "ada365271138794226465076636694c1f7a1858c33a577c6133aa93db2023121"
+  },
+  {
+    "pair_index": 574,
+    "sample_id": "OSdataset/256/val/616",
+    "path": "per_slot_metrics/0574.npz",
+    "sha256": "d0ebf0f1891fbb66b2cd304d5d0e8b342735746b2dec7f8c4faa25e364944c19"
+  },
+  {
+    "pair_index": 575,
+    "sample_id": "OSdataset/256/val/617",
+    "path": "per_slot_metrics/0575.npz",
+    "sha256": "34c27417905c2f98eeee536eea3bd1e896805b35c1443a52ef50c8b95bf9ddc2"
+  },
+  {
+    "pair_index": 576,
+    "sample_id": "OSdataset/256/val/618",
+    "path": "per_slot_metrics/0576.npz",
+    "sha256": "2f7cd917e8e12d62734d035c71816432ee1e22c1dc3ba8667f168c6da469d81b"
+  },
+  {
+    "pair_index": 577,
+    "sample_id": "OSdataset/256/val/619",
+    "path": "per_slot_metrics/0577.npz",
+    "sha256": "7ea79d52a59caaffe30b7eba4b20a9915e0b05a83e98b42b1c526454122c1828"
+  },
+  {
+    "pair_index": 578,
+    "sample_id": "OSdataset/256/val/62",
+    "path": "per_slot_metrics/0578.npz",
+    "sha256": "03f6837980bafaacabae8f13211b668d4672cafaa90cf6b0fadb2f25d5a95551"
+  },
+  {
+    "pair_index": 579,
+    "sample_id": "OSdataset/256/val/620",
+    "path": "per_slot_metrics/0579.npz",
+    "sha256": "a75d346b8e5556ecf4909fbcaa75937abb06f148c68e773682d4b7611b6c25c5"
+  },
+  {
+    "pair_index": 580,
+    "sample_id": "OSdataset/256/val/621",
+    "path": "per_slot_metrics/0580.npz",
+    "sha256": "6b2305afe8f5a8002b0e6a9b2e0ab2fd2aeb2309a930f21ac926bd16feb1e0b7"
+  },
+  {
+    "pair_index": 581,
+    "sample_id": "OSdataset/256/val/622",
+    "path": "per_slot_metrics/0581.npz",
+    "sha256": "3a0d5dc169ab89e769f46e56a898ab3f843b1305d34539f3d961966857ec12d7"
+  },
+  {
+    "pair_index": 582,
+    "sample_id": "OSdataset/256/val/623",
+    "path": "per_slot_metrics/0582.npz",
+    "sha256": "1d431d54e305cf7d42a465cc6f851d7f2e65a4031d833a8cff67cef7fef8f14e"
+  },
+  {
+    "pair_index": 583,
+    "sample_id": "OSdataset/256/val/624",
+    "path": "per_slot_metrics/0583.npz",
+    "sha256": "aaa00b9fc1ee2047e4746ec8f1e19b2c3226e5e5395cf256ffa252b2010ce2fc"
+  },
+  {
+    "pair_index": 584,
+    "sample_id": "OSdataset/256/val/625",
+    "path": "per_slot_metrics/0584.npz",
+    "sha256": "d994981d2658ab6ecab06ce52eb74184037dd7635dd17d37f7bddda98c32a986"
+  },
+  {
+    "pair_index": 585,
+    "sample_id": "OSdataset/256/val/626",
+    "path": "per_slot_metrics/0585.npz",
+    "sha256": "b3c850a44d0c01966718a2c37545098f85f6b67dcdbeea2de6da69465a19f65d"
+  },
+  {
+    "pair_index": 586,
+    "sample_id": "OSdataset/256/val/627",
+    "path": "per_slot_metrics/0586.npz",
+    "sha256": "6b58c260ecd648322864e9928cf2a7d67fb2513d389ca4bca8b80ec6bb968ef6"
+  },
+  {
+    "pair_index": 587,
+    "sample_id": "OSdataset/256/val/628",
+    "path": "per_slot_metrics/0587.npz",
+    "sha256": "93b9739b8a2eca4ab297450a786a52f276366f82d0a296b856d7468dba4755b0"
+  },
+  {
+    "pair_index": 588,
+    "sample_id": "OSdataset/256/val/629",
+    "path": "per_slot_metrics/0588.npz",
+    "sha256": "ca58f3f23c45d55f356425f728c679d625fa436b137480af54333bef95aa2866"
+  },
+  {
+    "pair_index": 589,
+    "sample_id": "OSdataset/256/val/63",
+    "path": "per_slot_metrics/0589.npz",
+    "sha256": "0be2547b16a404adeadfd464a42a5503fb71f0f512ec03e93f39c5db864a400a"
+  },
+  {
+    "pair_index": 590,
+    "sample_id": "OSdataset/256/val/630",
+    "path": "per_slot_metrics/0590.npz",
+    "sha256": "1030746b8a30e916b5cfffe05431e4a55e4dc5d8267f1b193891f0d7e8e5b0e3"
+  },
+  {
+    "pair_index": 591,
+    "sample_id": "OSdataset/256/val/631",
+    "path": "per_slot_metrics/0591.npz",
+    "sha256": "a5388c13b9387c34179ba38cb87eb2f7d4878edd0eb6a9085b85460e9fa4c6ba"
+  },
+  {
+    "pair_index": 592,
+    "sample_id": "OSdataset/256/val/632",
+    "path": "per_slot_metrics/0592.npz",
+    "sha256": "a29c0031d20a3a5f6b40b4a407695721ec2e73a28ea66d432414379ee6b47905"
+  },
+  {
+    "pair_index": 593,
+    "sample_id": "OSdataset/256/val/633",
+    "path": "per_slot_metrics/0593.npz",
+    "sha256": "055344b258a351a373cdbdbf2911a6069b23afa0b91d9f846f3ec85e015527c7"
+  },
+  {
+    "pair_index": 594,
+    "sample_id": "OSdataset/256/val/634",
+    "path": "per_slot_metrics/0594.npz",
+    "sha256": "668162715c73e9ec35c7feac507a9a786b6dbc2b29560f3202f7d270f2a3e221"
+  },
+  {
+    "pair_index": 595,
+    "sample_id": "OSdataset/256/val/635",
+    "path": "per_slot_metrics/0595.npz",
+    "sha256": "2d0c70182646597ccb965e8a91b8af561884b3e7c28321e4f62ca75d6533907f"
+  },
+  {
+    "pair_index": 596,
+    "sample_id": "OSdataset/256/val/636",
+    "path": "per_slot_metrics/0596.npz",
+    "sha256": "2f0cc7935c5b3a7df145a73d6e43673c94fa3236e1a06b5f366829eeedc740c2"
+  },
+  {
+    "pair_index": 597,
+    "sample_id": "OSdataset/256/val/637",
+    "path": "per_slot_metrics/0597.npz",
+    "sha256": "b767ddc2464b5a7c71bdeaca272591fb82475f96554014335e7efce6c019a576"
+  },
+  {
+    "pair_index": 598,
+    "sample_id": "OSdataset/256/val/638",
+    "path": "per_slot_metrics/0598.npz",
+    "sha256": "894e101ce8e6050be8814fc7006f61d9ca54dfc80126d34477036be775c51520"
+  },
+  {
+    "pair_index": 599,
+    "sample_id": "OSdataset/256/val/639",
+    "path": "per_slot_metrics/0599.npz",
+    "sha256": "170efc5293f28f8c526323e0d2856be8f57a2cfff415fccb5cfb543f6d89de25"
+  },
+  {
+    "pair_index": 600,
+    "sample_id": "OSdataset/256/val/64",
+    "path": "per_slot_metrics/0600.npz",
+    "sha256": "290b27a3332bc86174741fe2378fc55933a8e047653a5ac968f410c4e1067d41"
+  },
+  {
+    "pair_index": 601,
+    "sample_id": "OSdataset/256/val/640",
+    "path": "per_slot_metrics/0601.npz",
+    "sha256": "7dc8b6483460d0329af73b0f6473750e34c1d07c07e54c4e9cce059f8530b535"
+  },
+  {
+    "pair_index": 602,
+    "sample_id": "OSdataset/256/val/641",
+    "path": "per_slot_metrics/0602.npz",
+    "sha256": "3d0aa62c23591b007bd5c19ff702b0caf1b1215aa4c34ea07e3de5aff6b22389"
+  },
+  {
+    "pair_index": 603,
+    "sample_id": "OSdataset/256/val/642",
+    "path": "per_slot_metrics/0603.npz",
+    "sha256": "e9a514456b3365e67ee043080c1fbc7ef3c5b68e5bb4274f0325fd8d115712f4"
+  },
+  {
+    "pair_index": 604,
+    "sample_id": "OSdataset/256/val/643",
+    "path": "per_slot_metrics/0604.npz",
+    "sha256": "ddd3c588a05f791a4dc382289e9440e85470a4e715dbb587781417bdeb5d4d40"
+  },
+  {
+    "pair_index": 605,
+    "sample_id": "OSdataset/256/val/644",
+    "path": "per_slot_metrics/0605.npz",
+    "sha256": "71365a1cbb6176d9d29484b9b909044266ef1e022e3d88010945c85c4cc701f0"
+  },
+  {
+    "pair_index": 606,
+    "sample_id": "OSdataset/256/val/645",
+    "path": "per_slot_metrics/0606.npz",
+    "sha256": "057e8fa6c3464ab00494c97d858622b160134ee312b70967f4a2b6d2c7d18ca4"
+  },
+  {
+    "pair_index": 607,
+    "sample_id": "OSdataset/256/val/646",
+    "path": "per_slot_metrics/0607.npz",
+    "sha256": "0096f5247b1a00f455c51a9c497c8eff1bf4f59742611149c3182003720e7222"
+  },
+  {
+    "pair_index": 608,
+    "sample_id": "OSdataset/256/val/647",
+    "path": "per_slot_metrics/0608.npz",
+    "sha256": "7b28b6e4bf51a6db37321ee4df128183f5bdf72a7aba296f9425e8d1c5c190d4"
+  },
+  {
+    "pair_index": 609,
+    "sample_id": "OSdataset/256/val/648",
+    "path": "per_slot_metrics/0609.npz",
+    "sha256": "63c3fbbdd82002a4dacb4f8d10772232c25adfd0dcfb187bfbe71e61ae4dffa5"
+  },
+  {
+    "pair_index": 610,
+    "sample_id": "OSdataset/256/val/649",
+    "path": "per_slot_metrics/0610.npz",
+    "sha256": "8595d3ab88e84b4330e00f18c4883c09a190a9536719ffc5577c9e1eb6138267"
+  },
+  {
+    "pair_index": 611,
+    "sample_id": "OSdataset/256/val/65",
+    "path": "per_slot_metrics/0611.npz",
+    "sha256": "8ce3115bcb7cee0b720f5473b7a6e9315f7c68eff725fd0db3799cc2b535e92c"
+  },
+  {
+    "pair_index": 612,
+    "sample_id": "OSdataset/256/val/650",
+    "path": "per_slot_metrics/0612.npz",
+    "sha256": "090f4d6f87322f3ece4398e1ec1e8849c6909be772623c71121d70a5a6ed4a31"
+  },
+  {
+    "pair_index": 613,
+    "sample_id": "OSdataset/256/val/651",
+    "path": "per_slot_metrics/0613.npz",
+    "sha256": "3dfb7af1806e095d2da47bf32dc3958bf9bcc0f3e577443c8282d8bdc37efb55"
+  },
+  {
+    "pair_index": 614,
+    "sample_id": "OSdataset/256/val/652",
+    "path": "per_slot_metrics/0614.npz",
+    "sha256": "0d9f0dac4775f77e0365d8948b30230b27860b32d9152066bc2669ed7294dbb0"
+  },
+  {
+    "pair_index": 615,
+    "sample_id": "OSdataset/256/val/653",
+    "path": "per_slot_metrics/0615.npz",
+    "sha256": "b826085fc1fb0d0bf8f2f4ab0be0710c61dfbb5b67e85383835eddc5992a25d0"
+  },
+  {
+    "pair_index": 616,
+    "sample_id": "OSdataset/256/val/654",
+    "path": "per_slot_metrics/0616.npz",
+    "sha256": "16f54f4f96121d3ff6c604f4be1aeaaccb29547f5d644e977ddaa30d8b6ae8a1"
+  },
+  {
+    "pair_index": 617,
+    "sample_id": "OSdataset/256/val/655",
+    "path": "per_slot_metrics/0617.npz",
+    "sha256": "73c9d2a661509a62f63e650dbe2f65f8e05761d4b7ad27239d7b921f2ee22220"
+  },
+  {
+    "pair_index": 618,
+    "sample_id": "OSdataset/256/val/656",
+    "path": "per_slot_metrics/0618.npz",
+    "sha256": "ea1b697faa8bbc4137d324e3004bf92683e562952a0686c908c90dc58dd849cf"
+  },
+  {
+    "pair_index": 619,
+    "sample_id": "OSdataset/256/val/657",
+    "path": "per_slot_metrics/0619.npz",
+    "sha256": "58e9318766eeca47bc86e582fcc1bd373c5cd69a58def04bca18695e199c7eaa"
+  },
+  {
+    "pair_index": 620,
+    "sample_id": "OSdataset/256/val/658",
+    "path": "per_slot_metrics/0620.npz",
+    "sha256": "dc1fd46d99a993abadf020d1e75b14071512f9b513fd9dd4a6c97db3f7f0fd59"
+  },
+  {
+    "pair_index": 621,
+    "sample_id": "OSdataset/256/val/659",
+    "path": "per_slot_metrics/0621.npz",
+    "sha256": "f812dd2c941ed5b4c53c31f9126e665965a904474adf31c69abf4165908e7711"
+  },
+  {
+    "pair_index": 622,
+    "sample_id": "OSdataset/256/val/66",
+    "path": "per_slot_metrics/0622.npz",
+    "sha256": "2af9d7e9dae11655da99ea351ff67ab87b4d22dd9f046a5a196ed9b280e6f3bd"
+  },
+  {
+    "pair_index": 623,
+    "sample_id": "OSdataset/256/val/660",
+    "path": "per_slot_metrics/0623.npz",
+    "sha256": "00e6ec68588471ac2214465fbbf03eb9edd91be947b5b44ecd7a2ba02d48df23"
+  },
+  {
+    "pair_index": 624,
+    "sample_id": "OSdataset/256/val/661",
+    "path": "per_slot_metrics/0624.npz",
+    "sha256": "ffba3c450b1265a4a93a235a8dd23069895c322072c1cae62d223914eec5bd92"
+  },
+  {
+    "pair_index": 625,
+    "sample_id": "OSdataset/256/val/662",
+    "path": "per_slot_metrics/0625.npz",
+    "sha256": "5ad7b72585772fb0db3ff5cd87625805a864042421131d1dfa906ebb0348f490"
+  },
+  {
+    "pair_index": 626,
+    "sample_id": "OSdataset/256/val/663",
+    "path": "per_slot_metrics/0626.npz",
+    "sha256": "8fef248d47328a7ac010ffedce1dd3ab54a4bdb285c942b3a57fb19397d2d575"
+  },
+  {
+    "pair_index": 627,
+    "sample_id": "OSdataset/256/val/664",
+    "path": "per_slot_metrics/0627.npz",
+    "sha256": "2ff02bc7db3ea8e66007a5a54e9540121dffb8c8b45cbdf897d7b94b73292076"
+  },
+  {
+    "pair_index": 628,
+    "sample_id": "OSdataset/256/val/665",
+    "path": "per_slot_metrics/0628.npz",
+    "sha256": "fe27ee8a48244d3d68ee3937c042b4014cfa8a10ea21bc1a9a471de3d3e61478"
+  },
+  {
+    "pair_index": 629,
+    "sample_id": "OSdataset/256/val/666",
+    "path": "per_slot_metrics/0629.npz",
+    "sha256": "9754041a6ff0a92e60c59a71f3d42346251742d048b22df959e381a61f916ee6"
+  },
+  {
+    "pair_index": 630,
+    "sample_id": "OSdataset/256/val/667",
+    "path": "per_slot_metrics/0630.npz",
+    "sha256": "9377f0458ca62016f4c44739535c6ff674f7b8ff0ea0f38e4c4b3480ec16407b"
+  },
+  {
+    "pair_index": 631,
+    "sample_id": "OSdataset/256/val/668",
+    "path": "per_slot_metrics/0631.npz",
+    "sha256": "8dfeecf938c0ae0ab333224d235bef2af31a0a61cdff8c39e77513c317913c58"
+  },
+  {
+    "pair_index": 632,
+    "sample_id": "OSdataset/256/val/669",
+    "path": "per_slot_metrics/0632.npz",
+    "sha256": "4c643d98242b0d993d3dd38ed106c216873c6739b7bbe2e3f8d75cb9a8144b19"
+  },
+  {
+    "pair_index": 633,
+    "sample_id": "OSdataset/256/val/67",
+    "path": "per_slot_metrics/0633.npz",
+    "sha256": "d4b47332e622d52242897188e23955d6903d916b22d4adac0f9154551021cc0a"
+  },
+  {
+    "pair_index": 634,
+    "sample_id": "OSdataset/256/val/670",
+    "path": "per_slot_metrics/0634.npz",
+    "sha256": "de1a3d389a47bcd9fe484d2d69d3cab83068a9e2a12c8f2e665b99767131c8bd"
+  },
+  {
+    "pair_index": 635,
+    "sample_id": "OSdataset/256/val/671",
+    "path": "per_slot_metrics/0635.npz",
+    "sha256": "c6a567d36af46678fa11829be68eb71b17ac32d0e0a3440d14912c224eb52b34"
+  },
+  {
+    "pair_index": 636,
+    "sample_id": "OSdataset/256/val/672",
+    "path": "per_slot_metrics/0636.npz",
+    "sha256": "61d96f6c6904aeffe3f2344d60225e13bf78e09baa8c686caf3f2503b8346766"
+  },
+  {
+    "pair_index": 637,
+    "sample_id": "OSdataset/256/val/673",
+    "path": "per_slot_metrics/0637.npz",
+    "sha256": "52db4f4e40d755e35fb18d3c9a7ed45f04d155ff57cdf089cb8f8062c9adad98"
+  },
+  {
+    "pair_index": 638,
+    "sample_id": "OSdataset/256/val/674",
+    "path": "per_slot_metrics/0638.npz",
+    "sha256": "346134161702553ffc09c7d807e4e78265a364d62413c0c9cd92b469dbe1978b"
+  },
+  {
+    "pair_index": 639,
+    "sample_id": "OSdataset/256/val/675",
+    "path": "per_slot_metrics/0639.npz",
+    "sha256": "2b307582594e1282032b148d28da07c6bcbab652f4e02f8f1979973383d22388"
+  },
+  {
+    "pair_index": 640,
+    "sample_id": "OSdataset/256/val/676",
+    "path": "per_slot_metrics/0640.npz",
+    "sha256": "621078623d8d00d9611d797c673dd7e4e51c4d6fa5bc476b21468acbfe6fbbc4"
+  },
+  {
+    "pair_index": 641,
+    "sample_id": "OSdataset/256/val/677",
+    "path": "per_slot_metrics/0641.npz",
+    "sha256": "371da274a3ca07b6c38ffa55512259945402c69d454ac4f5d255b27eba43ccf6"
+  },
+  {
+    "pair_index": 642,
+    "sample_id": "OSdataset/256/val/678",
+    "path": "per_slot_metrics/0642.npz",
+    "sha256": "7a2f8f3d9a13fa96a7ba58e470da259bb3415166ff6203ce1a7c4e41bb66cf3b"
+  },
+  {
+    "pair_index": 643,
+    "sample_id": "OSdataset/256/val/679",
+    "path": "per_slot_metrics/0643.npz",
+    "sha256": "f6bdb434d10a1380e146ac357f3f03028a1d8b55c039bd6a12cd0404864f0b77"
+  },
+  {
+    "pair_index": 644,
+    "sample_id": "OSdataset/256/val/68",
+    "path": "per_slot_metrics/0644.npz",
+    "sha256": "4a5ccee257b2e4fa1d86f9574d38f2b2054a69fcbf93144dacfd689ee712979f"
+  },
+  {
+    "pair_index": 645,
+    "sample_id": "OSdataset/256/val/680",
+    "path": "per_slot_metrics/0645.npz",
+    "sha256": "f14e27b767e2f811d646d9c822a3cda61b30c9a61993fcb6d7846fadfdc1d1c7"
+  },
+  {
+    "pair_index": 646,
+    "sample_id": "OSdataset/256/val/681",
+    "path": "per_slot_metrics/0646.npz",
+    "sha256": "6d86f9b6ad078c1e05ba175d1575998a12ece80acc03180559b3c16f5a9ed22e"
+  },
+  {
+    "pair_index": 647,
+    "sample_id": "OSdataset/256/val/682",
+    "path": "per_slot_metrics/0647.npz",
+    "sha256": "128df57651dbd8313d89fc1583fa0571dee63e49566a5a3b9c27bf803440e307"
+  },
+  {
+    "pair_index": 648,
+    "sample_id": "OSdataset/256/val/683",
+    "path": "per_slot_metrics/0648.npz",
+    "sha256": "d105284e8de64d74d38a33a738432a0d4bc2c3e74e0ba27c85895bce520683f6"
+  },
+  {
+    "pair_index": 649,
+    "sample_id": "OSdataset/256/val/684",
+    "path": "per_slot_metrics/0649.npz",
+    "sha256": "8a9800e84ffb3222dbdb245d382569b369eebe43e2fe6d5c3531f2ada65f9f93"
+  },
+  {
+    "pair_index": 650,
+    "sample_id": "OSdataset/256/val/685",
+    "path": "per_slot_metrics/0650.npz",
+    "sha256": "3b39c6ec9d8dd9dfe1cc673864b77c5b9a69f73f95e4f32ebeb881ad859dbe8e"
+  },
+  {
+    "pair_index": 651,
+    "sample_id": "OSdataset/256/val/686",
+    "path": "per_slot_metrics/0651.npz",
+    "sha256": "68233c7c4a07a72d4d3157fed06677a4070c280e254da6beaad8337a7cf856d3"
+  },
+  {
+    "pair_index": 652,
+    "sample_id": "OSdataset/256/val/687",
+    "path": "per_slot_metrics/0652.npz",
+    "sha256": "35636b846312a0ad3da1065c2d6d6fe793cd8899a3a8eb011a4f139dc74cd435"
+  },
+  {
+    "pair_index": 653,
+    "sample_id": "OSdataset/256/val/688",
+    "path": "per_slot_metrics/0653.npz",
+    "sha256": "e00a06ca393aebce95bb7e479f65ffa4ac4f130849bd9f831773312ee476ce62"
+  },
+  {
+    "pair_index": 654,
+    "sample_id": "OSdataset/256/val/689",
+    "path": "per_slot_metrics/0654.npz",
+    "sha256": "c56a457c95ac5b6f78d3a1de0b3403e4efa24b9f5d817ea945e876b97adf6637"
+  },
+  {
+    "pair_index": 655,
+    "sample_id": "OSdataset/256/val/69",
+    "path": "per_slot_metrics/0655.npz",
+    "sha256": "28fbbf86f0ec8090a9de9d9c21b68c269043fcaa4bb38e7d8c5bbec23154ca80"
+  },
+  {
+    "pair_index": 656,
+    "sample_id": "OSdataset/256/val/690",
+    "path": "per_slot_metrics/0656.npz",
+    "sha256": "b6bdbc8836c21d46fd6a09aa2ad88807b80038fbc7c03ee39bec16dbb9e81531"
+  },
+  {
+    "pair_index": 657,
+    "sample_id": "OSdataset/256/val/691",
+    "path": "per_slot_metrics/0657.npz",
+    "sha256": "ad73a3c90200b563e118dd3411245dc0a8772e9f24cda11a83c8376d97a7f764"
+  },
+  {
+    "pair_index": 658,
+    "sample_id": "OSdataset/256/val/692",
+    "path": "per_slot_metrics/0658.npz",
+    "sha256": "4ded3b191c7e7995052c89bb91e345abd4016e4b5dd0883278e771ef6d7493fa"
+  },
+  {
+    "pair_index": 659,
+    "sample_id": "OSdataset/256/val/693",
+    "path": "per_slot_metrics/0659.npz",
+    "sha256": "840921eebe245804a21865fc625d6ee8732de0dde4b38a64d547d61a876c0a6c"
+  },
+  {
+    "pair_index": 660,
+    "sample_id": "OSdataset/256/val/694",
+    "path": "per_slot_metrics/0660.npz",
+    "sha256": "f47fc9ed888cdc7a4e31dfbe22cfc791f94e1bf131f3bf778b2ee9aea2535e2c"
+  },
+  {
+    "pair_index": 661,
+    "sample_id": "OSdataset/256/val/695",
+    "path": "per_slot_metrics/0661.npz",
+    "sha256": "386f8bedaee15d71ce6a02e7ac36f5746a7b32e320cf2968b4d8ec80fa952d7c"
+  },
+  {
+    "pair_index": 662,
+    "sample_id": "OSdataset/256/val/696",
+    "path": "per_slot_metrics/0662.npz",
+    "sha256": "b8d1e4f512006504616ff9debb0729f84e5961c27cb6fd48730bda7e75721d58"
+  },
+  {
+    "pair_index": 663,
+    "sample_id": "OSdataset/256/val/697",
+    "path": "per_slot_metrics/0663.npz",
+    "sha256": "3639f8d38d83c9a373e6caf986bf2fa316fe5da72d2bff63e197829b3b6231e3"
+  },
+  {
+    "pair_index": 664,
+    "sample_id": "OSdataset/256/val/698",
+    "path": "per_slot_metrics/0664.npz",
+    "sha256": "cf46574464ee586e4ebb9ae8e02a51d14662706e05d6cc1704f0d3fa22416382"
+  },
+  {
+    "pair_index": 665,
+    "sample_id": "OSdataset/256/val/699",
+    "path": "per_slot_metrics/0665.npz",
+    "sha256": "66395573889a1a18967ab4c7336e9fb91e1a6619a2d3cdf1827051df86f5f191"
+  },
+  {
+    "pair_index": 666,
+    "sample_id": "OSdataset/256/val/7",
+    "path": "per_slot_metrics/0666.npz",
+    "sha256": "d4ac7f5e60df60e8c5a4880d73e3488f02c2ce0ea66a9d5f51089b388da0f90b"
+  },
+  {
+    "pair_index": 667,
+    "sample_id": "OSdataset/256/val/70",
+    "path": "per_slot_metrics/0667.npz",
+    "sha256": "3e20aba52835614c3de74d257e29a0a343d3f1428bc9e5df496aae715d777d4e"
+  },
+  {
+    "pair_index": 668,
+    "sample_id": "OSdataset/256/val/700",
+    "path": "per_slot_metrics/0668.npz",
+    "sha256": "a351ffa84fcf30f20ca46d1e655c4c7e116f1b4fa7ab342d63dc0a37f020c7a2"
+  },
+  {
+    "pair_index": 669,
+    "sample_id": "OSdataset/256/val/701",
+    "path": "per_slot_metrics/0669.npz",
+    "sha256": "324940ea772da276f39c9ba8e803462d97c999be01e7608f6351d4cb111230d9"
+  },
+  {
+    "pair_index": 670,
+    "sample_id": "OSdataset/256/val/702",
+    "path": "per_slot_metrics/0670.npz",
+    "sha256": "7c946237b7fae81e0b69eaa5bde81d4a04fdee981cb7c94dac7b0f8e0d0b5c1b"
+  },
+  {
+    "pair_index": 671,
+    "sample_id": "OSdataset/256/val/703",
+    "path": "per_slot_metrics/0671.npz",
+    "sha256": "f10ff8c08617e59763d181a48b0e5c4074779f21f201196b7da18f2df85ad90a"
+  },
+  {
+    "pair_index": 672,
+    "sample_id": "OSdataset/256/val/704",
+    "path": "per_slot_metrics/0672.npz",
+    "sha256": "7411135d8956e0afc56209706d577f8a25c1060bdbc4ac55c0755c4ce5fbbb44"
+  },
+  {
+    "pair_index": 673,
+    "sample_id": "OSdataset/256/val/705",
+    "path": "per_slot_metrics/0673.npz",
+    "sha256": "05406327756879ed7b9fb1d069d024fd4613e023af45ce3d2e5d8d2a757a6c39"
+  },
+  {
+    "pair_index": 674,
+    "sample_id": "OSdataset/256/val/706",
+    "path": "per_slot_metrics/0674.npz",
+    "sha256": "0c2327a334a29ff0788c498627524c5f6aa55a5a6d7d5824ba8c9f8932ec6be8"
+  },
+  {
+    "pair_index": 675,
+    "sample_id": "OSdataset/256/val/707",
+    "path": "per_slot_metrics/0675.npz",
+    "sha256": "c68b5c837089e703caf0d41d65eb9ee8eeb2e315c12923aa6263c6472e91a00c"
+  },
+  {
+    "pair_index": 676,
+    "sample_id": "OSdataset/256/val/708",
+    "path": "per_slot_metrics/0676.npz",
+    "sha256": "fc035793d214d77db3ac2968a401b78da1a484d8e04f484b23ad1d07087811bd"
+  },
+  {
+    "pair_index": 677,
+    "sample_id": "OSdataset/256/val/709",
+    "path": "per_slot_metrics/0677.npz",
+    "sha256": "2884578b82dbd4db566ff3ef269ce3a0ebb4fd78b03dfbfc47df1e0b4b4cce48"
+  },
+  {
+    "pair_index": 678,
+    "sample_id": "OSdataset/256/val/71",
+    "path": "per_slot_metrics/0678.npz",
+    "sha256": "b32a218fedb2eea99bc0acfbdf5f63ca932510e26ed028ea8d1a7b6f854f199b"
+  },
+  {
+    "pair_index": 679,
+    "sample_id": "OSdataset/256/val/710",
+    "path": "per_slot_metrics/0679.npz",
+    "sha256": "7a86d3e30e62edb424486f44b178e0f1fa1c506322bf5c5fb10316e68103bb7c"
+  },
+  {
+    "pair_index": 680,
+    "sample_id": "OSdataset/256/val/711",
+    "path": "per_slot_metrics/0680.npz",
+    "sha256": "a17b0543d341d039825f8c7dde164894191b220d13624393e7cecee4ee91411b"
+  },
+  {
+    "pair_index": 681,
+    "sample_id": "OSdataset/256/val/712",
+    "path": "per_slot_metrics/0681.npz",
+    "sha256": "e8a94353b143a1ead325a160b03bc104516f4db693255278db5efdd63591421a"
+  },
+  {
+    "pair_index": 682,
+    "sample_id": "OSdataset/256/val/713",
+    "path": "per_slot_metrics/0682.npz",
+    "sha256": "61af487bdaf9d189401341cc696a959bd0339939159c1e20c0970982b1966b7d"
+  },
+  {
+    "pair_index": 683,
+    "sample_id": "OSdataset/256/val/714",
+    "path": "per_slot_metrics/0683.npz",
+    "sha256": "78a3bc9bd16db912c17c66a523cb6f85382625666f62aa52d5bacdcb7d0ca0e6"
+  },
+  {
+    "pair_index": 684,
+    "sample_id": "OSdataset/256/val/715",
+    "path": "per_slot_metrics/0684.npz",
+    "sha256": "a516db1ddb6fa3b367c286f048bc1ed9b6835e655851fc30b2d44041da835e2a"
+  },
+  {
+    "pair_index": 685,
+    "sample_id": "OSdataset/256/val/716",
+    "path": "per_slot_metrics/0685.npz",
+    "sha256": "5087a099aa4f9921ba0fb87dd7760975673e77082e359648a40a44247392cc21"
+  },
+  {
+    "pair_index": 686,
+    "sample_id": "OSdataset/256/val/717",
+    "path": "per_slot_metrics/0686.npz",
+    "sha256": "c5de3f5f6f3b92221185ab73555c4a6d9982f11056f0e2a0be6069519770f4b6"
+  },
+  {
+    "pair_index": 687,
+    "sample_id": "OSdataset/256/val/718",
+    "path": "per_slot_metrics/0687.npz",
+    "sha256": "703c75e67b3b91def99e06a79167409060e70050a92ca4be7db52ed988ddf6fb"
+  },
+  {
+    "pair_index": 688,
+    "sample_id": "OSdataset/256/val/719",
+    "path": "per_slot_metrics/0688.npz",
+    "sha256": "276e91eb9e35a39a440bb9b97767b292ba704b7e11e6e14dcf013efeaf9062b4"
+  },
+  {
+    "pair_index": 689,
+    "sample_id": "OSdataset/256/val/72",
+    "path": "per_slot_metrics/0689.npz",
+    "sha256": "157e13909a7799e452cd9dfde2e988e0f93484aec4560d4c6b9dc4a8e966e6ff"
+  },
+  {
+    "pair_index": 690,
+    "sample_id": "OSdataset/256/val/720",
+    "path": "per_slot_metrics/0690.npz",
+    "sha256": "14a3a13affe047e064d5594ed5d07faa4bf2b09318ecfa406ffb082ad92c6c3d"
+  },
+  {
+    "pair_index": 691,
+    "sample_id": "OSdataset/256/val/721",
+    "path": "per_slot_metrics/0691.npz",
+    "sha256": "6da8777b387b019b94b2c028dd7dfb9f29a8c86d2ba581272f0541d8860bad62"
+  },
+  {
+    "pair_index": 692,
+    "sample_id": "OSdataset/256/val/722",
+    "path": "per_slot_metrics/0692.npz",
+    "sha256": "64ceb2a1cd47b704e6001c8d0f33f999eab5113bde24c07cbb724913c03238da"
+  },
+  {
+    "pair_index": 693,
+    "sample_id": "OSdataset/256/val/723",
+    "path": "per_slot_metrics/0693.npz",
+    "sha256": "b08c13972d95c826eb33d569f0cae9c014b070312be19cf324a942750ceeee32"
+  },
+  {
+    "pair_index": 694,
+    "sample_id": "OSdataset/256/val/724",
+    "path": "per_slot_metrics/0694.npz",
+    "sha256": "5ad1ccf32758bdc8f9409df2e2ce494616aeadb21eff78917329f9f58897f77a"
+  },
+  {
+    "pair_index": 695,
+    "sample_id": "OSdataset/256/val/725",
+    "path": "per_slot_metrics/0695.npz",
+    "sha256": "fc2f637c489c86b42affe6d911669f2e1d64bf4b172403152c15f68f69898e9e"
+  },
+  {
+    "pair_index": 696,
+    "sample_id": "OSdataset/256/val/726",
+    "path": "per_slot_metrics/0696.npz",
+    "sha256": "56a0f0bdc4185e53bf18f4aaf3ce26b405754cb8c5179ab2b38c08591e8cfd02"
+  },
+  {
+    "pair_index": 697,
+    "sample_id": "OSdataset/256/val/727",
+    "path": "per_slot_metrics/0697.npz",
+    "sha256": "162d043a504d069737d92dde385ebec9d7fc209330b28bca6bacf112d0b6455f"
+  },
+  {
+    "pair_index": 698,
+    "sample_id": "OSdataset/256/val/728",
+    "path": "per_slot_metrics/0698.npz",
+    "sha256": "522a60064c0d4558e7f741de9ed4edc67f869e95035b50170751f35e7ea6f337"
+  },
+  {
+    "pair_index": 699,
+    "sample_id": "OSdataset/256/val/729",
+    "path": "per_slot_metrics/0699.npz",
+    "sha256": "292e5309ba0ceb1a191021def11eb973ff40f6772ec89c835f7111f6c51f798a"
+  },
+  {
+    "pair_index": 700,
+    "sample_id": "OSdataset/256/val/73",
+    "path": "per_slot_metrics/0700.npz",
+    "sha256": "fda6afb21ad3fba7002efd2fc6c03a1b1b66c722e6e6f06462546409b7ce61f7"
+  },
+  {
+    "pair_index": 701,
+    "sample_id": "OSdataset/256/val/730",
+    "path": "per_slot_metrics/0701.npz",
+    "sha256": "a9d50c02903fb96431147b756de44c4bfc053889a610042ccd5caa401e80abd5"
+  },
+  {
+    "pair_index": 702,
+    "sample_id": "OSdataset/256/val/731",
+    "path": "per_slot_metrics/0702.npz",
+    "sha256": "8585f1fdabcf42c051ade98a947434ddc3e2cbaecb70d1958dd8286a670b9614"
+  },
+  {
+    "pair_index": 703,
+    "sample_id": "OSdataset/256/val/732",
+    "path": "per_slot_metrics/0703.npz",
+    "sha256": "12476a7255639197d03696b8b04268b415a057e5a029d83327181327d548e592"
+  },
+  {
+    "pair_index": 704,
+    "sample_id": "OSdataset/256/val/733",
+    "path": "per_slot_metrics/0704.npz",
+    "sha256": "d74b87e55173961f28d2931ba4fd03e67d9e33a9793c71bf18ad62db7db13b3d"
+  },
+  {
+    "pair_index": 705,
+    "sample_id": "OSdataset/256/val/734",
+    "path": "per_slot_metrics/0705.npz",
+    "sha256": "80a86c443dc9d5155d2cfa388cde8a01cf962e483346ddcbfbad0e7be5bc9461"
+  },
+  {
+    "pair_index": 706,
+    "sample_id": "OSdataset/256/val/735",
+    "path": "per_slot_metrics/0706.npz",
+    "sha256": "74b0c2b8bd2a9963b8b84996eec3e3cafcd6f4b5279f0a5b72e4e2c6333e32e1"
+  },
+  {
+    "pair_index": 707,
+    "sample_id": "OSdataset/256/val/736",
+    "path": "per_slot_metrics/0707.npz",
+    "sha256": "e60875f69d779b13985938c5ecb45ba2b33d8ced5bf4b290ca91a8b2c3258a4f"
+  },
+  {
+    "pair_index": 708,
+    "sample_id": "OSdataset/256/val/737",
+    "path": "per_slot_metrics/0708.npz",
+    "sha256": "513d68fd73a65890b53a46c226373d0b3d1f8779c2006d3ac11b56656ce603e3"
+  },
+  {
+    "pair_index": 709,
+    "sample_id": "OSdataset/256/val/738",
+    "path": "per_slot_metrics/0709.npz",
+    "sha256": "aeed9f44240d0e796c30b9e48c8e5fc0fb9d8975299dbde58eb1910700911153"
+  },
+  {
+    "pair_index": 710,
+    "sample_id": "OSdataset/256/val/739",
+    "path": "per_slot_metrics/0710.npz",
+    "sha256": "34e6668e818d53dc8c5b7290f2e5109b029c0a6b4e327b5551d6a7338b521a74"
+  },
+  {
+    "pair_index": 711,
+    "sample_id": "OSdataset/256/val/74",
+    "path": "per_slot_metrics/0711.npz",
+    "sha256": "1c19f6f74d6b4b6750a2ead1e2d9046efc452d513c5d1c73fe98e4d30fcdf7c6"
+  },
+  {
+    "pair_index": 712,
+    "sample_id": "OSdataset/256/val/740",
+    "path": "per_slot_metrics/0712.npz",
+    "sha256": "ef727eb85b96730cab9f56a4f66ba3c97da2b72fd6ec82936d049514613f5f4a"
+  },
+  {
+    "pair_index": 713,
+    "sample_id": "OSdataset/256/val/741",
+    "path": "per_slot_metrics/0713.npz",
+    "sha256": "18b6f6a7ced8f3c4544f542582b4ff3bc76d2c6019071f089285482d92d1b710"
+  },
+  {
+    "pair_index": 714,
+    "sample_id": "OSdataset/256/val/742",
+    "path": "per_slot_metrics/0714.npz",
+    "sha256": "985d52b3d28f7984dbeb3756e410290eaa7410fc531193bed28231a9f64fdc5b"
+  },
+  {
+    "pair_index": 715,
+    "sample_id": "OSdataset/256/val/743",
+    "path": "per_slot_metrics/0715.npz",
+    "sha256": "d14bca0dd34ef77ce09d3ebcb6f427ab5751b89082315315bc59150c19f513d2"
+  },
+  {
+    "pair_index": 716,
+    "sample_id": "OSdataset/256/val/744",
+    "path": "per_slot_metrics/0716.npz",
+    "sha256": "05485521392d5f67b0f8f993c7af53b9eeab923c0254bfeeb7927a707b071fd9"
+  },
+  {
+    "pair_index": 717,
+    "sample_id": "OSdataset/256/val/745",
+    "path": "per_slot_metrics/0717.npz",
+    "sha256": "4479ed5c1ac155004956ae4e1322f9c23ba76cdd1e4f7db8ae0e47c8261d5fdb"
+  },
+  {
+    "pair_index": 718,
+    "sample_id": "OSdataset/256/val/746",
+    "path": "per_slot_metrics/0718.npz",
+    "sha256": "cadb945901e90399365a0c7a632e98f2b19baa7bbf2341388776dbc9ef1b8c3f"
+  },
+  {
+    "pair_index": 719,
+    "sample_id": "OSdataset/256/val/747",
+    "path": "per_slot_metrics/0719.npz",
+    "sha256": "2559ffcf4e78b72f84583770fc482d909ded742a191b0858897a6c3adc219611"
+  },
+  {
+    "pair_index": 720,
+    "sample_id": "OSdataset/256/val/748",
+    "path": "per_slot_metrics/0720.npz",
+    "sha256": "465019a74836e795220627bd8064524df657e72dd03c18e1761d263c4ae7db0e"
+  },
+  {
+    "pair_index": 721,
+    "sample_id": "OSdataset/256/val/749",
+    "path": "per_slot_metrics/0721.npz",
+    "sha256": "04678214d9b13148eafc82d6f9012179ff8626c08b73c8d8cef5eaf0ec9801bf"
+  },
+  {
+    "pair_index": 722,
+    "sample_id": "OSdataset/256/val/75",
+    "path": "per_slot_metrics/0722.npz",
+    "sha256": "accf51056b0f5cae056d0e9accc5de3c7f1732af5b286918c15ce13400467dc2"
+  },
+  {
+    "pair_index": 723,
+    "sample_id": "OSdataset/256/val/750",
+    "path": "per_slot_metrics/0723.npz",
+    "sha256": "be108e8b9dc3402f033af36de0c3389e5711b713db1cec219a17bec40a2fb04a"
+  },
+  {
+    "pair_index": 724,
+    "sample_id": "OSdataset/256/val/751",
+    "path": "per_slot_metrics/0724.npz",
+    "sha256": "c94aaec121c9bae9e88145e3eb4edadad66d9c4a01457ec9f6f27d505bce938a"
+  },
+  {
+    "pair_index": 725,
+    "sample_id": "OSdataset/256/val/752",
+    "path": "per_slot_metrics/0725.npz",
+    "sha256": "35bb790064d234bade70d482c0411de9ef405ca8ed8a72cfda346c8b82f94b16"
+  },
+  {
+    "pair_index": 726,
+    "sample_id": "OSdataset/256/val/753",
+    "path": "per_slot_metrics/0726.npz",
+    "sha256": "ab7f3bc1b4bc054b0f3ce6abc1cb376e1ef01c6100d1422b8ad6e96cd85430b7"
+  },
+  {
+    "pair_index": 727,
+    "sample_id": "OSdataset/256/val/754",
+    "path": "per_slot_metrics/0727.npz",
+    "sha256": "2dc377280f4d66935ba09923f694f6a7333256c10e1768346fd2d99c08f495c1"
+  },
+  {
+    "pair_index": 728,
+    "sample_id": "OSdataset/256/val/755",
+    "path": "per_slot_metrics/0728.npz",
+    "sha256": "850cf0921db11e4b58bf4744f01b23d7cae46169a1dbc6f58e5e52bcd05a1ff6"
+  },
+  {
+    "pair_index": 729,
+    "sample_id": "OSdataset/256/val/756",
+    "path": "per_slot_metrics/0729.npz",
+    "sha256": "3848b05dbb253a20fa92ac814bb40029541bb43dbca1c1aa5eea53c991af0ea2"
+  },
+  {
+    "pair_index": 730,
+    "sample_id": "OSdataset/256/val/757",
+    "path": "per_slot_metrics/0730.npz",
+    "sha256": "6b7ada29e6376d6a9dc2028ae50cba7023a1b75e0d26837f977bbe42e5afa612"
+  },
+  {
+    "pair_index": 731,
+    "sample_id": "OSdataset/256/val/758",
+    "path": "per_slot_metrics/0731.npz",
+    "sha256": "b4e7851eb09d1fc1cdaa0f80e13fcc0e716c24c89082b0bd484984e185bb7abb"
+  },
+  {
+    "pair_index": 732,
+    "sample_id": "OSdataset/256/val/759",
+    "path": "per_slot_metrics/0732.npz",
+    "sha256": "b73c6b313d48c1846debb3b92459ef86681c13155a88ba4c1390ade3c57d2be7"
+  },
+  {
+    "pair_index": 733,
+    "sample_id": "OSdataset/256/val/76",
+    "path": "per_slot_metrics/0733.npz",
+    "sha256": "961675b3916123e7ee6cd1311d7c15adf1f84af4c079f7e121041f7ef6f5a7a0"
+  },
+  {
+    "pair_index": 734,
+    "sample_id": "OSdataset/256/val/760",
+    "path": "per_slot_metrics/0734.npz",
+    "sha256": "c55dd4d8ea322a3a8fb0314893bf9c1daf0e7cfbda546a3409a6c1c5db1057a1"
+  },
+  {
+    "pair_index": 735,
+    "sample_id": "OSdataset/256/val/761",
+    "path": "per_slot_metrics/0735.npz",
+    "sha256": "e15f53610bf77e6bb5fab5388a6182373b8d89f4969d16ebf0630bc938d324e6"
+  },
+  {
+    "pair_index": 736,
+    "sample_id": "OSdataset/256/val/762",
+    "path": "per_slot_metrics/0736.npz",
+    "sha256": "68fde68d16a7ee7f3a19b5f1caf824b9fe269d4095bac6444ff197df1f114129"
+  },
+  {
+    "pair_index": 737,
+    "sample_id": "OSdataset/256/val/763",
+    "path": "per_slot_metrics/0737.npz",
+    "sha256": "0d6cefc532c8d4864892c831ad18a319b1fbf43d479118338b3e95f1c4847348"
+  },
+  {
+    "pair_index": 738,
+    "sample_id": "OSdataset/256/val/764",
+    "path": "per_slot_metrics/0738.npz",
+    "sha256": "fcbf5429b9ef4d31b89a6c14678c2966999bc26b21cb4b6ae8a514c8fe1bdff8"
+  },
+  {
+    "pair_index": 739,
+    "sample_id": "OSdataset/256/val/765",
+    "path": "per_slot_metrics/0739.npz",
+    "sha256": "f22364d5553240da7a42d6660589e62d3f3f07fdea5eb60158fc9dde42249fbc"
+  },
+  {
+    "pair_index": 740,
+    "sample_id": "OSdataset/256/val/766",
+    "path": "per_slot_metrics/0740.npz",
+    "sha256": "a8dba9d012ddf080330acddd4cd6b94e9859b8de0bf9664cc93d178e093c1c15"
+  },
+  {
+    "pair_index": 741,
+    "sample_id": "OSdataset/256/val/767",
+    "path": "per_slot_metrics/0741.npz",
+    "sha256": "5fc48da1ad44c26d16b770b24555300f4addb584bcfa7440b81570f3dc4bf360"
+  },
+  {
+    "pair_index": 742,
+    "sample_id": "OSdataset/256/val/768",
+    "path": "per_slot_metrics/0742.npz",
+    "sha256": "768595c5125ffef61865b91550701528b75a15efc8e5dc3623c30e336f6362f2"
+  },
+  {
+    "pair_index": 743,
+    "sample_id": "OSdataset/256/val/769",
+    "path": "per_slot_metrics/0743.npz",
+    "sha256": "ccc947a3ce7b6a92dc7b989f27cbd50886d8e95598b4c31b2d41dc74f6d3e378"
+  },
+  {
+    "pair_index": 744,
+    "sample_id": "OSdataset/256/val/77",
+    "path": "per_slot_metrics/0744.npz",
+    "sha256": "ebedeeac4b696fec46da6c8da644e79bdb8e5a16982182ac1d97505a95930e28"
+  },
+  {
+    "pair_index": 745,
+    "sample_id": "OSdataset/256/val/770",
+    "path": "per_slot_metrics/0745.npz",
+    "sha256": "db1be04795e0529023e9fcb70a3a57b487b135dda859d27ae6fc00b4150158aa"
+  },
+  {
+    "pair_index": 746,
+    "sample_id": "OSdataset/256/val/771",
+    "path": "per_slot_metrics/0746.npz",
+    "sha256": "d05b6f1522658060d7efd43af080f9641d05170b49e044944b5bc98ef8cabb6c"
+  },
+  {
+    "pair_index": 747,
+    "sample_id": "OSdataset/256/val/772",
+    "path": "per_slot_metrics/0747.npz",
+    "sha256": "9c2f0c8efdbe84c7a2ca9137f154836caba499df3665cbd251262b505a38f735"
+  },
+  {
+    "pair_index": 748,
+    "sample_id": "OSdataset/256/val/773",
+    "path": "per_slot_metrics/0748.npz",
+    "sha256": "0d9feed81057f8baa33e4543a461bb530119e5e300380cb4b23f558a7697fa0c"
+  },
+  {
+    "pair_index": 749,
+    "sample_id": "OSdataset/256/val/774",
+    "path": "per_slot_metrics/0749.npz",
+    "sha256": "5f010da2d6a2420b7fa6864a29447cce96f9210d3427cc29d4874a65c405b185"
+  },
+  {
+    "pair_index": 750,
+    "sample_id": "OSdataset/256/val/775",
+    "path": "per_slot_metrics/0750.npz",
+    "sha256": "6a6b174bfe6a77d52ac5721f0694e811a633d669033b2bcb68022cd18781a41e"
+  },
+  {
+    "pair_index": 751,
+    "sample_id": "OSdataset/256/val/776",
+    "path": "per_slot_metrics/0751.npz",
+    "sha256": "2f5c1b688a97d3146756051835db8b96f903d0b39e8ec1277b8c9a411feda9d2"
+  },
+  {
+    "pair_index": 752,
+    "sample_id": "OSdataset/256/val/777",
+    "path": "per_slot_metrics/0752.npz",
+    "sha256": "c2e1be60c9a9587bc2132f6f3dbcb14eddcbf79197e4b1a4fb97a436585b97ee"
+  },
+  {
+    "pair_index": 753,
+    "sample_id": "OSdataset/256/val/778",
+    "path": "per_slot_metrics/0753.npz",
+    "sha256": "453983fbf90d139fed7dd5fce64686abfa443c19e37de904730730850dfb554a"
+  },
+  {
+    "pair_index": 754,
+    "sample_id": "OSdataset/256/val/779",
+    "path": "per_slot_metrics/0754.npz",
+    "sha256": "ecd01cd875af6d52ce1535ff45d4a08d48b0e4e9e243426e5e3e693b917a3668"
+  },
+  {
+    "pair_index": 755,
+    "sample_id": "OSdataset/256/val/78",
+    "path": "per_slot_metrics/0755.npz",
+    "sha256": "9fe69445f4aa6f348ba20235564756adb0002e4e2b10ae69dcab35b04378bafe"
+  },
+  {
+    "pair_index": 756,
+    "sample_id": "OSdataset/256/val/780",
+    "path": "per_slot_metrics/0756.npz",
+    "sha256": "476f97cffde40b2fe01ff8c974be47226b595d504c6146f72829edb97953a8ee"
+  },
+  {
+    "pair_index": 757,
+    "sample_id": "OSdataset/256/val/781",
+    "path": "per_slot_metrics/0757.npz",
+    "sha256": "d13bf3b2709e2b5e5f43f967a948aa9aea8590969d4dcd35d22abdc3e804dadc"
+  },
+  {
+    "pair_index": 758,
+    "sample_id": "OSdataset/256/val/782",
+    "path": "per_slot_metrics/0758.npz",
+    "sha256": "bfebcaaaf52c65ff57169f0954024d298fa1056cc1fed8fb1e0d11cfd3e026c1"
+  },
+  {
+    "pair_index": 759,
+    "sample_id": "OSdataset/256/val/783",
+    "path": "per_slot_metrics/0759.npz",
+    "sha256": "5d1415f76a082b3a3e34dcab8856318df75a49e0511316f3cc4ee520e8afe735"
+  },
+  {
+    "pair_index": 760,
+    "sample_id": "OSdataset/256/val/784",
+    "path": "per_slot_metrics/0760.npz",
+    "sha256": "0e1e281296a5643d4a4b5a99092e67f530fcc94795236b604d36faaf097ef173"
+  },
+  {
+    "pair_index": 761,
+    "sample_id": "OSdataset/256/val/785",
+    "path": "per_slot_metrics/0761.npz",
+    "sha256": "d8498e3fdf01f9c0c0202010704bbd5b8bd15b92adb6a03e09eb582275ed070e"
+  },
+  {
+    "pair_index": 762,
+    "sample_id": "OSdataset/256/val/786",
+    "path": "per_slot_metrics/0762.npz",
+    "sha256": "6914895bfdb70bde306fc7a950f46bc396d22a885fbe8c8b5f3fada0966c2fd2"
+  },
+  {
+    "pair_index": 763,
+    "sample_id": "OSdataset/256/val/787",
+    "path": "per_slot_metrics/0763.npz",
+    "sha256": "1f1e71f2958f1edb0fdedb7780d5d98d11d756313210cdbd1bef478de7ea02ad"
+  },
+  {
+    "pair_index": 764,
+    "sample_id": "OSdataset/256/val/788",
+    "path": "per_slot_metrics/0764.npz",
+    "sha256": "b6584b6d18f1e3d956cf1fb90fc26cce3ec99c54174a9e24b9cfeb7bbb0b4485"
+  },
+  {
+    "pair_index": 765,
+    "sample_id": "OSdataset/256/val/789",
+    "path": "per_slot_metrics/0765.npz",
+    "sha256": "c8bd1248104084da6a91558ceaf1feb88752eee6932adf811b29c8f031b177e4"
+  },
+  {
+    "pair_index": 766,
+    "sample_id": "OSdataset/256/val/79",
+    "path": "per_slot_metrics/0766.npz",
+    "sha256": "7ef8c2529217aadfdcf76bcd67285a24f0a93083527ccd9f0a3a8c1b0315b39c"
+  },
+  {
+    "pair_index": 767,
+    "sample_id": "OSdataset/256/val/790",
+    "path": "per_slot_metrics/0767.npz",
+    "sha256": "793d90bba8df4cd7f388ce479fe82465412dd44d42003ede811c68d5ecc35cb2"
+  },
+  {
+    "pair_index": 768,
+    "sample_id": "OSdataset/256/val/791",
+    "path": "per_slot_metrics/0768.npz",
+    "sha256": "c8172ef969b5335def457f4a3c470b8aab6e4fb577b47ef735cfdaff4125091f"
+  },
+  {
+    "pair_index": 769,
+    "sample_id": "OSdataset/256/val/792",
+    "path": "per_slot_metrics/0769.npz",
+    "sha256": "ea8eeaf9d9e5ad80c8aa5bfb8f7f524ab289670d234f3dce9f4acbfad14c00c9"
+  },
+  {
+    "pair_index": 770,
+    "sample_id": "OSdataset/256/val/793",
+    "path": "per_slot_metrics/0770.npz",
+    "sha256": "b4a8d56c30bce2778c26837179f1bc07aff75c3530b124f697f4c20b0be651e3"
+  },
+  {
+    "pair_index": 771,
+    "sample_id": "OSdataset/256/val/794",
+    "path": "per_slot_metrics/0771.npz",
+    "sha256": "e9846b0313e9324b5ade68ae2c278be6aaed35a606d6c821e4a4a26dbc97aad2"
+  },
+  {
+    "pair_index": 772,
+    "sample_id": "OSdataset/256/val/795",
+    "path": "per_slot_metrics/0772.npz",
+    "sha256": "0933c0351fee0f69310037d0ce0f16c6d919f29f3e9dde1b4a552dced123b007"
+  },
+  {
+    "pair_index": 773,
+    "sample_id": "OSdataset/256/val/796",
+    "path": "per_slot_metrics/0773.npz",
+    "sha256": "0bd51484b2e28cb92f7ac1b5a93873c676c5f6df6343448bf6d9b3c758af4b4b"
+  },
+  {
+    "pair_index": 774,
+    "sample_id": "OSdataset/256/val/797",
+    "path": "per_slot_metrics/0774.npz",
+    "sha256": "b013e554f7fd3e3598a9e0549ac8b7f0d1ee4eb4f0c1f32528a61472025c355a"
+  },
+  {
+    "pair_index": 775,
+    "sample_id": "OSdataset/256/val/798",
+    "path": "per_slot_metrics/0775.npz",
+    "sha256": "2395be0ce0f3f9afd6b57f8a4854ac054f3091d93ab726ea575ac727fa01c045"
+  },
+  {
+    "pair_index": 776,
+    "sample_id": "OSdataset/256/val/799",
+    "path": "per_slot_metrics/0776.npz",
+    "sha256": "6be46d64a5fde40a15a23848ed936b8d4ac36907208e0ad4cd1836729d616135"
+  },
+  {
+    "pair_index": 777,
+    "sample_id": "OSdataset/256/val/8",
+    "path": "per_slot_metrics/0777.npz",
+    "sha256": "68cbad88fcdc141507ffcd55c0b59c7a5b9fb9a1c7f18f609c9c8d841053907a"
+  },
+  {
+    "pair_index": 778,
+    "sample_id": "OSdataset/256/val/80",
+    "path": "per_slot_metrics/0778.npz",
+    "sha256": "74b1afc05fc7986eb51d62c2e799b42e28bcbddb08a21fa8fdcf9787aef27833"
+  },
+  {
+    "pair_index": 779,
+    "sample_id": "OSdataset/256/val/800",
+    "path": "per_slot_metrics/0779.npz",
+    "sha256": "4feb1ba6b73f07fd7c00bef2446e51dd8a03cc6619f799013dcbdb743c9b184f"
+  },
+  {
+    "pair_index": 780,
+    "sample_id": "OSdataset/256/val/801",
+    "path": "per_slot_metrics/0780.npz",
+    "sha256": "24d5fbe1a97412e75ea8345fdc12c5399f915c913b77203e1854d7b66fe217d1"
+  },
+  {
+    "pair_index": 781,
+    "sample_id": "OSdataset/256/val/802",
+    "path": "per_slot_metrics/0781.npz",
+    "sha256": "04ab73aeed678a9b5671e8e4aa9395cd74b62d77673ac692aff911afbb670f70"
+  },
+  {
+    "pair_index": 782,
+    "sample_id": "OSdataset/256/val/803",
+    "path": "per_slot_metrics/0782.npz",
+    "sha256": "18ffdf5e2c9ff975a7aa6fed9dfd05556e4783c301e33c65425c3ed767b2da7e"
+  },
+  {
+    "pair_index": 783,
+    "sample_id": "OSdataset/256/val/804",
+    "path": "per_slot_metrics/0783.npz",
+    "sha256": "9522451907b0edb9ecd01ae79b8cac2576af1ff194a5b7fd1632b94a51ec3958"
+  },
+  {
+    "pair_index": 784,
+    "sample_id": "OSdataset/256/val/805",
+    "path": "per_slot_metrics/0784.npz",
+    "sha256": "f984dc08867e55dc5f998ce21a6c8d07d28c22de90a9337dad1a07b5a9823ed1"
+  },
+  {
+    "pair_index": 785,
+    "sample_id": "OSdataset/256/val/806",
+    "path": "per_slot_metrics/0785.npz",
+    "sha256": "9c231ad3ad68134058dbee034471d80cf20bc7709cbf9c8c05ff47ebd40bc50d"
+  },
+  {
+    "pair_index": 786,
+    "sample_id": "OSdataset/256/val/807",
+    "path": "per_slot_metrics/0786.npz",
+    "sha256": "ec8a14cf501d871d4f81a7a036f951b05adf856e904b9479b1a9e8a990bc5f56"
+  },
+  {
+    "pair_index": 787,
+    "sample_id": "OSdataset/256/val/808",
+    "path": "per_slot_metrics/0787.npz",
+    "sha256": "56fe947f451fde86833234ca20043e696ce50d42ed8f4f2e24fec10f83b376ae"
+  },
+  {
+    "pair_index": 788,
+    "sample_id": "OSdataset/256/val/809",
+    "path": "per_slot_metrics/0788.npz",
+    "sha256": "2726f62d0729c3071cdf246635b79c192bf00eb4b2a02208eeab229ae7f99164"
+  },
+  {
+    "pair_index": 789,
+    "sample_id": "OSdataset/256/val/81",
+    "path": "per_slot_metrics/0789.npz",
+    "sha256": "599a07817eae22fa625a9e33d12dc0d2cac933a5f92b0842a0682727a3aa9684"
+  },
+  {
+    "pair_index": 790,
+    "sample_id": "OSdataset/256/val/810",
+    "path": "per_slot_metrics/0790.npz",
+    "sha256": "8d28f4191d5668a9a1860eb2c9913febd43dc73cae6a42b195f45d6a1ff75886"
+  },
+  {
+    "pair_index": 791,
+    "sample_id": "OSdataset/256/val/811",
+    "path": "per_slot_metrics/0791.npz",
+    "sha256": "d50177b9d1fa50c713ac61dba78763dba770d834373c0bfb4c8ff77cb8f7d417"
+  },
+  {
+    "pair_index": 792,
+    "sample_id": "OSdataset/256/val/812",
+    "path": "per_slot_metrics/0792.npz",
+    "sha256": "9b268be581a8eae0db36b6b52afba0d900afbf7537667559c1edffe90836a71c"
+  },
+  {
+    "pair_index": 793,
+    "sample_id": "OSdataset/256/val/813",
+    "path": "per_slot_metrics/0793.npz",
+    "sha256": "255a9512ceee9ce3dd4f6b2b1088f7276ee5c2310577bf19e1875f7d3a232775"
+  },
+  {
+    "pair_index": 794,
+    "sample_id": "OSdataset/256/val/814",
+    "path": "per_slot_metrics/0794.npz",
+    "sha256": "07164e3f3d163aa0de689e5cf33f5dd533c4c675dce6cc919a2afb27aa5c0c82"
+  },
+  {
+    "pair_index": 795,
+    "sample_id": "OSdataset/256/val/815",
+    "path": "per_slot_metrics/0795.npz",
+    "sha256": "62bbbfa5da3089c656becbe7ccc4dfdc19da65d0ec4b57866188caa1339c232e"
+  },
+  {
+    "pair_index": 796,
+    "sample_id": "OSdataset/256/val/816",
+    "path": "per_slot_metrics/0796.npz",
+    "sha256": "29903f8c9e9b0d5da9b9b3f758b56723638b9af968e0ce28aab0c1999f41dca4"
+  },
+  {
+    "pair_index": 797,
+    "sample_id": "OSdataset/256/val/817",
+    "path": "per_slot_metrics/0797.npz",
+    "sha256": "5861d010f89cfbb97c654b42aa0ade7da3d2164f671c3932112fd69d34f3475e"
+  },
+  {
+    "pair_index": 798,
+    "sample_id": "OSdataset/256/val/818",
+    "path": "per_slot_metrics/0798.npz",
+    "sha256": "a10b807803b2dc894ae841215ace2b52ebb0d1bc7b5cbb363b7bcfe133e40362"
+  },
+  {
+    "pair_index": 799,
+    "sample_id": "OSdataset/256/val/819",
+    "path": "per_slot_metrics/0799.npz",
+    "sha256": "4339d8101fcc98e21ec55ca55451c7b2bd3f7c6433c89ee884b62b3d01480a87"
+  },
+  {
+    "pair_index": 800,
+    "sample_id": "OSdataset/256/val/82",
+    "path": "per_slot_metrics/0800.npz",
+    "sha256": "efb78dbf7f63635445f42eddd8f0c1d74eb3db490057e9600366e5226719ad9a"
+  },
+  {
+    "pair_index": 801,
+    "sample_id": "OSdataset/256/val/820",
+    "path": "per_slot_metrics/0801.npz",
+    "sha256": "72499cd8c2f9a7314e08968e1527377560a73452456051f08ad6076714d6b0a0"
+  },
+  {
+    "pair_index": 802,
+    "sample_id": "OSdataset/256/val/821",
+    "path": "per_slot_metrics/0802.npz",
+    "sha256": "7f2fb5ef2ee7b5e0deafb0ca73b4b5a459fc3ac65fabc4a3ed3145f5c6a82b1e"
+  },
+  {
+    "pair_index": 803,
+    "sample_id": "OSdataset/256/val/822",
+    "path": "per_slot_metrics/0803.npz",
+    "sha256": "1949c3cc7aad2ecbfcf709183790bbffeda1fd32d1bcae8d394932c9dad5f4e7"
+  },
+  {
+    "pair_index": 804,
+    "sample_id": "OSdataset/256/val/823",
+    "path": "per_slot_metrics/0804.npz",
+    "sha256": "b72ef28b6b02f2db2dc518316c97ab074804cebecccc8821518610b70b0b60f4"
+  },
+  {
+    "pair_index": 805,
+    "sample_id": "OSdataset/256/val/824",
+    "path": "per_slot_metrics/0805.npz",
+    "sha256": "8ee35a73f9c538eb5b1456a77221befe0f72937f952c6eff22f98c641fd7a12d"
+  },
+  {
+    "pair_index": 806,
+    "sample_id": "OSdataset/256/val/825",
+    "path": "per_slot_metrics/0806.npz",
+    "sha256": "08ba5c1448eb9f4be737f109a3b227c1b65629bcea6cfa80eb74b0fe57796dc4"
+  },
+  {
+    "pair_index": 807,
+    "sample_id": "OSdataset/256/val/826",
+    "path": "per_slot_metrics/0807.npz",
+    "sha256": "f58b2734db116739a72271c424b88ecad17582bc0d0052ae1482995fab0c1e4a"
+  },
+  {
+    "pair_index": 808,
+    "sample_id": "OSdataset/256/val/827",
+    "path": "per_slot_metrics/0808.npz",
+    "sha256": "ef5f95d57f0c1c551298ed4c6fa5f69e0bf2d6f0bb45748618700adfe1cf1044"
+  },
+  {
+    "pair_index": 809,
+    "sample_id": "OSdataset/256/val/828",
+    "path": "per_slot_metrics/0809.npz",
+    "sha256": "bc0305df482528636784f3709bc442aa1de8f29274668636df307fbf58ff6acb"
+  },
+  {
+    "pair_index": 810,
+    "sample_id": "OSdataset/256/val/829",
+    "path": "per_slot_metrics/0810.npz",
+    "sha256": "f81a3e6c4abd3cc5ebbd4c6e66005f49c735c9441a71f425b8ad58f94a479ebf"
+  },
+  {
+    "pair_index": 811,
+    "sample_id": "OSdataset/256/val/83",
+    "path": "per_slot_metrics/0811.npz",
+    "sha256": "f0d7f372347d2c50ac99dea3bf9a0118de5bbf993adf7f9c1b163a53eeef244b"
+  },
+  {
+    "pair_index": 812,
+    "sample_id": "OSdataset/256/val/830",
+    "path": "per_slot_metrics/0812.npz",
+    "sha256": "4305dd05915ead47f076537c2338cc2d172b3729ff523389a29fdf568cfc0ab3"
+  },
+  {
+    "pair_index": 813,
+    "sample_id": "OSdataset/256/val/831",
+    "path": "per_slot_metrics/0813.npz",
+    "sha256": "80350b42653c3a7f7b6045ae98977a47f152705f9ccf07f92d876bcaef44bb11"
+  },
+  {
+    "pair_index": 814,
+    "sample_id": "OSdataset/256/val/832",
+    "path": "per_slot_metrics/0814.npz",
+    "sha256": "92dc717cd38a797b94b05ecc18c944a6c75eba48703d1e69f801dd5d4e8d873f"
+  },
+  {
+    "pair_index": 815,
+    "sample_id": "OSdataset/256/val/833",
+    "path": "per_slot_metrics/0815.npz",
+    "sha256": "2394d625134ffc2266142efe12103bfeb802fd0225b292ba4079b55934cd61b1"
+  },
+  {
+    "pair_index": 816,
+    "sample_id": "OSdataset/256/val/834",
+    "path": "per_slot_metrics/0816.npz",
+    "sha256": "52d829223b7ca8e97eed450d524fe0880e290af69d73af66c01604ecb0ebadff"
+  },
+  {
+    "pair_index": 817,
+    "sample_id": "OSdataset/256/val/835",
+    "path": "per_slot_metrics/0817.npz",
+    "sha256": "8e2986df917c85e6a7efd98837140d0cdcfa721b77b722abca7fef1d8689eb70"
+  },
+  {
+    "pair_index": 818,
+    "sample_id": "OSdataset/256/val/836",
+    "path": "per_slot_metrics/0818.npz",
+    "sha256": "33a4530d722fa6bd0aa0af1bb8ce889e7a814b3a8e271f1604504a484108cdb4"
+  },
+  {
+    "pair_index": 819,
+    "sample_id": "OSdataset/256/val/837",
+    "path": "per_slot_metrics/0819.npz",
+    "sha256": "befff424cb119e117f2bd8795d5c2d64bd5e0e9e962e9b586dccacca9b6c0cec"
+  },
+  {
+    "pair_index": 820,
+    "sample_id": "OSdataset/256/val/838",
+    "path": "per_slot_metrics/0820.npz",
+    "sha256": "a9900105d10fbaf85ad3fd283a664e3a83370256a4b163dcd835c92ac72874ee"
+  },
+  {
+    "pair_index": 821,
+    "sample_id": "OSdataset/256/val/839",
+    "path": "per_slot_metrics/0821.npz",
+    "sha256": "dcde342a3a13c0bc216a1e757365ecf5135db7d712fab655ab24c54bbac1b019"
+  },
+  {
+    "pair_index": 822,
+    "sample_id": "OSdataset/256/val/84",
+    "path": "per_slot_metrics/0822.npz",
+    "sha256": "09167f65ea3281547b835b24fda548526026073c45ba52ed6cb967838adada1c"
+  },
+  {
+    "pair_index": 823,
+    "sample_id": "OSdataset/256/val/840",
+    "path": "per_slot_metrics/0823.npz",
+    "sha256": "d2bd63c7eb9729429515329d9f9fca71047fe348bd0c6b802d3c583d24708273"
+  },
+  {
+    "pair_index": 824,
+    "sample_id": "OSdataset/256/val/841",
+    "path": "per_slot_metrics/0824.npz",
+    "sha256": "8d6c0bc8f0c2841de9c81e03b01a421725cd576d51cedd4c7f9a4274583e2080"
+  },
+  {
+    "pair_index": 825,
+    "sample_id": "OSdataset/256/val/842",
+    "path": "per_slot_metrics/0825.npz",
+    "sha256": "87c7084eb602a492ba655de44c02749cbcc3272144b05f737ef385fe0e38a10a"
+  },
+  {
+    "pair_index": 826,
+    "sample_id": "OSdataset/256/val/843",
+    "path": "per_slot_metrics/0826.npz",
+    "sha256": "0a0acbb58cf2487c66b0ca845d1110249647231b7c03e391899cec17a4d0c4a1"
+  },
+  {
+    "pair_index": 827,
+    "sample_id": "OSdataset/256/val/844",
+    "path": "per_slot_metrics/0827.npz",
+    "sha256": "0c93e56e96e167234d6cd9cf755250495047888fcb7ad5d4cb798c8f1ae23692"
+  },
+  {
+    "pair_index": 828,
+    "sample_id": "OSdataset/256/val/845",
+    "path": "per_slot_metrics/0828.npz",
+    "sha256": "25a2c17abeeea9e5673555bd35069f7ce970dbdedfc672e9434fb52936b4a777"
+  },
+  {
+    "pair_index": 829,
+    "sample_id": "OSdataset/256/val/846",
+    "path": "per_slot_metrics/0829.npz",
+    "sha256": "f94b740d8caa48fd55f053c451a96f47140a81ea801ad837efd22a9936d78c96"
+  },
+  {
+    "pair_index": 830,
+    "sample_id": "OSdataset/256/val/847",
+    "path": "per_slot_metrics/0830.npz",
+    "sha256": "978ce8425012da0192b1c90cbbc8f52e4c1aa0b4d68d1c6ba5e3e70724300688"
+  },
+  {
+    "pair_index": 831,
+    "sample_id": "OSdataset/256/val/848",
+    "path": "per_slot_metrics/0831.npz",
+    "sha256": "3ab1e16733b771b84a430f5b426ec2a29e8e94c0d76c0b6f331ddf52b8ae8ed5"
+  },
+  {
+    "pair_index": 832,
+    "sample_id": "OSdataset/256/val/849",
+    "path": "per_slot_metrics/0832.npz",
+    "sha256": "2b8819ce6a7ed1d3404aad63cda30037e13c93f41c41d84f76448df24d43417f"
+  },
+  {
+    "pair_index": 833,
+    "sample_id": "OSdataset/256/val/85",
+    "path": "per_slot_metrics/0833.npz",
+    "sha256": "fc28bc29dac94389f516844dee7fa44432877c0e6f2b3880c6865b0dca0180cd"
+  },
+  {
+    "pair_index": 834,
+    "sample_id": "OSdataset/256/val/850",
+    "path": "per_slot_metrics/0834.npz",
+    "sha256": "c929adf1394ed2ebbe1c85508bfd9ac5bf266ddb0b6ca234d6dc3316477f3717"
+  },
+  {
+    "pair_index": 835,
+    "sample_id": "OSdataset/256/val/851",
+    "path": "per_slot_metrics/0835.npz",
+    "sha256": "f4d9caf56fbe5aa17b2cf5356b7123ce2d0994c08a2b908f645724bf3c08fe37"
+  },
+  {
+    "pair_index": 836,
+    "sample_id": "OSdataset/256/val/852",
+    "path": "per_slot_metrics/0836.npz",
+    "sha256": "9d54eb2f849ce9e27c11cf90177edcb43c1b4661ae74b789dd929377b9ff3974"
+  },
+  {
+    "pair_index": 837,
+    "sample_id": "OSdataset/256/val/853",
+    "path": "per_slot_metrics/0837.npz",
+    "sha256": "a5e05dabf5599dd1f7900cdd1c124c69d7bf71b754e2acb8e049b34f1f2d5328"
+  },
+  {
+    "pair_index": 838,
+    "sample_id": "OSdataset/256/val/854",
+    "path": "per_slot_metrics/0838.npz",
+    "sha256": "79fdec5b4d5ce46cbdc241c24767106a8369d212e35ca2b5003d876d0226a8ce"
+  },
+  {
+    "pair_index": 839,
+    "sample_id": "OSdataset/256/val/855",
+    "path": "per_slot_metrics/0839.npz",
+    "sha256": "ef1c770138114caff847356c57b466360f548b67c50e5fb469057d4e37e3e00f"
+  },
+  {
+    "pair_index": 840,
+    "sample_id": "OSdataset/256/val/856",
+    "path": "per_slot_metrics/0840.npz",
+    "sha256": "aeefba91135c69b1368635c6bef4b3765aa83b2c16d3f9ce1ee405cc22eb2577"
+  },
+  {
+    "pair_index": 841,
+    "sample_id": "OSdataset/256/val/857",
+    "path": "per_slot_metrics/0841.npz",
+    "sha256": "654394a26b0ad5b0ace7a1633adbd8d7280a71001b121c80c37472921d81be96"
+  },
+  {
+    "pair_index": 842,
+    "sample_id": "OSdataset/256/val/858",
+    "path": "per_slot_metrics/0842.npz",
+    "sha256": "fbf80c98663a5052e3e36a50230b3540e61a3547c6de7abce9509b019b8e0e63"
+  },
+  {
+    "pair_index": 843,
+    "sample_id": "OSdataset/256/val/859",
+    "path": "per_slot_metrics/0843.npz",
+    "sha256": "6cbe17af4d52cbebe7f141b3f5acd60449e215ffcc8fa7b8a60a571318c059a4"
+  },
+  {
+    "pair_index": 844,
+    "sample_id": "OSdataset/256/val/86",
+    "path": "per_slot_metrics/0844.npz",
+    "sha256": "02e2875d8a568575182ae8b3c514f3ad706d88618fba7f8a1c7b96b48bf6c2f9"
+  },
+  {
+    "pair_index": 845,
+    "sample_id": "OSdataset/256/val/860",
+    "path": "per_slot_metrics/0845.npz",
+    "sha256": "d65d523e78836ac012371dfcd5ca57483240ef6b78f8bcb880cfef8efea65c71"
+  },
+  {
+    "pair_index": 846,
+    "sample_id": "OSdataset/256/val/861",
+    "path": "per_slot_metrics/0846.npz",
+    "sha256": "5329b26735cac68bc55514e169964ff8cae0926f67c0a19c267c2551c0df956f"
+  },
+  {
+    "pair_index": 847,
+    "sample_id": "OSdataset/256/val/862",
+    "path": "per_slot_metrics/0847.npz",
+    "sha256": "eb13d529e520bb125b50e09801e4232943d872e8cad4428501251ce16b2d9f8c"
+  },
+  {
+    "pair_index": 848,
+    "sample_id": "OSdataset/256/val/863",
+    "path": "per_slot_metrics/0848.npz",
+    "sha256": "c163d1d229427f4b4e45cad9d759a85b07b0609cb3eccdb6f512570f394f2597"
+  },
+  {
+    "pair_index": 849,
+    "sample_id": "OSdataset/256/val/864",
+    "path": "per_slot_metrics/0849.npz",
+    "sha256": "f5f4ce8bc955678abb124ae068e36c2c953f3bfa8b24c71e651a0185ddabf20c"
+  },
+  {
+    "pair_index": 850,
+    "sample_id": "OSdataset/256/val/865",
+    "path": "per_slot_metrics/0850.npz",
+    "sha256": "314ae2e78bf98af47addf8305447d4397d691637ef5e731ad55a2360f2293b3b"
+  },
+  {
+    "pair_index": 851,
+    "sample_id": "OSdataset/256/val/866",
+    "path": "per_slot_metrics/0851.npz",
+    "sha256": "4fb797b78cdae90bf4e77c8b1adf7f94edff1703f6bcdbc6562cd78c4a726186"
+  },
+  {
+    "pair_index": 852,
+    "sample_id": "OSdataset/256/val/867",
+    "path": "per_slot_metrics/0852.npz",
+    "sha256": "2a7092e12bfb279bd196f97ab8bcf5abe9e636345c5ad0e0599b8910a2a4d722"
+  },
+  {
+    "pair_index": 853,
+    "sample_id": "OSdataset/256/val/868",
+    "path": "per_slot_metrics/0853.npz",
+    "sha256": "792381296f6d8938cea6ee8d242b0ba501f083190994cc036a640f6df1bbe92e"
+  },
+  {
+    "pair_index": 854,
+    "sample_id": "OSdataset/256/val/869",
+    "path": "per_slot_metrics/0854.npz",
+    "sha256": "4c31edb1ca52ab8cb84e7df1e8b860ca912d730564934cf6edd0e16b6c8685e3"
+  },
+  {
+    "pair_index": 855,
+    "sample_id": "OSdataset/256/val/87",
+    "path": "per_slot_metrics/0855.npz",
+    "sha256": "891db07d3bde38850a794303a7eae660c57fabd8c66ecd6254787cecb18fbb7b"
+  },
+  {
+    "pair_index": 856,
+    "sample_id": "OSdataset/256/val/870",
+    "path": "per_slot_metrics/0856.npz",
+    "sha256": "abef7a2b3c8f346932144133e94e7afc8a3ab927b22ce4289485ff98172a21f7"
+  },
+  {
+    "pair_index": 857,
+    "sample_id": "OSdataset/256/val/871",
+    "path": "per_slot_metrics/0857.npz",
+    "sha256": "d01cfa39db77c43432feadb482fc3ab972616784d1af65f6d850970e3d02aa26"
+  },
+  {
+    "pair_index": 858,
+    "sample_id": "OSdataset/256/val/872",
+    "path": "per_slot_metrics/0858.npz",
+    "sha256": "2274ac418cb06c8f18c51d85daad357f1379926bef8d7221099ad89ff3cffc81"
+  },
+  {
+    "pair_index": 859,
+    "sample_id": "OSdataset/256/val/873",
+    "path": "per_slot_metrics/0859.npz",
+    "sha256": "5747d4178e3c7cfe621162a2a324a3f142b0d3251f5a7ffa0e35c951704e64af"
+  },
+  {
+    "pair_index": 860,
+    "sample_id": "OSdataset/256/val/874",
+    "path": "per_slot_metrics/0860.npz",
+    "sha256": "8c0d6d824837ebacd564aab4fbdc0b3f21acd159f0bf129c353c2cb3ef842329"
+  },
+  {
+    "pair_index": 861,
+    "sample_id": "OSdataset/256/val/875",
+    "path": "per_slot_metrics/0861.npz",
+    "sha256": "e157ead96373f110d1ee5a029010d7dcbbf010a56253c412eb321728b1d16adb"
+  },
+  {
+    "pair_index": 862,
+    "sample_id": "OSdataset/256/val/876",
+    "path": "per_slot_metrics/0862.npz",
+    "sha256": "bd3b191c6909cc219a30a6a560401f09ee81a2d3211a5965835a3e6c625edc96"
+  },
+  {
+    "pair_index": 863,
+    "sample_id": "OSdataset/256/val/877",
+    "path": "per_slot_metrics/0863.npz",
+    "sha256": "be74694e26b59f8db5097c14dc89fc306595db3ec00d961d7263f073627f2429"
+  },
+  {
+    "pair_index": 864,
+    "sample_id": "OSdataset/256/val/878",
+    "path": "per_slot_metrics/0864.npz",
+    "sha256": "7f20fe705264fbc3b621c47db448d15cfa9ad98c6537895be1734f8b42171a3d"
+  },
+  {
+    "pair_index": 865,
+    "sample_id": "OSdataset/256/val/879",
+    "path": "per_slot_metrics/0865.npz",
+    "sha256": "d96cb4337db6e8e752a7d09bea6a0b8cbaa267690ebd7dee25452bc3522ff368"
+  },
+  {
+    "pair_index": 866,
+    "sample_id": "OSdataset/256/val/88",
+    "path": "per_slot_metrics/0866.npz",
+    "sha256": "ede7bf20054c5620a1b6cd42ec2fc3802871891a827e51831cbe1605140215b4"
+  },
+  {
+    "pair_index": 867,
+    "sample_id": "OSdataset/256/val/880",
+    "path": "per_slot_metrics/0867.npz",
+    "sha256": "2877ee04565536b375c69313ac966f9e097f10a4f5bcea466538c358aa1e9b24"
+  },
+  {
+    "pair_index": 868,
+    "sample_id": "OSdataset/256/val/881",
+    "path": "per_slot_metrics/0868.npz",
+    "sha256": "90b79dcd548e89f8d3720de55960693fe3b39c0fbe2a3ff2e945f27b092bafb3"
+  },
+  {
+    "pair_index": 869,
+    "sample_id": "OSdataset/256/val/882",
+    "path": "per_slot_metrics/0869.npz",
+    "sha256": "970ead0600b0cf29fd25c4e2bb6ee9daa58be01047fca5aa0957a9b76be930fa"
+  },
+  {
+    "pair_index": 870,
+    "sample_id": "OSdataset/256/val/883",
+    "path": "per_slot_metrics/0870.npz",
+    "sha256": "ffe5bfecbc2ed889be31626355e762a007b26dd07db61fc2fa7c828baeaeb2d5"
+  },
+  {
+    "pair_index": 871,
+    "sample_id": "OSdataset/256/val/884",
+    "path": "per_slot_metrics/0871.npz",
+    "sha256": "676d62458823c636d639d2733f7463c691d6d371d50b5c4a66eae3f39b3c3192"
+  },
+  {
+    "pair_index": 872,
+    "sample_id": "OSdataset/256/val/885",
+    "path": "per_slot_metrics/0872.npz",
+    "sha256": "508fd91f8a80990b6b23f2518d4fc9117f720fe2feb27654f0a640b858fbb1a1"
+  },
+  {
+    "pair_index": 873,
+    "sample_id": "OSdataset/256/val/886",
+    "path": "per_slot_metrics/0873.npz",
+    "sha256": "5a856dc419fc1795c93629f539cda224f342f683ef7cffd0647b22cbd80b892d"
+  },
+  {
+    "pair_index": 874,
+    "sample_id": "OSdataset/256/val/887",
+    "path": "per_slot_metrics/0874.npz",
+    "sha256": "1c04eb82868ae358f3111f3b093cc10e16cb25a186bcbe2effd585e1df96b28a"
+  },
+  {
+    "pair_index": 875,
+    "sample_id": "OSdataset/256/val/888",
+    "path": "per_slot_metrics/0875.npz",
+    "sha256": "5d11ad7dfa5deece4cd9c3be713ff8bd751dc2f54cc31e3b090088af997e6082"
+  },
+  {
+    "pair_index": 876,
+    "sample_id": "OSdataset/256/val/889",
+    "path": "per_slot_metrics/0876.npz",
+    "sha256": "b73e98461ef6915082b51b0cbebb559f735616a992310b110672b5f88107d0d3"
+  },
+  {
+    "pair_index": 877,
+    "sample_id": "OSdataset/256/val/89",
+    "path": "per_slot_metrics/0877.npz",
+    "sha256": "29701fc4f47f3e647258dfc8fc4387f9f228f7220c795b6a847128f222fc4326"
+  },
+  {
+    "pair_index": 878,
+    "sample_id": "OSdataset/256/val/890",
+    "path": "per_slot_metrics/0878.npz",
+    "sha256": "67dd0e808a50187cba8a4906b6ed718c67265c390c9804c9516c84b8e7680904"
+  },
+  {
+    "pair_index": 879,
+    "sample_id": "OSdataset/256/val/891",
+    "path": "per_slot_metrics/0879.npz",
+    "sha256": "9d007c060e1f90637241dedfe2b33585ecb48e0e456c38255b251d9e64c1964d"
+  },
+  {
+    "pair_index": 880,
+    "sample_id": "OSdataset/256/val/892",
+    "path": "per_slot_metrics/0880.npz",
+    "sha256": "13a88fde982453ae177ec13cdb6035186938b21c24d6df01add83fb63fc7247a"
+  },
+  {
+    "pair_index": 881,
+    "sample_id": "OSdataset/256/val/893",
+    "path": "per_slot_metrics/0881.npz",
+    "sha256": "e93f29e7bdc8b90e1965c7962c6d4a108ed74c0e98066d867dfb9b0708085f26"
+  },
+  {
+    "pair_index": 882,
+    "sample_id": "OSdataset/256/val/894",
+    "path": "per_slot_metrics/0882.npz",
+    "sha256": "31110370d0d2efd43893979acdc8903067f7d0096d4fbdf986b33c438533f0fa"
+  },
+  {
+    "pair_index": 883,
+    "sample_id": "OSdataset/256/val/895",
+    "path": "per_slot_metrics/0883.npz",
+    "sha256": "64abb585126121a65dd9a3506b20848736107b88cfc7a73e35e07a46e8c7701d"
+  },
+  {
+    "pair_index": 884,
+    "sample_id": "OSdataset/256/val/896",
+    "path": "per_slot_metrics/0884.npz",
+    "sha256": "aaa8805684807858517e629688acbb591ca229130011bd8d7aa076ab4b82ca67"
+  },
+  {
+    "pair_index": 885,
+    "sample_id": "OSdataset/256/val/897",
+    "path": "per_slot_metrics/0885.npz",
+    "sha256": "6448eb6ce8c63f7ec7e9400ff722660c2aff1dc9d39460c57c7df1a41f247f3a"
+  },
+  {
+    "pair_index": 886,
+    "sample_id": "OSdataset/256/val/898",
+    "path": "per_slot_metrics/0886.npz",
+    "sha256": "a47e1a6c14905889e9ea09575ddad6737a57071bd7b18e71499819746d8567f7"
+  },
+  {
+    "pair_index": 887,
+    "sample_id": "OSdataset/256/val/899",
+    "path": "per_slot_metrics/0887.npz",
+    "sha256": "dfc1417d552f92552bacf47c1b378aa925c5742b6982de8793af4876019e28bd"
+  },
+  {
+    "pair_index": 888,
+    "sample_id": "OSdataset/256/val/9",
+    "path": "per_slot_metrics/0888.npz",
+    "sha256": "0933b221fb0c2fdcbcbc961706c54dacbb597a1ffceebe71a65e87b1811c3bf3"
+  },
+  {
+    "pair_index": 889,
+    "sample_id": "OSdataset/256/val/90",
+    "path": "per_slot_metrics/0889.npz",
+    "sha256": "b773aaf1aa72dfe0c4e21cea71cd90896a98f13767ca7c882f204327e4da9d96"
+  },
+  {
+    "pair_index": 890,
+    "sample_id": "OSdataset/256/val/900",
+    "path": "per_slot_metrics/0890.npz",
+    "sha256": "07520098ad442d07b6431b10a0e32c85262d37c359283d3eb2e2cb0a028962b5"
+  },
+  {
+    "pair_index": 891,
+    "sample_id": "OSdataset/256/val/901",
+    "path": "per_slot_metrics/0891.npz",
+    "sha256": "9cd6c441ef068f10817bb159eca64ec8565a3868a92cd04e68321c96e086df95"
+  },
+  {
+    "pair_index": 892,
+    "sample_id": "OSdataset/256/val/902",
+    "path": "per_slot_metrics/0892.npz",
+    "sha256": "3f9276203a751125771ecc602e89152e4f807ff15f637a3ad87cc69c50ddf051"
+  },
+  {
+    "pair_index": 893,
+    "sample_id": "OSdataset/256/val/903",
+    "path": "per_slot_metrics/0893.npz",
+    "sha256": "adf558c806c41607bba6714e65c212613b8960ec1cbaf8dfab9d57520a27d005"
+  },
+  {
+    "pair_index": 894,
+    "sample_id": "OSdataset/256/val/904",
+    "path": "per_slot_metrics/0894.npz",
+    "sha256": "0f3acfdcc46d00be9fdccc6ce429fc00ab8c91fb368346ca0b8d26de8f7cc405"
+  },
+  {
+    "pair_index": 895,
+    "sample_id": "OSdataset/256/val/905",
+    "path": "per_slot_metrics/0895.npz",
+    "sha256": "12cdecff93c7e21db687b462da632dd11778ae8ac9982f859e6f6e3cd7118268"
+  },
+  {
+    "pair_index": 896,
+    "sample_id": "OSdataset/256/val/906",
+    "path": "per_slot_metrics/0896.npz",
+    "sha256": "4ffd7924e836a62995275d552d4fdf0113dc7b827790c8c737235e2c99076648"
+  },
+  {
+    "pair_index": 897,
+    "sample_id": "OSdataset/256/val/907",
+    "path": "per_slot_metrics/0897.npz",
+    "sha256": "3b301bb7f38c0471c2a0a14ed0cf255a869a39721534343b9b22fa706d1ee51f"
+  },
+  {
+    "pair_index": 898,
+    "sample_id": "OSdataset/256/val/908",
+    "path": "per_slot_metrics/0898.npz",
+    "sha256": "7e7ab210940a0f56a63fd8fca56b5643fc1382cc9799ecd3dab4eed7a2a86015"
+  },
+  {
+    "pair_index": 899,
+    "sample_id": "OSdataset/256/val/909",
+    "path": "per_slot_metrics/0899.npz",
+    "sha256": "e7e8cdb2163a5188086e3856c96fa13409fd6f6164cd87d35497cb2fd2878ff7"
+  },
+  {
+    "pair_index": 900,
+    "sample_id": "OSdataset/256/val/91",
+    "path": "per_slot_metrics/0900.npz",
+    "sha256": "838d8dff22eba0c8aa871a77814922a2c6d11d985f3b727a66d89c4c5179d303"
+  },
+  {
+    "pair_index": 901,
+    "sample_id": "OSdataset/256/val/910",
+    "path": "per_slot_metrics/0901.npz",
+    "sha256": "8b193f06dddcda42ac1910c94a7a0b6f11b171d704cf8a322dfb9ce62c7d55f3"
+  },
+  {
+    "pair_index": 902,
+    "sample_id": "OSdataset/256/val/911",
+    "path": "per_slot_metrics/0902.npz",
+    "sha256": "0a72bc1c177e803040fff23b1c79781368e13db70566f61b6ec645a375045dfd"
+  },
+  {
+    "pair_index": 903,
+    "sample_id": "OSdataset/256/val/912",
+    "path": "per_slot_metrics/0903.npz",
+    "sha256": "18b9b85ffd6ac6af6340df397dcf1705a808f94ad90aea2a9650120c58a5022c"
+  },
+  {
+    "pair_index": 904,
+    "sample_id": "OSdataset/256/val/913",
+    "path": "per_slot_metrics/0904.npz",
+    "sha256": "8d14c2fbf6d89ece1d5f09f7eb4feff667b3318f8d7b8b0c6005b987a2aff4e2"
+  },
+  {
+    "pair_index": 905,
+    "sample_id": "OSdataset/256/val/914",
+    "path": "per_slot_metrics/0905.npz",
+    "sha256": "b59cf9d0a935a57a2fcd7c24d012a93d28386e1e66dc267d108de8bcc8360f6a"
+  },
+  {
+    "pair_index": 906,
+    "sample_id": "OSdataset/256/val/915",
+    "path": "per_slot_metrics/0906.npz",
+    "sha256": "b8e57455106bf397b03ca0e0b16d8fbff2b184d1d53751d3634cf714c09e2a8b"
+  },
+  {
+    "pair_index": 907,
+    "sample_id": "OSdataset/256/val/916",
+    "path": "per_slot_metrics/0907.npz",
+    "sha256": "cb765a4cc686c5f2e19fee5bbbfed374a684367c5ce8b271d776cd1f762c6766"
+  },
+  {
+    "pair_index": 908,
+    "sample_id": "OSdataset/256/val/917",
+    "path": "per_slot_metrics/0908.npz",
+    "sha256": "c1923e34d44e8337621f9de6cf195761000bc98d07c8f7dfe4272711734d8cda"
+  },
+  {
+    "pair_index": 909,
+    "sample_id": "OSdataset/256/val/918",
+    "path": "per_slot_metrics/0909.npz",
+    "sha256": "98544c28bafa08e628a2bad7ae564c3044e1971565ad566241ab03952518d330"
+  },
+  {
+    "pair_index": 910,
+    "sample_id": "OSdataset/256/val/919",
+    "path": "per_slot_metrics/0910.npz",
+    "sha256": "3a66ecba362f4c2cc7b0e621685d63fb73a50c45910ab6bdae9348073156ef50"
+  },
+  {
+    "pair_index": 911,
+    "sample_id": "OSdataset/256/val/92",
+    "path": "per_slot_metrics/0911.npz",
+    "sha256": "f7dc83f295c6b1afd606d41aca9d8cba304e9438aa90ffc30a60f37f1d50f945"
+  },
+  {
+    "pair_index": 912,
+    "sample_id": "OSdataset/256/val/920",
+    "path": "per_slot_metrics/0912.npz",
+    "sha256": "a2c7fb587ec480afe7dfe7449413595f8e0305166de64d6a1df28658dce73172"
+  },
+  {
+    "pair_index": 913,
+    "sample_id": "OSdataset/256/val/921",
+    "path": "per_slot_metrics/0913.npz",
+    "sha256": "c151a9e7c6059bb53fde537e38f95d71e101d94d01b3b894234f780272eb6af7"
+  },
+  {
+    "pair_index": 914,
+    "sample_id": "OSdataset/256/val/922",
+    "path": "per_slot_metrics/0914.npz",
+    "sha256": "f8baa7c02fa7687f1eec14f34633134369435051ae0642c4847e28881f022df7"
+  },
+  {
+    "pair_index": 915,
+    "sample_id": "OSdataset/256/val/923",
+    "path": "per_slot_metrics/0915.npz",
+    "sha256": "3642c8a96f9495320f6872574ff8e69d111cf8aa41b801d231e09390a4e110fd"
+  },
+  {
+    "pair_index": 916,
+    "sample_id": "OSdataset/256/val/924",
+    "path": "per_slot_metrics/0916.npz",
+    "sha256": "1e3595060d92ef84f7f2906fd136c6f556f785b9e65cbea8f2c494f129fb8ae4"
+  },
+  {
+    "pair_index": 917,
+    "sample_id": "OSdataset/256/val/925",
+    "path": "per_slot_metrics/0917.npz",
+    "sha256": "0b34ecc9189a436ed6268332a6b9c281c439bf3ab68b595ff52f1a67310f9667"
+  },
+  {
+    "pair_index": 918,
+    "sample_id": "OSdataset/256/val/926",
+    "path": "per_slot_metrics/0918.npz",
+    "sha256": "af6f8794d30151979db5a06f976f994a7c9b87ab7594f40936367dd8b7b409bc"
+  },
+  {
+    "pair_index": 919,
+    "sample_id": "OSdataset/256/val/927",
+    "path": "per_slot_metrics/0919.npz",
+    "sha256": "3746434372c7cfc0f008f4e32d346dceb55fe053e8482331cbe869ba1f48109f"
+  },
+  {
+    "pair_index": 920,
+    "sample_id": "OSdataset/256/val/928",
+    "path": "per_slot_metrics/0920.npz",
+    "sha256": "433f404d6fc0bd22e89f22846d1647b441302a67eb7851d973e1235583b7f924"
+  },
+  {
+    "pair_index": 921,
+    "sample_id": "OSdataset/256/val/929",
+    "path": "per_slot_metrics/0921.npz",
+    "sha256": "66062a75f1a483e88d55835fdbdbb44923eadbade007016ebcecd5dd40788621"
+  },
+  {
+    "pair_index": 922,
+    "sample_id": "OSdataset/256/val/93",
+    "path": "per_slot_metrics/0922.npz",
+    "sha256": "131ca8f6435e9d78f20495671e70af7f9bbb18952ee0c7ab7b81dafa7b4f4f62"
+  },
+  {
+    "pair_index": 923,
+    "sample_id": "OSdataset/256/val/930",
+    "path": "per_slot_metrics/0923.npz",
+    "sha256": "57831ac16c28c29a5bfb6ee1ef56b15d6635320860523bce7c0751b70e16e3ff"
+  },
+  {
+    "pair_index": 924,
+    "sample_id": "OSdataset/256/val/931",
+    "path": "per_slot_metrics/0924.npz",
+    "sha256": "38f4636b49fa5e89c403297383551bbbbdd01125635dd55e85d56fac37deb103"
+  },
+  {
+    "pair_index": 925,
+    "sample_id": "OSdataset/256/val/932",
+    "path": "per_slot_metrics/0925.npz",
+    "sha256": "92cd9d3eb072e53feee8c74d11ca7e34ceddd12e16a4543835af81d03ab7d128"
+  },
+  {
+    "pair_index": 926,
+    "sample_id": "OSdataset/256/val/933",
+    "path": "per_slot_metrics/0926.npz",
+    "sha256": "e253dcfdf41319aec1e0096045c477b5eaced01da6594c5b342512a452112f3a"
+  },
+  {
+    "pair_index": 927,
+    "sample_id": "OSdataset/256/val/934",
+    "path": "per_slot_metrics/0927.npz",
+    "sha256": "5cc5506769423124902ccde0cc88e758760de803631b161141cc8d2961324fd7"
+  },
+  {
+    "pair_index": 928,
+    "sample_id": "OSdataset/256/val/935",
+    "path": "per_slot_metrics/0928.npz",
+    "sha256": "c08867c6998a95c70423084757361f3b0eb996b684f71ecb026dad9fa57e9fd3"
+  },
+  {
+    "pair_index": 929,
+    "sample_id": "OSdataset/256/val/936",
+    "path": "per_slot_metrics/0929.npz",
+    "sha256": "04530277e0888685a3f7c5c56680cbbda5029aa601fcc757e604cd321f62ee94"
+  },
+  {
+    "pair_index": 930,
+    "sample_id": "OSdataset/256/val/937",
+    "path": "per_slot_metrics/0930.npz",
+    "sha256": "35c5e3f13a84595fdb17d09b8d10ecbbb39bdc084fbc682558044c260d322873"
+  },
+  {
+    "pair_index": 931,
+    "sample_id": "OSdataset/256/val/938",
+    "path": "per_slot_metrics/0931.npz",
+    "sha256": "747db1cc37c758bc90aace22216ae65243aed991d548a7f1c34ad19c0a8f73cf"
+  },
+  {
+    "pair_index": 932,
+    "sample_id": "OSdataset/256/val/939",
+    "path": "per_slot_metrics/0932.npz",
+    "sha256": "4867fbfe1de205f2dfabbb1c6a16d837e0d43ecfbbb98236d3ad7e7a2abd8171"
+  },
+  {
+    "pair_index": 933,
+    "sample_id": "OSdataset/256/val/94",
+    "path": "per_slot_metrics/0933.npz",
+    "sha256": "89f8430ed08633326302e48be3ecc9834c25396123aa8ff0f6bd79dc4ad06821"
+  },
+  {
+    "pair_index": 934,
+    "sample_id": "OSdataset/256/val/940",
+    "path": "per_slot_metrics/0934.npz",
+    "sha256": "c215d0dc55f1a4b8711251bc98eb93569e329a35fb262f724fbb5bdb7ee29010"
+  },
+  {
+    "pair_index": 935,
+    "sample_id": "OSdataset/256/val/941",
+    "path": "per_slot_metrics/0935.npz",
+    "sha256": "0f1920f74bbdbf9e9477ed1cd9d88eb5cf2feed2ee5d86bac985c00c36f5d13c"
+  },
+  {
+    "pair_index": 936,
+    "sample_id": "OSdataset/256/val/942",
+    "path": "per_slot_metrics/0936.npz",
+    "sha256": "f6073f787e3c7285f3f3aab9dd39af0cc1507723e165d0f1b17f426900521286"
+  },
+  {
+    "pair_index": 937,
+    "sample_id": "OSdataset/256/val/943",
+    "path": "per_slot_metrics/0937.npz",
+    "sha256": "f83895c6f786c2515a3604e6bf1c612d34aca87868d1feeb5f902de934fedbc4"
+  },
+  {
+    "pair_index": 938,
+    "sample_id": "OSdataset/256/val/944",
+    "path": "per_slot_metrics/0938.npz",
+    "sha256": "48f0c3e53d3b4caa3ff7ec599998779a54a182e37b3a203e08de176fd123d5b6"
+  },
+  {
+    "pair_index": 939,
+    "sample_id": "OSdataset/256/val/945",
+    "path": "per_slot_metrics/0939.npz",
+    "sha256": "4d161518c46fc0bffaab9a9a96b1c80a3a1f17a8620ba8378d87cd9b09ba9681"
+  },
+  {
+    "pair_index": 940,
+    "sample_id": "OSdataset/256/val/946",
+    "path": "per_slot_metrics/0940.npz",
+    "sha256": "b4f619e81085d1abb2b59180dd791a2132668a2cba285baaacf175c47f25d7e5"
+  },
+  {
+    "pair_index": 941,
+    "sample_id": "OSdataset/256/val/947",
+    "path": "per_slot_metrics/0941.npz",
+    "sha256": "fc5c91c9e810aa17f93159cfecaf5bb3424fd4b9037d1dfa4b17800abb10a9e5"
+  },
+  {
+    "pair_index": 942,
+    "sample_id": "OSdataset/256/val/948",
+    "path": "per_slot_metrics/0942.npz",
+    "sha256": "3ab5f47ec4d6fe78a797cd35f9832277726c204ffb41ef1939fc0bc0221d7b1d"
+  },
+  {
+    "pair_index": 943,
+    "sample_id": "OSdataset/256/val/949",
+    "path": "per_slot_metrics/0943.npz",
+    "sha256": "4939533ab554ece48932fe460fc28eae61a3d331822acb1dfb6f7a4896c8ddc9"
+  },
+  {
+    "pair_index": 944,
+    "sample_id": "OSdataset/256/val/95",
+    "path": "per_slot_metrics/0944.npz",
+    "sha256": "17e3b8cb020f5629a57c0173a5714e067beeb6a8ca66412afb1130baa66fdbc0"
+  },
+  {
+    "pair_index": 945,
+    "sample_id": "OSdataset/256/val/950",
+    "path": "per_slot_metrics/0945.npz",
+    "sha256": "9aa851ba86e1d7347aefdec7fb3b26df4963163a4311caeba7d7b23337c56ed0"
+  },
+  {
+    "pair_index": 946,
+    "sample_id": "OSdataset/256/val/951",
+    "path": "per_slot_metrics/0946.npz",
+    "sha256": "ae4ebcaf83be459f6b7cff044b63b7583bebd1683cd9d7229b12dc755de7e0f9"
+  },
+  {
+    "pair_index": 947,
+    "sample_id": "OSdataset/256/val/952",
+    "path": "per_slot_metrics/0947.npz",
+    "sha256": "7dd78709beca5883730fbd802cf9301d34fdd3d13367004ccdb61df731261bc5"
+  },
+  {
+    "pair_index": 948,
+    "sample_id": "OSdataset/256/val/96",
+    "path": "per_slot_metrics/0948.npz",
+    "sha256": "6efcbc1bf7908875e86d99b214e5da7a8c1f16db8259471f467798945715f216"
+  },
+  {
+    "pair_index": 949,
+    "sample_id": "OSdataset/256/val/97",
+    "path": "per_slot_metrics/0949.npz",
+    "sha256": "a5a9b8f309a4157727b607306850e005903189dabbc79ec1496eb89f154cf4f6"
+  },
+  {
+    "pair_index": 950,
+    "sample_id": "OSdataset/256/val/98",
+    "path": "per_slot_metrics/0950.npz",
+    "sha256": "70b1b776ba93fb55d8e75fd24c0d06b037a277992b6a820dabb5509e97862df4"
+  },
+  {
+    "pair_index": 951,
+    "sample_id": "OSdataset/256/val/99",
+    "path": "per_slot_metrics/0951.npz",
+    "sha256": "95ecbf5456edd4345e4d945e0e2df8df601c7c401b00e8350fadc59bc71b4f8d"
+  }
+]

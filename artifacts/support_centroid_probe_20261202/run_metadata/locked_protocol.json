@@ -1,0 +1,55 @@
+{
+  "schema": "fixed_response_support_centroid_probe_v1",
+  "base_commit": "2c1dce6bb5f6699aab22006d9fc9b885e8a36754",
+  "cache_root": "reports/incomplete128_diagnostic_20261202/run",
+  "cache_sha256": {
+    "pair_state_files.json": "7fb6288b98de2a945fe4f9a505b2b944335c1c995be41de2f1c43764f4356d73",
+    "per_pair.json": "66a6414d2edf779e0f58b5a2c2a9f1056d9984967d77d9090573502b486948f6",
+    "preflight.json": "c8fcfdae268aa45e69f2928eda9145e86415b47f1ce6b6aa6abc450511eb7c2f",
+    "completion.json": "747e01e44518f12618fdfbaa1be8c75b78d7a2260b19372c52a36aa81cdd366b"
+  },
+  "fixed_input": "reports/incomplete128_diagnostic_20261202/fixed_input_identity.npz",
+  "fixed_input_sha256": "349b09512879d4991138b1ada8b543d5f7c915cdc80db3c33b989f1edc93c753",
+  "nine_config": "configs/shared_locator_nine_validation.json",
+  "readouts": [
+    "original",
+    "zero",
+    "decentered"
+  ],
+  "incomplete_rule": "original valid query count <81; all original geometric slots; no GT selection",
+  "corrected_delta": "original float32 delta minus uniform valid-offset centroid cast to float32",
+  "complete_window": "original xy/valid/delta copied bitwise",
+  "validity": "all three use original cached normal_valid128; fail if zero baseline validity differs; never clip or change mask for corrected output",
+  "temperature": "unchanged cached temperature; no softmax rerun for inference",
+  "thresholds_px": [
+    3.0,
+    4.0,
+    8.0
+  ],
+  "statistics": [
+    "residual_norm_px",
+    "TV(p,u)",
+    "L2(p,u)",
+    "KL(p||u)",
+    "entropy_nats",
+    "max_probability",
+    "raw_valid_score_span",
+    "actual_float32_softmax_logit_span"
+  ],
+  "bootstrap": {
+    "seed": 2026120201,
+    "replicates": 2000
+  },
+  "error_change_epsilon_px": 0.0001,
+  "geometry_diagnostic_tolerance_px": 1e-06,
+  "interpretation": {
+    "better_than_original_but_not_zero": "support centroid term harmful; remaining response deviation not sufficiently reliable",
+    "better_than_zero_with_nonzero_correction_gain": "supports studying an evidence-driven boundary-safe readout that can retain coarse coordinates",
+    "no_improvement": "simple correction insufficient; inspect wrong peaks,multimodal averaging,discrimination;does not refute support bias"
+  },
+  "output": "reports/support_centroid_probe_20261202",
+  "training": false,
+  "feature_queries": 0,
+  "stage256_queries": 0,
+  "sealed_tests": true
+}

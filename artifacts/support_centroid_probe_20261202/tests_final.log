@@ -1,0 +1,15 @@
+Optimizer constructor guard active; synthetic/regression only; targets=['tests/test_deferred_centroid_probe.py', 'tests/test_deferred_geometry.py', 'tests/test_deferred_incomplete_window.py', 'tests/test_deferred_locator_adaptation.py', 'tests/test_deferred_locator_formal.py', 'tests/test_deferred_locator_history.py', 'tests/test_deferred_nine_validation.py', 'tests/test_deferred_pipeline.py', 'tests/test_deferred_refinement.py', 'tests/test_deferred_replay.py', 'tests/test_deferred_stage_diagnostic.py']
+........................................................................ [ 49%]
+........................................................................ [ 98%]
+..                                                                       [100%]
+=============================== warnings summary ===============================
+../../../../home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14
+  /home/zzvr/.local/lib/python3.10/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+146 passed, 1 warning in 16.23s
+optimizer_created=False optimizer_updates=0 training_started=False

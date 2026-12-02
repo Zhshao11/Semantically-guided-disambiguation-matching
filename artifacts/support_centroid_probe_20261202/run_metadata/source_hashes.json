@@ -1,0 +1,11 @@
+{
+  "configs/support_centroid_probe.json": "6993c093fa0a5ed1fe80cf7d4e63ae06b9c846dcb03ea6606e8c298c85088282",
+  "scripts/diagnose_support_centroid.py": "8cc029cd4c377e8333858de5247dda7ffeaa76f93353b9d85e83d26581655d65",
+  "sdgm/support_centroid_probe.py": "6dae6fdfd6c4d125adc45fb5a151c4051ab6769dd7df070e1b5526015c9507b1",
+  "sdgm/deferred_pipeline.py": "880262c32c83fc22ca63bab3914210f4a78a6ef3a0c8a1abe3cffbb94b7e4d52",
+  "sdgm/deferred_geometry.py": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+  "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+  "configs/deferred_refinement_review.json": "fef43f11bda476d5257ace5695ce7ff827df623bd4905cf49d60a9c25a335c54",
+  "configs/deferred_locator_formal_20261201.json": "e61cab2ccaf4bd110becdbc1f640d4fe1862dd6e91e800dfcb2b53a7ce301085",
+  "configs/shared_locator_nine_validation.json": "6fb287bf97b4bd1910e2e7bf2ab4f996ee6741d2cbbfdc4fc374af65237e4a05"
+}

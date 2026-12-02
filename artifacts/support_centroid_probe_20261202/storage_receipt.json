@@ -1,0 +1,18 @@
+{
+  "base_commit": "2c1dce6bb5f6699aab22006d9fc9b885e8a36754",
+  "pairs": 952,
+  "all_response_npz_and_metric_npz_verified": true,
+  "local_full_response_probe": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/support_centroid_probe_20261202/raw_run/run",
+  "local_per_slot_errors": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/support_centroid_probe_20261202/summary_final/per_slot_metrics",
+  "server_full_probe": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/support_centroid_probe_20261202",
+  "full_probe_bytes": 83342110,
+  "per_slot_metric_bytes": 51400989,
+  "git_contents": "code,protocol,results,summary,source/weight identities,per-pair states manifest and per-slot error SHA256 manifest;full NPZ on local outputs and server",
+  "source_cache_identity": "configs/support_centroid_probe.json pins all metadata and per-pair content;fixed_input points to previous immutable A/H archive",
+  "model_loaded": false,
+  "optimizer_updates": 0,
+  "feature_queries": 0,
+  "stage256_queries": 0,
+  "OS_final_test": false,
+  "UBCv2": false
+}
