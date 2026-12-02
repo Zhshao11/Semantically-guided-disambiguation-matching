@@ -1,5 +1,6 @@
 """Independent optical teacher / SAR adapter, with no GT in prediction."""
 from pathlib import Path
+import hashlib
 
 import torch
 from torch import nn
@@ -53,8 +54,22 @@ class FrozenDinoTeacher(nn.Module):
             if not Path(teacher_config[name]).exists():
                 raise FileNotFoundError('Four-branch semantics requires local DINO '+name+': '+
                                         teacher_config[name]+'; explicitly disable semantics for ablation/tests')
+        expected = teacher_config.get('weights_sha256', '')
+        if len(expected) != 64 or any(c not in '0123456789abcdef' for c in expected):
+            raise ValueError('Pinned official teacher weights_sha256 is required before loading')
+        digest = hashlib.sha256()
+        with Path(teacher_config['weights_path']).open('rb') as file:
+            for chunk in iter(lambda: file.read(1024*1024), b''):
+                digest.update(chunk)
+        if digest.hexdigest() != expected:
+            raise ValueError('Teacher weights SHA256 does not match the pinned official artifact')
         from .semantic_teacher import load_teacher
-        self.backbone, self.identity = load_teacher({'teacher': teacher_config}, device)
+        # The unchanged legacy loader creates weights_sha256 itself. Pass the
+        # expected pin separately to avoid a duplicate keyword in its identity.
+        loader_config = {key:value for key,value in teacher_config.items() if key != 'weights_sha256'}
+        self.backbone, self.identity = load_teacher({'teacher': loader_config}, device)
+        self.identity['expected_weights_sha256'] = expected
+        self.identity['matches_pinned_weights_sha256'] = True
         self.requires_grad_(False).eval()
 
     def train(self, mode=True):

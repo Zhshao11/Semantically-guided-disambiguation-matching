@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "mode": "REAL official DINOv2 ViT-S/14 weights; SYNTHETIC images; connectivity only",
+  "git_revision_at_execution": "06967ecb9869b920254954ccc6c7f5b00307b956",
+  "source_sha256": {
+    "sdgm/four_branch_affine.py": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+    "sdgm/four_branch_entry.py": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
+    "sdgm/four_branch_evaluation.py": "21f9fc5a96062f8f1d2a1e9e3af3de70a12831b0115ea2a78c0382b6f62c423f",
+    "sdgm/four_branch_geometry.py": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
+    "sdgm/four_branch_loss.py": "cf75e363104befa8643c5d41108f41111b660a1572d478ef95780eef7cf06622",
+    "sdgm/four_branch_semantics.py": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
+    "configs/four_branch_affine.json": "697bb4e927712b50fc3d24297f629c76155adb325f018c0a07ab02cb426fa4e9",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/scripts/verify_four_branch_teacher.py": "4fbf562a8bfaa24495aa83ebb4cec64ed53159d160583726bd6e135384b76051"
+  },
+  "teacher_identity": {
+    "architecture": "dinov2_vits14",
+    "source_directory": "external/semantic_teacher_v1/dinov2",
+    "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+    "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+    "input_hw": [
+      252,
+      252
+    ],
+    "patch_size": 14,
+    "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "source_python_tree_sha256": "ccacfe8ea0c2abe7bffb0a5ea348b4c61dbbceb0a7ace999bf4dbf87bb2db888",
+    "wrapper_sha256": "b366e4d1a19875033a0e9db13cb05be08db1718d5c9355bad951c4716164b27b",
+    "prototype_math_sha256": "944545e8719cbc7157fe1c7337a7a5c82f5f7fd557bd792a88b129c88cbcd931",
+    "cache_schema": "dinov2_patch_proto_v1_fp16_storage_fp32_renormalized",
+    "xformers": "disabled explicitly; official PyTorch attention fallback",
+    "torch_version": "2.15.0",
+    "expected_weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "matches_pinned_weights_sha256": true
+  },
+  "calls": {
+    "optimizer_construction": 0,
+    "teacher_forward": 1,
+    "refinement": 0,
+    "backend_or_competition": 0
+  },
+  "optimizer_updates": 0,
+  "real_training": false,
+  "validation_access": false,
+  "original_structure_and_locator_weights": "random initialized fixtures, frozen; not production checkpoints",
+  "state_sha256_before": {
+    "frozen_structure": "7f14da4bf2592118162df3b836562e3fa304b491e9de1071aa2d0b45684edb77",
+    "frozen_context": "65d98bd38d4c71f6430ddaef0da1247da56183bb4e58c5080100e9c24f703465",
+    "frozen_locator128_256": "258dda4af71d9f49e5eef7eb0dbfbc8059c06c3cda33cdf5e081c35bb97ab5a9",
+    "frozen_real_dino": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "new_sar_adapter": "65c1451bbed72214e54f69ed716d77e23ce05d7b7e3b154cebaecbe75591bb37",
+    "new_generator": "5e9a8edc09496a31699057155a19bfcfcb3efdcf362a84c0a51464ec58199d00"
+  },
+  "state_sha256_after": {
+    "frozen_structure": "7f14da4bf2592118162df3b836562e3fa304b491e9de1071aa2d0b45684edb77",
+    "frozen_context": "65d98bd38d4c71f6430ddaef0da1247da56183bb4e58c5080100e9c24f703465",
+    "frozen_locator128_256": "258dda4af71d9f49e5eef7eb0dbfbc8059c06c3cda33cdf5e081c35bb97ab5a9",
+    "frozen_real_dino": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "new_sar_adapter": "65c1451bbed72214e54f69ed716d77e23ce05d7b7e3b154cebaecbe75591bb37",
+    "new_generator": "5e9a8edc09496a31699057155a19bfcfcb3efdcf362a84c0a51464ec58199d00"
+  },
+  "state_unchanged": true,
+  "gradients": {
+    "frozen_structure": {
+      "parameters_with_gradient": 0,
+      "norm": 0.0
+    },
+    "frozen_context": {
+      "parameters_with_gradient": 0,
+      "norm": 0.0
+    },
+    "frozen_locator128_256": {
+      "parameters_with_gradient": 0,
+      "norm": 0.0
+    },
+    "frozen_real_dino": {
+      "parameters_with_gradient": 0,
+      "norm": 0.0
+    },
+    "new_sar_adapter": {
+      "parameters_with_gradient": 4,
+      "norm": 1.0394479084583907
+    },
+    "new_generator": {
+      "parameters_with_gradient": 69,
+      "norm": 7.393647686267113
+    }
+  },
+  "input_gradients_absent": true,
+  "optical_teacher_shape": [
+    1,
+    384,
+    18,
+    18
+  ],
+  "sar_adapter_shape": [
+    1,
+    384,
+    32,
+    32
+  ],
+  "losses": {
+    "distillation": 0.9981940984725952,
+    "auxiliary": 1.3516006469726562,
+    "initial_selection": 1.822310447692871,
+    "final_selection": 1.834398865699768,
+    "geometry": 10.018937110900879
+  },
+  "distillation_log": {
+    "samples": 4,
+    "trusted_mask_supplied": true,
+    "limitation": null
+  },
+  "caller_protocol": {
+    "control_grid": [
+      17,
+      17
+    ],
+    "valid_controls": 281,
+    "total_controls": 289,
+    "definition": "source native support AND GT-mapped target native support; same mask for all four branches"
+  },
+  "limitations": [
+    "No real optical/SAR data or production structural checkpoint tested",
+    "Teacher forward is frozen/no_grad by design; backward must reach SAR adapter and new generator only",
+    "Synthetic trusted mask is not evidence of real cross-modal visibility"
+  ]
+}

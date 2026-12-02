@@ -1,0 +1,481 @@
+{
+  "stage": "hypothesis_output_before_any_refinement",
+  "units": "original pixels",
+  "branches": [
+    {
+      "branch": 1,
+      "pairs": 2,
+      "valid_count": 2,
+      "validity_rate": 1.0,
+      "registration_success_count": 2,
+      "registration_success_rate": 1.0,
+      "matching_success_count": 2,
+      "matching_success_rate": 1.0,
+      "success_given_valid": 1.0,
+      "affine_rmse_px": {
+        "count": 2,
+        "mean": 1.9368716558136346e-14,
+        "median": 1.9368716558136346e-14,
+        "p95": 1.968970493924122e-14
+      },
+      "accepted_sources": {
+        "count": 2,
+        "mean": 16.0,
+        "median": 16.0,
+        "p95": 16.0
+      },
+      "source_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "target_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "soft_hard_rmse_px": {
+        "count": 2,
+        "mean": 8.121877149839364,
+        "median": 8.121877149839364,
+        "p95": 8.175121545588862
+      }
+    },
+    {
+      "branch": 2,
+      "pairs": 2,
+      "valid_count": 2,
+      "validity_rate": 1.0,
+      "registration_success_count": 2,
+      "registration_success_rate": 1.0,
+      "matching_success_count": 2,
+      "matching_success_rate": 1.0,
+      "success_given_valid": 1.0,
+      "affine_rmse_px": {
+        "count": 2,
+        "mean": 5.657947793800822e-15,
+        "median": 5.657947793800822e-15,
+        "p95": 5.826565231080281e-15
+      },
+      "accepted_sources": {
+        "count": 2,
+        "mean": 16.0,
+        "median": 16.0,
+        "p95": 16.0
+      },
+      "source_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "target_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "soft_hard_rmse_px": {
+        "count": 2,
+        "mean": 8.437867390641937,
+        "median": 8.437867390641937,
+        "p95": 8.484920909044606
+      }
+    },
+    {
+      "branch": 3,
+      "pairs": 2,
+      "valid_count": 2,
+      "validity_rate": 1.0,
+      "registration_success_count": 2,
+      "registration_success_rate": 1.0,
+      "matching_success_count": 2,
+      "matching_success_rate": 1.0,
+      "success_given_valid": 1.0,
+      "affine_rmse_px": {
+        "count": 2,
+        "mean": 2.4555970297391585e-14,
+        "median": 2.4555970297391585e-14,
+        "p95": 2.6915869480508543e-14
+      },
+      "accepted_sources": {
+        "count": 2,
+        "mean": 16.0,
+        "median": 16.0,
+        "p95": 16.0
+      },
+      "source_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "target_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "soft_hard_rmse_px": {
+        "count": 2,
+        "mean": 8.836101378686326,
+        "median": 8.836101378686326,
+        "p95": 8.875729713717462
+      }
+    },
+    {
+      "branch": 4,
+      "pairs": 2,
+      "valid_count": 2,
+      "validity_rate": 1.0,
+      "registration_success_count": 2,
+      "registration_success_rate": 1.0,
+      "matching_success_count": 2,
+      "matching_success_rate": 1.0,
+      "success_given_valid": 1.0,
+      "affine_rmse_px": {
+        "count": 2,
+        "mean": 2.0982806461734527e-14,
+        "median": 2.0982806461734527e-14,
+        "p95": 2.561969698051059e-14
+      },
+      "accepted_sources": {
+        "count": 2,
+        "mean": 16.0,
+        "median": 16.0,
+        "p95": 16.0
+      },
+      "source_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "target_coverage": {
+        "count": 2,
+        "mean": 0.34332275390625,
+        "median": 0.34332275390625,
+        "p95": 0.34332275390625
+      },
+      "soft_hard_rmse_px": {
+        "count": 2,
+        "mean": 8.435850798726696,
+        "median": 8.435850798726696,
+        "p95": 8.48366251146631
+      }
+    }
+  ],
+  "pairwise": [
+    {
+      "branches": [
+        1,
+        2
+      ],
+      "source_selection_agreement": [
+        1.0,
+        1.0
+      ],
+      "source_selection_agreement_available": [
+        true,
+        true
+      ],
+      "edge_jaccard": [
+        1.0,
+        1.0
+      ],
+      "edge_jaccard_available": [
+        true,
+        true
+      ],
+      "same_edge_count": [
+        16,
+        16
+      ],
+      "source_union_count": [
+        16,
+        16
+      ],
+      "edge_union_count": [
+        16,
+        16
+      ],
+      "transform_rmse_px": [
+        2.033762222661304e-14,
+        2.2612057095710165e-14
+      ],
+      "transform_available": [
+        true,
+        true
+      ]
+    },
+    {
+      "branches": [
+        1,
+        3
+      ],
+      "source_selection_agreement": [
+        1.0,
+        1.0
+      ],
+      "source_selection_agreement_available": [
+        true,
+        true
+      ],
+      "edge_jaccard": [
+        1.0,
+        1.0
+      ],
+      "edge_jaccard_available": [
+        true,
+        true
+      ],
+      "same_edge_count": [
+        16,
+        16
+      ],
+      "source_union_count": [
+        16,
+        16
+      ],
+      "edge_union_count": [
+        16,
+        16
+      ],
+      "transform_rmse_px": [
+        1.724065903313874e-14,
+        2.5029805117370934e-14
+      ],
+      "transform_available": [
+        true,
+        true
+      ]
+    },
+    {
+      "branches": [
+        1,
+        4
+      ],
+      "source_selection_agreement": [
+        1.0,
+        1.0
+      ],
+      "source_selection_agreement_available": [
+        true,
+        true
+      ],
+      "edge_jaccard": [
+        1.0,
+        1.0
+      ],
+      "edge_jaccard_available": [
+        true,
+        true
+      ],
+      "same_edge_count": [
+        16,
+        16
+      ],
+      "source_union_count": [
+        16,
+        16
+      ],
+      "edge_union_count": [
+        16,
+        16
+      ],
+      "transform_rmse_px": [
+        2.664876399545879e-14,
+        1.5736897373526662e-14
+      ],
+      "transform_available": [
+        true,
+        true
+      ]
+    },
+    {
+      "branches": [
+        2,
+        3
+      ],
+      "source_selection_agreement": [
+        1.0,
+        1.0
+      ],
+      "source_selection_agreement_available": [
+        true,
+        true
+      ],
+      "edge_jaccard": [
+        1.0,
+        1.0
+      ],
+      "edge_jaccard_available": [
+        true,
+        true
+      ],
+      "same_edge_count": [
+        16,
+        16
+      ],
+      "source_union_count": [
+        16,
+        16
+      ],
+      "edge_union_count": [
+        16,
+        16
+      ],
+      "transform_rmse_px": [
+        2.923667518890364e-14,
+        2.42351794256196e-14
+      ],
+      "transform_available": [
+        true,
+        true
+      ]
+    },
+    {
+      "branches": [
+        2,
+        4
+      ],
+      "source_selection_agreement": [
+        1.0,
+        1.0
+      ],
+      "source_selection_agreement_available": [
+        true,
+        true
+      ],
+      "edge_jaccard": [
+        1.0,
+        1.0
+      ],
+      "edge_jaccard_available": [
+        true,
+        true
+      ],
+      "same_edge_count": [
+        16,
+        16
+      ],
+      "source_union_count": [
+        16,
+        16
+      ],
+      "edge_union_count": [
+        16,
+        16
+      ],
+      "transform_rmse_px": [
+        1.9150623102601806e-14,
+        2.9147583510604314e-14
+      ],
+      "transform_available": [
+        true,
+        true
+      ]
+    },
+    {
+      "branches": [
+        3,
+        4
+      ],
+      "source_selection_agreement": [
+        1.0,
+        1.0
+      ],
+      "source_selection_agreement_available": [
+        true,
+        true
+      ],
+      "edge_jaccard": [
+        1.0,
+        1.0
+      ],
+      "edge_jaccard_available": [
+        true,
+        true
+      ],
+      "same_edge_count": [
+        16,
+        16
+      ],
+      "source_union_count": [
+        16,
+        16
+      ],
+      "edge_union_count": [
+        16,
+        16
+      ],
+      "transform_rmse_px": [
+        2.418509439315884e-14,
+        3.682858451565124e-14
+      ],
+      "transform_available": [
+        true,
+        true
+      ]
+    }
+  ],
+  "pair_success": [
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  "pair_affine_rmse_px": [
+    [
+      1.972537031491954e-14,
+      5.470595085712535e-15,
+      2.7178080500854872e-14,
+      1.583070588531668e-14
+    ],
+    [
+      1.9012062801353155e-14,
+      5.845300501889109e-15,
+      2.1933860093928302e-14,
+      2.6134907038152372e-14
+    ]
+  ],
+  "pair_rmse_available": [
+    [
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  "missing_control_pairs": 0,
+  "any_branch_success_upper_bound": 1.0,
+  "any_branch_interpretation": "set upper bound ONLY; no deployable final selection exists",
+  "repeated_transform_fraction": 1.0,
+  "thresholds": {
+    "success_rmse_px": 3.0,
+    "matching_radius_px": 8.0,
+    "matching_min_sources": 4,
+    "matching_success_definition": "separate coarse diagnostic: valid hard affine AND >=4 accepted GT-correct source edges at <=8px; not final refined matching performance",
+    "repeat_rmse_px": 2.0,
+    "stage": "hypothesis_output_before_any_refinement",
+    "controls": "caller-supplied existing source/GT-target effective-domain probes and mask",
+    "denominator": "same image pairs for every branch; invalid equals failure"
+  },
+  "invalid_counts_as_failure": true
+}

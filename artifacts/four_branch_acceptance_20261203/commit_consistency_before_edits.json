@@ -1,0 +1,7 @@
+{
+  "commit": "06967ecb9869b920254954ccc6c7f5b00307b956",
+  "tracked_files_compared": 2081,
+  "mismatches": [],
+  "method": "git ls-tree for committed paths; git rev-parse commit:path compared to git hash-object worktree/path before edits; clean git status",
+  "note": "Measured at start of this acceptance task; subsequent authorized changes have a new commit"
+}

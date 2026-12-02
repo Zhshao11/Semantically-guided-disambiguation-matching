@@ -1,0 +1,42 @@
+{
+  "official_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+  "source_repository": "https://github.com/facebookresearch/dinov2",
+  "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "source_resolved": "/Users/shihao/Documents/ChatGPT/\u7814\u7a76\u5185\u5bb9\u4e00\uff08\u91cd\u6784\uff09/.build/dinov2_source",
+  "weights_path": "/Users/shihao/Documents/ChatGPT/\u7814\u7a76\u5185\u5bb9\u4e00\uff08\u91cd\u6784\uff09/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+  "bytes": 88283115,
+  "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "response_headers": {
+    "Content-Type": "binary/octet-stream",
+    "Content-Length": "88283115",
+    "Connection": "close",
+    "Accept-Ranges": "bytes",
+    "Server": "AmazonS3",
+    "Last-Modified": "Thu, 13 Apr 2023 22:01:20 GMT",
+    "x-amz-version-id": "myNNMDsZijFq4d0vreWtK77.L.oits7x",
+    "x-amz-server-side-encryption": "AES256",
+    "x-amz-storage-class": "INTELLIGENT_TIERING",
+    "Date": "Tue, 01 Dec 2026 20:33:39 GMT",
+    "ETag": "\"0bd1417efc23bdb1d69200156f5a22bc-11\"",
+    "X-Cache": "Hit from cloudfront",
+    "Via": "1.1 79f6dd76979e6fd058034da83c8a7146.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Pop": "KUL50-P2",
+    "X-Amz-Cf-Id": "9gR2Fjxkh48ZLUMcGKstsC58_DaA5PqVYskkWljD7r7x_kOynMvJow==",
+    "Age": "74156"
+  },
+  "identity_basis": "HTTPS download from the official URL constructed by the pinned official hub/backbones.py and hub/utils.py; no separately published SHA256 assumed",
+  "official_pinned_source_proofs": [
+    {
+      "url": "https://raw.githubusercontent.com/facebookresearch/dinov2/7764ea0f912e53c92e82eb78a2a1631e92725fc8/dinov2/hub/backbones.py",
+      "sha256": "871fca671b12a9ff02e810654baf509e97ccf461bf8196ce5ddeefff2fd87d3e",
+      "matches_local": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/facebookresearch/dinov2/7764ea0f912e53c92e82eb78a2a1631e92725fc8/dinov2/hub/utils.py",
+      "sha256": "579613e3d7b82c2a387eddc215ad9f076b8740f9618229628395fe5755dbd131",
+      "matches_local": true
+    }
+  ],
+  "computed_multipart_etag": "0bd1417efc23bdb1d69200156f5a22bc-11",
+  "official_etag_matches": true
+}

@@ -1,0 +1,13 @@
+{
+  "generator_and_interfaces_base": "06967ecb9869b920254954ccc6c7f5b00307b956",
+  "byte_identical_core_files": {
+    "sdgm/four_branch_affine.py": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+    "sdgm/four_branch_geometry.py": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
+    "sdgm/four_branch_loss.py": "cf75e363104befa8643c5d41108f41111b660a1572d478ef95780eef7cf06622",
+    "sdgm/four_branch_entry.py": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe"
+  },
+  "original_source_base": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "original_source_files_compared": 211,
+  "original_sources_unchanged": true,
+  "synthetic_branch_summary_unchanged": true
+}

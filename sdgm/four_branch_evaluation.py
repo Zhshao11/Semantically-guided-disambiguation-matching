@@ -16,16 +16,30 @@ def _distribution(values):
 
 @torch.no_grad()
 def branch_agreement(output, controls, control_valid):
+    """Separate source-level agreement from Jaccard over (source,candidate) edges.
+
+    Unavailable empty unions are JSON null, with explicit false availability.
+    Hard affine validity does not gate correspondence-set comparison.
+    """
     selected, accepted = output['selected_candidate'], output['selected_valid']
     prediction = project(output['affine_hard'].double(), torch.nan_to_num(controls).double())
     records = []
     for first, second in itertools.combinations(range(4), 2):
-        union = (accepted[:, first] | accepted[:, second]).sum(-1)
+        source_union = (accepted[:, first] | accepted[:, second]).sum(-1)
         same = (accepted[:, first] & accepted[:, second] & (selected[:, first] == selected[:, second])).sum(-1)
-        overlap = same/union.clamp_min(1)
+        edge_union = accepted[:, first].sum(-1)+accepted[:, second].sum(-1)-same
+        source_agreement = same.double()/source_union.clamp_min(1)
+        edge_jaccard = same.double()/edge_union.clamp_min(1)
+        def available_values(values, counts):
+            return [float(value) if count > 0 else None for value, count in zip(values, counts)]
         difference = ((prediction[:, first]-prediction[:, second]).square().sum(-1)*control_valid).sum(-1)/control_valid.sum(-1).clamp_min(1)
         valid = output['hard_valid'][:, first] & output['hard_valid'][:, second] & control_valid.any(-1)
-        records.append(dict(branches=[first+1, second+1], edge_overlap=overlap.tolist(), edge_overlap_available=(union > 0).tolist(),
+        records.append(dict(branches=[first+1, second+1],
+                            source_selection_agreement=available_values(source_agreement, source_union),
+                            source_selection_agreement_available=(source_union > 0).tolist(),
+                            edge_jaccard=available_values(edge_jaccard, edge_union),
+                            edge_jaccard_available=(edge_union > 0).tolist(),
+                            same_edge_count=same.tolist(), source_union_count=source_union.tolist(), edge_union_count=edge_union.tolist(),
                             transform_rmse_px=difference.sqrt().tolist(), transform_available=valid.tolist()))
     return records
 

@@ -13,10 +13,10 @@ from torch.nn import functional as F
 from sdgm.deferred_contracts import FeatureGeometry
 from sdgm.four_branch_affine import FourBranchAffine, SparseRelationLayer
 from sdgm.four_branch_entry import FrozenFourBranchMatching
-from sdgm.four_branch_evaluation import branch_gradient_norms, evaluate_four_branches, four_branch_diagnostics
+from sdgm.four_branch_evaluation import branch_agreement, branch_gradient_norms, evaluate_four_branches, four_branch_diagnostics
 from sdgm.four_branch_geometry import control_grid, project, weighted_affine
 from sdgm.four_branch_loss import candidate_labels, four_branch_loss, semantic_distillation
-from sdgm.four_branch_semantics import SemanticProvider, optical_teacher_input, sample_context
+from sdgm.four_branch_semantics import FrozenDinoTeacher, SemanticProvider, optical_teacher_input, sample_context
 
 ROOT = Path(__file__).parents[1]
 CONFIG = json.loads((ROOT/'configs/four_branch_affine.json').read_text())
@@ -393,6 +393,18 @@ def test_missing_teacher_fails_and_explicit_ablation_reports_effective_preferenc
     torch.testing.assert_close(effective.sum(-1),torch.ones(2,4,16,4))
 
 
+@pytest.mark.parametrize('expected', ['', '0'*64])
+def test_real_teacher_rejects_missing_or_mismatched_weight_identity(tmp_path, expected):
+    # Identity is checked before deserialization/model loading; arbitrary same-
+    # architecture weights can no longer pass merely because shapes match.
+    path = tmp_path/'untrusted.pth'
+    path.write_bytes(b'untrusted weight bytes')
+    teacher = dict(CONFIG['semantics']['teacher'],source_directory=str(tmp_path),
+                   weights_path=str(path),weights_sha256=expected)
+    with pytest.raises(ValueError,match='weights_sha256|SHA256'):
+        FrozenDinoTeacher(teacher)
+
+
 def test_learnable_preference_switch_initializes_fixed_start_only():
     c,x,gt,_ = fixture()
     c['module']['learnable_preferences'] = True
@@ -429,6 +441,29 @@ def test_evaluation_soft_hard_gap_respects_supplied_effective_control_domain():
     valid = torch.tensor([[True,False]])
     report = evaluate_four_branches(out,x,gt,controls,valid,x['source_valid'],c['evaluation'])
     assert all(r['soft_hard_rmse_px']['mean'] == 0 for r in report['branches'])
+
+
+def test_source_agreement_and_edge_jaccard_are_distinct_with_empty_unavailable():
+    # Pair0: same10 source rows, five same edges + five different candidates.
+    # Pair1: disjoint source rows. Pair2: one branch empty. Pair3: both empty.
+    selected = torch.full((4,4,10),-1,dtype=torch.long)
+    selected[0,0] = 0; selected[0,1,:5] = 0; selected[0,1,5:] = 1
+    selected[1,0,:5] = 0; selected[1,1,5:] = 0
+    selected[2,0] = 0
+    output = dict(selected_candidate=selected,selected_valid=selected>=0,
+                  affine_hard=torch.zeros(4,4,2,3),hard_valid=torch.zeros(4,4,dtype=torch.bool))
+    controls = torch.zeros(4,1,2)
+    result = branch_agreement(output,controls,torch.ones(4,1,dtype=torch.bool))[0]
+    assert result['branches'] == [1,2]
+    assert result['source_selection_agreement'] == [.5,0.,0.,None]
+    assert result['edge_jaccard'][0] == pytest.approx(1/3)
+    assert result['edge_jaccard'][1:] == [0.,0.,None]
+    assert result['source_selection_agreement_available'] == [True,True,True,False]
+    assert result['edge_jaccard_available'] == [True,True,True,False]
+    assert result['same_edge_count'] == [5,0,0,0]
+    assert result['source_union_count'] == [10,10,10,0]
+    assert result['edge_union_count'] == [15,10,10,0]
+    assert len(branch_agreement(output,controls,torch.ones(4,1,dtype=torch.bool))) == 6
 
 
 def test_empty_batch():
@@ -543,11 +578,23 @@ def test_disabled_exact_original_and_enabled_entry_never_calls_locator(monkeypat
     wrapper.context = nn.BatchNorm2d(128)
     wrapper.train()
     snapshot = {k:v.clone() for k,v in wrapper.state_dict().items()}
-    monkeypatch.setattr(wrapper.refiner,'project',lambda *a:pytest.fail('Refinement forbidden'))
+    forbidden_calls = []
+    def forbidden(name):
+        def fail(*args, **kwargs):
+            forbidden_calls.append(name)
+            pytest.fail('Enabled hypothesis stage called '+name)
+        return fail
+    monkeypatch.setattr(wrapper.refiner,'project',forbidden('refiner.project'))
+    monkeypatch.setattr(wrapper.refiner,'forward',forbidden('refiner.forward'))
+    monkeypatch.setattr(entry,'run_matching',forbidden('old full pipeline'))
+    monkeypatch.setattr(original,'robust_affine',forbidden('old robust backend'))
+    monkeypatch.setattr(original,'choose_after_refinement',forbidden('old branch competition'))
+    monkeypatch.setattr(original,'diverse_hypotheses',forbidden('old hypothesis search'))
     result = wrapper(optical,sar,ss,ts,method=method)
     gt = torch.eye(3)[:2][None]
     total,_ = loss_for(result,result['inputs'],gt,c)
     total.backward()
+    assert forbidden_calls == []
     assert result['backend_calls'] == result['refinement_calls'] == 0
     np.testing.assert_array_equal(result['candidate_bank']['pixel_xy'].numpy(),expected['candidates'][None])
     for module in [wrapper.model,wrapper.context,wrapper.refiner,wrapper.region_router]:
