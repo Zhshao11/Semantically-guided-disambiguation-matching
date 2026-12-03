@@ -1,0 +1,375 @@
+{
+  "parameters": {
+    "generator.queries": {
+      "l2": 1.1031691545773845,
+      "max_abs": 0.21872719377279282,
+      "numel": 512
+    },
+    "generator.source_projection.weight": {
+      "l2": 3.42467139456268,
+      "max_abs": 0.48256397247314453,
+      "numel": 4096
+    },
+    "generator.source_projection.bias": {
+      "l2": 0.8992267911803462,
+      "max_abs": 0.41493479162454605,
+      "numel": 32
+    },
+    "generator.target_projection.weight": {
+      "l2": 3.462435675612235,
+      "max_abs": 0.3486466705799103,
+      "numel": 4096
+    },
+    "generator.target_projection.bias": {
+      "l2": 0.9851167674852598,
+      "max_abs": 0.6064644753932953,
+      "numel": 32
+    },
+    "generator.semantic_projection.weight": {
+      "l2": 3.4834762828883696,
+      "max_abs": 0.20818551164120436,
+      "numel": 12288
+    },
+    "generator.semantic_projection.bias": {
+      "l2": 0.129560025438791,
+      "max_abs": 0.042188735678792,
+      "numel": 32
+    },
+    "generator.encoder.0.weight": {
+      "l2": 10.544653613135123,
+      "max_abs": 0.7928795237094164,
+      "numel": 92288
+    },
+    "generator.encoder.0.bias": {
+      "l2": 0.25236678200123114,
+      "max_abs": 0.05457787588238716,
+      "numel": 128
+    },
+    "generator.encoder.2.weight": {
+      "l2": 5.9112967966952095,
+      "max_abs": 0.39271435886621475,
+      "numel": 16384
+    },
+    "generator.encoder.2.bias": {
+      "l2": 0.5828012141313486,
+      "max_abs": 0.2886374071240425,
+      "numel": 128
+    },
+    "generator.encoder.3.weight": {
+      "l2": 1.643065649344948,
+      "max_abs": 0.414156436920166,
+      "numel": 128
+    },
+    "generator.encoder.3.bias": {
+      "l2": 1.0551241332126273,
+      "max_abs": 0.22129523754119873,
+      "numel": 128
+    },
+    "generator.relations.0.left.weight": {
+      "l2": 7.239754074557247,
+      "max_abs": 0.28470344096422195,
+      "numel": 16384
+    },
+    "generator.relations.0.left.bias": {
+      "l2": 0.5840378848389417,
+      "max_abs": 0.08716490864753723,
+      "numel": 128
+    },
+    "generator.relations.0.right.weight": {
+      "l2": 8.867023143947781,
+      "max_abs": 0.393276572227478,
+      "numel": 16384
+    },
+    "generator.relations.0.relative.weight": {
+      "l2": 5.521188684040011,
+      "max_abs": 0.8068882822990417,
+      "numel": 512
+    },
+    "generator.relations.0.support_score.weight": {
+      "l2": 1.0116891890401851,
+      "max_abs": 0.23727159947156906,
+      "numel": 128
+    },
+    "generator.relations.0.support_score.bias": {
+      "l2": 0.005739782005548477,
+      "max_abs": 0.005739782005548477,
+      "numel": 1
+    },
+    "generator.relations.0.no_support.weight": {
+      "l2": 0.35917780762134055,
+      "max_abs": 0.09180023521184921,
+      "numel": 128
+    },
+    "generator.relations.0.no_support.bias": {
+      "l2": 0.0056988950818777084,
+      "max_abs": 0.0056988950818777084,
+      "numel": 1
+    },
+    "generator.relations.0.message.weight": {
+      "l2": 7.835485341674969,
+      "max_abs": 0.36726081371307373,
+      "numel": 16384
+    },
+    "generator.relations.0.message.bias": {
+      "l2": 0.26074928184306506,
+      "max_abs": 0.07062270492315292,
+      "numel": 128
+    },
+    "generator.relations.0.update.0.weight": {
+      "l2": 12.043345560635437,
+      "max_abs": 0.30987684056162834,
+      "numel": 49152
+    },
+    "generator.relations.0.update.0.bias": {
+      "l2": 0.7298608591197677,
+      "max_abs": 0.12000258453190327,
+      "numel": 128
+    },
+    "generator.relations.0.update.2.weight": {
+      "l2": 5.545021981535732,
+      "max_abs": 0.23294277489185333,
+      "numel": 16384
+    },
+    "generator.relations.0.update.2.bias": {
+      "l2": 0.5375336649687387,
+      "max_abs": 0.25723209511488676,
+      "numel": 128
+    },
+    "generator.relations.0.norm.weight": {
+      "l2": 1.3749558810009328,
+      "max_abs": 0.3176429867744446,
+      "numel": 128
+    },
+    "generator.relations.0.norm.bias": {
+      "l2": 0.4322743132548624,
+      "max_abs": 0.10477226227521896,
+      "numel": 128
+    },
+    "generator.relations.1.left.weight": {
+      "l2": 7.491045688129908,
+      "max_abs": 0.3407850507646799,
+      "numel": 16384
+    },
+    "generator.relations.1.left.bias": {
+      "l2": 0.7745373357157201,
+      "max_abs": 0.14109735190868378,
+      "numel": 128
+    },
+    "generator.relations.1.right.weight": {
+      "l2": 8.998717344855281,
+      "max_abs": 0.3508313847705722,
+      "numel": 16384
+    },
+    "generator.relations.1.relative.weight": {
+      "l2": 4.801457707863165,
+      "max_abs": 0.845783531665802,
+      "numel": 512
+    },
+    "generator.relations.1.support_score.weight": {
+      "l2": 0.6642179332889,
+      "max_abs": 0.18200558051466942,
+      "numel": 128
+    },
+    "generator.relations.1.support_score.bias": {
+      "l2": 0.04715840704739094,
+      "max_abs": 0.04715840704739094,
+      "numel": 1
+    },
+    "generator.relations.1.no_support.weight": {
+      "l2": 0.6402790673205944,
+      "max_abs": 0.18229113519191742,
+      "numel": 128
+    },
+    "generator.relations.1.no_support.bias": {
+      "l2": 0.047143351286649704,
+      "max_abs": 0.047143351286649704,
+      "numel": 1
+    },
+    "generator.relations.1.message.weight": {
+      "l2": 7.768988733441059,
+      "max_abs": 0.3165776990354061,
+      "numel": 16384
+    },
+    "generator.relations.1.message.bias": {
+      "l2": 0.6549383037629297,
+      "max_abs": 0.12501600198447704,
+      "numel": 128
+    },
+    "generator.relations.1.update.0.weight": {
+      "l2": 12.664651292738327,
+      "max_abs": 0.3851330475881696,
+      "numel": 49152
+    },
+    "generator.relations.1.update.0.bias": {
+      "l2": 0.7103296258619466,
+      "max_abs": 0.15310683101415634,
+      "numel": 128
+    },
+    "generator.relations.1.update.2.weight": {
+      "l2": 6.191341634035187,
+      "max_abs": 0.4577510468661785,
+      "numel": 16384
+    },
+    "generator.relations.1.update.2.bias": {
+      "l2": 0.5815184339296506,
+      "max_abs": 0.31125637888908386,
+      "numel": 128
+    },
+    "generator.relations.1.norm.weight": {
+      "l2": 2.8241197731722782,
+      "max_abs": 0.5179091691970825,
+      "numel": 128
+    },
+    "generator.relations.1.norm.bias": {
+      "l2": 1.0363232555935282,
+      "max_abs": 0.3235456347465515,
+      "numel": 128
+    },
+    "generator.key.weight": {
+      "l2": 7.485178178373438,
+      "max_abs": 0.25419455021619797,
+      "numel": 16384
+    },
+    "generator.value.weight": {
+      "l2": 4.440589718892775,
+      "max_abs": 0.2942142114043236,
+      "numel": 16384
+    },
+    "generator.branch_state.0.weight": {
+      "l2": 5.714607789684443,
+      "max_abs": 0.23133641481399536,
+      "numel": 32768
+    },
+    "generator.branch_state.0.bias": {
+      "l2": 0.4505852447056385,
+      "max_abs": 0.08826234936714172,
+      "numel": 128
+    },
+    "generator.score.0.weight": {
+      "l2": 8.552264805830369,
+      "max_abs": 0.36452122777700424,
+      "numel": 32768
+    },
+    "generator.score.0.bias": {
+      "l2": 0.3460138092233561,
+      "max_abs": 0.13416600227355957,
+      "numel": 128
+    },
+    "generator.score.2.weight": {
+      "l2": 0.4529452468339602,
+      "max_abs": 0.1602143980562687,
+      "numel": 128
+    },
+    "generator.score.2.bias": {
+      "l2": 0.0061255693435668945,
+      "max_abs": 0.0061255693435668945,
+      "numel": 1
+    },
+    "generator.reject.0.weight": {
+      "l2": 5.183254529052292,
+      "max_abs": 0.2695064917206764,
+      "numel": 32768
+    },
+    "generator.reject.0.bias": {
+      "l2": 0.33068134856871967,
+      "max_abs": 0.08078745752573013,
+      "numel": 128
+    },
+    "generator.reject.2.weight": {
+      "l2": 0.3474211298009375,
+      "max_abs": 0.07753877155482769,
+      "numel": 128
+    },
+    "generator.reject.2.bias": {
+      "l2": 0.00608367845416069,
+      "max_abs": 0.00608367845416069,
+      "numel": 1
+    },
+    "generator.feedback.0.weight": {
+      "l2": 12.090375512084638,
+      "max_abs": 1.2068390641361475,
+      "numel": 33280
+    },
+    "generator.feedback.0.bias": {
+      "l2": 0.5407159698098978,
+      "max_abs": 0.11206036328803748,
+      "numel": 128
+    },
+    "generator.feedback.2.weight": {
+      "l2": 2.4014711920563574,
+      "max_abs": 0.40599001571536064,
+      "numel": 128
+    },
+    "generator.feedback.2.bias": {
+      "l2": 0.022025009617209435,
+      "max_abs": 0.022025009617209435,
+      "numel": 1
+    },
+    "generator.feedback_reject.0.weight": {
+      "l2": 7.262625073418569,
+      "max_abs": 0.8821880538016558,
+      "numel": 33280
+    },
+    "generator.feedback_reject.0.bias": {
+      "l2": 0.3464048390347367,
+      "max_abs": 0.07965529523789883,
+      "numel": 128
+    },
+    "generator.feedback_reject.2.weight": {
+      "l2": 0.479617827714487,
+      "max_abs": 0.17308666836470366,
+      "numel": 128
+    },
+    "generator.feedback_reject.2.bias": {
+      "l2": 0.02203417371492833,
+      "max_abs": 0.02203417371492833,
+      "numel": 1
+    },
+    "generator.auxiliary.weight": {
+      "l2": 1.0392481059763181,
+      "max_abs": 0.3235216736793518,
+      "numel": 128
+    },
+    "generator.auxiliary.bias": {
+      "l2": 0.011233750730752945,
+      "max_abs": 0.011233750730752945,
+      "numel": 1
+    },
+    "generator.auxiliary_reject.weight": {
+      "l2": 0.4703991186070231,
+      "max_abs": 0.14480573125183582,
+      "numel": 128
+    },
+    "generator.auxiliary_reject.bias": {
+      "l2": 0.011266599991358817,
+      "max_abs": 0.011266599991358817,
+      "numel": 1
+    },
+    "sar_adapter.0.weight": {
+      "l2": 10.025070401253393,
+      "max_abs": 0.49541816767305136,
+      "numel": 16384
+    },
+    "sar_adapter.0.bias": {
+      "l2": 0.6465429810145584,
+      "max_abs": 0.10680646449327469,
+      "numel": 128
+    },
+    "sar_adapter.2.weight": {
+      "l2": 15.944835044207938,
+      "max_abs": 0.8387768417596817,
+      "numel": 49152
+    },
+    "sar_adapter.2.bias": {
+      "l2": 1.2821833622640724,
+      "max_abs": 0.34079011529684067,
+      "numel": 384
+    }
+  },
+  "queries_row_delta_l2": [
+    0.3651373164718,
+    0.732997667320852,
+    0.5696090673785323,
+    0.4710805173142937
+  ]
+}

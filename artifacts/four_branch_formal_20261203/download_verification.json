@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "package_sha256": "0661b276eb6702ab5ee80b34d3e2356c1a4546095e37dd62ad3a560a90a25585",
+  "verified_run_files": [
+    "checkpoint_audit.jsonl",
+    "completion.json",
+    "data_coverage.json",
+    "endpoint_5000.pt",
+    "evaluation/development_0000.jsonl",
+    "evaluation/development_5000.jsonl",
+    "evaluation/train_monitor_0000.jsonl",
+    "evaluation/train_monitor_1000.jsonl",
+    "evaluation/train_monitor_2500.jsonl",
+    "evaluation/train_monitor_5000.jsonl",
+    "execution_source.json",
+    "initial.pt",
+    "initialization_receipt.json",
+    "last.pt",
+    "locked_config.json",
+    "locked_manifests.json",
+    "monitor_selection.json",
+    "parameter_changes.json",
+    "schedule.jsonl",
+    "split_isolation.json",
+    "training.jsonl"
+  ],
+  "process_checkpoints_remote_only": [
+    "update_0500.pt",
+    "update_1000.pt",
+    "update_1500.pt",
+    "update_2000.pt",
+    "update_2500.pt",
+    "update_3000.pt",
+    "update_3500.pt",
+    "update_4000.pt",
+    "update_4500.pt",
+    "update_5000.pt"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "execution_commit": "975e9de449b2a24202ba8ff7da6a7d2a922acd8a",
+  "source_files_unchanged": true,
+  "original_repository_unchanged": true,
+  "original_head": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "run_files": {
+    "checkpoint_audit.jsonl": {
+      "bytes": 53501,
+      "sha256": "0ff892de09761b44a83ceeb826b14b50e25a34986b4f43a504b8a93c8b5828ce"
+    },
+    "completion.json": {
+      "bytes": 1821833,
+      "sha256": "fe2143889a6e7105e445797160d66144e8718b7c1b7f0fc584c5a29c7c459dd9"
+    },
+    "data_coverage.json": {
+      "bytes": 337375,
+      "sha256": "6e01f11a406efa2e193a5cb72b206c7e81ff4862960296618f157ca9721420d8"
+    },
+    "endpoint_5000.pt": {
+      "bytes": 7756749,
+      "sha256": "7ef7e3972ede4e202a4c8ce8e8842ebe1634ae02f45ce0a2615a6a96c5183697"
+    },
+    "evaluation/development_0000.jsonl": {
+      "bytes": 12107613,
+      "sha256": "72d8f31512f8a5d214679d9081ae461e21f0d34643b2317b2047da11bc280d73"
+    },
+    "evaluation/development_5000.jsonl": {
+      "bytes": 12096226,
+      "sha256": "772528504ce419db75653d8fb67bfcad799040b9b49941c0faaaa6a62f61e1b4"
+    },
+    "evaluation/train_monitor_0000.jsonl": {
+      "bytes": 105479,
+      "sha256": "a2a7daaa7c1ae127edb47d1dae7422b26277c00c9b72362a903641b228ec11c3"
+    },
+    "evaluation/train_monitor_1000.jsonl": {
+      "bytes": 99222,
+      "sha256": "514739a331e4c0b91e8a7f53d975dd2b4eee7e6b64a2341a8a975e5c4d95957e"
+    },
+    "evaluation/train_monitor_2500.jsonl": {
+      "bytes": 98953,
+      "sha256": "5962a26b511e1bd62e3a93963fcc19cb4afb1dc91d5bac143673481ef64340d5"
+    },
+    "evaluation/train_monitor_5000.jsonl": {
+      "bytes": 105740,
+      "sha256": "8064d118363c08ce68f3f7f15d8d0b9dea418e73e24a2e15448039312f4e2db7"
+    },
+    "execution_source.json": {
+      "bytes": 26588,
+      "sha256": "ed337d5420430ad30532b3bd5a35474cf54e361aa7a8d20ab0d9986fff45b711"
+    },
+    "initial.pt": {
+      "bytes": 2646581,
+      "sha256": "88a67390bf46bd4be37c1bfc116898c725cae9f8ff59e6bc09284ec294fd35e1"
+    },
+    "initialization_receipt.json": {
+      "bytes": 19200,
+      "sha256": "6ed614ea9c5f6e70b678c84cd87638347309de1afdfa5602d7de8d5b51e652e3"
+    },
+    "last.pt": {
+      "bytes": 7753903,
+      "sha256": "877400cf2a6a7d9473728432767036df363870be7ebc45a6b7517a6aeee53c4a"
+    },
+    "locked_config.json": {
+      "bytes": 5769,
+      "sha256": "2328059e1c474277eba3218438469d2026802e040d21f1ae0133519cf02703bc"
+    },
+    "locked_manifests.json": {
+      "bytes": 5889534,
+      "sha256": "02e4c7c7b73b1b64ceb5062e72f7433c2a7b3ceee4a6a8d3bbdd22b4d6a5714f"
+    },
+    "monitor_selection.json": {
+      "bytes": 5456,
+      "sha256": "b58ed0ed950bbe18864cfd5a7fe20ba42515a5d307e8b9646bba1d5002730016"
+    },
+    "parameter_changes.json": {
+      "bytes": 10116,
+      "sha256": "1c859287502855d052aa2bac5e77d408cc92889e6e68413fc90ef29c72379e55"
+    },
+    "schedule.jsonl": {
+      "bytes": 2423959,
+      "sha256": "757e74dba3fb6002a8a6f138791ac05ac604bf9afbc57fd048238f5351a74e33"
+    },
+    "split_isolation.json": {
+      "bytes": 449,
+      "sha256": "3c907b8cfb4075f6316c268f590a381709d9989fd26cb8721a67c37ff1274df4"
+    },
+    "training.jsonl": {
+      "bytes": 19223116,
+      "sha256": "30f8eb15e9ca140c560a2de3a83541c15678e444e49c9ca16bc2b4f6c7b260b6"
+    },
+    "update_0500.pt": {
+      "bytes": 7755761,
+      "sha256": "584577181900aa3f7e77344b515b5a81dea9bc50c8fd0a08a142a729f0852c7f"
+    },
+    "update_1000.pt": {
+      "bytes": 7755761,
+      "sha256": "21548880c478706605e33d11ffbd3215362b05d4561a02b7126a7890dab84117"
+    },
+    "update_1500.pt": {
+      "bytes": 7755953,
+      "sha256": "2c06c9d0b31c7ae877af1386d6695174902354aa6585c4c268a5522243386de3"
+    },
+    "update_2000.pt": {
+      "bytes": 7755953,
+      "sha256": "fb73644cd8818150c5ef95690c94477f9e7074eea131f3c66e12c113ba234799"
+    },
+    "update_2500.pt": {
+      "bytes": 7755953,
+      "sha256": "9e13d39e7b6a68c2fe53beb35978e8b4f5b1871e1a2f4509da0f76a81da0d5ed"
+    },
+    "update_3000.pt": {
+      "bytes": 7756145,
+      "sha256": "cb528ff3adde35c6418358b7ab8cfbb5934d34b476dd21f50975f2be3257a58e"
+    },
+    "update_3500.pt": {
+      "bytes": 7756145,
+      "sha256": "17ec7d0c171ffa3ff4f4f045c47bf25b3d4cfd84e9c82b4fac1b3e923a518250"
+    },
+    "update_4000.pt": {
+      "bytes": 7756145,
+      "sha256": "c420538692d6590ec3d6f6148c5537865ed6d178682238f2ec1008cb541f7861"
+    },
+    "update_4500.pt": {
+      "bytes": 7756145,
+      "sha256": "545defb5770772371e062cc95ba73caa75ad620d3011d7a26e75de5cd5123483"
+    },
+    "update_5000.pt": {
+      "bytes": 7756145,
+      "sha256": "2e546b107ed0bced2b9254281ac18685dbd40e78a2e8f2d738e0ec58b2196a22"
+    }
+  },
+  "archived_process_checkpoints_remote_only": [
+    "update_0500.pt",
+    "update_1000.pt",
+    "update_1500.pt",
+    "update_2000.pt",
+    "update_2500.pt",
+    "update_3000.pt",
+    "update_3500.pt",
+    "update_4000.pt",
+    "update_4500.pt",
+    "update_5000.pt"
+  ],
+  "downloaded_initial_already": true,
+  "training_process_pid": 778811
+}

@@ -1,0 +1,18 @@
+{
+  "execution_commit": "975e9de449b2a24202ba8ff7da6a7d2a922acd8a",
+  "accepted_result_commit": "ba4522f4814e550552800d0f80732e18de164081",
+  "changes": [
+    "A\tartifacts/four_branch_formal_20261203/checks/final_tests.log",
+    "A\tartifacts/four_branch_formal_20261203/checks/formal_final_tests.log",
+    "A\tartifacts/four_branch_formal_20261203/checks/lint.log",
+    "A\tartifacts/four_branch_formal_20261203/checks/math_unchanged.json",
+    "A\tartifacts/four_branch_formal_20261203/checks/synthetic_updates.jsonl",
+    "A\tartifacts/four_branch_formal_20261203/checks/tests.log",
+    "A\tconfigs/four_branch_formal_20261203.json",
+    "A\tdocs/four_branch_formal_protocol_20261203.md",
+    "A\tscripts/train_four_branch_formal.py",
+    "A\tsdgm/four_branch_formal_data.py",
+    "A\ttests/test_four_branch_formal.py"
+  ],
+  "existing_model_math_modified": false
+}

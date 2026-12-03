@@ -1,0 +1,137 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{"phase": "monitor_0", "pairs_done": 2, "pairs": 8}
+{"phase": "development_0", "pairs_done": 2, "pairs": 952}
+{"phase": "development_0", "pairs_done": 102, "pairs": 952}
+{"phase": "development_0", "pairs_done": 202, "pairs": 952}
+{"phase": "development_0", "pairs_done": 302, "pairs": 952}
+{"phase": "development_0", "pairs_done": 402, "pairs": 952}
+{"phase": "development_0", "pairs_done": 502, "pairs": 952}
+{"phase": "development_0", "pairs_done": 602, "pairs": 952}
+{"phase": "development_0", "pairs_done": 702, "pairs": 952}
+{"phase": "development_0", "pairs_done": 802, "pairs": 952}
+{"phase": "development_0", "pairs_done": 902, "pairs": 952}
+{"phase": "train", "loops": 50, "actual_updates": 50, "natural_skips": 0, "epoch": 1, "loss": 2.9002413749694824, "wins": [2, 0, 0, 0], "distinct_samples": 100}
+{"phase": "train", "loops": 100, "actual_updates": 100, "natural_skips": 0, "epoch": 1, "loss": 3.4123878479003906, "wins": [2, 0, 0, 0], "distinct_samples": 200}
+{"phase": "train", "loops": 150, "actual_updates": 150, "natural_skips": 0, "epoch": 1, "loss": 1.8042893409729004, "wins": [2, 0, 0, 0], "distinct_samples": 300}
+{"phase": "train", "loops": 200, "actual_updates": 200, "natural_skips": 0, "epoch": 1, "loss": 3.027012348175049, "wins": [2, 0, 0, 0], "distinct_samples": 400}
+{"phase": "train", "loops": 250, "actual_updates": 250, "natural_skips": 0, "epoch": 1, "loss": 2.7144765853881836, "wins": [2, 0, 0, 0], "distinct_samples": 500}
+{"phase": "train", "loops": 300, "actual_updates": 300, "natural_skips": 0, "epoch": 1, "loss": 2.5925381183624268, "wins": [2, 0, 0, 0], "distinct_samples": 600}
+{"phase": "train", "loops": 350, "actual_updates": 350, "natural_skips": 0, "epoch": 1, "loss": 4.749147415161133, "wins": [1, 1, 0, 0], "distinct_samples": 700}
+{"phase": "train", "loops": 400, "actual_updates": 400, "natural_skips": 0, "epoch": 1, "loss": 2.521223306655884, "wins": [2, 0, 0, 0], "distinct_samples": 800}
+{"phase": "train", "loops": 450, "actual_updates": 450, "natural_skips": 0, "epoch": 1, "loss": 3.5072813034057617, "wins": [2, 0, 0, 0], "distinct_samples": 900}
+{"phase": "train", "loops": 500, "actual_updates": 500, "natural_skips": 0, "epoch": 1, "loss": 1.2975239753723145, "wins": [2, 0, 0, 0], "distinct_samples": 1000}
+{"phase": "train", "loops": 550, "actual_updates": 550, "natural_skips": 0, "epoch": 1, "loss": 2.4095520973205566, "wins": [2, 0, 0, 0], "distinct_samples": 1100}
+{"phase": "train", "loops": 600, "actual_updates": 600, "natural_skips": 0, "epoch": 1, "loss": 1.6666227579116821, "wins": [0, 2, 0, 0], "distinct_samples": 1200}
+{"phase": "train", "loops": 650, "actual_updates": 650, "natural_skips": 0, "epoch": 1, "loss": 2.95035719871521, "wins": [0, 1, 0, 1], "distinct_samples": 1300}
+{"phase": "train", "loops": 700, "actual_updates": 700, "natural_skips": 0, "epoch": 1, "loss": 1.9857158660888672, "wins": [1, 0, 0, 1], "distinct_samples": 1400}
+{"phase": "train", "loops": 750, "actual_updates": 750, "natural_skips": 0, "epoch": 1, "loss": 1.39339017868042, "wins": [0, 1, 1, 0], "distinct_samples": 1500}
+{"phase": "train", "loops": 800, "actual_updates": 800, "natural_skips": 0, "epoch": 1, "loss": 2.059532880783081, "wins": [0, 1, 0, 1], "distinct_samples": 1600}
+{"phase": "train", "loops": 850, "actual_updates": 850, "natural_skips": 0, "epoch": 1, "loss": 1.5685749053955078, "wins": [0, 0, 2, 0], "distinct_samples": 1700}
+{"phase": "train", "loops": 900, "actual_updates": 900, "natural_skips": 0, "epoch": 1, "loss": 2.7228493690490723, "wins": [1, 1, 0, 0], "distinct_samples": 1800}
+{"phase": "train", "loops": 950, "actual_updates": 950, "natural_skips": 0, "epoch": 1, "loss": 1.4749394655227661, "wins": [0, 2, 0, 0], "distinct_samples": 1900}
+{"phase": "monitor_1000", "pairs_done": 2, "pairs": 8}
+{"phase": "train", "loops": 1000, "actual_updates": 1000, "natural_skips": 0, "epoch": 1, "loss": 3.0407497882843018, "wins": [0, 1, 1, 0], "distinct_samples": 2000}
+{"phase": "train", "loops": 1050, "actual_updates": 1050, "natural_skips": 0, "epoch": 1, "loss": 1.1138869524002075, "wins": [0, 0, 2, 0], "distinct_samples": 2100}
+{"phase": "train", "loops": 1100, "actual_updates": 1100, "natural_skips": 0, "epoch": 1, "loss": 1.4526662826538086, "wins": [1, 1, 0, 0], "distinct_samples": 2200}
+{"phase": "train", "loops": 1150, "actual_updates": 1150, "natural_skips": 0, "epoch": 1, "loss": 1.0072458982467651, "wins": [1, 0, 1, 0], "distinct_samples": 2300}
+{"phase": "train", "loops": 1200, "actual_updates": 1200, "natural_skips": 0, "epoch": 1, "loss": 1.3771097660064697, "wins": [0, 0, 1, 1], "distinct_samples": 2400}
+{"phase": "train", "loops": 1250, "actual_updates": 1250, "natural_skips": 0, "epoch": 1, "loss": 0.8793854117393494, "wins": [0, 1, 1, 0], "distinct_samples": 2500}
+{"phase": "train", "loops": 1300, "actual_updates": 1300, "natural_skips": 0, "epoch": 1, "loss": 3.6889655590057373, "wins": [2, 0, 0, 0], "distinct_samples": 2600}
+{"phase": "train", "loops": 1350, "actual_updates": 1350, "natural_skips": 0, "epoch": 1, "loss": 1.686399221420288, "wins": [1, 0, 1, 0], "distinct_samples": 2700}
+{"phase": "train", "loops": 1400, "actual_updates": 1400, "natural_skips": 0, "epoch": 1, "loss": 1.439031720161438, "wins": [1, 0, 1, 0], "distinct_samples": 2800}
+{"phase": "train", "loops": 1450, "actual_updates": 1450, "natural_skips": 0, "epoch": 1, "loss": 1.2158650159835815, "wins": [1, 1, 0, 0], "distinct_samples": 2900}
+{"phase": "train", "loops": 1500, "actual_updates": 1500, "natural_skips": 0, "epoch": 1, "loss": 2.20165753364563, "wins": [0, 1, 1, 0], "distinct_samples": 3000}
+{"phase": "train", "loops": 1550, "actual_updates": 1550, "natural_skips": 0, "epoch": 1, "loss": 1.170301914215088, "wins": [0, 1, 0, 1], "distinct_samples": 3100}
+{"phase": "train", "loops": 1600, "actual_updates": 1600, "natural_skips": 0, "epoch": 1, "loss": 1.0050489902496338, "wins": [1, 0, 1, 0], "distinct_samples": 3200}
+{"phase": "train", "loops": 1650, "actual_updates": 1650, "natural_skips": 0, "epoch": 1, "loss": 2.243986129760742, "wins": [0, 2, 0, 0], "distinct_samples": 3300}
+{"phase": "train", "loops": 1700, "actual_updates": 1700, "natural_skips": 0, "epoch": 1, "loss": 1.4383214712142944, "wins": [1, 0, 1, 0], "distinct_samples": 3400}
+{"phase": "train", "loops": 1750, "actual_updates": 1750, "natural_skips": 0, "epoch": 1, "loss": 1.02351975440979, "wins": [2, 0, 0, 0], "distinct_samples": 3500}
+{"phase": "train", "loops": 1800, "actual_updates": 1800, "natural_skips": 0, "epoch": 1, "loss": 1.6486179828643799, "wins": [2, 0, 0, 0], "distinct_samples": 3600}
+{"phase": "train", "loops": 1850, "actual_updates": 1850, "natural_skips": 0, "epoch": 1, "loss": 0.8593292832374573, "wins": [1, 1, 0, 0], "distinct_samples": 3700}
+{"phase": "train", "loops": 1900, "actual_updates": 1900, "natural_skips": 0, "epoch": 1, "loss": 0.8818994164466858, "wins": [1, 0, 0, 1], "distinct_samples": 3800}
+{"phase": "train", "loops": 1950, "actual_updates": 1950, "natural_skips": 0, "epoch": 1, "loss": 2.4984548091888428, "wins": [0, 1, 0, 1], "distinct_samples": 3900}
+{"phase": "train", "loops": 2000, "actual_updates": 2000, "natural_skips": 0, "epoch": 1, "loss": 0.6254978775978088, "wins": [2, 0, 0, 0], "distinct_samples": 4000}
+{"phase": "train", "loops": 2050, "actual_updates": 2050, "natural_skips": 0, "epoch": 1, "loss": 2.504331588745117, "wins": [0, 0, 1, 1], "distinct_samples": 4100}
+{"phase": "train", "loops": 2100, "actual_updates": 2100, "natural_skips": 0, "epoch": 1, "loss": 1.7563588619232178, "wins": [0, 1, 0, 1], "distinct_samples": 4200}
+{"phase": "train", "loops": 2150, "actual_updates": 2150, "natural_skips": 0, "epoch": 1, "loss": 0.8877160549163818, "wins": [0, 1, 1, 0], "distinct_samples": 4300}
+{"phase": "train", "loops": 2200, "actual_updates": 2200, "natural_skips": 0, "epoch": 1, "loss": 1.6837471723556519, "wins": [0, 1, 1, 0], "distinct_samples": 4400}
+{"phase": "train", "loops": 2250, "actual_updates": 2250, "natural_skips": 0, "epoch": 1, "loss": 0.6858595609664917, "wins": [1, 0, 0, 1], "distinct_samples": 4500}
+{"phase": "train", "loops": 2300, "actual_updates": 2300, "natural_skips": 0, "epoch": 1, "loss": 1.018305778503418, "wins": [2, 0, 0, 0], "distinct_samples": 4600}
+{"phase": "train", "loops": 2350, "actual_updates": 2350, "natural_skips": 0, "epoch": 1, "loss": 1.1660577058792114, "wins": [0, 1, 1, 0], "distinct_samples": 4700}
+{"phase": "train", "loops": 2400, "actual_updates": 2400, "natural_skips": 0, "epoch": 1, "loss": 1.341308355331421, "wins": [0, 0, 1, 1], "distinct_samples": 4800}
+{"phase": "train", "loops": 2450, "actual_updates": 2450, "natural_skips": 0, "epoch": 1, "loss": 2.8417739868164062, "wins": [1, 0, 1, 0], "distinct_samples": 4900}
+{"phase": "monitor_2500", "pairs_done": 2, "pairs": 8}
+{"phase": "train", "loops": 2500, "actual_updates": 2500, "natural_skips": 0, "epoch": 1, "loss": 2.240388870239258, "wins": [0, 1, 1, 0], "distinct_samples": 5000}
+{"phase": "train", "loops": 2550, "actual_updates": 2550, "natural_skips": 0, "epoch": 1, "loss": 1.151177167892456, "wins": [0, 2, 0, 0], "distinct_samples": 5100}
+{"phase": "train", "loops": 2600, "actual_updates": 2600, "natural_skips": 0, "epoch": 1, "loss": 1.0676690340042114, "wins": [1, 1, 0, 0], "distinct_samples": 5200}
+{"phase": "train", "loops": 2650, "actual_updates": 2650, "natural_skips": 0, "epoch": 1, "loss": 1.2202619314193726, "wins": [1, 0, 0, 1], "distinct_samples": 5300}
+{"phase": "train", "loops": 2700, "actual_updates": 2700, "natural_skips": 0, "epoch": 1, "loss": 2.9488377571105957, "wins": [2, 0, 0, 0], "distinct_samples": 5400}
+{"phase": "train", "loops": 2750, "actual_updates": 2750, "natural_skips": 0, "epoch": 1, "loss": 1.313517451286316, "wins": [1, 0, 1, 0], "distinct_samples": 5500}
+{"phase": "train", "loops": 2800, "actual_updates": 2800, "natural_skips": 0, "epoch": 1, "loss": 1.8845398426055908, "wins": [1, 0, 1, 0], "distinct_samples": 5600}
+{"phase": "train", "loops": 2850, "actual_updates": 2850, "natural_skips": 0, "epoch": 1, "loss": 0.9825531840324402, "wins": [0, 1, 0, 1], "distinct_samples": 5700}
+{"phase": "train", "loops": 2900, "actual_updates": 2900, "natural_skips": 0, "epoch": 1, "loss": 2.827549457550049, "wins": [2, 0, 0, 0], "distinct_samples": 5800}
+{"phase": "train", "loops": 2950, "actual_updates": 2950, "natural_skips": 0, "epoch": 1, "loss": 1.5237913131713867, "wins": [0, 0, 1, 1], "distinct_samples": 5900}
+{"phase": "train", "loops": 3000, "actual_updates": 3000, "natural_skips": 0, "epoch": 1, "loss": 1.2659655809402466, "wins": [0, 1, 0, 1], "distinct_samples": 6000}
+{"phase": "train", "loops": 3050, "actual_updates": 3050, "natural_skips": 0, "epoch": 1, "loss": 1.752939224243164, "wins": [1, 0, 0, 1], "distinct_samples": 6100}
+{"phase": "train", "loops": 3100, "actual_updates": 3100, "natural_skips": 0, "epoch": 1, "loss": 1.0613012313842773, "wins": [1, 0, 1, 0], "distinct_samples": 6200}
+{"phase": "train", "loops": 3150, "actual_updates": 3150, "natural_skips": 0, "epoch": 1, "loss": 4.6080474853515625, "wins": [0, 0, 1, 1], "distinct_samples": 6300}
+{"phase": "train", "loops": 3200, "actual_updates": 3200, "natural_skips": 0, "epoch": 1, "loss": 1.5835771560668945, "wins": [0, 1, 0, 1], "distinct_samples": 6400}
+{"phase": "train", "loops": 3250, "actual_updates": 3250, "natural_skips": 0, "epoch": 1, "loss": 2.0240638256073, "wins": [1, 1, 0, 0], "distinct_samples": 6500}
+{"phase": "train", "loops": 3300, "actual_updates": 3300, "natural_skips": 0, "epoch": 1, "loss": 0.9811601638793945, "wins": [0, 0, 0, 2], "distinct_samples": 6600}
+{"phase": "train", "loops": 3350, "actual_updates": 3350, "natural_skips": 0, "epoch": 1, "loss": 1.54508638381958, "wins": [0, 0, 0, 2], "distinct_samples": 6700}
+{"phase": "train", "loops": 3400, "actual_updates": 3400, "natural_skips": 0, "epoch": 1, "loss": 0.6149202585220337, "wins": [1, 1, 0, 0], "distinct_samples": 6800}
+{"phase": "train", "loops": 3450, "actual_updates": 3450, "natural_skips": 0, "epoch": 1, "loss": 0.8012616038322449, "wins": [1, 1, 0, 0], "distinct_samples": 6900}
+{"phase": "train", "loops": 3500, "actual_updates": 3500, "natural_skips": 0, "epoch": 1, "loss": 1.4526970386505127, "wins": [0, 1, 0, 1], "distinct_samples": 7000}
+{"phase": "train", "loops": 3550, "actual_updates": 3550, "natural_skips": 0, "epoch": 1, "loss": 1.3200764656066895, "wins": [0, 0, 0, 2], "distinct_samples": 7100}
+{"phase": "train", "loops": 3600, "actual_updates": 3600, "natural_skips": 0, "epoch": 1, "loss": 1.1426235437393188, "wins": [0, 2, 0, 0], "distinct_samples": 7200}
+{"phase": "train", "loops": 3650, "actual_updates": 3650, "natural_skips": 0, "epoch": 1, "loss": 1.077316403388977, "wins": [2, 0, 0, 0], "distinct_samples": 7300}
+{"phase": "train", "loops": 3700, "actual_updates": 3700, "natural_skips": 0, "epoch": 1, "loss": 1.2992416620254517, "wins": [0, 1, 0, 1], "distinct_samples": 7400}
+{"phase": "train", "loops": 3750, "actual_updates": 3750, "natural_skips": 0, "epoch": 1, "loss": 2.309325695037842, "wins": [0, 0, 1, 1], "distinct_samples": 7500}
+{"phase": "train", "loops": 3800, "actual_updates": 3800, "natural_skips": 0, "epoch": 1, "loss": 1.3884222507476807, "wins": [1, 1, 0, 0], "distinct_samples": 7600}
+{"phase": "train", "loops": 3850, "actual_updates": 3850, "natural_skips": 0, "epoch": 1, "loss": 1.0416162014007568, "wins": [1, 0, 0, 1], "distinct_samples": 7700}
+{"phase": "train", "loops": 3900, "actual_updates": 3900, "natural_skips": 0, "epoch": 1, "loss": 1.7833118438720703, "wins": [1, 1, 0, 0], "distinct_samples": 7800}
+{"phase": "train", "loops": 3950, "actual_updates": 3950, "natural_skips": 0, "epoch": 1, "loss": 1.7139942646026611, "wins": [0, 2, 0, 0], "distinct_samples": 7900}
+{"phase": "train", "loops": 4000, "actual_updates": 4000, "natural_skips": 0, "epoch": 2, "loss": 2.668959140777588, "wins": [0, 0, 0, 2], "distinct_samples": 7912}
+{"phase": "train", "loops": 4050, "actual_updates": 4050, "natural_skips": 0, "epoch": 2, "loss": 2.667632579803467, "wins": [0, 0, 1, 1], "distinct_samples": 7912}
+{"phase": "train", "loops": 4100, "actual_updates": 4100, "natural_skips": 0, "epoch": 2, "loss": 1.5052258968353271, "wins": [0, 1, 0, 1], "distinct_samples": 7912}
+{"phase": "train", "loops": 4150, "actual_updates": 4150, "natural_skips": 0, "epoch": 2, "loss": 1.1914734840393066, "wins": [1, 0, 1, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4200, "actual_updates": 4200, "natural_skips": 0, "epoch": 2, "loss": 0.6859612464904785, "wins": [1, 1, 0, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4250, "actual_updates": 4250, "natural_skips": 0, "epoch": 2, "loss": 1.8143141269683838, "wins": [0, 0, 1, 1], "distinct_samples": 7912}
+{"phase": "train", "loops": 4300, "actual_updates": 4300, "natural_skips": 0, "epoch": 2, "loss": 2.0407886505126953, "wins": [2, 0, 0, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4350, "actual_updates": 4350, "natural_skips": 0, "epoch": 2, "loss": 1.1356172561645508, "wins": [1, 1, 0, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4400, "actual_updates": 4400, "natural_skips": 0, "epoch": 2, "loss": 0.6666369438171387, "wins": [1, 0, 0, 1], "distinct_samples": 7912}
+{"phase": "train", "loops": 4450, "actual_updates": 4450, "natural_skips": 0, "epoch": 2, "loss": 0.7416576147079468, "wins": [2, 0, 0, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4500, "actual_updates": 4500, "natural_skips": 0, "epoch": 2, "loss": 1.6323623657226562, "wins": [0, 1, 0, 1], "distinct_samples": 7912}
+{"phase": "train", "loops": 4550, "actual_updates": 4550, "natural_skips": 0, "epoch": 2, "loss": 1.4044283628463745, "wins": [1, 0, 1, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4600, "actual_updates": 4600, "natural_skips": 0, "epoch": 2, "loss": 1.2444727420806885, "wins": [1, 1, 0, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4650, "actual_updates": 4650, "natural_skips": 0, "epoch": 2, "loss": 1.4300978183746338, "wins": [0, 1, 0, 1], "distinct_samples": 7912}
+{"phase": "train", "loops": 4700, "actual_updates": 4700, "natural_skips": 0, "epoch": 2, "loss": 2.051483154296875, "wins": [0, 1, 1, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4750, "actual_updates": 4750, "natural_skips": 0, "epoch": 2, "loss": 0.7374591827392578, "wins": [0, 1, 1, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4800, "actual_updates": 4800, "natural_skips": 0, "epoch": 2, "loss": 1.3402438163757324, "wins": [0, 1, 1, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4850, "actual_updates": 4850, "natural_skips": 0, "epoch": 2, "loss": 0.7177261114120483, "wins": [0, 1, 0, 1], "distinct_samples": 7912}
+{"phase": "train", "loops": 4900, "actual_updates": 4900, "natural_skips": 0, "epoch": 2, "loss": 1.3330985307693481, "wins": [2, 0, 0, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 4950, "actual_updates": 4950, "natural_skips": 0, "epoch": 2, "loss": 1.8290815353393555, "wins": [1, 0, 1, 0], "distinct_samples": 7912}
+{"phase": "train", "loops": 5000, "actual_updates": 5000, "natural_skips": 0, "epoch": 2, "loss": 1.3394346237182617, "wins": [0, 2, 0, 0], "distinct_samples": 7912}
+{"phase": "monitor_5000", "pairs_done": 2, "pairs": 8}
+{"phase": "development_5000", "pairs_done": 2, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 102, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 202, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 302, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 402, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 502, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 602, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 702, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 802, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 902, "pairs": 952}
+{"status": "complete", "loops": 5000, "actual_updates": 5000, "natural_skips": 0, "endpoint_evaluations": true}

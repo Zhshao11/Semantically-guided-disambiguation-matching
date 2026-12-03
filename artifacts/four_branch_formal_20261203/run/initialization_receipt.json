@@ -1,0 +1,788 @@
+{
+  "initial_digest": "ea838309561edb8f00ac0d2f8f16252e354c7e9c9ff35e98763929bb46f1e595",
+  "seed": 2026120304,
+  "smoke_checkpoint_loaded": false,
+  "source_files": {
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/shared_locator_formal_20261201/seed2026120101/last.pt": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf",
+    "reports/structure_region_training_20261129/training/region_learned_step05000.pt": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+    "reports/os_family_baseline_20261126/native256_train.jsonl": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+    "reports/os_family_baseline_20261126/native256_val.jsonl": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
+    "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+  },
+  "frozen_state_hashes": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8"
+  },
+  "frozen_eval": {
+    "structure": true,
+    "context": true,
+    "locator128_256": true,
+    "region_generator": true,
+    "teacher": true
+  },
+  "trainable": [
+    {
+      "name": "generator.queries",
+      "numel": 512,
+      "shape": [
+        4,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.source_projection.weight",
+      "numel": 4096,
+      "shape": [
+        32,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.source_projection.bias",
+      "numel": 32,
+      "shape": [
+        32
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.target_projection.weight",
+      "numel": 4096,
+      "shape": [
+        32,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.target_projection.bias",
+      "numel": 32,
+      "shape": [
+        32
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.semantic_projection.weight",
+      "numel": 12288,
+      "shape": [
+        32,
+        384
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.semantic_projection.bias",
+      "numel": 32,
+      "shape": [
+        32
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.encoder.0.weight",
+      "numel": 92288,
+      "shape": [
+        128,
+        721
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.encoder.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.encoder.2.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.encoder.2.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.encoder.3.weight",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.encoder.3.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.left.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.left.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.right.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.relative.weight",
+      "numel": 512,
+      "shape": [
+        128,
+        4
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.support_score.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.support_score.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.no_support.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.no_support.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.message.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.message.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.update.0.weight",
+      "numel": 49152,
+      "shape": [
+        128,
+        384
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.update.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.update.2.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.update.2.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.norm.weight",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.0.norm.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.left.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.left.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.right.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.relative.weight",
+      "numel": 512,
+      "shape": [
+        128,
+        4
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.support_score.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.support_score.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.no_support.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.no_support.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.message.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.message.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.update.0.weight",
+      "numel": 49152,
+      "shape": [
+        128,
+        384
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.update.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.update.2.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.update.2.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.norm.weight",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.relations.1.norm.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.key.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.value.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.branch_state.0.weight",
+      "numel": 32768,
+      "shape": [
+        128,
+        256
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.branch_state.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.score.0.weight",
+      "numel": 32768,
+      "shape": [
+        128,
+        256
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.score.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.score.2.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.score.2.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.reject.0.weight",
+      "numel": 32768,
+      "shape": [
+        128,
+        256
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.reject.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.reject.2.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.reject.2.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback.0.weight",
+      "numel": 33280,
+      "shape": [
+        128,
+        260
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback.2.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback.2.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback_reject.0.weight",
+      "numel": 33280,
+      "shape": [
+        128,
+        260
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback_reject.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback_reject.2.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.feedback_reject.2.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.auxiliary.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.auxiliary.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.auxiliary_reject.weight",
+      "numel": 128,
+      "shape": [
+        1,
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "generator.auxiliary_reject.bias",
+      "numel": 1,
+      "shape": [
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "semantics.sar_adapter.0.weight",
+      "numel": 16384,
+      "shape": [
+        128,
+        128,
+        1,
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "semantics.sar_adapter.0.bias",
+      "numel": 128,
+      "shape": [
+        128
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "semantics.sar_adapter.2.weight",
+      "numel": 49152,
+      "shape": [
+        384,
+        128,
+        1,
+        1
+      ],
+      "source": "fresh nn.Module initialization"
+    },
+    {
+      "name": "semantics.sar_adapter.2.bias",
+      "numel": 384,
+      "shape": [
+        384
+      ],
+      "source": "fresh nn.Module initialization"
+    }
+  ],
+  "trainable_numel": 627818,
+  "trainable_tensor_count": 73,
+  "optimizer_groups": [
+    {
+      "names": [
+        "generator.queries",
+        "generator.source_projection.weight",
+        "generator.source_projection.bias",
+        "generator.target_projection.weight",
+        "generator.target_projection.bias",
+        "generator.semantic_projection.weight",
+        "generator.semantic_projection.bias",
+        "generator.encoder.0.weight",
+        "generator.encoder.0.bias",
+        "generator.encoder.2.weight",
+        "generator.encoder.2.bias",
+        "generator.encoder.3.weight",
+        "generator.encoder.3.bias",
+        "generator.relations.0.left.weight",
+        "generator.relations.0.left.bias",
+        "generator.relations.0.right.weight",
+        "generator.relations.0.relative.weight",
+        "generator.relations.0.support_score.weight",
+        "generator.relations.0.support_score.bias",
+        "generator.relations.0.no_support.weight",
+        "generator.relations.0.no_support.bias",
+        "generator.relations.0.message.weight",
+        "generator.relations.0.message.bias",
+        "generator.relations.0.update.0.weight",
+        "generator.relations.0.update.0.bias",
+        "generator.relations.0.update.2.weight",
+        "generator.relations.0.update.2.bias",
+        "generator.relations.0.norm.weight",
+        "generator.relations.0.norm.bias",
+        "generator.relations.1.left.weight",
+        "generator.relations.1.left.bias",
+        "generator.relations.1.right.weight",
+        "generator.relations.1.relative.weight",
+        "generator.relations.1.support_score.weight",
+        "generator.relations.1.support_score.bias",
+        "generator.relations.1.no_support.weight",
+        "generator.relations.1.no_support.bias",
+        "generator.relations.1.message.weight",
+        "generator.relations.1.message.bias",
+        "generator.relations.1.update.0.weight",
+        "generator.relations.1.update.0.bias",
+        "generator.relations.1.update.2.weight",
+        "generator.relations.1.update.2.bias",
+        "generator.relations.1.norm.weight",
+        "generator.relations.1.norm.bias",
+        "generator.key.weight",
+        "generator.value.weight",
+        "generator.branch_state.0.weight",
+        "generator.branch_state.0.bias",
+        "generator.score.0.weight",
+        "generator.score.0.bias",
+        "generator.score.2.weight",
+        "generator.score.2.bias",
+        "generator.reject.0.weight",
+        "generator.reject.0.bias",
+        "generator.reject.2.weight",
+        "generator.reject.2.bias",
+        "generator.feedback.0.weight",
+        "generator.feedback.0.bias",
+        "generator.feedback.2.weight",
+        "generator.feedback.2.bias",
+        "generator.feedback_reject.0.weight",
+        "generator.feedback_reject.0.bias",
+        "generator.feedback_reject.2.weight",
+        "generator.feedback_reject.2.bias",
+        "generator.auxiliary.weight",
+        "generator.auxiliary.bias",
+        "generator.auxiliary_reject.weight",
+        "generator.auxiliary_reject.bias",
+        "semantics.sar_adapter.0.weight",
+        "semantics.sar_adapter.0.bias",
+        "semantics.sar_adapter.2.weight",
+        "semantics.sar_adapter.2.bias"
+      ],
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "maximize": false,
+      "foreach": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false,
+      "decoupled_weight_decay": true,
+      "initial_lr": 0.001
+    }
+  ],
+  "scheduler": {
+    "base_lrs": [
+      0.001
+    ],
+    "last_epoch": 0,
+    "_step_count": 1,
+    "_is_initial": false,
+    "_get_lr_called_within_step": false,
+    "_last_lr": [
+      0.001
+    ],
+    "lr_lambdas": [
+      null
+    ]
+  },
+  "scaler": null,
+  "amp": false,
+  "gradient_accumulation": 1,
+  "software": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]"
+  },
+  "execution": {
+    "device": "cuda:6",
+    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "cpu_threads": 2,
+    "dtype": "float32",
+    "amp": false,
+    "allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  }
+}

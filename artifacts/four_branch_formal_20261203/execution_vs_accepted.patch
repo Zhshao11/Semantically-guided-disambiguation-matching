@@ -1,0 +1,886 @@
+diff --git a/artifacts/four_branch_formal_20261203/checks/final_tests.log b/artifacts/four_branch_formal_20261203/checks/final_tests.log
+new file mode 100644
+index 0000000..0747266
+--- /dev/null
++++ b/artifacts/four_branch_formal_20261203/checks/final_tests.log
+@@ -0,0 +1,2 @@
++........................................................                 [100%]
++56 passed in 2.14s
+diff --git a/artifacts/four_branch_formal_20261203/checks/formal_final_tests.log b/artifacts/four_branch_formal_20261203/checks/formal_final_tests.log
+new file mode 100644
+index 0000000..5753eb5
+--- /dev/null
++++ b/artifacts/four_branch_formal_20261203/checks/formal_final_tests.log
+@@ -0,0 +1,2 @@
++.......                                                                  [100%]
++7 passed in 1.26s
+diff --git a/artifacts/four_branch_formal_20261203/checks/lint.log b/artifacts/four_branch_formal_20261203/checks/lint.log
+new file mode 100644
+index 0000000..1f5f344
+--- /dev/null
++++ b/artifacts/four_branch_formal_20261203/checks/lint.log
+@@ -0,0 +1 @@
++All checks passed!
+diff --git a/artifacts/four_branch_formal_20261203/checks/math_unchanged.json b/artifacts/four_branch_formal_20261203/checks/math_unchanged.json
+new file mode 100644
+index 0000000..fddfd2f
+--- /dev/null
++++ b/artifacts/four_branch_formal_20261203/checks/math_unchanged.json
+@@ -0,0 +1,37 @@
++{
++  "sdgm/four_branch_affine.py": {
++    "7fe51dc": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
++    "bedef7c": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
++    "ba4522f": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7"
++  },
++  "sdgm/four_branch_entry.py": {
++    "7fe51dc": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
++    "bedef7c": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
++    "ba4522f": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe"
++  },
++  "sdgm/four_branch_geometry.py": {
++    "7fe51dc": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
++    "bedef7c": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
++    "ba4522f": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41"
++  },
++  "sdgm/four_branch_loss.py": {
++    "7fe51dc": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf",
++    "bedef7c": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf",
++    "ba4522f": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf"
++  },
++  "sdgm/four_branch_semantics.py": {
++    "7fe51dc": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
++    "bedef7c": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
++    "ba4522f": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a"
++  },
++  "configs/four_branch_affine.json": {
++    "7fe51dc": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3",
++    "bedef7c": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3",
++    "ba4522f": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3"
++  },
++  "sdgm/deferred_geometry.py": {
++    "7fe51dc": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
++    "bedef7c": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
++    "ba4522f": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527"
++  }
++}
+diff --git a/artifacts/four_branch_formal_20261203/checks/synthetic_updates.jsonl b/artifacts/four_branch_formal_20261203/checks/synthetic_updates.jsonl
+new file mode 100644
+index 0000000..a858f5a
+--- /dev/null
++++ b/artifacts/four_branch_formal_20261203/checks/synthetic_updates.jsonl
+@@ -0,0 +1,6 @@
++{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 1}
++{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 2}
++{"kind": "synthetic_CPU_unit_test", "chain": "replay", "update": 1}
++{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 1, "run": "final_tests.log", "recorded_after_run": true}
++{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 2, "run": "final_tests.log", "recorded_after_run": true}
++{"kind": "synthetic_CPU_unit_test", "chain": "replay", "update": 1, "run": "final_tests.log", "recorded_after_run": true}
+diff --git a/artifacts/four_branch_formal_20261203/checks/tests.log b/artifacts/four_branch_formal_20261203/checks/tests.log
+new file mode 100644
+index 0000000..00326c6
+--- /dev/null
++++ b/artifacts/four_branch_formal_20261203/checks/tests.log
+@@ -0,0 +1,2 @@
++........................................................                 [100%]
++56 passed in 2.24s
+diff --git a/configs/four_branch_formal_20261203.json b/configs/four_branch_formal_20261203.json
+new file mode 100644
+index 0000000..f153fca
+--- /dev/null
++++ b/configs/four_branch_formal_20261203.json
+@@ -0,0 +1,150 @@
++{
++  "stage": "authorized_single_seed_full_train_fixed5000_endpoint",
++  "training_authorized": true,
++  "generator_config": "configs/four_branch_affine.json",
++  "foundation_config": "configs/matching_foundation.json",
++  "parent_data_config": "configs/os_family_baseline.json",
++  "region_config": "configs/structure_region_routing.json",
++  "pipeline_config": "configs/deferred_refinement_review.json",
++  "family_root": "reports/os_family_baseline_20261126",
++  "checkpoints": {
++    "structure": {
++      "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
++      "sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
++    },
++    "context": {
++      "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
++      "sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf"
++    },
++    "legacy_refiner": {
++      "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
++      "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
++    },
++    "locator128_256": {
++      "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
++      "sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
++    },
++    "region": {
++      "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
++      "sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
++    }
++  },
++  "locator_mode": "projection256_only",
++  "candidate_policy": {
++    "A_probability": 0.5,
++    "choice_seed": 2026113002,
++    "context": {
++      "phase": "zero_update_integration",
++      "epoch": 1,
++      "optimizer_updates_before": 0
++    },
++    "basis": "existing shared A/R training input policy; generator unchanged"
++  },
++  "initialization_seed": 2026120304,
++  "execution": {
++    "device": "cuda:6",
++    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
++    "cpu_threads": 2,
++    "dtype": "float32",
++    "amp": false,
++    "allow_tf32": false,
++    "float32_matmul_precision": "highest",
++    "cudnn_benchmark": false,
++    "cudnn_deterministic": true,
++    "deterministic_algorithms": false,
++    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
++  },
++  "sealed_policy": "Only frozen train and development manifests/images; validation images only during zero/5000 evaluations; never sealed test manifest/images or UBCv2",
++  "trusted_correspondence_mask": "unavailable; native support does not certify cross-modal visibility",
++  "output": "artifacts/four_branch_formal_20261203/run",
++  "authorization": "User authorizes full train5000 actual optimizer updates,7500 loop cap,train monitor and development zero/endpoint evaluation; uniform_hypothesis_pool baseline explicitly selected",
++  "training": {
++    "target_actual_updates": 5000,
++    "max_loops": 7500,
++    "batch_size": 2,
++    "sampler_seed": 2026113003,
++    "optimizer": {
++      "name": "AdamW",
++      "learning_rate": 0.001,
++      "weight_decay": 0.0001,
++      "betas": [
++        0.9,
++        0.999
++      ],
++      "eps": 1e-08,
++      "gradient_clip": 1.0,
++      "scheduler": "constant",
++      "foreach": false,
++      "fused": false
++    },
++    "gradient_accumulation": 1,
++    "amp": false,
++    "checkpoint_every_updates": 500,
++    "last_checkpoint_every_loops": 100,
++    "frozen_hash_every_updates": 100,
++    "monitor_updates": [
++      0,
++      1000,
++      2500,
++      5000
++    ],
++    "formal_seed_count": 1,
++    "fresh_initialization": true,
++    "smoke_states_loaded": false
++  },
++  "data": {
++    "train_pairs": 7912,
++    "train_families": 1976,
++    "development_pairs": 952,
++    "development_families": 238,
++    "train_manifest_sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
++    "development_manifest_sha256": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
++    "train_augmentation": "original OSFamilyDataset epoch-seeded affine; new shuffle each epoch; no replacement",
++    "development_augmentation": "original OSFamilyDataset training=False epoch0 evaluation_seed2026112602",
++    "coverage": "count every sample/family presentation and distinct coverage; enumerate unvisited"
++  },
++  "monitor": {
++    "selection_seed": 2026120303,
++    "families": 8,
++    "pairs_per_family": 1,
++    "epoch": 1,
++    "batch_size": 2,
++    "reference_samples": "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json"
++  },
++  "evaluation": {
++    "updates": [
++      0,
++      5000
++    ],
++    "development_full": true,
++    "batch_size": 2,
++    "success_rmse_px": 3.0,
++    "control_grid": [
++      17,
++      17
++    ],
++    "baseline": {
++      "entry": "sdgm.deferred_geometry.uniform_hypothesis_pool",
++      "config": "configs/deferred_refinement_review.json",
++      "numerics_config": "configs/candidate_relation_disambiguation.json",
++      "context": {
++        "phase": "synthetic_review",
++        "version": 1
++      },
++      "proposal_attempts": 256,
++      "max_slots": 4,
++      "extra_learning_weights": false
++    },
++    "primary_reference": "original uniform pool slot1 under its original support-ranked order; also report all4 baseline slots and full4x4 paired changes",
++    "timing": "CUDA synchronized module-only after shared frozen extraction/candidate preparation; report shared preparation separately; baseline CPU and no teacher vs new GPU/teacher explicit; first batch warmup excluded from timing summaries",
++    "baseline_cache": "baseline evaluated at zero only and reused at endpoint after input fingerprints match; never count cached lookup as baseline timing",
++    "no_final_selector": true
++  },
++  "resume": {
++    "only_this_run": true,
++    "restore_rng_sampler_optimizer_counts": true,
++    "extra_replay_updates": 0,
++    "artificial_probe_updates": 0,
++    "bitwise_claim": false
++  }
++}
+diff --git a/docs/four_branch_formal_protocol_20261203.md b/docs/four_branch_formal_protocol_20261203.md
+new file mode 100644
+index 0000000..9d6d3a7
+--- /dev/null
++++ b/docs/four_branch_formal_protocol_20261203.md
+@@ -0,0 +1,52 @@
++# 四分支首轮正式训练：启动前锁定协议
++
++本文件及配套配置、入口先提交后执行。正式训练由用户明确授权；原方案对照由用户明确指定为 `sdgm.deferred_geometry.uniform_hypothesis_pool`。
++
++## 版本与边界
++
++- ε补丁：`7fe51dca96851a4cac19f0b35e0252d48e5a344a`。
++- 成功冒烟实际代码：`bedef7c4a69ebf58664e8e6b05c58c5d3c5763f9`。
++- 冒烟结果：`ba4522f4814e550552800d0f80732e18de164081`，以上按顺序为祖先关系。
++- 正式入口只新增数据、训练、监测和审计封装。模型、损失、语义、候选、拟合数学文件保持上述已验收版本。
++- 运行前生成 `execution_source.json`，记录完整实际提交及每个归档源码文件SHA256，程序启动和结束核验；服务器独立目录执行，不改变原仓库。
++- 固定四槽身份，ε=0.1，所有其他权重/偏好/温度/容差/阈值不变。禁止精定位、鲁棒末端及最终单槽选择。
++
++## 初始化、数据与预算
++
++全新初始化种子2026120304，与既有零步各模块摘要逐一相等。冻结模块及教师加载 `configs/four_branch_formal_20261203.json` 中指定路径和SHA；不读取任何冒烟训练后状态。73个可训练张量的名称、大小和优化器对应关系在零步导出，既有SAR适配器仍可训练。
++
++完整训练7912对/1976来源组，开发验证952对/238组。只打开train/val清单及对应图像；不执行会读取封存测试清单的原 `verify_freeze()`。两份清单在样本ID、来源组、联合像素摘要和配对路径交集均为零；这不证明地理隔离。保留原256像素、像素中心(x,y)、source→target仿射、uint8/127.5−1、原有效域与原增强。懒加载只改变载入时机，复用原 `__getitem__` 和 `transform_record`。
++
++私有数据日程种子2026113003，每个epoch无放回打乱，增强epoch从1开始，保存顺序/游标/生成器状态。候选A/R固定身份哈希种子2026113002，A概率0.5，沿用既有context（历史标签zero_update_integration），不根据中间结果更改。
++
++固定5000次实际更新、7500次循环上限；一次循环一个批次2对，无累积。自然无监督整批跳过optimizer/scheduler；FP32无AMP，AMP跳步计数固定0。计数由optimizer post-hook和scheduler.last_epoch交叉核验；上限不足则保存并标记未完成。无监督探针/恢复回放正式额外更新0；两轮既有CPU单测共6次合成更新记入单独测试ledger，不计正式主链。
++
++## 优化与数值
++
++沿用已验收AdamW lr0.001、wd0.0001、betas(0.9,0.999)、eps1e-8、foreach=false、fused=false；全局梯度范数裁剪1；恒定LambdaLR只随实际更新推进。FP32，AMP=false，accumulation=1。cuda:6及UUID固定；CPU2线程、TF32关、matmul highest、cudnn benchmark=false/deterministic=true、strict deterministic=false、CUBLAS_WORKSPACE_CONFIG=:4096:8。CUDA反向不承诺逐位确定。
++
++每批记录分项损失、职责、四查询梯度、主要模块梯度、有效率、拒配、学习率和计数；每步检查梯度/参数有限和冻结模式/无梯度，每100次更新检查冻结参数及缓冲全摘要。持续或单次阻断异常保存现场并停止，不边修边续跑。
++
++## 保存与恢复
++
++零步initial.pt，主链每100循环last.pt，每500实际更新归档，固定endpoint_5000.pt。保存模型、AdamW、LambdaLR、scaler=None、Python/NumPy/CPU/CUDA RNG、数据日程、候选规则、覆盖、全部计数、评价状态、来源与冻结摘要。每次保存重载并比较完整状态摘要，记录文件哈希。此为序列化完整性，不能冒称真实续训回放。
++
++中断仅从本次完整last恢复，核验来源/配置、状态和日志边界。日志存在晚于检查点的尾部则停止人工审计，不丢弃更新后静默回放。恢复记录模型/优化器/日程摘要；不承诺CUDA逐位一致。不得从冒烟恢复或重新初始化已更新的正式链。
++
++## 预定监测与对照
++
++训练固定监测8对/8来源组：既有selection_seed2026120303、epoch1，核对既有样本身份与原始记录。训练监测更新0/1000/2500/5000；开发全部952对只在0和5000。不根据结果调参、选点或提前停止。
++
++对照直接调用原uniform pool，原 `configs/deferred_refinement_review.json` 与 `candidate_relation_disambiguation.json:hypotheses`，256次均匀三对提案，种子2026113014，原context `{phase:synthetic_review,version:1}`，原支持数/覆盖/残差中位数/稳定ID排序、投影去重、最多四槽。无新增学习权重。两方案共享同一A/R候选张量及掩码，对照保留原算法；相比原入口固定A的历史设置，这里共同候选协议包含既有R生成器，明确不将此当作原完整链复现。只评假设阶段，不运行其refiner/最终选点。
++
++主对照是原pool按原支持排序的slot1，另列原四槽、新零步四槽、新5000四槽及完整4×4逐对成功变化，不用新branch1替代原方案。共同17×17控制网格，source-native与GT-target-native有效域交集，GT投影RMSE≤3px为成功。无效/无控制点/非有限均在总体分母记失败；误差分布明确可用数量，并以无效视作+∞的总体分位数避免仅有效子集美化。原数据名义共注册存在未知残差，不认证真实3px精度。
++
++原pool在零步真实执行一次；终点复用须核对候选和完整控制点/GT/有效域摘要，不能将缓存读取算作计算耗时。原pool为CPU NumPy256提案，新方案为GPU语义教师+四分支软/反馈/硬拟合，两者预算不同。同步计时语义/生成器/原池，公共准备单列；首批预热排除时间统计，显存报告包含已装载冻结组件，不伪造独立基线显存。
++
++机制附表：任一成功（离线集合上界）、逐槽独有成功、相对预指定branch1及描述性最佳固定槽覆盖增益、职责、源点选边一致率/真边Jaccard、变换差异、同域软硬误差/差异、拒配/概率/支持/覆盖。最佳固定槽不改变输出，不能宣称四槽优于单槽训练。
++
++## 交付与停止
++
++原始日志/日程/覆盖/检查点/冻结和参数变化/保存恢复凭据，固定主性能表、逐对结果和互补性表。分别判断工程执行、相对原方案性能、四槽覆盖收益。5000步不意味着充分收敛。完成或阻断后停止，无额外训练、种子、精定位、选择器及封存访问。
++
++复现：在独立源码归档根目录（reports/external指向既定只读来源），使用服务器原仓库`.venv/bin/python -m scripts.train_four_branch_formal --config configs/four_branch_formal_20261203.json --source-manifest execution_source.json`。
+diff --git a/scripts/train_four_branch_formal.py b/scripts/train_four_branch_formal.py
+new file mode 100644
+index 0000000..5064e5d
+--- /dev/null
++++ b/scripts/train_four_branch_formal.py
+@@ -0,0 +1,399 @@
++"""Fresh single-seed5000-update run; uniform-pool baseline; no refinement."""
++import argparse
++import copy
++import math
++import json
++import os
++from pathlib import Path
++import random
++import sys
++import time
++
++import numpy as np
++import torch
++from torch.utils.data import default_collate
++
++from scripts.smoke_four_branch_100 import (Runtime,model_state,load_model,optimizer_for,rng_state,restore_rng,
++    write_json,append_json,trainables,gradient_groups,parameter_changes,save_pack)
++from scripts.check_four_branch_zero_update import sha,state_sha
++from sdgm.coarse import StructuralRetriever
++from sdgm.context_descriptors import ContextDescriptorHead,orthogonal_projection
++from sdgm.deferred_contracts import CandidateBank
++from sdgm.deferred_geometry import coverage_domain,uniform_hypothesis_pool
++from sdgm.deferred_locator_adaptation import AdaptableSharedLocator
++from sdgm.four_branch_entry import FrozenFourBranchMatching
++from sdgm.four_branch_evaluation import branch_gradient_norms,branch_agreement,four_branch_diagnostics
++from sdgm.four_branch_formal_data import FullSplit,FullSampler,read_splits
++from sdgm.four_branch_geometry import project
++from sdgm.four_branch_loss_diagnostics import common_domain_diagnostics
++from sdgm.four_branch_smoke_audit import SmokeProgress,audited_step,object_digest
++from sdgm.local_refinement import LocalEvidenceRefiner
++from sdgm.structure_region_routing import StructuralRegionRouter
++
++
++class FormalRuntime(Runtime):
++    def __init__(self,cfg):
++        self.cfg=cfg;self.phase='setup';self.calls={};self.opened=set();self.denied=[];self.candidate_hashes={}
++        self.splits,self.split_receipt=read_splits(cfg['family_root'],cfg['data'])
++        allowed={split:{str(Path(row[side+'_path']).resolve()) for row in rows for side in ['optical','sar']}
++                 for split,rows in self.splits.items()}
++        family_root=Path(cfg['family_root']).resolve()
++        self.opened.update([str((family_root/name).resolve()) for name in ['freeze_receipt.json','native256_train.jsonl','native256_val.jsonl']])
++        def audit(event,args):
++            if event!='open' or not isinstance(args[0],(str,bytes,os.PathLike)):return
++            path=Path(os.fsdecode(args[0])).resolve();text=str(path)
++            forbidden=path.name in ['native256_test.jsonl','sample_manifest.jsonl','sample_assignments.csv','family_splits.csv','families.jsonl']
++            if family_root in path.parents and path.name not in ['freeze_receipt.json','native256_train.jsonl','native256_val.jsonl']:forbidden=True
++            image=path.suffix.lower() in ['.png','.jpg','.jpeg','.tif','.tiff']
++            if image and text not in allowed['train'] and not (self.phase in ['development_0','development_5000'] and text in allowed['val']):forbidden=True
++            if forbidden:self.denied.append(text);raise RuntimeError('Forbidden data access '+text)
++            if image or family_root in path.parents:self.opened.add(text)
++        sys.addaudithook(audit)
++        self.parent=json.loads(Path(cfg['parent_data_config']).read_text())
++        self.train=FullSplit(self.splits['train'],self.parent,'train',True)
++        self.validation=FullSplit(self.splits['val'],self.parent,'val',False)
++        execution=cfg['execution'];os.environ['CUBLAS_WORKSPACE_CONFIG']=execution['CUBLAS_WORKSPACE_CONFIG']
++        torch.set_num_threads(execution['cpu_threads']);torch.set_float32_matmul_precision(execution['float32_matmul_precision'])
++        torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False
++        torch.backends.cudnn.benchmark=execution['cudnn_benchmark'];torch.backends.cudnn.deterministic=execution['cudnn_deterministic']
++        torch.use_deterministic_algorithms(execution['deterministic_algorithms'])
++        self.device=torch.device(execution['device']);torch.cuda.set_device(self.device)
++        assert str(torch.cuda.get_device_properties(self.device).uuid).removeprefix('GPU-')==execution['gpu_uuid'].removeprefix('GPU-')
++        random.seed(cfg['initialization_seed']);np.random.seed(cfg['initialization_seed']);torch.manual_seed(cfg['initialization_seed'])
++        self.generator_cfg=json.loads(Path(cfg['generator_config']).read_text())
++        assert self.generator_cfg['loss']['selection_epsilon']==.1
++        foundation=json.loads(Path(cfg['foundation_config']).read_text())
++        region=json.loads(Path(cfg['region_config']).read_text());pipeline=json.loads(Path(cfg['pipeline_config']).read_text())
++        context_cfg=json.loads(Path(foundation['context_config']).read_text())
++        self.sources={entry['path']:entry['sha256'] for entry in cfg['checkpoints'].values()}
++        self.sources.update(self.split_receipt['manifest_sha256'])
++        teacher=self.generator_cfg['semantics']['teacher'];self.sources[teacher['weights_path']]=teacher['weights_sha256']
++        self.assert_sources()
++        model=StructuralRetriever(self.parent['temperature'],image_hw=(256,256))
++        model.load_state_dict(torch.load(cfg['checkpoints']['structure']['path'],map_location='cpu',weights_only=False)['model'])
++        context=ContextDescriptorHead();context.load_state_dict(torch.load(cfg['checkpoints']['context']['path'],map_location='cpu',weights_only=False)['head'])
++        legacy=LocalEvidenceRefiner(foundation['refiner']);legacy.load_state_dict(torch.load(cfg['checkpoints']['legacy_refiner']['path'],map_location='cpu',weights_only=False)['head'])
++        locator=AdaptableSharedLocator(legacy,pipeline,cfg['locator_mode'])
++        locator.load_state_dict(torch.load(cfg['checkpoints']['locator128_256']['path'],map_location='cpu',weights_only=False)['locators'][cfg['locator_mode']])
++        router=StructuralRegionRouter(**region['module']);router.load_state_dict(torch.load(cfg['checkpoints']['region']['path'],map_location='cpu',weights_only=False)['router'])
++        self.wrapper=FrozenFourBranchMatching(model,context,locator,orthogonal_projection(context_cfg['projection_seed']),foundation,self.generator_cfg,region_router=router).to(self.device)
++        self.wrapper.train();self.frozen_before=self.frozen_hashes(self.wrapper)
++        self.batches=[];self.elapsed={};self.timestamps={}
++        def count_teacher(*args):self.count('teacher_forward')
++        self.wrapper.semantics.teacher.register_forward_hook(count_teacher)
++        def pre(name):
++            def hook(*args):
++                if self.phase.startswith(('development_','monitor_')):
++                    torch.cuda.synchronize(self.device);self.timestamps[name]=time.perf_counter()
++            return hook
++        def post(name):
++            def hook(*args):
++                if self.phase.startswith(('development_','monitor_')):
++                    torch.cuda.synchronize(self.device);self.elapsed[name]=time.perf_counter()-self.timestamps[name]
++            return hook
++        for name,module in [('semantic_provider',self.wrapper.semantics),('generator',self.wrapper.generator)]:
++            module.register_forward_pre_hook(pre(name));module.register_forward_hook(post(name))
++        def forbidden(*args,**kw):self.count('forbidden_refinement_or_selection');raise RuntimeError('Forbidden refinement/selection')
++        import sdgm.four_branch_entry as entry
++        import sdgm.matching_foundation as old
++        for name in ['project','refine_stage','finish']:setattr(locator,name,forbidden)
++        for owner,name in [(entry,'run_matching'),(old,'robust_affine'),(old,'diverse_hypotheses'),(old,'choose_after_refinement')]:setattr(owner,name,forbidden)
++        self.baseline_cfg=pipeline
++        self.numerics=json.loads(Path(cfg['evaluation']['baseline']['numerics_config']).read_text())['hypotheses']
++        assert pipeline['proposal_attempts']==256 and pipeline['H_max']==4
++        self.monitor_ids=self.select_monitor()
++        reference=json.loads(Path(cfg['monitor']['reference_samples']).read_text())
++        assert self.monitor_ids==reference['original_indices']
++        assert [self.train.records[i] for i in self.monitor_ids]==reference['records']
++        # Same reviewed fresh initializer, never a trained smoke state.
++        zero_receipt=json.loads(Path(cfg['monitor']['reference_samples']).with_name('receipt.json').read_text())
++        initial_modules={**self.frozen(self.wrapper),'new_generator':self.wrapper.generator,'new_sar_adapter':self.wrapper.semantics.sar_adapter}
++        assert {name:state_sha(module) for name,module in initial_modules.items()}==zero_receipt['state_sha256_before']
++        self.assert_frozen(self.wrapper,hashes=True)
++
++    def select_monitor(self):
++        groups={}
++        for index,row in enumerate(self.train.records):groups.setdefault(row['family_id'],[]).append(index)
++        rng=np.random.default_rng(self.cfg['monitor']['selection_seed'])
++        families=rng.choice(sorted(groups),self.cfg['monitor']['families'],replace=False)
++        return [int(rng.choice(groups[family])) for family in families]
++
++    def batch(self,dataset,indices):
++        batch=default_collate([dataset[i] for i in indices])
++        self.batches=[{key:value.to(self.device) if isinstance(value,torch.Tensor) else value for key,value in batch.items()}]
++        self.candidate_hashes={}
++
++    def run_batch(self):return self.forward(0,self.wrapper)
++
++    @torch.no_grad()
++    def baseline(self,inputs,meta):
++        bank=baseline_bank(inputs,self.batches[0]['source_support'],self.baseline_cfg,meta['sample_ids'])
++        torch.cuda.synchronize(self.device);start=time.perf_counter()
++        pool=uniform_hypothesis_pool(bank,self.baseline_cfg,self.numerics,self.cfg['evaluation']['baseline']['context'])
++        torch.cuda.synchronize(self.device)
++        info=[dict(attempts=d['attempts'],retained=d['retained'],seed=d['seed'],rejected=d['rejected'],ranked_support=d['ranked_support']) for d in pool.diagnostics]
++        return pool.hypothesis_affine_coarse,pool.hypothesis_valid,info,time.perf_counter()-start
++
++
++def baseline_bank(inputs,source_support,config,sample_ids):
++    xy=inputs['candidate_xy'];valid=inputs['candidate_valid'] & inputs['source_valid'][...,None]
++    index=((xy[...,1]-3.5)/8).round().long()*32+((xy[...,0]-3.5)/8).round().long()
++    index=torch.where(valid,index,-torch.ones_like(index))
++    return CandidateBank(inputs['source_xy'],inputs['source_valid'],xy,inputs['candidate_logits'],valid,index,
++        (256,256),(256,256),coverage_domain(source_support,config['coverage_grid']),tuple(sample_ids)).validate()
++
++
++def affine_errors(matrix,valid,controls,mask,gt):
++    prediction=project(matrix.double(),controls.double());truth=project(gt[:,:2].double()[:,None],controls.double())
++    distances=(prediction-truth).norm(dim=-1)
++    records=[]
++    for i in range(len(valid)):
++        errors=[]
++        for h in range(4):
++            finite=bool(torch.isfinite(matrix[i,h]).all())
++            errors.append(float(distances[i,h,mask[i]].square().mean().sqrt()) if bool(valid[i,h]) and finite and mask[i].any() else None)
++        records.append(errors)
++    return records
++
++
++def finite_json(value,path='',nonfinite=None):
++    """Preserve explicit nonfinite paths while making strict JSON writable."""
++    if nonfinite is None:nonfinite=[]
++    if isinstance(value,float) and not math.isfinite(value):
++        nonfinite.append(path);return None
++    if isinstance(value,dict):return {k:finite_json(v,path+'.'+k,nonfinite) for k,v in value.items()}
++    if isinstance(value,list):return [finite_json(v,path+'[%d]'%i,nonfinite) for i,v in enumerate(value)]
++    return value
++
++
++def verified_save(path,state):
++    save_pack(path,state)
++    loaded=torch.load(path,map_location='cpu',weights_only=False)
++    expected=object_digest(state);actual=object_digest(loaded)
++    assert expected==actual,'Checkpoint serialization mismatch'
++    append_json(path.parent/'checkpoint_audit.jsonl',dict(file=path.name,progress=state['progress'],
++        full_state_digest=actual,file_sha256=sha(path),serialization_exact=True,
++        optimizer_state_digest=object_digest(loaded['optimizer']),scheduler=loaded['scheduler'],
++        sampler_state_digest=object_digest(loaded['sampler']),rng_state_digest=object_digest(loaded['rng']),
++        continuation_replay_updates=0,cuda_bitwise_continuation_claim=False))
++
++
++def formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash):
++    return copy.deepcopy(dict(model=model_state(runtime.wrapper),optimizer=optimizer.state_dict(),scheduler=scheduler.state_dict(),
++        scaler=None,amp=False,gradient_accumulation=1,rng=rng_state(runtime.device),progress=progress.state_dict(),sampler=sampler.state_dict(),
++        counts=counts,coverage=coverage,evaluation_state=eval_state,initial_digest=initial_digest,stream_digest=stream_hash,
++        config=runtime.cfg,generator_config=runtime.generator_cfg,sources=runtime.sources,frozen_state_hashes=runtime.frozen_before))
++
++
++def coverage_report(runtime,coverage):
++    rows=runtime.train.records;counts=coverage['samples'];families=coverage['families']
++    return dict(presentations=int(sum(counts)),distinct_samples=int(sum(x>0 for x in counts)),total_samples=len(rows),
++        distinct_families=sum(x>0 for x in families.values()),total_families=len(families),
++        sample_counts={r['sample_id']:int(value) for r,value in zip(rows,counts)},family_counts=families,
++        unvisited_samples=[r['sample_id'] for r,value in zip(rows,counts) if not value],
++        unvisited_families=[name for name,value in families.items() if not value])
++
++
++def evaluate(runtime,output,split,update,with_baseline,gradient_monitor):
++    runtime.phase=('development_' if split=='val' else 'monitor_')+str(update)
++    dataset=runtime.validation if split=='val' else FullSplit([runtime.train.records[i] for i in runtime.monitor_ids],runtime.parent,'train',True)
++    if split!='val':dataset.set_epoch(runtime.cfg['monitor']['epoch'])
++    runtime.wrapper.generator.eval();runtime.wrapper.semantics.eval()
++    dest=output/'evaluation';dest.mkdir(exist_ok=True)
++    name=('development' if split=='val' else 'train_monitor')
++    path=dest/(name+'_%04d.jsonl'%update)
++    if path.exists():raise FileExistsError('Evaluation results already exist: '+str(path))
++    cached={}
++    if update and with_baseline:
++        cached={r['sample_id']:r for r in [json.loads(line) for line in (dest/(name+'_0000.jsonl')).read_text().splitlines()]}
++    for begin in range(0,len(dataset),runtime.cfg['evaluation']['batch_size']):
++        ids=list(range(begin,min(begin+runtime.cfg['evaluation']['batch_size'],len(dataset))))
++        runtime.wrapper.zero_grad(set_to_none=True);runtime.batch(dataset,ids)
++        torch.cuda.reset_peak_memory_stats(runtime.device)
++        torch.cuda.synchronize(runtime.device);tick=time.perf_counter()
++        with torch.set_grad_enabled(gradient_monitor):
++            result,inputs,loss,detail,controls,valid,meta=runtime.run_batch()
++            truth=project(runtime.batches[0]['matrix'][:,:2].double()[:,None],controls.double())[:,0]
++            valid=valid & torch.isfinite(truth).all(-1) & (truth>=0).all(-1) & (truth<=255).all(-1)
++            valid=valid & torch.isfinite(controls).all(-1) & (controls>=0).all(-1) & (controls<=255).all(-1)
++            torch.cuda.synchronize(runtime.device);wall=time.perf_counter()-tick
++            qgrad=branch_gradient_norms(loss,result,runtime.wrapper.generator) if gradient_monitor else None
++            common=common_domain_diagnostics(result,inputs,runtime.batches[0]['matrix'],controls,valid,detail)
++            pairwise=branch_agreement(result,controls,valid)
++        original_errors=None;original_info=None;original_time=None;baseline_valid=None;baseline_finite=None
++        if with_baseline and update==0:
++            m,v,original_info,original_time=runtime.baseline(inputs,meta)
++            original_errors=affine_errors(m,v,controls,valid,runtime.batches[0]['matrix'])
++            baseline_valid=v.tolist();baseline_finite=torch.isfinite(m).all((-1,-2)).tolist()
++        for i,sid in enumerate(meta['sample_ids']):
++            domain_fingerprint=object_digest(dict(controls=controls[i],valid=valid[i],gt=runtime.batches[0]['matrix'][i],
++                source_support=runtime.batches[0]['source_support'][i],target_support=runtime.batches[0]['target_support'][i]))
++            if with_baseline and update:
++                assert cached[sid]['candidate_fingerprint']==meta['candidate_fingerprint']
++                assert cached[sid]['domain_fingerprint']==domain_fingerprint
++            branches=common['rows'][i]['branches']
++            for h,branch in enumerate(branches):
++                branch['hard_affine_finite']=bool(torch.isfinite(result['affine_hard'][i,h]).all())
++                branch['soft_affine_finite']=bool(torch.isfinite(result['affine_soft'][i,h]).all())
++                sv=result['diagnostics']['source_valid'][i]
++                branch['accepted_sources']=int((result['selected_valid'][i,h]&sv).sum())
++                branch['source_count']=int(sv.sum())
++                branch['reject_fraction']=float(((~result['selected_valid'][i,h])&sv).sum()/sv.sum().clamp_min(1))
++                if not branch['hard_affine_finite']:branch['hard_gt']=None
++                if not branch['soft_affine_finite']:branch['soft_gt']=None
++                if not (branch['hard_affine_finite'] and branch['soft_affine_finite']):branch['soft_hard']=None
++            record=dict(sample_id=sid,family_id=runtime.batches[0]['family_id'][i],candidate_method=meta['candidate_methods'][i],
++                update=update,candidate_fingerprint=meta['candidate_fingerprint'],domain_fingerprint=domain_fingerprint,valid_controls=int(valid[i].sum()),
++                branches=branches,winner=int(detail['winner'][i]),selection_branch_weights=detail['selection_branch_weights'][i].tolist(),
++                pairwise=[{k:(value[i] if isinstance(value,list) and k!='branches' else value) for k,value in item.items()} for item in pairwise],
++                query_gradients=qgrad,loss_batch=float(loss.detach()),losses_batch={key:float(detail[key].detach()) for key in ['distillation','auxiliary','initial_selection','final_selection','geometry']},
++                timing=dict(batch_size=len(ids),first_batch_warmup=begin==0,semantic_provider_seconds=runtime.elapsed['semantic_provider'],
++                    generator_seconds=runtime.elapsed['generator'],shared_prepare_and_loss_metric_overhead_seconds=max(0.,wall-sum(runtime.elapsed.values())),
++                    new_hypothesis_seconds=runtime.elapsed['semantic_provider']+runtime.elapsed['generator'],
++                    baseline_seconds=original_time,baseline_cached_at_endpoint=bool(update and with_baseline)),
++                peak_total_cuda_allocated_bytes=torch.cuda.max_memory_allocated(runtime.device))
++            if with_baseline:
++                record['baseline_hard_rmse_px']=original_errors[i] if update==0 else cached[sid]['baseline_hard_rmse_px']
++                record['baseline_info']=original_info[i] if update==0 else cached[sid]['baseline_info']
++                record['baseline_valid']=baseline_valid[i] if update==0 else cached[sid]['baseline_valid']
++                record['baseline_finite']=baseline_finite[i] if update==0 else cached[sid]['baseline_finite']
++            nonfinite=[];record=finite_json(record,nonfinite=nonfinite);record['nonfinite_diagnostic_fields']=nonfinite
++            append_json(path,record)
++        if begin%100==0:print(json.dumps(dict(phase=runtime.phase,pairs_done=begin+len(ids),pairs=len(dataset))),flush=True)
++        del result,inputs,loss,detail,controls,valid
++    runtime.assert_frozen(runtime.wrapper,hashes=True);runtime.wrapper.train()
++    return dict(path=str(path),pairs=len(dataset),sha256=sha(path))
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--config',default='configs/four_branch_formal_20261203.json')
++    parser.add_argument('--resume',action='store_true');parser.add_argument('--source-manifest',default='execution_source.json');args=parser.parse_args()
++    source_manifest=json.loads(Path(args.source_manifest).read_text())
++    for path,digest in source_manifest['files'].items():assert sha(path)==digest,path
++    cfg=json.loads(Path(args.config).read_text());t=cfg['training']
++    if not cfg['training_authorized'] or t['target_actual_updates']!=5000 or t['max_loops']!=7500:raise ValueError('Only locked5000/7500 formal run')
++    output=Path(cfg['output'])
++    if output.exists() and not args.resume:raise FileExistsError('Fresh formal output required')
++    output.mkdir(parents=True,exist_ok=args.resume)
++    progress=SmokeProgress();counts=dict(main_step_hooks=0,amp_overflow_skips=0,other_failures=0,resume_events=0,probe_updates=0)
++    runtime=None;optimizer=None;started=time.perf_counter();stream_hash='0'*64
++    try:
++        runtime=FormalRuntime(cfg);sampler=FullSampler(len(runtime.train),t['batch_size'],t['sampler_seed'])
++        coverage=dict(samples=[0]*len(runtime.train),families={r['family_id']:0 for r in runtime.train.records})
++        optimizer=optimizer_for(runtime.wrapper,t['optimizer'])
++        scheduler=torch.optim.lr_scheduler.LambdaLR(optimizer,lr_lambda=lambda actual_update:1.)
++        eval_state={};initial_digest=object_digest(model_state(runtime.wrapper))
++        initial=None
++        if args.resume:
++            saved=torch.load(output/'last.pt',map_location=runtime.device,weights_only=False)
++            assert saved['config']==cfg and saved['sources']==runtime.sources
++            assert saved['generator_config']==runtime.generator_cfg and saved['frozen_state_hashes']==runtime.frozen_before
++            load_model(runtime.wrapper,saved['model']);optimizer.load_state_dict(saved['optimizer']);scheduler.load_state_dict(saved['scheduler'])
++            progress=SmokeProgress(**saved['progress']);sampler.load_state_dict(saved['sampler']);counts=saved['counts'];counts['resume_events']+=1
++            coverage=saved['coverage'];eval_state=saved['evaluation_state'];initial_digest=saved['initial_digest'];stream_hash=saved['stream_digest']
++            restore_rng(saved['rng'],runtime.device)
++            # Refuse a log tail beyond the saved state; preserve all evidence.
++            for name in ['training.jsonl','schedule.jsonl']:
++                path=output/name;lines=path.read_text().splitlines() if path.exists() else []
++                tail=[line for line in lines if json.loads(line)['loops']>progress.loops]
++                if tail:raise RuntimeError('Log tail after checkpoint: manual consistency audit required; no implicit lost-update replay')
++            initial=torch.load(output/'initial.pt',map_location='cpu',weights_only=False)['model']
++            append_json(output/'resume.jsonl',dict(progress=progress.state_dict(),model_digest=object_digest(model_state(runtime.wrapper)),
++                optimizer_digest=object_digest(optimizer.state_dict()),scheduler=scheduler.state_dict(),sampler_digest=object_digest(sampler.state_dict()),
++                exact_restored=True,cuda_bitwise_continuation_claim=False))
++        else:
++            assert not optimizer.state
++            initial=copy.deepcopy({part:{name:value.detach().cpu().clone() for name,value in state.items()} for part,state in model_state(runtime.wrapper).items()})
++            write_json(output/'execution_source.json',source_manifest)
++            write_json(output/'locked_config.json',cfg);write_json(output/'split_isolation.json',runtime.split_receipt)
++            write_json(output/'locked_manifests.json',runtime.splits)
++            monitor_records=[runtime.train.records[i] for i in runtime.monitor_ids]
++            write_json(output/'monitor_selection.json',dict(indices=runtime.monitor_ids,records=monitor_records,epoch=cfg['monitor']['epoch']))
++            names=[(name,p) for name,p in runtime.wrapper.named_parameters() if p.requires_grad]
++            assert {id(p) for p in optimizer.param_groups[0]['params']}=={id(p) for _,p in names}
++            write_json(output/'initialization_receipt.json',dict(initial_digest=initial_digest,seed=cfg['initialization_seed'],
++                smoke_checkpoint_loaded=False,source_files=runtime.sources,frozen_state_hashes=runtime.frozen_before,
++                frozen_eval={name:not module.training for name,module in runtime.frozen(runtime.wrapper).items()},
++                trainable=[dict(name=name,numel=p.numel(),shape=list(p.shape),source='fresh nn.Module initialization') for name,p in names],
++                trainable_numel=sum(p.numel() for _,p in names),trainable_tensor_count=len(names),
++                optimizer_groups=[dict(names=[name for name,_ in names],**{k:v for k,v in optimizer.param_groups[0].items() if k!='params'})],
++                scheduler=scheduler.state_dict(),scaler=None,amp=False,gradient_accumulation=1,
++                software=dict(torch=torch.__version__,cuda=torch.version.cuda,python=sys.version),execution=cfg['execution']))
++            verified_save(output/'initial.pt',formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++        optimizer.register_step_post_hook(lambda *a:counts.__setitem__('main_step_hooks',counts['main_step_hooks']+1))
++        for split in ['train','val']:
++            key=split+'_0'
++            if key not in eval_state and progress.actual_updates==0:
++                eval_state[key]=evaluate(runtime,output,split,0,True,split=='train')
++                verified_save(output/'last.pt',formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++        while progress.actual_updates<5000 and progress.loops<7500:
++            runtime.phase='train';runtime.wrapper.train();optimizer.zero_grad(set_to_none=True)
++            epoch,ids=sampler.next();runtime.train.set_epoch(epoch);runtime.batch(runtime.train,ids)
++            result,inputs,loss,detail,controls,valid,meta=runtime.run_batch()
++            qgrad=branch_gradient_norms(loss,result,runtime.wrapper.generator)
++            def check():
++                runtime.assert_frozen(runtime.wrapper)
++                assert all(p.grad is None or torch.isfinite(p.grad).all() for p in trainables(runtime.wrapper))
++            step=audited_step(loss,detail,trainables(runtime.wrapper),optimizer,runtime.generator_cfg['loss'],progress,t['optimizer']['gradient_clip'],check)
++            if not step['skipped']:
++                scheduler.step()
++                assert all(torch.isfinite(p).all() for p in trainables(runtime.wrapper))
++            assert progress.actual_updates==counts['main_step_hooks']==scheduler.last_epoch
++            for i in ids:coverage['samples'][i]+=1;coverage['families'][runtime.train.records[i]['family_id']]+=1
++            plans=[runtime.train.transform_record(i)['transform_seed'] for i in ids]
++            schedule=dict(loops=progress.loops,actual_updates=progress.actual_updates,epoch=epoch,indices=ids,sample_ids=meta['sample_ids'],
++                families=runtime.batches[0]['family_id'],transform_seeds=plans,candidate_methods=meta['candidate_methods'],candidate_fingerprint=meta['candidate_fingerprint'])
++            stream_hash=__import__('hashlib').sha256((stream_hash+json.dumps(schedule,sort_keys=True,separators=(',',':'))).encode()).hexdigest()
++            schedule['stream_digest']=stream_hash;append_json(output/'schedule.jsonl',schedule)
++            logs=four_branch_diagnostics(result,detail,qgrad)
++            append_json(output/'training.jsonl',dict(**step,epoch=epoch,loss=float(loss.detach()),
++                components={key:float(detail[key].detach()) for key in ['distillation','auxiliary','initial_selection','final_selection','geometry']},
++                gradient_groups=gradient_groups(runtime.wrapper),query_gradients=qgrad,branches=logs['branches'],
++                wins=detail['win_counts'].tolist(),winner=detail['winner'].tolist(),supervised_queries=detail['supervised_queries'],
++                distillation_samples=detail['distillation_log']['samples'],geometry_assignments=int(detail['branch_assignment'].sum()),
++                lr=optimizer.param_groups[0]['lr'],scheduler_last_epoch=scheduler.last_epoch,step_hooks=counts['main_step_hooks'],stream_digest=stream_hash))
++            runtime.assert_frozen(runtime.wrapper,hashes=progress.actual_updates%t['frozen_hash_every_updates']==0)
++            if progress.loops%t['last_checkpoint_every_loops']==0 or progress.actual_updates==5000:
++                verified_save(output/'last.pt',formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++            if not step['skipped'] and progress.actual_updates%t['checkpoint_every_updates']==0:
++                verified_save(output/('update_%04d.pt'%progress.actual_updates),formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++            if not step['skipped'] and progress.actual_updates in t['monitor_updates'] and progress.actual_updates!=5000:
++                key='train_'+str(progress.actual_updates)
++                if key not in eval_state:eval_state[key]=evaluate(runtime,output,'train',progress.actual_updates,False,True)
++            if progress.loops%50==0:
++                print(json.dumps(dict(phase='train',**progress.state_dict(),epoch=epoch,loss=float(loss.detach()),
++                    wins=detail['win_counts'].tolist(),distinct_samples=sum(v>0 for v in coverage['samples']))),flush=True)
++            del result,inputs,loss,detail,controls,valid
++        runtime.assert_frozen(runtime.wrapper,hashes=True);runtime.assert_sources()
++        write_json(output/'data_coverage.json',coverage_report(runtime,coverage))
++        if progress.actual_updates!=5000:
++            verified_save(output/'last.pt',formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++            write_json(output/'incomplete.json',dict(status='budget_incomplete',progress=progress.state_dict(),counts=counts,reason='7500 loop cap'))
++            return
++        verified_save(output/'endpoint_5000.pt',formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++        for split in ['train','val']:
++            key=split+'_5000'
++            if key not in eval_state:eval_state[key]=evaluate(runtime,output,split,5000,True,split=='train')
++        changes=parameter_changes(runtime.wrapper,initial);write_json(output/'parameter_changes.json',changes)
++        assert all(v>0 for v in changes['queries_row_delta_l2'])
++        runtime.assert_frozen(runtime.wrapper,hashes=True);runtime.assert_sources()
++        for path,digest in source_manifest['files'].items():assert sha(path)==digest,path
++        assert not runtime.denied and all('forbidden' not in name for name in runtime.calls)
++        verified_save(output/'last.pt',formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++        write_json(output/'completion.json',dict(status='complete',progress=progress.state_dict(),counts=counts,
++            scheduler=scheduler.state_dict(),frozen_before=runtime.frozen_before,frozen_after=runtime.frozen_hashes(runtime.wrapper),
++            sources_unchanged=True,eval_state=eval_state,calls=runtime.calls,denied_data_reads=runtime.denied,
++            opened_data_paths=sorted(runtime.opened),validation_only_zero_endpoint=True,sealed_reads=0,
++            stream_digest=stream_hash,seconds_this_invocation=time.perf_counter()-started,
++            extra_optimizer_updates=0,trained_seed_count=1,full_train_split=True,early_stopping_or_selection=False))
++        print(json.dumps(dict(status='complete',**progress.state_dict(),endpoint_evaluations=True)),flush=True)
++    except BaseException as error:
++        counts['other_failures']+=1
++        if runtime is not None and optimizer is not None:
++            try:verified_save(output/'failure_state.pt',formal_pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state,initial_digest,stream_hash))
++            except BaseException:pass
++        write_json(output/'failure.json',dict(error=repr(error),progress=progress.state_dict(),counts=counts,action='stop; no silent correction or continuation'))
++        raise
++
++
++if __name__=='__main__':main()
+diff --git a/sdgm/four_branch_formal_data.py b/sdgm/four_branch_formal_data.py
+new file mode 100644
+index 0000000..186e782
+--- /dev/null
++++ b/sdgm/four_branch_formal_data.py
+@@ -0,0 +1,64 @@
++"""Full frozen train/development readers and resumable sampling, no sealed reads."""
++import copy
++import json
++from pathlib import Path
++
++import cv2
++import torch
++
++from .os_family_data import OSFamilyDataset, _load_native
++from .raw_lineage import sha256_file
++
++
++def read_splits(root,config):
++    root=Path(root);receipt=json.loads((root/'freeze_receipt.json').read_text());splits={};hashes={}
++    for split,label in [('train','train'),('val','development')]:
++        path=root/('native256_'+split+'.jsonl');digest=sha256_file(path)
++        assert digest==receipt['frozen_files'][path.name]==config[label+'_manifest_sha256']
++        rows=[json.loads(line) for line in path.read_text().splitlines()]
++        assert len(rows)==config[label+'_pairs'] and len({r['family_id'] for r in rows})==config[label+'_families']
++        assert all(r['split']==split and r['native_size']==256 for r in rows)
++        assert len({r['sample_id'] for r in rows})==len(rows)
++        splits[split]=rows;hashes[str(path)]=digest
++    overlaps={}
++    for key in ['sample_id','family_id','joint_pixel_sha256']:
++        overlaps[key]=len({r[key] for r in splits['train']}&{r[key] for r in splits['val']})
++    overlaps['paired_paths']=len({(r['optical_path'],r['sar_path']) for r in splits['train']}&{(r['optical_path'],r['sar_path']) for r in splits['val']})
++    assert not any(overlaps.values()),overlaps
++    return splits,dict(manifest_sha256=hashes,overlaps=overlaps,geographic_independence_proven=False)
++
++
++class _LazyArrays:
++    def __init__(self,records):self.records=records
++    def __getitem__(self,index):return _load_native(self.records[index])
++
++
++class FullSplit(OSFamilyDataset):
++    """Reuse the original __getitem__/transform_record; lazy only at raw loading."""
++    def __init__(self,records,parent,split,training):
++        assert split in ['train','val'] and not (split=='val' and training)
++        self.records=copy.deepcopy(records);self.config=copy.deepcopy(parent)
++        self.split=split;self.training=training;self.epoch=0
++        self.arrays=_LazyArrays(self.records)
++        cv2.setNumThreads(1)
++
++
++class FullSampler:
++    def __init__(self,length,batch_size,seed):
++        self.length=length;self.batch_size=batch_size;self.epoch=0;self.cursor=0;self.order=[]
++        self.generator=torch.Generator(device='cpu').manual_seed(seed)
++
++    def next(self):
++        if self.cursor==len(self.order):
++            self.epoch+=1;self.order=torch.randperm(self.length,generator=self.generator).tolist();self.cursor=0
++        ids=self.order[self.cursor:self.cursor+self.batch_size];self.cursor+=len(ids)
++        return self.epoch,ids
++
++    def state_dict(self):
++        return dict(length=self.length,batch_size=self.batch_size,epoch=self.epoch,cursor=self.cursor,
++                    order=list(self.order),generator=self.generator.get_state())
++
++    def load_state_dict(self,state):
++        assert self.length==state['length'] and self.batch_size==state['batch_size']
++        self.epoch=state['epoch'];self.cursor=state['cursor'];self.order=list(state['order'])
++        self.generator.set_state(state['generator'].cpu())
+diff --git a/tests/test_four_branch_formal.py b/tests/test_four_branch_formal.py
+new file mode 100644
+index 0000000..a2b2ea7
+--- /dev/null
++++ b/tests/test_four_branch_formal.py
+@@ -0,0 +1,105 @@
++"""Formal harness contracts; no optimizer updates and no real image reads."""
++import copy
++import hashlib
++import json
++from pathlib import Path
++
++import numpy as np
++import pytest
++import torch
++
++from sdgm.four_branch_formal_data import FullSampler,FullSplit,read_splits
++from sdgm.os_family_data import OSFamilyDataset
++from scripts.train_four_branch_formal import affine_errors,baseline_bank
++from sdgm.deferred_contracts import CandidateBank
++from sdgm.deferred_geometry import coverage_domain,uniform_hypothesis_pool
++
++ROOT=Path(__file__).resolve().parents[1]
++
++
++def test_full_sampler_no_replacement_and_exact_restore_across_epoch():
++    s=FullSampler(7,2,19);seen=[]
++    for _ in range(4):
++        epoch,ids=s.next();assert epoch==1;seen+=ids
++    assert sorted(seen)==list(range(7))
++    state=copy.deepcopy(s.state_dict());restored=FullSampler(7,2,987);restored.load_state_dict(state)
++    for _ in range(12):assert s.next()==restored.next()
++
++
++def test_lazy_reader_reuses_original_preprocessing(monkeypatch):
++    parent=json.loads((ROOT/'configs/os_family_baseline.json').read_text())
++    records=[dict(sample_id='synthetic',family_id='f',split='train')]
++    arrays=np.arange(2*256*256,dtype=np.uint8).reshape(1,2,256,256)
++    calls=[]
++    def load(row):calls.append(row['sample_id']);return arrays[0].copy()
++    monkeypatch.setattr('sdgm.four_branch_formal_data._load_native',load)
++    lazy=FullSplit(records,parent,'train',True);assert not calls
++    original=OSFamilyDataset.__new__(OSFamilyDataset)
++    original.records=copy.deepcopy(records);original.config=parent;original.split='train';original.training=True;original.arrays=arrays
++    for epoch in [1,2]:
++        lazy.set_epoch(epoch);original.set_epoch(epoch)
++        assert lazy.transform_record(0)==original.transform_record(0)
++        for key,value in original[0].items():
++            actual=lazy[0][key]
++            if isinstance(value,torch.Tensor):assert torch.equal(value,actual)
++            else:assert value==actual
++    with pytest.raises(AssertionError):FullSplit(records,parent,'val',True)
++
++
++def test_train_development_reader_ignores_sealed_receipt_entries(tmp_path):
++    receipt={'frozen_files':{'native256_test.jsonl':'not-opened'}};cfg={}
++    for split,label in [('train','train'),('val','development')]:
++        row=dict(sample_id=split,family_id=split,joint_pixel_sha256=split,split=split,native_size=256,optical_path=split+'o',sar_path=split+'s')
++        path=tmp_path/('native256_'+split+'.jsonl');path.write_text(json.dumps(row)+'\n')
++        digest=hashlib.sha256(path.read_bytes()).hexdigest();receipt['frozen_files'][path.name]=digest
++        cfg.update({label+'_manifest_sha256':digest,label+'_pairs':1,label+'_families':1})
++    (tmp_path/'freeze_receipt.json').write_text(json.dumps(receipt))
++    splits,audit=read_splits(tmp_path,cfg)
++    assert set(splits)=={'train','val'} and not any(audit['overlaps'].values())
++    assert not (tmp_path/'native256_test.jsonl').exists()
++
++
++def test_baseline_adapter_exact_original_pool_without_new_ranking():
++    y,x=torch.meshgrid(torch.tensor([35.5,123.5,211.5]),torch.tensor([35.5,123.5,211.5]),indexing='ij')
++    source=torch.stack([x,y],-1).reshape(1,9,2)
++    offsets=torch.tensor([[0.,0.],[8.,0.],[0.,8.],[8.,8.]])
++    xy=source[:,:,None]+offsets
++    inputs=dict(source_xy=source,source_valid=torch.ones(1,9,dtype=torch.bool),candidate_xy=xy,
++        candidate_logits=torch.zeros(1,9,4),candidate_valid=torch.ones(1,9,4,dtype=torch.bool))
++    cfg=json.loads((ROOT/'configs/deferred_refinement_review.json').read_text())
++    nums=json.loads((ROOT/'configs/candidate_relation_disambiguation.json').read_text())['hypotheses']
++    support=torch.ones(1,1,256,256,dtype=torch.bool)
++    actual=baseline_bank(inputs,support,cfg,['synthetic'])
++    ids=((xy[...,1]-3.5)/8).long()*32+((xy[...,0]-3.5)/8).long()
++    expected=CandidateBank(source,inputs['source_valid'],xy,inputs['candidate_logits'],inputs['candidate_valid'],ids,
++        (256,256),(256,256),coverage_domain(support,cfg['coverage_grid']),('synthetic',))
++    a=uniform_hypothesis_pool(actual,cfg,nums,cfg['sampling_context']);b=uniform_hypothesis_pool(expected,cfg,nums,cfg['sampling_context'])
++    assert torch.equal(a.hypothesis_affine_coarse,b.hypothesis_affine_coarse)
++    assert torch.equal(a.hypothesis_id,b.hypothesis_id) and a.diagnostics==b.diagnostics
++
++
++def test_affine_metric_invalid_nonfinite_and_missing_domain_are_unavailable():
++    m=torch.eye(3)[:2].expand(3,4,2,3).clone();v=torch.ones(3,4,dtype=torch.bool)
++    m[0,0,0,2]=2.;m[0,1,0,0]=float('nan');v[0,2]=False
++    controls=torch.tensor([[[1.,1.],[20.,20.]]]).expand(3,-1,-1)
++    mask=torch.ones(3,2,dtype=torch.bool);mask[2]=False
++    result=affine_errors(m,v,controls,mask,torch.eye(3).expand(3,3,3))
++    assert result[0]==[2.,None,None,0.] and result[2]==[None]*4
++    assert result[1]==[0.]*4
++
++
++def test_nonfinite_json_is_explicitly_counted_not_silently_dropped():
++    from scripts.train_four_branch_formal import finite_json
++    fields=[]
++    value=finite_json({'errors':[0.,float('inf'),float('nan')]},nonfinite=fields)
++    assert value=={'errors':[0.,None,None]} and fields==['.errors[1]','.errors[2]']
++    json.dumps(value,allow_nan=False)
++
++
++def test_checkpoint_serialization_audits_sampler_optimizer_schedule_and_rng(tmp_path):
++    from scripts.train_four_branch_formal import verified_save
++    state=dict(model={'x':torch.tensor([1.])},optimizer={'state':{}},scheduler={'last_epoch':0},
++        sampler=FullSampler(7,2,1).state_dict(),rng={'torch':torch.get_rng_state()},progress={'actual_updates':0})
++    verified_save(tmp_path/'initial.pt',state)
++    audit=json.loads((tmp_path/'checkpoint_audit.jsonl').read_text())
++    assert audit['serialization_exact'] and audit['continuation_replay_updates']==0
