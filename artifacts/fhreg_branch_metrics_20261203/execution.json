@@ -1,0 +1,8 @@
+{
+  "commit": "d416f75cfe6017b6e119ae2387e4c7cd7a7e6795",
+  "protocol_sha256": "ae31b680be6d94df7f0305c4003450ed8e943c852fa1acf18af739384c2fdd3f",
+  "sources": {
+    "sdgm/fhreg_metric_recalculation.py": "20d65eaa62beaa48eab5823c05f017ca4fef1975dc5062f6af5394ecb607367b",
+    "scripts/recompute_fhreg_branch_metrics.py": "96cdc110e70c3e150ce6bf3d5a393d4c5e5f20189b818f0a0aa510e6517d4de1"
+  }
+}
