@@ -1,0 +1,9 @@
+{
+  "reason": "initial audit mistook frozen training-label radius3 for an existing diagnostic definition; corrected to explicit user fallback2, not selected from outcomes",
+  "superseded_protocol_sha256": "cc5165ece89d45d1e8f56e7931f33aae2850d153c91cfaa4db9d014136e24627",
+  "superseded_archive": "artifacts/four_branch_prefusion_diagnostics_20261203/logs/superseded_radius_provenance_error.tar.gz",
+  "superseded_archive_sha256": "f7c17900eb46581d8bf4f7ddaf5cb3f11b8982ebb1d19500ad0c1dd95a798767",
+  "previous_statistics_invalid_for_requested_protocol": true,
+  "no_radius_scan": true,
+  "transform_success_rmse_unchanged": 3.0
+}

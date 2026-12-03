@@ -1,0 +1,16 @@
+{
+  "base_commit": "fdbb7a82295b3f247a4d22865e7533de77208326",
+  "new_diagnostic_code_only": true,
+  "model_math_changed": false,
+  "candidate_locator_backend_files_changed": false,
+  "config_files_changed": false,
+  "code_files": {
+    "scripts/audit_four_branch_prefusion.py": "21a4df837e66e2cbc1ed3a41505fd98525c48988497657be6c8803c2d26d3ad1",
+    "scripts/diagnose_four_branch_prefusion.py": "a48a050bf90760bdd72910e5621fd4658c380eaab6149539b7605d1b2982328b",
+    "scripts/report_four_branch_prefusion.py": "5b1349811cdab027c79628033bb1be12c031132bd9380f180134a5d0134a993c",
+    "scripts/verify_four_branch_prefusion.py": "9b79acc90d26abdc7a4cc29a462fc14519b343d2f2055caad0eeb46c2fe84a19",
+    "sdgm/prefusion_diagnostics.py": "e4593916812ca382a48b6b834ef26c8eaacc7d81c2500a78c66c027f8b9f3a49",
+    "tests/test_prefusion_diagnostics.py": "a236d6b7a49bffb4c3f9d738e607d94dc1e36506528757270616b49dcd799171"
+  },
+  "final_calculation_commit": "a72fe26881decce623eb607a83174c92252ba67a"
+}

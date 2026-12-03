@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "pairs": 952,
+  "source_groups": 238,
+  "independent_python_set_crosscheck": true,
+  "historical_valid_backend_inlier_residual_crosscheck_slots": 3803,
+  "invalid_backend_slots_masks_checked_against_historical_records_in_preflight": 5,
+  "model_forwards": 0,
+  "fitting_calls": 0,
+  "updates": 0
+}

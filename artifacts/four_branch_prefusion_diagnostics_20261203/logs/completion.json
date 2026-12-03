@@ -1,0 +1,30 @@
+{
+  "status": "completed_and_stopped",
+  "execution_commit": "a72fe26881decce623eb607a83174c92252ba67a",
+  "protocol_sha256": "421da32f30b977a7468b58dd042ca2c140601224e00bc1a2ae181850d9d16bdb",
+  "point_radius_px": 2,
+  "transform_rmse_success_px": 3,
+  "commands": [
+    ".venv/bin/python -m unittest tests.test_prefusion_diagnostics -v",
+    ".venv/bin/python -u -m scripts.diagnose_four_branch_prefusion --protocol artifacts/four_branch_prefusion_diagnostics_20261203/protocol.json --output /tmp/four_branch_prefusion_finalLF_20261203",
+    ".venv/bin/python -u -m scripts.diagnose_four_branch_prefusion --protocol artifacts/four_branch_prefusion_diagnostics_20261203/protocol.json --output /tmp/four_branch_prefusion_finalLF_repeat_20261203",
+    ".venv/bin/python -m scripts.verify_four_branch_prefusion",
+    ".venv/bin/python -m scripts.report_four_branch_prefusion"
+  ],
+  "tests_passed": 13,
+  "independent_pairs_checked": 952,
+  "repeat_identical_files": 956,
+  "model_forward_calls": 0,
+  "optimizer_objects": 0,
+  "optimizer_updates": 0,
+  "fitting_calls": 0,
+  "fusion_calls": 0,
+  "accessed_data": "only historical development result arrays and native256_val metadata; no images/weights/sealed data",
+  "stopped_after_delivery": true,
+  "limitations": [
+    "coarse reference is replayed matrix, not missing historical original",
+    "one full native-support mask recovered through exact archived digest using float32-matrix warp; root numerical-platform reason not established",
+    "initial3px diagnostic-label provenance mistake archived and invalidated; official protocol2px fixed before final calculation"
+  ],
+  "export_promotion": "Copied final LF-only export to delivery root; all numerical results and per-point files exact against previously audited2px run."
+}

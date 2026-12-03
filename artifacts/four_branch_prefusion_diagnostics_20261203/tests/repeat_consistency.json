@@ -1,0 +1,3833 @@
+{
+  "passed": true,
+  "exact_byte_match_files": 956,
+  "same_seed": 2026112904,
+  "point_radius_px": 2,
+  "no_forward": true,
+  "files": [
+    {
+      "file": "per_pair.jsonl",
+      "equal": true
+    },
+    {
+      "file": "summary.csv",
+      "equal": true
+    },
+    {
+      "file": "summary.json",
+      "equal": true
+    },
+    {
+      "file": "bootstrap_group_draws.npy",
+      "equal": true
+    },
+    {
+      "file": "points/0000.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0001.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0002.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0003.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0004.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0005.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0006.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0007.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0008.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0009.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0010.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0011.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0012.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0013.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0014.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0015.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0016.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0017.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0018.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0019.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0020.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0021.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0022.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0023.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0024.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0025.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0026.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0027.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0028.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0029.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0030.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0031.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0032.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0033.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0034.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0035.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0036.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0037.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0038.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0039.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0040.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0041.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0042.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0043.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0044.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0045.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0046.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0047.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0048.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0049.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0050.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0051.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0052.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0053.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0054.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0055.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0056.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0057.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0058.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0059.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0060.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0061.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0062.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0063.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0064.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0065.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0066.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0067.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0068.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0069.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0070.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0071.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0072.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0073.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0074.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0075.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0076.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0077.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0078.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0079.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0080.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0081.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0082.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0083.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0084.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0085.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0086.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0087.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0088.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0089.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0090.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0091.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0092.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0093.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0094.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0095.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0096.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0097.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0098.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0099.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0100.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0101.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0102.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0103.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0104.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0105.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0106.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0107.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0108.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0109.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0110.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0111.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0112.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0113.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0114.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0115.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0116.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0117.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0118.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0119.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0120.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0121.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0122.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0123.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0124.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0125.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0126.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0127.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0128.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0129.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0130.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0131.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0132.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0133.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0134.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0135.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0136.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0137.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0138.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0139.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0140.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0141.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0142.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0143.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0144.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0145.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0146.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0147.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0148.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0149.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0150.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0151.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0152.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0153.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0154.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0155.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0156.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0157.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0158.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0159.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0160.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0161.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0162.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0163.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0164.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0165.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0166.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0167.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0168.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0169.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0170.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0171.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0172.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0173.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0174.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0175.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0176.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0177.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0178.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0179.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0180.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0181.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0182.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0183.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0184.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0185.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0186.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0187.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0188.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0189.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0190.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0191.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0192.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0193.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0194.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0195.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0196.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0197.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0198.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0199.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0200.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0201.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0202.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0203.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0204.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0205.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0206.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0207.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0208.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0209.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0210.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0211.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0212.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0213.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0214.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0215.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0216.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0217.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0218.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0219.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0220.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0221.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0222.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0223.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0224.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0225.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0226.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0227.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0228.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0229.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0230.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0231.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0232.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0233.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0234.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0235.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0236.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0237.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0238.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0239.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0240.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0241.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0242.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0243.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0244.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0245.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0246.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0247.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0248.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0249.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0250.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0251.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0252.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0253.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0254.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0255.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0256.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0257.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0258.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0259.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0260.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0261.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0262.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0263.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0264.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0265.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0266.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0267.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0268.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0269.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0270.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0271.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0272.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0273.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0274.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0275.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0276.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0277.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0278.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0279.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0280.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0281.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0282.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0283.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0284.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0285.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0286.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0287.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0288.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0289.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0290.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0291.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0292.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0293.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0294.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0295.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0296.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0297.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0298.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0299.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0300.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0301.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0302.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0303.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0304.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0305.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0306.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0307.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0308.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0309.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0310.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0311.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0312.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0313.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0314.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0315.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0316.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0317.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0318.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0319.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0320.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0321.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0322.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0323.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0324.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0325.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0326.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0327.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0328.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0329.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0330.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0331.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0332.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0333.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0334.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0335.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0336.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0337.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0338.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0339.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0340.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0341.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0342.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0343.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0344.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0345.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0346.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0347.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0348.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0349.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0350.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0351.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0352.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0353.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0354.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0355.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0356.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0357.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0358.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0359.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0360.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0361.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0362.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0363.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0364.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0365.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0366.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0367.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0368.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0369.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0370.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0371.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0372.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0373.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0374.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0375.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0376.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0377.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0378.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0379.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0380.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0381.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0382.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0383.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0384.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0385.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0386.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0387.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0388.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0389.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0390.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0391.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0392.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0393.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0394.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0395.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0396.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0397.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0398.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0399.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0400.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0401.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0402.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0403.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0404.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0405.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0406.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0407.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0408.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0409.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0410.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0411.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0412.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0413.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0414.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0415.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0416.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0417.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0418.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0419.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0420.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0421.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0422.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0423.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0424.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0425.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0426.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0427.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0428.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0429.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0430.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0431.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0432.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0433.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0434.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0435.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0436.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0437.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0438.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0439.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0440.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0441.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0442.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0443.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0444.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0445.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0446.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0447.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0448.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0449.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0450.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0451.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0452.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0453.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0454.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0455.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0456.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0457.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0458.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0459.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0460.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0461.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0462.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0463.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0464.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0465.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0466.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0467.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0468.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0469.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0470.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0471.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0472.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0473.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0474.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0475.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0476.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0477.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0478.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0479.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0480.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0481.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0482.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0483.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0484.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0485.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0486.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0487.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0488.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0489.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0490.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0491.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0492.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0493.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0494.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0495.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0496.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0497.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0498.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0499.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0500.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0501.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0502.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0503.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0504.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0505.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0506.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0507.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0508.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0509.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0510.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0511.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0512.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0513.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0514.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0515.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0516.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0517.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0518.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0519.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0520.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0521.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0522.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0523.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0524.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0525.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0526.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0527.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0528.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0529.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0530.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0531.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0532.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0533.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0534.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0535.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0536.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0537.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0538.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0539.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0540.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0541.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0542.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0543.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0544.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0545.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0546.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0547.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0548.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0549.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0550.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0551.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0552.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0553.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0554.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0555.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0556.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0557.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0558.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0559.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0560.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0561.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0562.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0563.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0564.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0565.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0566.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0567.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0568.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0569.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0570.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0571.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0572.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0573.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0574.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0575.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0576.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0577.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0578.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0579.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0580.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0581.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0582.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0583.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0584.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0585.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0586.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0587.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0588.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0589.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0590.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0591.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0592.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0593.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0594.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0595.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0596.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0597.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0598.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0599.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0600.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0601.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0602.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0603.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0604.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0605.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0606.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0607.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0608.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0609.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0610.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0611.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0612.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0613.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0614.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0615.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0616.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0617.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0618.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0619.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0620.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0621.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0622.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0623.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0624.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0625.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0626.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0627.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0628.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0629.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0630.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0631.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0632.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0633.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0634.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0635.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0636.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0637.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0638.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0639.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0640.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0641.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0642.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0643.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0644.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0645.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0646.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0647.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0648.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0649.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0650.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0651.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0652.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0653.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0654.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0655.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0656.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0657.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0658.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0659.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0660.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0661.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0662.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0663.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0664.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0665.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0666.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0667.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0668.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0669.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0670.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0671.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0672.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0673.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0674.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0675.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0676.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0677.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0678.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0679.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0680.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0681.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0682.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0683.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0684.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0685.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0686.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0687.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0688.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0689.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0690.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0691.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0692.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0693.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0694.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0695.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0696.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0697.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0698.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0699.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0700.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0701.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0702.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0703.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0704.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0705.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0706.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0707.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0708.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0709.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0710.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0711.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0712.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0713.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0714.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0715.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0716.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0717.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0718.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0719.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0720.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0721.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0722.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0723.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0724.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0725.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0726.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0727.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0728.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0729.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0730.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0731.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0732.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0733.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0734.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0735.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0736.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0737.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0738.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0739.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0740.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0741.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0742.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0743.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0744.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0745.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0746.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0747.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0748.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0749.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0750.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0751.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0752.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0753.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0754.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0755.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0756.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0757.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0758.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0759.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0760.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0761.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0762.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0763.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0764.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0765.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0766.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0767.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0768.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0769.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0770.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0771.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0772.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0773.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0774.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0775.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0776.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0777.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0778.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0779.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0780.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0781.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0782.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0783.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0784.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0785.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0786.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0787.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0788.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0789.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0790.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0791.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0792.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0793.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0794.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0795.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0796.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0797.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0798.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0799.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0800.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0801.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0802.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0803.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0804.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0805.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0806.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0807.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0808.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0809.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0810.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0811.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0812.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0813.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0814.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0815.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0816.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0817.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0818.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0819.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0820.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0821.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0822.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0823.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0824.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0825.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0826.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0827.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0828.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0829.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0830.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0831.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0832.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0833.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0834.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0835.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0836.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0837.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0838.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0839.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0840.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0841.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0842.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0843.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0844.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0845.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0846.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0847.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0848.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0849.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0850.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0851.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0852.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0853.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0854.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0855.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0856.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0857.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0858.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0859.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0860.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0861.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0862.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0863.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0864.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0865.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0866.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0867.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0868.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0869.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0870.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0871.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0872.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0873.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0874.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0875.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0876.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0877.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0878.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0879.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0880.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0881.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0882.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0883.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0884.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0885.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0886.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0887.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0888.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0889.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0890.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0891.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0892.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0893.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0894.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0895.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0896.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0897.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0898.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0899.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0900.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0901.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0902.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0903.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0904.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0905.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0906.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0907.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0908.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0909.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0910.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0911.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0912.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0913.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0914.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0915.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0916.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0917.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0918.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0919.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0920.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0921.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0922.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0923.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0924.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0925.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0926.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0927.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0928.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0929.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0930.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0931.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0932.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0933.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0934.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0935.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0936.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0937.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0938.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0939.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0940.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0941.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0942.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0943.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0944.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0945.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0946.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0947.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0948.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0949.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0950.npz",
+      "equal": true
+    },
+    {
+      "file": "points/0951.npz",
+      "equal": true
+    }
+  ]
+}
