@@ -1,0 +1,13 @@
+test_clipped_SR_is_not_registration_accuracy (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_clipped_SR_is_not_registration_accuracy) ... ok
+test_empty_failure_preserves_image_denominator (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_empty_failure_preserves_image_denominator) ... ok
+test_homogeneous_division (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_homogeneous_division) ... ok
+test_less_than_three_correct_keeps_NCM (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_less_than_three_correct_keeps_NCM) ... ok
+test_pooled_point_rmse_not_macro_pair_rmse (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_pooled_point_rmse_not_macro_pair_rmse) ... ok
+test_recall_initial_correct_denominator_vs_all_initial (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_recall_initial_correct_denominator_vs_all_initial) ... ok
+test_strict_three_and_target_dedup (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_strict_three_and_target_dedup) ... ok
+test_unmodified_official_FSC_repeat (tests.test_fhreg_metric_recalculation.MetricRulesTest.test_unmodified_official_FSC_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.214s
+
+OK
