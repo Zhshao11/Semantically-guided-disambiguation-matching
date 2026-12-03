@@ -1,0 +1,51 @@
+..F...............F......                                                [100%]
+=================================== FAILURES ===================================
+_____ test_real_candidate_functions_and_schedule_match_old_single_top1[A] ______
+
+method = 'A'
+
+    @pytest.mark.parametrize('method',['A','R'])
+    def test_real_candidate_functions_and_schedule_match_old_single_top1(method):
+        from sdgm.coarse import StructuralRetriever
+        from sdgm.matching_foundation import generate_candidates
+        from sdgm.relation_foundation import frozen_relation_inputs
+        from sdgm.structure_region_routing import StructuralRegionRouter
+        model=StructuralRetriever(.1,image_hw=(256,256)).requires_grad_(False).eval()
+        router=StructuralRegionRouter(**json.loads(Path('configs/structure_region_routing.json').read_text())['module']).requires_grad_(False).eval()
+        pyramid=dict(optical8=torch.randn(1,128,32,32),sar8=torch.randn(1,128,32,32),scores=torch.randn(1,144,1024))
+        support=torch.ones(1,1,256,256,dtype=torch.bool);support[:,:,:12,:20]=False
+        before=object_digest(dict(model=model.state_dict(),router=router.state_dict()))
+        expected=generate_candidates(model,None,pyramid,None,support,support,method,region_router=router)
+        full,_=frozen_relation_inputs(model,None,pyramid,None,support,support,method,['synthetic'],{},router)
+        result,_=original_four_inputs(full);one,chosen=top_one_inputs(full)
+        for field,original in [('candidate_xy','pixel_xy'),('candidate_logits','scores'),('candidate_valid','valid')]:
+            torch.testing.assert_close(result[field],expected[original],atol=0,rtol=0)
+        ids=native_grid_identity(result)['candidate_ids']
+        torch.testing.assert_close(ids,torch.where(result['candidate_valid']&result['source_valid'][...,None],expected['indices'],-1),atol=0,rtol=0)
+        for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
+            index=chosen[...,None]
+            while index.ndim<full[key].ndim:index=index[...,None]
+>           torch.testing.assert_close(one[key],full[key].gather(2,index.expand(*chosen.shape,1,*full[key].shape[3:])),atol=0,rtol=0)
+E           AssertionError: Tensor-likes are not equal!
+E           
+E           Mismatched elements: 1 / 144 (0.7%)
+E           Greatest absolute difference: 1 at index (0, 0, 0)
+E           Greatest relative difference: 1.0 at index (0, 0, 0)
+
+tests/test_cardinality_4x1.py:91: AssertionError
+________ test_paired_summary_keeps_pair_domain_and_success_denominators ________
+
+    def test_paired_summary_keeps_pair_domain_and_success_denominators():
+        from scripts.summarize_cardinality_4x1 import paired_summary
+        old=[dict(sample_id=str(i),source_group_id='g'+str(i//2),domain_fingerprint=str(i),coarse_success=i<2,final_success=i<2) for i in range(4)]
+        new=copy.deepcopy(old);new[0]['final_success']=False;new[3]['final_success']=True
+        result=paired_summary(old,new)
+>       assert result['final']['added']==1 and result['final']['lost']==1
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'added'
+
+tests/test_cardinality_4x1.py:255: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_cardinality_4x1.py::test_real_candidate_functions_and_schedule_match_old_single_top1[A]
+FAILED tests/test_cardinality_4x1.py::test_paired_summary_keeps_pair_domain_and_success_denominators
+2 failed, 23 passed in 1.82s

@@ -16,6 +16,7 @@ from scripts.evaluate_four_branch_localization import evaluation_domain
 from sdgm.affine_hypothesis_pool import stable_seed
 from sdgm.cardinality_ablation import CardinalityAffine,top_one_inputs
 from sdgm.cardinality_ablation_loss import cardinality_loss
+from sdgm.cardinality_control import refine_and_fit_single
 from sdgm.coarse import supervision_geometry,sample_support
 from sdgm.deferred_contracts import FeatureGeometry
 from sdgm.four_branch_evaluation import branch_gradient_norms
@@ -34,9 +35,7 @@ class Runtime(FormalRuntime):
         self.foundation=json.loads(Path(cfg['foundation_config']).read_text())
         self.cfg=cfg;self.generator_cfg=json.loads(Path(cfg['generator_config']).read_text())
         zero_path=cfg['ablation']['zero_initialization_path'];assert sha(zero_path)==cfg['ablation']['zero_initialization_sha256']
-        zero=torch.load(zero_path,map_location='cpu',weights_only=False)
-        assert zero['progress']['actual_updates']==0 and not zero['optimizer']['state']
-        assert zero['config']==parent
+        zero=self.initial_reference(cfg,parent)
         state=copy.deepcopy(zero['model']['generator'])
         state['queries']=state['queries'][:1].clone();state['fixed_preferences']=state['fixed_preferences'][:1].clone()
         self.wrapper.generator=CardinalityAffine(self.generator_cfg).to(self.device)
@@ -54,6 +53,15 @@ class Runtime(FormalRuntime):
                 assert torch.equal(value.cpu(),target.cpu()),(part,name)
         restore_rng(zero['rng'],self.device);self.assert_frozen(self.wrapper,hashes=True)
 
+    def initial_reference(self,cfg,parent):
+        zero=torch.load(cfg['ablation']['zero_initialization_path'],map_location='cpu',weights_only=False)
+        assert zero['progress']['actual_updates']==0 and not zero['optimizer']['state']
+        assert zero['config']==parent
+        return zero
+
+    def candidate_view(self,full):
+        return top_one_inputs(full)
+
     def frozen(self,wrapper):
         result=super().frozen(wrapper)
         if hasattr(self,'legacy_eval'):result['mature_legacy_eval']=self.legacy_eval
@@ -69,9 +77,9 @@ class Runtime(FormalRuntime):
         for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
             full[key]=torch.where(choose.reshape(len(choose),*([1]*(a[key].ndim-1))),a[key],r[key])
         keys=['source_xy','candidate_xy','candidate_logits','source_valid','candidate_valid']
-        full_fp=object_digest({k:full[k] for k in keys});one,ids=top_one_inputs(full)
+        full_fp=object_digest({k:full[k] for k in keys});one,ids=self.candidate_view(full)
         meta=dict(sample_ids=batch['id'],candidate_methods=['A' if v else 'R' for v in choose.tolist()],full_candidate_fingerprint=full_fp,
-            candidate_fingerprint=object_digest({k:one[k] for k in keys}),original_top1_indices=ids.tolist())
+            candidate_fingerprint=object_digest({k:one[k] for k in keys}),original_top1_indices=None if ids is None else ids.tolist())
         return one,meta
 
     def run_batch(self):
@@ -124,13 +132,13 @@ def evaluate(runtime,out,split,update,fine=False):
             coarse=result['affine_hard'][i,0].cpu().numpy();cv=bool(result['hard_valid'][i,0]);localized=None;final=None;selected=None;inliers=None;fine_seconds=0.
             if fine and cv:
                 start_fine=time.perf_counter()
-                centers=torch.einsum('ij,nj->ni',result['affine_hard'][i,0,:,:2],x['source_xy'][i])+result['affine_hard'][i,0,:,2]
-                active=result['selected_valid'][i,0]&x['source_valid'][i]
-                localized=refine_one_branch(runtime.legacy_eval,{k:v[i:i+1] for k,v in maps.items()},x['source_xy'][i:i+1],centers,active,batch['source_support'][i:i+1],batch['target_support'][i:i+1],runtime.foundation['refiner']['chunk_queries'])
-                selected,final,inliers=filter_and_fit(x['source_xy'][i].cpu().numpy(),localized['refined'],localized['valid'],localized['probability'],coarse,runtime.foundation)
+                refined=refine_and_fit_single(runtime.legacy_eval,{k:v[i:i+1] for k,v in maps.items()},
+                    x['source_xy'][i:i+1],result['affine_hard'][i,0],cv,result['selected_valid'][i,0],
+                    x['source_valid'][i:i+1],batch['source_support'][i:i+1],batch['target_support'][i:i+1],runtime.foundation)
+                localized,selected,final,inliers=[refined[k] for k in ['localized','selected','final','inliers']]
                 torch.cuda.synchronize(runtime.device);fine_seconds=time.perf_counter()-start_fine
             records.append(dict(sample_id=sid,source_group_id=batch['family_id'][i],update=update,coarse_transform=coarse.tolist(),coarse_valid=cv,
-                single_candidate=True,single_hypothesis=True,candidate_method=meta['candidate_methods'][i],full_candidate_fingerprint=meta['full_candidate_fingerprint'],candidate_fingerprint=meta['candidate_fingerprint'],original_top1_indices=meta['original_top1_indices'][i],
+                single_candidate=x['candidate_xy'].shape[2]==1,single_hypothesis=True,candidate_method=meta['candidate_methods'][i],full_candidate_fingerprint=meta['full_candidate_fingerprint'],candidate_fingerprint=meta['candidate_fingerprint'],original_top1_indices=None if meta['original_top1_indices'] is None else meta['original_top1_indices'][i],
                 reject_fraction=float((~result['selected_valid'][i,0]&x['source_valid'][i]).sum()/x['source_valid'][i].sum().clamp_min(1)),
                 selected_sources=int(result['selected_valid'][i,0].sum()),soft_valid=bool(result['soft_valid'][i,0]),
                 final_transform=np.asarray(final['matrix'])[:2].tolist() if final and final['valid'] else np.zeros((2,3)).tolist(),
@@ -139,6 +147,9 @@ def evaluate(runtime,out,split,update,fine=False):
                 timing=dict(coarse_batch_seconds=coarse_seconds,local_projection_batch_seconds=projection_seconds,batch_size=len(batch['id']),local_and_fit_seconds=fine_seconds,full_inference_seconds_per_pair_amortized=(coarse_seconds+projection_seconds)/len(batch['id'])+fine_seconds)))
             if fine:
                 arrays=dict(source_xy=x['source_xy'][i].cpu().numpy(),candidate_xy=x['candidate_xy'][i].cpu().numpy(),candidate_valid=x['candidate_valid'][i].cpu().numpy(),selected_valid=result['selected_valid'][i,0].cpu().numpy(),coarse_transform=coarse)
+                if x['candidate_xy'].shape[2]==4:
+                    arrays.update(source_ids=np.asarray(meta['source_ids'][i]),candidate_ids=np.asarray(meta['candidate_ids'][i]),
+                                  selected_candidate=result['selected_candidate'][i,0].cpu().numpy())
                 if localized:
                     arrays.update({'local_'+k:v for k,v in localized.items()});arrays['fit_accepted']=selected['accepted'];arrays['backend_inliers']=inliers
                 filename='arrays/'+name+'_%04d.npz'%(begin+i);np.savez_compressed(directory/filename,**arrays)
@@ -168,16 +179,18 @@ def pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state
     return copy.deepcopy(dict(model=model_state(runtime.wrapper),optimizer=optimizer.state_dict(),scheduler=scheduler.state_dict(),rng=rng_state(runtime.device),progress=progress.state_dict(),sampler=sampler.state_dict(),counts=counts,coverage=coverage,evaluation_state=eval_state,config=runtime.cfg,generator_config=runtime.generator_cfg,sources=runtime.sources,frozen_state_hashes=runtime.frozen_before,amp=False,scaler=None,gradient_accumulation=1))
 
 
-def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--config',default='configs/cardinality_1x1_20261203.json');p.add_argument('--source-manifest',default='execution_source.json');args=p.parse_args()
-    cfg=json.loads(Path(args.config).read_text());source=json.loads(Path(args.source_manifest).read_text())
+def run_training(cfg,source,*,runtime_type=Runtime):
+    if not cfg.get('training_authorized',False):
+        raise PermissionError('Training is not authorized in this configuration; preparation only')
+    if 'development_evaluation_authorized' in cfg and not cfg['development_evaluation_authorized']:
+        raise PermissionError('This runner includes zero/endpoint development evaluation; that authorization is also required')
     for path,value in source['files'].items():assert sha(path)==value,path
     assert cfg['training']['target_actual_updates']==5000 and cfg['training']['max_loops']==7500
     out=Path(cfg['output']);assert not out.exists();out.mkdir(parents=True)
     runtime=None;optimizer=None;progress=SmokeProgress();counts=dict(main_step_hooks=0,amp_overflow_skips=0,other_failures=0,replay_updates=0,probe_updates=0)
     start=time.perf_counter()
     try:
-        runtime=Runtime(cfg);sampler=FullSampler(len(runtime.train),2,cfg['training']['sampler_seed'])
+        runtime=runtime_type(cfg);sampler=FullSampler(len(runtime.train),2,cfg['training']['sampler_seed'])
         optimizer=optimizer_for(runtime.wrapper,cfg['training']['optimizer']);scheduler=torch.optim.lr_scheduler.LambdaLR(optimizer,lambda step:1.)
         optimizer.register_step_post_hook(lambda *a:counts.__setitem__('main_step_hooks',counts['main_step_hooks']+1))
         coverage=dict(samples=[0]*len(runtime.train),families={r['family_id']:0 for r in runtime.train.records});eval_state={}
@@ -198,7 +211,8 @@ def main():
             assert progress.actual_updates==counts['main_step_hooks']==scheduler.last_epoch
             assert all(torch.isfinite(p).all() for p in trainables(runtime.wrapper))
             for i in ids:coverage['samples'][i]+=1;coverage['families'][runtime.train.records[i]['family_id']]+=1
-            append_json(out/'schedule.jsonl',dict(loops=progress.loops,actual_updates=progress.actual_updates,epoch=epoch,indices=ids,sample_ids=meta['sample_ids'],candidate_methods=meta['candidate_methods'],candidate_fingerprint=meta['candidate_fingerprint'],full_candidate_fingerprint=meta['full_candidate_fingerprint'],original_top1_indices=meta['original_top1_indices']))
+            identity_meta={key:meta[key] for key in ['source_ids','candidate_ids'] if key in meta}
+            append_json(out/'schedule.jsonl',dict(loops=progress.loops,actual_updates=progress.actual_updates,epoch=epoch,indices=ids,sample_ids=meta['sample_ids'],candidate_methods=meta['candidate_methods'],candidate_fingerprint=meta['candidate_fingerprint'],full_candidate_fingerprint=meta['full_candidate_fingerprint'],original_top1_indices=meta['original_top1_indices'],**identity_meta))
             append_json(out/'training.jsonl',dict(**step,loss=float(loss.detach()),components={k:float(detail[k].detach()) for k in ['distillation','auxiliary','initial_selection','final_selection','geometry']},query_gradients=query,gradient_groups=gradient_groups(runtime.wrapper),supervised_queries=detail['supervised_queries'],distillation_samples=detail['distillation_log']['samples'],geometry_assignments=int(detail['branch_assignment'].sum()),all_soft_invalid=int(detail['all_soft_invalid'].sum()),reject_fraction=float((~result['selected_valid']&x['source_valid'][:,None]).float().sum()/x['source_valid'].sum().clamp_min(1)),lr=optimizer.param_groups[0]['lr'],scheduler_last_epoch=scheduler.last_epoch,step_hooks=counts['main_step_hooks']))
             runtime.assert_frozen(runtime.wrapper,hashes=progress.actual_updates%100==0)
             if progress.loops%100==0 or progress.actual_updates==5000:verified_save(out/'last.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
@@ -214,7 +228,7 @@ def main():
         write_json(out/'parameter_changes.json',changes);runtime.assert_frozen(runtime.wrapper,hashes=True);runtime.assert_sources()
         for path,value in source['files'].items():assert sha(path)==value,path
         verified_save(out/'last.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
-        write_json(out/'completion.json',dict(status='complete_and_stopped',progress=progress.state_dict(),counts=counts,scheduler=scheduler.state_dict(),frozen_before=runtime.frozen_before,frozen_after=runtime.frozen_hashes(runtime.wrapper),sources_unchanged=True,evaluation=eval_state,opened_data_paths=sorted(runtime.opened),denied=runtime.denied,sealed_reads=0,query_delta_l2=changes['queries_row_delta_l2'],seconds=time.perf_counter()-start,joint_ablation=True,independent_training=True,no_trained_state_reused=True))
+        write_json(out/'completion.json',dict(status='complete_and_stopped',progress=progress.state_dict(),counts=counts,scheduler=scheduler.state_dict(),frozen_before=runtime.frozen_before,frozen_after=runtime.frozen_hashes(runtime.wrapper),sources_unchanged=True,evaluation=eval_state,opened_data_paths=sorted(runtime.opened),denied=runtime.denied,sealed_reads=0,query_delta_l2=changes['queries_row_delta_l2'],seconds=time.perf_counter()-start,joint_ablation=cfg['ablation']['joint_ablation_only'],independent_training=True,no_trained_state_reused=True))
         print(json.dumps(dict(status='complete_and_stopped',**progress.state_dict())),flush=True)
     except BaseException as e:
         counts['other_failures']+=1
@@ -223,6 +237,11 @@ def main():
             except BaseException:pass
         write_json(out/'failure.json',dict(error=repr(e),progress=progress.state_dict(),counts=counts,action='stop, no silent continuation'))
         raise
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--config',default='configs/cardinality_1x1_20261203.json');p.add_argument('--source-manifest',default='execution_source.json');args=p.parse_args()
+    run_training(json.loads(Path(args.config).read_text()),json.loads(Path(args.source_manifest).read_text()))
 
 
 if __name__=='__main__':main()

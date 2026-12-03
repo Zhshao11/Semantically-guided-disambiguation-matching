@@ -1,0 +1,93 @@
+{
+  "stage": "prepared_cardinality_K4_H1",
+  "training_authorized": false,
+  "module": {
+    "source_dim": 128,
+    "candidate_dim": 128,
+    "projection_dim": 32,
+    "hidden_dim": 128,
+    "neighbors": 8,
+    "layers": 2,
+    "source_chunk": 32,
+    "max_sources": 256,
+    "max_batch": 16,
+    "logit_scale": 10.0,
+    "preference_strength": 1.0,
+    "learnable_preferences": false,
+    "preferences": [
+      [
+        0.6,
+        0.1,
+        0.3
+      ]
+    ],
+    "residual_scale_px": 8.0,
+    "feedback_detach_affine": true,
+    "control_grid": [
+      17,
+      17
+    ],
+    "candidate_count": 4,
+    "hypothesis_count": 1
+  },
+  "semantics": {
+    "enabled": true,
+    "dimension": 384,
+    "sar_structure_dim": 128,
+    "optical_input_range": "minus_one_to_one",
+    "adapter_hidden": 128,
+    "context_radii_px": [
+      8.0,
+      16.0
+    ],
+    "teacher": {
+      "architecture": "dinov2_vits14",
+      "source_directory": "external/semantic_teacher_v1/dinov2",
+      "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+      "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+      "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "input_hw": [
+        252,
+        252
+      ],
+      "patch_size": 14
+    }
+  },
+  "fit": {
+    "min_unique_sources": 4,
+    "min_source_weight": 0.01,
+    "min_total_weight": 1.0,
+    "min_effective_sources": 4.0,
+    "rank_relative_tolerance": 1e-08,
+    "max_design_condition": 10000.0,
+    "min_source_coverage": 0.01,
+    "min_target_coverage": 0.01,
+    "min_linear_singular": 1e-06,
+    "max_linear_condition": 1000000.0
+  },
+  "loss": {
+    "selection_epsilon": 0.1,
+    "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
+    "positive_radius_px": 8.0,
+    "negative_radius_px": 12.0,
+    "negative_radius_status": "proposed engineering ambiguity band; not validated",
+    "distillation_weight": 1.0,
+    "auxiliary_weight": 1.0,
+    "initial_selection_weight": 1.0,
+    "final_selection_weight": 1.0,
+    "geometry_weight": 1.0,
+    "geometry_scale_px": 3.0,
+    "all_invalid_recovery": "single hypothesis receives existing averaged supervision; geometry skipped if invalid"
+  },
+  "evaluation": {
+    "success_rmse_px": 3.0,
+    "matching_radius_px": 8.0,
+    "matching_min_sources": 4,
+    "matching_success_definition": "separate coarse diagnostic: valid hard affine AND >=4 accepted GT-correct source edges at <=8px; not final refined matching performance",
+    "repeat_rmse_px": 2.0,
+    "stage": "hypothesis_output_before_any_refinement",
+    "controls": "caller-supplied existing source/GT-target effective-domain probes and mask",
+    "denominator": "same image pairs for every branch; invalid equals failure"
+  }
+}

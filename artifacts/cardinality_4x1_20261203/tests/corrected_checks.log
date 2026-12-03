@@ -1,0 +1,108 @@
+..FF.....................                                                [100%]
+=================================== FAILURES ===================================
+_____ test_real_candidate_functions_and_schedule_match_old_single_top1[A] ______
+
+method = 'A'
+
+    @pytest.mark.parametrize('method',['A','R'])
+    def test_real_candidate_functions_and_schedule_match_old_single_top1(method):
+        from sdgm.coarse import StructuralRetriever
+        from sdgm.matching_foundation import generate_candidates
+        from sdgm.relation_foundation import frozen_relation_inputs
+        from sdgm.structure_region_routing import StructuralRegionRouter
+        model=StructuralRetriever(.1,image_hw=(256,256)).requires_grad_(False).eval()
+        router=StructuralRegionRouter(**json.loads(Path('configs/structure_region_routing.json').read_text())['module']).requires_grad_(False).eval()
+        pyramid=dict(optical8=torch.randn(1,128,32,32),sar8=torch.randn(1,128,32,32),scores=torch.randn(1,144,1024))
+        support=torch.ones(1,1,256,256,dtype=torch.bool);support[:,:,:12,:20]=False
+        before=object_digest(dict(model=model.state_dict(),router=router.state_dict()))
+        expected=generate_candidates(model,None,pyramid,None,support,support,method,region_router=router)
+        full,_=frozen_relation_inputs(model,None,pyramid,None,support,support,method,['synthetic'],{},router)
+        result,_=original_four_inputs(full);one,chosen=top_one_inputs(full)
+        # Execute the two actual Runtime.inputs methods without constructing a
+        # training runtime, opening images, or creating an optimizer.
+        from scripts.train_cardinality_1x1 import Runtime as OldRuntime
+        from scripts.train_cardinality_4x1 import Runtime as NewRuntime
+        cfg=json.loads(CFG.read_text());cfg['candidate_policy']['A_probability']=1. if method=='A' else 0.
+        batch=dict(id=['synthetic'],source_support=support,target_support=support)
+        old=object.__new__(OldRuntime);new=object.__new__(NewRuntime)
+        for runtime in [old,new]:
+            runtime.cfg=cfg;runtime.wrapper=SimpleNamespace(model=model,context=None,projection=None,region_router=router)
+>       ox,om=old.inputs(batch,pyramid);nx,nm=new.inputs(batch,pyramid)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_cardinality_4x1.py:93: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <scripts.train_cardinality_1x1.Runtime object at 0x119e06b40>
+batch = {'id': ['synthetic'], 'source_support': tensor([[[[False, False, False,  ...,  True,  True,  True],
+          [False, ...      [ True,  True,  True,  ...,  True,  True,  True],
+          [ True,  True,  True,  ...,  True,  True,  True]]]])}
+pyramid = {'optical8': tensor([[[[ 0.1667, -0.4652,  0.0471,  ...,  0.4198, -1.2610,  2.0365],
+          [-0.9338, -0.5426,  1.2...5,  1.3571,  ..., -1.6085,  0.4278, -0.7855],
+         [ 0.3869,  1.1054, -0.3311,  ..., -0.5579, -0.1543,  0.8483]]])}
+
+    def inputs(self,batch,pyramid):
+        w=self.wrapper
+        a,_=frozen_relation_inputs(w.model,w.context,pyramid,w.projection,batch['source_support'],batch['target_support'],'A',batch['id'],{},w.region_router)
+        r,_=frozen_relation_inputs(w.model,w.context,pyramid,w.projection,batch['source_support'],batch['target_support'],'R',batch['id'],{},w.region_router)
+        p=self.cfg['candidate_policy']
+>       choose=torch.tensor([stable_seed(p['choice_seed'],sid,dict(namespace='generator_choice',**p['context']))/2**64<p['A_probability'] for sid in batch['id']],device=self.device)
+                                                                                                                                                                         ^^^^^^^^^^^
+E       AttributeError: 'Runtime' object has no attribute 'device'
+
+scripts/train_cardinality_1x1.py:75: AttributeError
+_____ test_real_candidate_functions_and_schedule_match_old_single_top1[R] ______
+
+method = 'R'
+
+    @pytest.mark.parametrize('method',['A','R'])
+    def test_real_candidate_functions_and_schedule_match_old_single_top1(method):
+        from sdgm.coarse import StructuralRetriever
+        from sdgm.matching_foundation import generate_candidates
+        from sdgm.relation_foundation import frozen_relation_inputs
+        from sdgm.structure_region_routing import StructuralRegionRouter
+        model=StructuralRetriever(.1,image_hw=(256,256)).requires_grad_(False).eval()
+        router=StructuralRegionRouter(**json.loads(Path('configs/structure_region_routing.json').read_text())['module']).requires_grad_(False).eval()
+        pyramid=dict(optical8=torch.randn(1,128,32,32),sar8=torch.randn(1,128,32,32),scores=torch.randn(1,144,1024))
+        support=torch.ones(1,1,256,256,dtype=torch.bool);support[:,:,:12,:20]=False
+        before=object_digest(dict(model=model.state_dict(),router=router.state_dict()))
+        expected=generate_candidates(model,None,pyramid,None,support,support,method,region_router=router)
+        full,_=frozen_relation_inputs(model,None,pyramid,None,support,support,method,['synthetic'],{},router)
+        result,_=original_four_inputs(full);one,chosen=top_one_inputs(full)
+        # Execute the two actual Runtime.inputs methods without constructing a
+        # training runtime, opening images, or creating an optimizer.
+        from scripts.train_cardinality_1x1 import Runtime as OldRuntime
+        from scripts.train_cardinality_4x1 import Runtime as NewRuntime
+        cfg=json.loads(CFG.read_text());cfg['candidate_policy']['A_probability']=1. if method=='A' else 0.
+        batch=dict(id=['synthetic'],source_support=support,target_support=support)
+        old=object.__new__(OldRuntime);new=object.__new__(NewRuntime)
+        for runtime in [old,new]:
+            runtime.cfg=cfg;runtime.wrapper=SimpleNamespace(model=model,context=None,projection=None,region_router=router)
+>       ox,om=old.inputs(batch,pyramid);nx,nm=new.inputs(batch,pyramid)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_cardinality_4x1.py:93: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <scripts.train_cardinality_1x1.Runtime object at 0x11a08cad0>
+batch = {'id': ['synthetic'], 'source_support': tensor([[[[False, False, False,  ...,  True,  True,  True],
+          [False, ...      [ True,  True,  True,  ...,  True,  True,  True],
+          [ True,  True,  True,  ...,  True,  True,  True]]]])}
+pyramid = {'optical8': tensor([[[[ 0.1667, -0.4652,  0.0471,  ...,  0.4198, -1.2610,  2.0365],
+          [-0.9338, -0.5426,  1.2...5,  1.3571,  ..., -1.6085,  0.4278, -0.7855],
+         [ 0.3869,  1.1054, -0.3311,  ..., -0.5579, -0.1543,  0.8483]]])}
+
+    def inputs(self,batch,pyramid):
+        w=self.wrapper
+        a,_=frozen_relation_inputs(w.model,w.context,pyramid,w.projection,batch['source_support'],batch['target_support'],'A',batch['id'],{},w.region_router)
+        r,_=frozen_relation_inputs(w.model,w.context,pyramid,w.projection,batch['source_support'],batch['target_support'],'R',batch['id'],{},w.region_router)
+        p=self.cfg['candidate_policy']
+>       choose=torch.tensor([stable_seed(p['choice_seed'],sid,dict(namespace='generator_choice',**p['context']))/2**64<p['A_probability'] for sid in batch['id']],device=self.device)
+                                                                                                                                                                         ^^^^^^^^^^^
+E       AttributeError: 'Runtime' object has no attribute 'device'
+
+scripts/train_cardinality_1x1.py:75: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_cardinality_4x1.py::test_real_candidate_functions_and_schedule_match_old_single_top1[A]
+FAILED tests/test_cardinality_4x1.py::test_real_candidate_functions_and_schedule_match_old_single_top1[R]
+2 failed, 23 passed in 1.86s

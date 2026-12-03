@@ -1,0 +1,12 @@
+{
+  "historical_rows_verified": 5000,
+  "future_training_performed": false,
+  "metadata_presentations_verified": 10000,
+  "historical_schedule_sha256": "b18f199ec7f13fc6fb4d4ce8bc01336ac2f8b80d4a624998f4a7c5e915859627",
+  "train_manifest_sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+  "development_manifest_sha256": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
+  "samples_and_A_R_schedule_exact": true,
+  "source_group_isolation": true,
+  "images_read": 0,
+  "warning": "candidate coordinates depend on frozen feature computation; exact schedule verified, no training images/candidate replay performed"
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "semantics": false,
+  "invalid_evidence_was_nan": true,
+  "loss_absolute_difference": 1.1920928955078125e-07,
+  "hard_affine_max_difference_px": 3.862339544942826e-17,
+  "soft_affine_max_difference_px": 3.862339544942826e-17,
+  "parameter_gradient_max_absolute_difference": 2.384185791015625e-07,
+  "tolerances": {
+    "logits_loss_atol": 1e-06,
+    "logits_loss_rtol": 1e-06,
+    "affine_atol": 3e-05,
+    "affine_rtol": 1e-06,
+    "gradient_atol": 2e-05,
+    "gradient_rtol": 1e-05
+  }
+}

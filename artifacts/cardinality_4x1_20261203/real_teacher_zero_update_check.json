@@ -1,0 +1,332 @@
+{
+  "passed": true,
+  "synthetic_pairs": 1,
+  "real_teacher_used": true,
+  "teacher_state_exactly_matches_single_zero": true,
+  "teacher_eval": true,
+  "teacher_has_no_grad": true,
+  "original_input_gradients_absent": true,
+  "parameters_and_buffers_unchanged": true,
+  "all_gradients_cleared": true,
+  "query_gradient": {
+    "present": true,
+    "norm": 0.01314598135650158
+  },
+  "gradient_details": {
+    "generator.queries": {
+      "present": true,
+      "norm": 0.01314598135650158
+    },
+    "generator.source_projection.weight": {
+      "present": true,
+      "norm": 0.08111400157213211
+    },
+    "generator.source_projection.bias": {
+      "present": true,
+      "norm": 0.17953190207481384
+    },
+    "generator.target_projection.weight": {
+      "present": true,
+      "norm": 0.5851496458053589
+    },
+    "generator.target_projection.bias": {
+      "present": true,
+      "norm": 0.01406621839851141
+    },
+    "generator.semantic_projection.weight": {
+      "present": true,
+      "norm": 0.2560245394706726
+    },
+    "generator.semantic_projection.bias": {
+      "present": true,
+      "norm": 0.16085577011108398
+    },
+    "generator.encoder.0.weight": {
+      "present": true,
+      "norm": 2.1364221572875977
+    },
+    "generator.encoder.0.bias": {
+      "present": true,
+      "norm": 0.36863911151885986
+    },
+    "generator.encoder.2.weight": {
+      "present": true,
+      "norm": 0.918428361415863
+    },
+    "generator.encoder.2.bias": {
+      "present": true,
+      "norm": 1.255957007408142
+    },
+    "generator.encoder.3.weight": {
+      "present": true,
+      "norm": 0.07547149807214737
+    },
+    "generator.encoder.3.bias": {
+      "present": true,
+      "norm": 0.07216959446668625
+    },
+    "generator.relations.0.left.weight": {
+      "present": true,
+      "norm": 0.03366529196500778
+    },
+    "generator.relations.0.left.bias": {
+      "present": true,
+      "norm": 0.0028396896086633205
+    },
+    "generator.relations.0.right.weight": {
+      "present": true,
+      "norm": 0.031401026993989944
+    },
+    "generator.relations.0.relative.weight": {
+      "present": true,
+      "norm": 0.004110944923013449
+    },
+    "generator.relations.0.support_score.weight": {
+      "present": true,
+      "norm": 0.0013455103617161512
+    },
+    "generator.relations.0.support_score.bias": {
+      "present": true,
+      "norm": 0.00021566821669694036
+    },
+    "generator.relations.0.no_support.weight": {
+      "present": true,
+      "norm": 0.00268720299936831
+    },
+    "generator.relations.0.no_support.bias": {
+      "present": true,
+      "norm": 0.00021566805662587285
+    },
+    "generator.relations.0.message.weight": {
+      "present": true,
+      "norm": 0.04641461372375488
+    },
+    "generator.relations.0.message.bias": {
+      "present": true,
+      "norm": 0.007353601977229118
+    },
+    "generator.relations.0.update.0.weight": {
+      "present": true,
+      "norm": 0.3412773013114929
+    },
+    "generator.relations.0.update.0.bias": {
+      "present": true,
+      "norm": 0.0262575913220644
+    },
+    "generator.relations.0.update.2.weight": {
+      "present": true,
+      "norm": 0.2094975709915161
+    },
+    "generator.relations.0.update.2.bias": {
+      "present": true,
+      "norm": 0.07328832894563675
+    },
+    "generator.relations.0.norm.weight": {
+      "present": true,
+      "norm": 0.08112256228923798
+    },
+    "generator.relations.0.norm.bias": {
+      "present": true,
+      "norm": 0.07484493404626846
+    },
+    "generator.relations.1.left.weight": {
+      "present": true,
+      "norm": 0.07196487486362457
+    },
+    "generator.relations.1.left.bias": {
+      "present": true,
+      "norm": 0.0059830485843122005
+    },
+    "generator.relations.1.right.weight": {
+      "present": true,
+      "norm": 0.06630222499370575
+    },
+    "generator.relations.1.relative.weight": {
+      "present": true,
+      "norm": 0.010649275965988636
+    },
+    "generator.relations.1.support_score.weight": {
+      "present": true,
+      "norm": 0.0797620564699173
+    },
+    "generator.relations.1.support_score.bias": {
+      "present": true,
+      "norm": 0.011557525023818016
+    },
+    "generator.relations.1.no_support.weight": {
+      "present": true,
+      "norm": 0.14125660061836243
+    },
+    "generator.relations.1.no_support.bias": {
+      "present": true,
+      "norm": 0.011557525023818016
+    },
+    "generator.relations.1.message.weight": {
+      "present": true,
+      "norm": 0.04824052006006241
+    },
+    "generator.relations.1.message.bias": {
+      "present": true,
+      "norm": 0.006533424835652113
+    },
+    "generator.relations.1.update.0.weight": {
+      "present": true,
+      "norm": 0.3367747664451599
+    },
+    "generator.relations.1.update.0.bias": {
+      "present": true,
+      "norm": 0.024933988228440285
+    },
+    "generator.relations.1.update.2.weight": {
+      "present": true,
+      "norm": 0.1791122853755951
+    },
+    "generator.relations.1.update.2.bias": {
+      "present": true,
+      "norm": 0.07542526721954346
+    },
+    "generator.relations.1.norm.weight": {
+      "present": true,
+      "norm": 0.08173248171806335
+    },
+    "generator.relations.1.norm.bias": {
+      "present": true,
+      "norm": 0.07590825855731964
+    },
+    "generator.key.weight": {
+      "present": true,
+      "norm": 0.00016480959311593324
+    },
+    "generator.value.weight": {
+      "present": true,
+      "norm": 0.13647307455539703
+    },
+    "generator.branch_state.0.weight": {
+      "present": true,
+      "norm": 0.20284773409366608
+    },
+    "generator.branch_state.0.bias": {
+      "present": true,
+      "norm": 0.03158760815858841
+    },
+    "generator.score.0.weight": {
+      "present": true,
+      "norm": 1.175473690032959
+    },
+    "generator.score.0.bias": {
+      "present": true,
+      "norm": 0.08748820424079895
+    },
+    "generator.score.2.weight": {
+      "present": true,
+      "norm": 0.7999851703643799
+    },
+    "generator.score.2.bias": {
+      "present": true,
+      "norm": 0.26647448539733887
+    },
+    "generator.reject.0.weight": {
+      "present": true,
+      "norm": 1.009597659111023
+    },
+    "generator.reject.0.bias": {
+      "present": true,
+      "norm": 0.09043756127357483
+    },
+    "generator.reject.2.weight": {
+      "present": true,
+      "norm": 0.6718155145645142
+    },
+    "generator.reject.2.bias": {
+      "present": true,
+      "norm": 0.26647472381591797
+    },
+    "generator.feedback.0.weight": {
+      "present": true,
+      "norm": 2.1580586433410645
+    },
+    "generator.feedback.0.bias": {
+      "present": true,
+      "norm": 0.10338898003101349
+    },
+    "generator.feedback.2.weight": {
+      "present": true,
+      "norm": 1.6124781370162964
+    },
+    "generator.feedback.2.bias": {
+      "present": true,
+      "norm": 0.1198199987411499
+    },
+    "generator.feedback_reject.0.weight": {
+      "present": true,
+      "norm": 0.43383336067199707
+    },
+    "generator.feedback_reject.0.bias": {
+      "present": true,
+      "norm": 0.03855832666158676
+    },
+    "generator.feedback_reject.2.weight": {
+      "present": true,
+      "norm": 0.33959150314331055
+    },
+    "generator.feedback_reject.2.bias": {
+      "present": true,
+      "norm": 0.11981995403766632
+    },
+    "generator.auxiliary.weight": {
+      "present": true,
+      "norm": 0.48752543330192566
+    },
+    "generator.auxiliary.bias": {
+      "present": true,
+      "norm": 0.029076427221298218
+    },
+    "generator.auxiliary_reject.weight": {
+      "present": true,
+      "norm": 0.3218155801296234
+    },
+    "generator.auxiliary_reject.bias": {
+      "present": true,
+      "norm": 0.02907647378742695
+    },
+    "sar_adapter.0.weight": {
+      "present": true,
+      "norm": 0.28676655888557434
+    },
+    "sar_adapter.0.bias": {
+      "present": true,
+      "norm": 0.1003589928150177
+    },
+    "sar_adapter.2.weight": {
+      "present": true,
+      "norm": 0.49402916431427
+    },
+    "sar_adapter.2.bias": {
+      "present": true,
+      "norm": 0.34707149863243103
+    }
+  },
+  "loss": 8.726247787475586,
+  "single_hypothesis_output_shape": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "candidate_probability_shape": [
+    1,
+    1,
+    16,
+    5
+  ],
+  "reload_fixed_output_bitwise_equal": true,
+  "output_sha256": "18037608373bce51055a1a38e7f4386d4e325b6352960aabe45ffcdad0731d6e",
+  "initial_checkpoint_sha256": "a48bd245059163e0a46c6e4a0bdf06ba047a48032921cea5ace7671ed6610133",
+  "initialization_only": true,
+  "optimizer_objects": 0,
+  "optimizer_updates": 0,
+  "real_teacher_forwards": 2,
+  "full_development_pairs_evaluated": 0,
+  "images_read": [],
+  "sealed_or_trained_checkpoint_reads": []
+}
