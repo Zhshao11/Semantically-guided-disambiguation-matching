@@ -11,7 +11,10 @@ from .four_branch_localization import refine_one_branch,filter_and_fit
 
 
 def sha256(path):
-    with open(path,'rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+    digest=hashlib.sha256()
+    with open(path,'rb') as file:
+        for chunk in iter(lambda:file.read(1024*1024),b''):digest.update(chunk)
+    return digest.hexdigest()
 
 
 def require_preparation_only(config):

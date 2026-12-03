@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/zhushihao/cardinality_4x1_real_zero_20261204_0a9014e/scripts/check_cardinality_4x1_real_zero.py", line 274, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/zhushihao/cardinality_4x1_real_zero_20261204_0a9014e/scripts/check_cardinality_4x1_real_zero.py", line 67, in main
+    manifest=read(args.source_manifest);verify_sources(manifest['files']);write(output/'execution_source.json',manifest)
+  File "/mnt/sda/zhushihao/cardinality_4x1_real_zero_20261204_0a9014e/sdgm/cardinality_zero_update.py", line 21, in verify_sources
+    actual={str(path):sha256(path) for path in files}
+  File "/mnt/sda/zhushihao/cardinality_4x1_real_zero_20261204_0a9014e/sdgm/cardinality_zero_update.py", line 21, in <dictcomp>
+    actual={str(path):sha256(path) for path in files}
+  File "/mnt/sda/zhushihao/cardinality_4x1_real_zero_20261204_0a9014e/sdgm/cardinality_control.py", line 14, in sha256
+    with open(path,'rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+AttributeError: module 'hashlib' has no attribute 'file_digest'

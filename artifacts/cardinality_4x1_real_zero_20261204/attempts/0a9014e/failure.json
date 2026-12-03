@@ -1,0 +1,18 @@
+{
+  "status": "stopped",
+  "error": "AttributeError(\"module 'hashlib' has no attribute 'file_digest'\")",
+  "calls": {
+    "optimizer_construction_attempts": 0,
+    "optimizer_step_attempts": 0,
+    "optimizer_updates": 0,
+    "teacher_forward": 0,
+    "legacy_locator_chunk_forward": 0,
+    "legacy_projection_batches": 0,
+    "legacy_backend_calls": 0,
+    "stage256_calls": 0
+  },
+  "optimizer_updates": 0,
+  "opened_training_images": [],
+  "denied_reads": [],
+  "action": "stop; no random replacement, no training"
+}
