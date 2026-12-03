@@ -1,0 +1,37 @@
+{
+  "sdgm/four_branch_affine.py": {
+    "7fe51dc": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+    "bedef7c": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+    "ba4522f": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7"
+  },
+  "sdgm/four_branch_entry.py": {
+    "7fe51dc": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
+    "bedef7c": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
+    "ba4522f": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe"
+  },
+  "sdgm/four_branch_geometry.py": {
+    "7fe51dc": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
+    "bedef7c": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
+    "ba4522f": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41"
+  },
+  "sdgm/four_branch_loss.py": {
+    "7fe51dc": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf",
+    "bedef7c": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf",
+    "ba4522f": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf"
+  },
+  "sdgm/four_branch_semantics.py": {
+    "7fe51dc": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
+    "bedef7c": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
+    "ba4522f": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a"
+  },
+  "configs/four_branch_affine.json": {
+    "7fe51dc": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3",
+    "bedef7c": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3",
+    "ba4522f": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3"
+  },
+  "sdgm/deferred_geometry.py": {
+    "7fe51dc": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+    "bedef7c": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527",
+    "ba4522f": "2595fa2bfa86dd7483bfc79867e076df5ccddd46acf573ca60dbd8b08d5ab527"
+  }
+}

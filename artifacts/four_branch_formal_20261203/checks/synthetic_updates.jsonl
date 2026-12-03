@@ -1,0 +1,6 @@
+{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 1}
+{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 2}
+{"kind": "synthetic_CPU_unit_test", "chain": "replay", "update": 1}
+{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 1, "run": "final_tests.log", "recorded_after_run": true}
+{"kind": "synthetic_CPU_unit_test", "chain": "continuous", "update": 2, "run": "final_tests.log", "recorded_after_run": true}
+{"kind": "synthetic_CPU_unit_test", "chain": "replay", "update": 1, "run": "final_tests.log", "recorded_after_run": true}
