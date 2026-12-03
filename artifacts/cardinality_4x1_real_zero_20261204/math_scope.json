@@ -1,0 +1,24 @@
+{
+  "base_review_commit": "ec56ed7f3871f2fe65b445bca803eae86716aca6",
+  "original_model_loss_candidate_locator_backend_and_training_configs_unchanged": true,
+  "files": {
+    "sdgm/cardinality_ablation.py": "51d55d546dbfa60acb90a1b7ca662249a32945f845e0bab698b159f53aa3b4c9",
+    "sdgm/cardinality_ablation_loss.py": "295395e240962819de9ad6262cda7d297ac062d291829e9d7e4312baaaba2724",
+    "sdgm/four_branch_affine.py": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+    "sdgm/four_branch_loss.py": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf",
+    "sdgm/four_branch_geometry.py": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
+    "sdgm/four_branch_semantics.py": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
+    "sdgm/coarse.py": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+    "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+    "sdgm/structure_region_routing.py": "c9ec4ab6329bbf6bd276592009c7b789242fde43dcc66c1986fca15dc7f2ef6d",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+    "sdgm/four_branch_localization.py": "13827709364aaba470417064568be1d06db6cea6f067179eea328987abe0b969",
+    "sdgm/relation_foundation.py": "358a73e79d46774152e863e9a94e41265bb831c65b0b12e1a84f91dbc7d29d15",
+    "scripts/train_cardinality_4x1.py": "9340eedd02b61c2eae62c6235b2154adf1c5d2543bbb71a35c8be2ab84aa29eb",
+    "scripts/train_cardinality_1x1.py": "9a6489873b860a0f9701c412e1e0c296bb1ffc273dff526238e784789cb368c2",
+    "configs/cardinality_4x1_generator.json": "62ecc2e3baac1d75771be4c6c7bfc2fab74a31d12337f512bddea1d3431a4d80",
+    "configs/cardinality_4x1_20261203.json": "29412a5e7ed178fe91d1de431c4de0a53d0708d2cab1adc1df41f88a02276a13"
+  },
+  "existing_nonmathematical_compatibility_change": "sdgm/cardinality_control.sha256: replace Python3.11-only hashlib.file_digest with equivalent streaming SHA256"
+}

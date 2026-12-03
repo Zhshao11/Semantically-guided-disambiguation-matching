@@ -1,0 +1,18 @@
+{
+  "status": "real_integration_passed_and_stopped",
+  "execution_commit": "16785524493d5a4e6cfaadd580d57232f459770b",
+  "zero_update_pairs": 8,
+  "batches": 4,
+  "optimizer_objects": 0,
+  "optimizer_updates": 0,
+  "development_or_sealed_images_read": 0,
+  "loaded_frozen_state_tensors_exact": 264,
+  "coarse_valid": 8,
+  "final_valid": 8,
+  "final_train_GT_RMSE_le3": 0,
+  "complete_real_frozen_pipeline_revalidation": true,
+  "training_smoke_or_formal_training_started": false,
+  "pre_model_compatibility_failure_preserved": true,
+  "raw_result_files_verified": 16,
+  "limitation": "Untrained8-pair engineering check, not a performance or learning-effect evaluation; valid output is not GT success"
+}

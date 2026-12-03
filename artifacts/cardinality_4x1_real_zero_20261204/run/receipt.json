@@ -1,0 +1,77 @@
+{
+  "status": "passed_and_stopped",
+  "pairs": 8,
+  "batches": 4,
+  "split": "train",
+  "checkpoint": "prepared zero-update K4/H1",
+  "source_commit": "16785524493d5a4e6cfaadd580d57232f459770b",
+  "calls": {
+    "optimizer_construction_attempts": 0,
+    "optimizer_step_attempts": 0,
+    "optimizer_updates": 0,
+    "teacher_forward": 4,
+    "legacy_locator_chunk_forward": 24,
+    "legacy_projection_batches": 4,
+    "legacy_backend_calls": 8,
+    "stage256_calls": 0
+  },
+  "optimizer_objects": 0,
+  "optimizer_updates": 0,
+  "frozen_state_sha_before": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9"
+  },
+  "frozen_state_sha_after": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9"
+  },
+  "all_trainable_parameters_and_buffers_unchanged": true,
+  "all_frozen_modules_eval_and_no_grad": true,
+  "all_gradients_cleared": true,
+  "candidate_coordinates_masks_and_ids_match_original": true,
+  "real_teacher": true,
+  "actual_locator_scales": [
+    64,
+    128
+  ],
+  "fine_chain_exercised_pairs": 8,
+  "final_valid_pairs": 8,
+  "coarse_valid_pairs": 8,
+  "soft_valid_pairs": 8,
+  "opened_training_images": [
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7914.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7914.png"
+  ],
+  "opened_family_metadata": [
+    "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/os_family_baseline_20261126/freeze_receipt.json",
+    "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/os_family_baseline_20261126/native256_train.jsonl"
+  ],
+  "denied_reads": [],
+  "development_images_read": 0,
+  "sealed_test_images_read": 0,
+  "source_files_unchanged": true,
+  "elapsed_seconds": 6.582110195013229,
+  "training_or_update_smoke_started": false
+}

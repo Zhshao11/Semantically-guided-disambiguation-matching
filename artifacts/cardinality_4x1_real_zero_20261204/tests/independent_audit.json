@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "pairs": 8,
+  "batches": 4,
+  "independent_numpy_coordinate_and_count_checks": true,
+  "frozen_state_tensors_exact": 264,
+  "frozen_tensor_counts": {
+    "structure": 35,
+    "context": 8,
+    "locator128_256": 16,
+    "region_generator": 12,
+    "teacher": 175,
+    "mature_legacy_eval": 18
+  },
+  "frozen_state_SHA_before_after_equal": true,
+  "prepared_initial_model_digest": "016aac66bcca9104450767eb1b656868d582fb65a220d0446b83bb8457e9398e",
+  "trainable_after_equality_evidence": "runner computes this digest and asserts equality after every batch; no after-weight checkpoint was needed or substituted",
+  "optimizer_updates": 0,
+  "additional_model_forwards": 0,
+  "additional_geometric_fits": 0,
+  "coarse_valid": 8,
+  "soft_valid": 8,
+  "final_valid": 8,
+  "mean_reject_fraction": 0.0,
+  "soft_hard_RMSE_range_px": [
+    22.095295540533353,
+    36.550917188672564
+  ],
+  "query_gradient_norm_range": [
+    0.008668451569974422,
+    0.02056637778878212
+  ],
+  "per_pair_derived": [
+    {
+      "sample_id": "OSdataset/256/train/4969",
+      "final_GT_RMSE_px": 20.946817416931758,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    },
+    {
+      "sample_id": "OSdataset/256/train/7914",
+      "final_GT_RMSE_px": 24.09117012644354,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    },
+    {
+      "sample_id": "OSdataset/256/train/7653",
+      "final_GT_RMSE_px": 10.547584109250801,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    },
+    {
+      "sample_id": "OSdataset/256/train/4097",
+      "final_GT_RMSE_px": 24.305080764546855,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    },
+    {
+      "sample_id": "OSdataset/256/train/7435",
+      "final_GT_RMSE_px": 19.255458128430053,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    },
+    {
+      "sample_id": "OSdataset/256/train/3002",
+      "final_GT_RMSE_px": 29.238014191201728,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    },
+    {
+      "sample_id": "OSdataset/256/train/519",
+      "final_GT_RMSE_px": 48.512092469577624,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    },
+    {
+      "sample_id": "OSdataset/256/train/113",
+      "final_GT_RMSE_px": 37.13400542886661,
+      "interpretation": "zero-update train-only diagnostic, not a development success-rate evaluation"
+    }
+  ]
+}

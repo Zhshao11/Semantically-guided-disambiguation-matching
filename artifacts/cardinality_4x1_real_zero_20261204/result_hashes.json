@@ -1,0 +1,66 @@
+{
+  "run/arrays/0000.npz": {
+    "sha256": "2c342d342ebf741e924fae8fb41084b944c6939ce0ff687989c6428647ef57a1",
+    "bytes": 18936
+  },
+  "run/arrays/0001.npz": {
+    "sha256": "7e6e92370d9e8794fbf6233809e43d09cf0efb42b3eceac67c61294156eed439",
+    "bytes": 18704
+  },
+  "run/arrays/0002.npz": {
+    "sha256": "a1c873bf89e6a2d5c2b84defe75ba6d3bfcac46460372fd5c657300bb287613c",
+    "bytes": 19058
+  },
+  "run/arrays/0003.npz": {
+    "sha256": "2ff8fc693f428b0c0f3745abfaa31b0d9fb01fd657283f6acb706682f44715cf",
+    "bytes": 18844
+  },
+  "run/arrays/0004.npz": {
+    "sha256": "03d783977462e7109e7e5d6b4b85e3e8537f535633f3c2c56a6ebb06f561de8b",
+    "bytes": 18761
+  },
+  "run/arrays/0005.npz": {
+    "sha256": "435c82bef61acce83c5bac41e2cb0a58a05c7b25c508f29f54688ee4474c4348",
+    "bytes": 18832
+  },
+  "run/arrays/0006.npz": {
+    "sha256": "f1de14b02d3826a1de8420140b5d5e452ff0b94ae95cbf1972f0dcc37b725544",
+    "bytes": 18916
+  },
+  "run/arrays/0007.npz": {
+    "sha256": "af7e1b597721eaf0e05742bdbc0dcf3a30880507627931a9120b67257955aa66",
+    "bytes": 18831
+  },
+  "run/batches.jsonl": {
+    "sha256": "0838a433e8c3a9650f387c3f7d942ec6825cfc044ad877dcb919c6238e148753",
+    "bytes": 67513
+  },
+  "run/execution_source.json": {
+    "sha256": "7c229b2e19bbf49578a5ba02542b1f3f1f9a8b467c9b1746c43d390925012008",
+    "bytes": 25295
+  },
+  "run/frozen_tensor_load_audit.json": {
+    "sha256": "ef871b94f339cf873ecd67f4dfea45f0539dd9014d24c970cfa9c2817c897478",
+    "bytes": 101722
+  },
+  "run/locked_config.json": {
+    "sha256": "e01772e36e7aec30a52b1ae60d939f1c7d5ebd7d3fccbe26a7e62ba91018f696",
+    "bytes": 1413
+  },
+  "run/pairs.jsonl": {
+    "sha256": "12e1fefee44edf03c0a35fb308b32f290df4bd1e42f24eced1b5ddf2ff2fe600",
+    "bytes": 13682
+  },
+  "run/receipt.json": {
+    "sha256": "e1cf2ea0f944c77e4b3101c70d4e16a6e9f7b02628c30287edab304e4365571d",
+    "bytes": 4208
+  },
+  "run/samples_and_transforms.json": {
+    "sha256": "2580006f784029124f8ed2b127d96960ed79fc3ce95640300a6d6f1ed2b1710c",
+    "bytes": 19119
+  },
+  "run/source_identity.json": {
+    "sha256": "5dab8d790374af344d35cc79550697e8a28c169fe93cbab84522d1f20dec69bd",
+    "bytes": 1199
+  }
+}

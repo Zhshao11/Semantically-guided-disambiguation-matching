@@ -1,0 +1,25 @@
+{
+  "stage": "one_bounded_real_train8_K4_H1_zero_update_check",
+  "training_authorized": false,
+  "optimizer_updates": 0,
+  "training_config": "configs/cardinality_4x1_20261203.json",
+  "family_root": "reports/os_family_baseline_20261126",
+  "reference_eight": "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+  "reference_eight_sha256": "2580006f784029124f8ed2b127d96960ed79fc3ce95640300a6d6f1ed2b1710c",
+  "prepared_initialization_sha256": "a48bd245059163e0a46c6e4a0bdf06ba047a48032921cea5ace7671ed6610133",
+  "output": "run",
+  "sample_policy": {
+    "split": "train",
+    "families": 8,
+    "pairs_per_family": 1,
+    "selection_seed": 2026120303,
+    "epoch": 1,
+    "batch_size": 2,
+    "expected_train_pairs": 7912,
+    "expected_train_families": 1976
+  },
+  "scope": "strict frozen identity then four forward/backward batches, no optimizer; same8 training pairs, actual mature64->128/old backend on valid coarse outputs; save and stop",
+  "primary_counts": "data batches4, real pairs8, actual optimizer updates0; no development/test images or update smoke",
+  "source_environment": "zzvr: /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python; original CUDA6 UUID and numeric configuration",
+  "numerical_protocol": "existing FP32 forward / float64 affine solves, no AMP or TF32; existing losses, candidate policy and fit thresholds unchanged"
+}

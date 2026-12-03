@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/shared_locator_formal_20261201/seed2026120101/last.pt": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf",
+    "reports/structure_region_training_20261129/training/region_learned_step05000.pt": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+    "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "artifacts/cardinality_1x1_20261203/run/initial.pt": "abc13cee17c5938033b2e65195552756770f3469287edc89601b8f63d353c2e3",
+    "artifacts/cardinality_4x1_20261203/initial.pt": "a48bd245059163e0a46c6e4a0bdf06ba047a48032921cea5ace7671ed6610133"
+  },
+  "all_required_weights_present": true,
+  "strict_load_pending": true
+}
