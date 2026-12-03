@@ -1,21 +1,56 @@
 {
-  "status": "awaiting_matrix_reference_decision",
-  "preparation_commit": "898dea5d6bc1ae63f2270571169bbe580fe909f5",
-  "coarse_replay_pairs": 952,
+  "status": "complete_and_stopped",
+  "execution_commit": "e1c5f19bfe21736e6d0aa855b6408462bf1014c8",
+  "readonly_summary_commit": "09a4e91",
+  "pairs": 952,
+  "source_groups": 238,
+  "coarse_reference": {
+    "path": "artifacts/four_branch_localization_20261203/run/coarse_replay/pairs.jsonl",
+    "sha256": "be626334ccb03d598878a1124a51e666eb70181070ba61e6455e12813d03b1de",
+    "execution_commit": "898dea5d6bc1ae63f2270571169bbe580fe909f5",
+    "delivery_commit": "2b86156142f7ad2bc7414028cf464143842ddacc",
+    "description": "冻结5000步终点权重、本轮只读重放生成的粗矩阵；非历史原始矩阵",
+    "historical_matrix_elementwise_equivalence_unverifiable": true
+  },
   "coarse_success": [
     337,
     536,
     500,
     445
   ],
+  "final_success": [
+    407,
+    572,
+    542,
+    496
+  ],
+  "net_success": [
+    70,
+    36,
+    42,
+    51
+  ],
   "coarse_union": 601,
-  "coarse_max_error_difference_px": 1.618786030643804e-05,
-  "historical_matrices_missing": true,
-  "regenerated_matrices_saved": true,
-  "formal_localization_started": false,
+  "final_union": 657,
+  "union_is_offline_upper_bound": true,
+  "final_valid": [
+    952,
+    951,
+    951,
+    949
+  ],
   "optimizer_created": false,
   "updates": 0,
-  "tests_passed": 21,
+  "backward_calls": 0,
+  "refinement": "mature64to128",
+  "historical_matrix_elementwise_equivalence_unverifiable": true,
+  "shared_late_selection": false,
+  "fusion": false,
+  "final_single_selector": false,
+  "sealed_read": false,
+  "other_generator_comparisons": false,
   "report": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/four_branch_localization_20261203/REPORT.md",
-  "interface_audit": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/docs/four_branch_localization_interface_20261203.md"
+  "results": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/four_branch_localization_20261203/run/evaluation/pairs.jsonl",
+  "stage_arrays": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/four_branch_localization_20261203/run/evaluation/arrays",
+  "summary": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/four_branch_localization_20261203/analysis/summary.json"
 }

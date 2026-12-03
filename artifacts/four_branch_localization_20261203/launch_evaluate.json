@@ -1,0 +1,17 @@
+{
+  "pid": 974856,
+  "command": [
+    "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+    "-u",
+    "-m",
+    "scripts.evaluate_four_branch_localization",
+    "--phase",
+    "evaluate",
+    "--source-manifest",
+    "execution_source.json"
+  ],
+  "cwd": "/mnt/sda/zhushihao/four_branch_localization_20261203_e1c5f19",
+  "execution_commit": "e1c5f19bfe21736e6d0aa855b6408462bf1014c8",
+  "phase": "formal_frozen_localization",
+  "coarse_reference_accepted": true
+}

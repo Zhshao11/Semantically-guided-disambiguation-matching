@@ -1,0 +1,101 @@
+{
+  "stage": "frozen_four_branch_legacy64_128_localization_evaluation",
+  "base_delivery_commit": "88cef517cff8be4eaa2f4bd429f58fe851ddbf94",
+  "training_execution_commit": "975e9de449b2a24202ba8ff7da6a7d2a922acd8a",
+  "formal_config": "configs/four_branch_formal_20261203.json",
+  "endpoint": {
+    "path": "artifacts/four_branch_formal_20261203/run/endpoint_5000.pt",
+    "sha256": "7ef7e3972ede4e202a4c8ce8e8842ebe1634ae02f45ce0a2615a6a96c5183697",
+    "actual_updates": 5000
+  },
+  "archive": "artifacts/four_branch_formal_20261203/run/evaluation/development_5000.jsonl",
+  "output": "artifacts/four_branch_localization_20261203/run",
+  "batch_size": 2,
+  "expected_pairs": 952,
+  "expected_families": 238,
+  "expected_coarse_success": [
+    337,
+    536,
+    500,
+    445
+  ],
+  "expected_coarse_union_success": 601,
+  "locator": "sdgm.local_refinement.LocalEvidenceRefiner",
+  "actual_feature_stages": [
+    {
+      "stride": 4,
+      "feature_hw": [
+        64,
+        64
+      ],
+      "offset_xy": [
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "stride": 2,
+      "feature_hw": [
+        128,
+        128
+      ],
+      "offset_xy": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "initialization": "A_h*source_xy,only original generator selected_valid sources; source unchanged; one correspondence per source per branch",
+  "selection": "unchanged choose_after_refinement with singleton hypothesis and K1, within-branch only",
+  "backend": "unchanged robust_affine with matching_foundation.json geometry and seed+1",
+  "conditional_refit": "same final selected mask and local quality weights, original chosen candidate coordinates; not standalone no-localization estimator",
+  "comparison": {
+    "success_rmse_px": 3.0,
+    "operator": "<=",
+    "control_grid": [
+      17,
+      17
+    ],
+    "coarse_rmse_atol": 1e-06,
+    "coarse_rmse_rtol": 0.0001,
+    "matrix_replay_atol": 1e-06,
+    "matrix_replay_rtol": 0.0001,
+    "success_and_validity_must_match_exactly": true,
+    "input_fingerprints_must_match_exactly": true
+  },
+  "bootstrap": {
+    "unit": "family_id",
+    "seed": 2026112904,
+    "replicates": 2000,
+    "interval": [
+      2.5,
+      97.5
+    ],
+    "paired": true,
+    "all_branches_same_resamples": true
+  },
+  "timing": {
+    "batch_size": 2,
+    "warmup": "first2 developmental pairs, once after coarse replay check; same generator only, excluded from formal records/timing",
+    "branch_execution": "serial four per image, feature encoding and projected maps shared",
+    "full_scope": "frozen extraction+fixed A/R candidates+semantic provider+four generator slots+all four legacy localization+all four primary robust fits",
+    "conditional_refit_diagnostic_timed_separately": true,
+    "cuda_synchronize": true,
+    "data_decode_and_gt_and_diagnostics_and_io_excluded": true
+  },
+  "archived_matrices_missing": true,
+  "accept_replay_matrix_reference": true,
+  "updates": 0,
+  "optimizer_created": false,
+  "read_sealed": false,
+  "other_generator_baselines": false,
+  "locked_coarse_reference": {
+    "path": "artifacts/four_branch_localization_20261203/run/coarse_replay/pairs.jsonl",
+    "sha256": "be626334ccb03d598878a1124a51e666eb70181070ba61e6455e12813d03b1de",
+    "execution_commit": "898dea5d6bc1ae63f2270571169bbe580fe909f5",
+    "delivery_commit": "2b86156142f7ad2bc7414028cf464143842ddacc",
+    "description": "冻结5000步终点权重、本轮只读重放生成的粗矩阵；非历史原始矩阵",
+    "historical_matrix_elementwise_equivalence_unverifiable": true
+  },
+  "user_reference_acceptance": "User explicitly accepted readonly replay matrix reference and authorized952 evaluation; existing21 checks/coarse replay not repeated"
+}
