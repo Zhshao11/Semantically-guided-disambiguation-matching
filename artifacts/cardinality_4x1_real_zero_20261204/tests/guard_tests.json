@@ -1,0 +1,7 @@
+{
+  "command": ".venv/bin/python -m pytest tests/test_cardinality_real_zero.py -q",
+  "passed": 5,
+  "failed": 0,
+  "captured_tool_output": "..... [100%]\n5 passed in0.69s",
+  "scope": "model-free authorization, file identity, access control, strict keys and single-slot common-domain diagnostics"
+}
