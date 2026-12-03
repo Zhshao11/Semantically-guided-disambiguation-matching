@@ -1,0 +1,107 @@
+{
+  "stage": "authorized_bounded100_actual_updates_train_only_smoke",
+  "training_authorized": true,
+  "generator_config": "configs/four_branch_affine.json",
+  "foundation_config": "configs/matching_foundation.json",
+  "parent_data_config": "configs/os_family_baseline.json",
+  "region_config": "configs/structure_region_routing.json",
+  "pipeline_config": "configs/deferred_refinement_review.json",
+  "family_root": "reports/os_family_baseline_20261126",
+  "checkpoints": {
+    "structure": {
+      "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
+      "sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
+    },
+    "context": {
+      "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+      "sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf"
+    },
+    "legacy_refiner": {
+      "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+      "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
+    },
+    "locator128_256": {
+      "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
+      "sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
+    },
+    "region": {
+      "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
+      "sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
+    }
+  },
+  "locator_mode": "projection256_only",
+  "sample_policy": {
+    "split": "train",
+    "families": 8,
+    "pairs_per_family": 1,
+    "selection_seed": 2026120303,
+    "epoch": 1,
+    "batch_size": 2,
+    "expected_train_pairs": 7912,
+    "expected_train_families": 1976
+  },
+  "candidate_policy": {
+    "A_probability": 0.5,
+    "choice_seed": 2026113002,
+    "context": {
+      "phase": "zero_update_integration",
+      "epoch": 1,
+      "optimizer_updates_before": 0
+    },
+    "basis": "existing shared A/R training input policy; generator unchanged"
+  },
+  "initialization_seed": 2026120304,
+  "execution": {
+    "device": "cuda:6",
+    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "cpu_threads": 2,
+    "dtype": "float32",
+    "amp": false,
+    "allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "sealed_policy": "Only frozen native256_train manifest and chosen training images may be opened; do not call verify_freeze which hashes val/test manifests",
+  "trusted_correspondence_mask": "unavailable; native support does not certify cross-modal visibility",
+  "output": "artifacts/four_branch_smoke100_20261203/run",
+  "authorization": "User explicitly authorizes100 actual main-chain optimizer updates plus separately counted restoration probes; stop afterward",
+  "smoke": {
+    "target_actual_updates": 100,
+    "max_main_loops": 150,
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "gradient_clip": 1.0,
+      "scheduler": "constant",
+      "foreach": false,
+      "fused": false
+    },
+    "optimizer_basis": "configs/candidate_relation_disambiguation.json:training_entry; explicitly lock default eps and foreach/fused implementation",
+    "save_at_update": 50,
+    "restore_replay_updates": 2,
+    "replay_comparison": {
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "loss_atol": 1e-05,
+      "loss_rtol": 0.0001
+    },
+    "unsupervised_probe_at_update": 50,
+    "checkpoint_every_updates": 25,
+    "frozen_hash_every_updates": 10,
+    "data_schedule": "fixed epoch1, same original four consecutive2-pair batches cycled; no new augmentation or candidate choice",
+    "monitor_updates": [
+      0,
+      100
+    ]
+  },
+  "reference_zero_update_run": "artifacts/four_branch_selection_patch_20261203/run"
+}
