@@ -1,0 +1,9 @@
+{
+  "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+  "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+  "actual_steps": 2000,
+  "config_equal": true,
+  "head_keys": 18,
+  "optimizer_constructed": false,
+  "preflight_read_only": true
+}

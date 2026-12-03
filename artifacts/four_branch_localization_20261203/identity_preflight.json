@@ -1,0 +1,30 @@
+{
+  "training_execution_commit": "975e9de449b2a24202ba8ff7da6a7d2a922acd8a",
+  "delivery_commit": "88cef517cff8be4eaa2f4bd429f58fe851ddbf94",
+  "checkpoint": "artifacts/four_branch_formal_20261203/run/endpoint_5000.pt",
+  "checkpoint_sha256": "7ef7e3972ede4e202a4c8ce8e8842ebe1634ae02f45ce0a2615a6a96c5183697",
+  "archive_fields": [
+    "sample_id",
+    "family_id",
+    "candidate_method",
+    "update",
+    "candidate_fingerprint",
+    "domain_fingerprint",
+    "valid_controls",
+    "branches",
+    "winner",
+    "selection_branch_weights",
+    "pairwise",
+    "query_gradients",
+    "loss_batch",
+    "losses_batch",
+    "timing",
+    "peak_total_cuda_allocated_bytes",
+    "baseline_hard_rmse_px",
+    "baseline_info",
+    "baseline_valid",
+    "baseline_finite",
+    "nonfinite_diagnostic_fields"
+  ],
+  "historical_coarse_matrix_archive": false
+}
