@@ -1,0 +1,33 @@
+{
+  "probe": {
+    "skipped": true,
+    "gradient_norm_before_clip": null,
+    "loops": 1,
+    "actual_updates": 0,
+    "natural_skips": 1
+  },
+  "main_counts_unchanged": {
+    "loops": 50,
+    "actual_updates": 50,
+    "natural_skips": 0
+  },
+  "separate_probe_counts": {
+    "loops": 1,
+    "actual_updates": 0,
+    "skips": 1
+  },
+  "model_digest_before": "3c107d236983e5233f4cd6a4443c2e4fcee2a351aa0c07f7faf530803dad18b5",
+  "model_digest_after": "3c107d236983e5233f4cd6a4443c2e4fcee2a351aa0c07f7faf530803dad18b5",
+  "optimizer_digest_before": "a7b335ff6eccc68a070d1394bb2d2b4bf3f4173e79af2757bb8a9f4aecfce048",
+  "optimizer_digest_after": "a7b335ff6eccc68a070d1394bb2d2b4bf3f4173e79af2757bb8a9f4aecfce048",
+  "optimizer_has_warmed_momentum": true,
+  "optimizer_step_hook_delta": 0,
+  "all_losses": {
+    "distillation": 0.0,
+    "auxiliary": -0.0,
+    "initial_selection": -0.0,
+    "final_selection": -0.0,
+    "geometry": -0.0
+  },
+  "interpretation": "artificial mask probe only; excluded from natural skip/main-loop accounting"
+}

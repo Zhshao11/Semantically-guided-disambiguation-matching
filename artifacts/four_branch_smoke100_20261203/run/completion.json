@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "main_progress": {
+    "loops": 100,
+    "actual_updates": 100,
+    "natural_skips": 0
+  },
+  "counters": {
+    "main_optimizer_step_hooks": 100,
+    "replay_optimizer_step_hooks": 2,
+    "manual_probe_loops": 1,
+    "manual_probe_updates": 0,
+    "replay_loops": 2,
+    "replay_actual_updates": 2,
+    "replay_skips": 0,
+    "restoration_probe_episodes": 1,
+    "monitor_batches": 8
+  },
+  "total_real_run_optimizer_updates": 102,
+  "frozen_before": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8"
+  },
+  "frozen_after": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8"
+  },
+  "frozen_unchanged": true,
+  "source_files_unchanged": true,
+  "calls": {
+    "monitor0.teacher_forward": 4,
+    "monitor0.query_gradient_probe": 4,
+    "main.teacher_forward": 100,
+    "main.query_gradient_probe": 100,
+    "artificial_unsupervised.teacher_forward": 1,
+    "monitor100.teacher_forward": 4,
+    "monitor100.query_gradient_probe": 4,
+    "replay.teacher_forward": 2
+  },
+  "access": {
+    "opened": [
+      "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/os_family_baseline_20261126/freeze_receipt.json",
+      "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/os_family_baseline_20261126/native256_train.jsonl",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt113.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt3002.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4097.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4969.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt519.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7435.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7653.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7914.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar113.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar3002.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4097.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4969.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar519.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7435.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7653.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7914.png"
+    ],
+    "denied": [],
+    "validation_or_sealed_reads": 0
+  },
+  "candidate_fingerprints": {
+    "0": "b8f711eec8d2935741cabce6e900a8c0261350ce73e6d3d21a390abfbfc065dd",
+    "1": "b8503e02078d1489c48fbe9adb7724847c901dc5db0791543c215018d88e5b95",
+    "2": "b09679e70b8dbcf49b7baad3529be03dd34e67f1f4197a0cfdd9115ac0f2131a",
+    "3": "8fcb605c7e8b411e53e6bdc3e94fe9ce5219e2ff943509cfe4e445a056e3c0ba"
+  },
+  "queries_parameter_delta_l2": [
+    0.13776378295886182,
+    0.27566864971496213,
+    0.19922120787528935,
+    0.35586420234883503
+  ],
+  "seconds": 48.973037333009415,
+  "peak_cuda_allocated_bytes": 718248960,
+  "full_training_started": false,
+  "scope": "one fixed100-main-update smoke on8 train pairs; no generalization/performance claim"
+}

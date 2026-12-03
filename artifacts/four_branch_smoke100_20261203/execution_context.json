@@ -1,0 +1,24 @@
+{
+  "base_commit": "7fe51dca96851a4cac19f0b35e0252d48e5a344a",
+  "first_zero_update_aborted_execution_commit": "f8ad9fce13407f822957fa2cb39c37ddd9243460",
+  "execution_commit": "bedef7c4a69ebf58664e8e6b05c58c5d3c5763f9",
+  "remote_directory": "/mnt/sda/zhushihao/four_branch_smoke100_20261203_fixed",
+  "remote_original_head_before": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "remote_original_head_after": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "remote_original_worktree_clean_before": true,
+  "remote_original_worktree_clean_after": true,
+  "execution_files_verified_before_after": 191,
+  "main_updates": 100,
+  "replay_updates": 2,
+  "unsupervised_probe_updates": 0,
+  "synthetic_CPU_unit_test_updates": 3,
+  "query_or_diagnostic_probes_do_not_step": true,
+  "full_training_started": false,
+  "max_consecutive_main_loops_without_wins": [
+    1,
+    63,
+    56,
+    100
+  ],
+  "result_auditor": "scripts/audit_four_branch_smoke100.py; optimizer construction forbidden; CPU checkpoint/log reads only"
+}

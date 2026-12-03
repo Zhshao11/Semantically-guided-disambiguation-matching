@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "comparisons": {
+    "model": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 2.9802322387695312e-08,
+      "bitwise": false,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    },
+    "optimizer": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 4.6566128730773926e-09,
+      "bitwise": false,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    }
+  },
+  "checkpoint": "main_050.pt",
+  "reference": "continuous_after_resume_steps.pt",
+  "replay_progress": {
+    "loops": 52,
+    "actual_updates": 52,
+    "natural_skips": 0
+  },
+  "replay_updates": 2,
+  "main_updates": 100,
+  "same_subsequent_batches_candidates": true,
+  "rng_state_equal": true,
+  "config_and_schedule_restored": true,
+  "tolerance": {
+    "atol": 1e-06,
+    "rtol": 0.0001,
+    "loss_atol": 1e-05,
+    "loss_rtol": 0.0001
+  },
+  "bitwise_claim": false
+}

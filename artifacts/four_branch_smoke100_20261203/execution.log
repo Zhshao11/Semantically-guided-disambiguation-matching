@@ -1,0 +1,23 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{"phase": "main", "loops": 10, "actual_updates": 10, "natural_skips": 0, "loss": 9.829875946044922, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.052788447588682175, 0.0029995066579431295, 0.002935323165729642, 0.002938151592388749]}
+{"phase": "main", "loops": 20, "actual_updates": 20, "natural_skips": 0, "loss": 6.819601058959961, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.057917796075344086, 0.0007271294016391039, 0.0007031858549453318, 0.0007187128067016602]}
+{"phase": "main", "loops": 30, "actual_updates": 30, "natural_skips": 0, "loss": 1.9803677797317505, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.01945827156305313, 0.0004319656582083553, 0.0003576978051569313, 0.0004022619978059083]}
+{"phase": "main", "loops": 40, "actual_updates": 40, "natural_skips": 0, "loss": 4.8182373046875, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.11197949200868607, 0.00045275676529854536, 0.00046307212323881686, 0.0004549537552520633]}
+{"phase": "main", "loops": 50, "actual_updates": 50, "natural_skips": 0, "loss": 1.5530891418457031, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.11884085834026337, 0.002012890297919512, 0.0018415132071822882, 0.0019623057451099157]}
+{"phase": "main", "loops": 60, "actual_updates": 60, "natural_skips": 0, "loss": 3.475022792816162, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.01949635148048401, 0.0004027862742077559, 0.00016570078150834888, 0.0002704317157622427]}
+{"phase": "main", "loops": 70, "actual_updates": 70, "natural_skips": 0, "loss": 0.7856886982917786, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.02250852808356285, 0.0007695537060499191, 0.0007419108878821135, 0.0007624575519002974]}
+{"phase": "main", "loops": 80, "actual_updates": 80, "natural_skips": 0, "loss": 2.408184051513672, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.03301985561847687, 0.0008507081656716764, 0.0008906973525881767, 0.0008687331574037671]}
+{"phase": "main", "loops": 90, "actual_updates": 90, "natural_skips": 0, "loss": 0.6821295619010925, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.02934998832643032, 0.0002016355429077521, 0.00017981603741645813, 0.00019605495617724955]}
+{"phase": "main", "loops": 100, "actual_updates": 100, "natural_skips": 0, "loss": 2.865194797515869, "wins": [2, 0, 0, 0], "query_gradient_norm": [0.057838886976242065, 0.0005502859130501747, 0.0005684701609425247, 0.0005259537720121443]}
+{"status": "complete", "main": {"loops": 100, "actual_updates": 100, "natural_skips": 0}, "counters": {"main_optimizer_step_hooks": 100, "replay_optimizer_step_hooks": 2, "manual_probe_loops": 1, "manual_probe_updates": 0, "replay_loops": 2, "replay_actual_updates": 2, "replay_skips": 0, "restoration_probe_episodes": 1, "monitor_batches": 8}, "query_parameter_delta_l2": [0.13776378295886182, 0.27566864971496213, 0.19922120787528935, 0.35586420234883503]}
