@@ -1,0 +1,22 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{"phase": "coarse_replay", "pairs_done": 2, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 102, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 202, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 302, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 402, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 502, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 602, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 702, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 802, "pairs": 952}
+{"phase": "coarse_replay", "pairs_done": 902, "pairs": 952}

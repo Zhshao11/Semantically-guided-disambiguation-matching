@@ -1,0 +1,813 @@
+diff --git a/artifacts/four_branch_localization_20261203/checks/adapter_tests.log b/artifacts/four_branch_localization_20261203/checks/adapter_tests.log
+new file mode 100644
+index 0000000..c025980
+--- /dev/null
++++ b/artifacts/four_branch_localization_20261203/checks/adapter_tests.log
+@@ -0,0 +1,2 @@
++..............                                                           [100%]
++14 passed in 1.84s
+diff --git a/artifacts/four_branch_localization_20261203/checks/lint.log b/artifacts/four_branch_localization_20261203/checks/lint.log
+new file mode 100644
+index 0000000..1f5f344
+--- /dev/null
++++ b/artifacts/four_branch_localization_20261203/checks/lint.log
+@@ -0,0 +1 @@
++All checks passed!
+diff --git a/artifacts/four_branch_localization_20261203/checks/preflight_tests.log b/artifacts/four_branch_localization_20261203/checks/preflight_tests.log
+new file mode 100644
+index 0000000..1132d8b
+--- /dev/null
++++ b/artifacts/four_branch_localization_20261203/checks/preflight_tests.log
+@@ -0,0 +1,2 @@
++.....................                                                    [100%]
++21 passed in 1.99s
+diff --git a/artifacts/four_branch_localization_20261203/identity_preflight.json b/artifacts/four_branch_localization_20261203/identity_preflight.json
+new file mode 100644
+index 0000000..da0a66b
+--- /dev/null
++++ b/artifacts/four_branch_localization_20261203/identity_preflight.json
+@@ -0,0 +1,30 @@
++{
++  "training_execution_commit": "975e9de449b2a24202ba8ff7da6a7d2a922acd8a",
++  "delivery_commit": "88cef517cff8be4eaa2f4bd429f58fe851ddbf94",
++  "checkpoint": "artifacts/four_branch_formal_20261203/run/endpoint_5000.pt",
++  "checkpoint_sha256": "7ef7e3972ede4e202a4c8ce8e8842ebe1634ae02f45ce0a2615a6a96c5183697",
++  "archive_fields": [
++    "sample_id",
++    "family_id",
++    "candidate_method",
++    "update",
++    "candidate_fingerprint",
++    "domain_fingerprint",
++    "valid_controls",
++    "branches",
++    "winner",
++    "selection_branch_weights",
++    "pairwise",
++    "query_gradients",
++    "loss_batch",
++    "losses_batch",
++    "timing",
++    "peak_total_cuda_allocated_bytes",
++    "baseline_hard_rmse_px",
++    "baseline_info",
++    "baseline_valid",
++    "baseline_finite",
++    "nonfinite_diagnostic_fields"
++  ],
++  "historical_coarse_matrix_archive": false
++}
+diff --git a/artifacts/four_branch_localization_20261203/legacy_weight_preflight.json b/artifacts/four_branch_localization_20261203/legacy_weight_preflight.json
+new file mode 100644
+index 0000000..de9d1ca
+--- /dev/null
++++ b/artifacts/four_branch_localization_20261203/legacy_weight_preflight.json
+@@ -0,0 +1,9 @@
++{
++  "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
++  "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
++  "actual_steps": 2000,
++  "config_equal": true,
++  "head_keys": 18,
++  "optimizer_constructed": false,
++  "preflight_read_only": true
++}
+diff --git a/artifacts/four_branch_localization_20261203/math_identity.json b/artifacts/four_branch_localization_20261203/math_identity.json
+new file mode 100644
+index 0000000..0448e67
+--- /dev/null
++++ b/artifacts/four_branch_localization_20261203/math_identity.json
+@@ -0,0 +1,11 @@
++{
++  "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
++  "sdgm/multicandidate_geometry.py": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
++  "sdgm/matching_foundation.py": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
++  "sdgm/four_branch_affine.py": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
++  "sdgm/four_branch_semantics.py": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
++  "sdgm/four_branch_entry.py": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
++  "sdgm/four_branch_geometry.py": "dcad3c64db647e40d17752c8be7db24ec0bb7f420c7a2f3f1c5130abf928fa41",
++  "configs/four_branch_affine.json": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3",
++  "configs/matching_foundation.json": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866"
++}
+diff --git a/configs/four_branch_localization_20261203.json b/configs/four_branch_localization_20261203.json
+new file mode 100644
+index 0000000..4af0e79
+--- /dev/null
++++ b/configs/four_branch_localization_20261203.json
+@@ -0,0 +1,92 @@
++{
++  "stage": "frozen_four_branch_legacy64_128_localization_evaluation",
++  "base_delivery_commit": "88cef517cff8be4eaa2f4bd429f58fe851ddbf94",
++  "training_execution_commit": "975e9de449b2a24202ba8ff7da6a7d2a922acd8a",
++  "formal_config": "configs/four_branch_formal_20261203.json",
++  "endpoint": {
++    "path": "artifacts/four_branch_formal_20261203/run/endpoint_5000.pt",
++    "sha256": "7ef7e3972ede4e202a4c8ce8e8842ebe1634ae02f45ce0a2615a6a96c5183697",
++    "actual_updates": 5000
++  },
++  "archive": "artifacts/four_branch_formal_20261203/run/evaluation/development_5000.jsonl",
++  "output": "artifacts/four_branch_localization_20261203/run",
++  "batch_size": 2,
++  "expected_pairs": 952,
++  "expected_families": 238,
++  "expected_coarse_success": [
++    337,
++    536,
++    500,
++    445
++  ],
++  "expected_coarse_union_success": 601,
++  "locator": "sdgm.local_refinement.LocalEvidenceRefiner",
++  "actual_feature_stages": [
++    {
++      "stride": 4,
++      "feature_hw": [
++        64,
++        64
++      ],
++      "offset_xy": [
++        1.5,
++        1.5
++      ]
++    },
++    {
++      "stride": 2,
++      "feature_hw": [
++        128,
++        128
++      ],
++      "offset_xy": [
++        0.5,
++        0.5
++      ]
++    }
++  ],
++  "initialization": "A_h*source_xy,only original generator selected_valid sources; source unchanged; one correspondence per source per branch",
++  "selection": "unchanged choose_after_refinement with singleton hypothesis and K1, within-branch only",
++  "backend": "unchanged robust_affine with matching_foundation.json geometry and seed+1",
++  "conditional_refit": "same final selected mask and local quality weights, original chosen candidate coordinates; not standalone no-localization estimator",
++  "comparison": {
++    "success_rmse_px": 3.0,
++    "operator": "<=",
++    "control_grid": [
++      17,
++      17
++    ],
++    "coarse_rmse_atol": 1e-06,
++    "coarse_rmse_rtol": 0.0001,
++    "matrix_replay_atol": 1e-06,
++    "matrix_replay_rtol": 0.0001,
++    "success_and_validity_must_match_exactly": true,
++    "input_fingerprints_must_match_exactly": true
++  },
++  "bootstrap": {
++    "unit": "family_id",
++    "seed": 2026112904,
++    "replicates": 2000,
++    "interval": [
++      2.5,
++      97.5
++    ],
++    "paired": true,
++    "all_branches_same_resamples": true
++  },
++  "timing": {
++    "batch_size": 2,
++    "warmup": "first2 developmental pairs, once after coarse replay check; same generator only, excluded from formal records/timing",
++    "branch_execution": "serial four per image, feature encoding and projected maps shared",
++    "full_scope": "frozen extraction+fixed A/R candidates+semantic provider+four generator slots+all four legacy localization+all four primary robust fits",
++    "conditional_refit_diagnostic_timed_separately": true,
++    "cuda_synchronize": true,
++    "data_decode_and_gt_and_diagnostics_and_io_excluded": true
++  },
++  "archived_matrices_missing": true,
++  "accept_replay_matrix_reference": false,
++  "updates": 0,
++  "optimizer_created": false,
++  "read_sealed": false,
++  "other_generator_baselines": false
++}
+diff --git a/docs/four_branch_localization_interface_20261203.md b/docs/four_branch_localization_interface_20261203.md
+new file mode 100644
+index 0000000..c7aee2e
+--- /dev/null
++++ b/docs/four_branch_localization_interface_20261203.md
+@@ -0,0 +1,31 @@
++# 四分支冻结后接入精定位：接口审计与固定选择
++
++基点：交付`88cef517cff8be4eaa2f4bd429f58fe851ddbf94`；正式训练实际代码`975e9de449b2a24202ba8ff7da6a7d2a922acd8a`，祖先关系已核验。终点`endpoint_5000.pt` SHA256为`7ef7e3972ede4e202a4c8ce8e8842ebe1634ae02f45ce0a2615a6a96c5183697`，与服务器归档索引相等。
++
++## 成熟旧路径：本轮固定使用
++
++`sdgm/local_refinement.py:frozen_pyramid`从原编码器导出原生256输入的stride4/stride2图：64×64×64、128×128×32。`LocalEvidenceRefiner.project`使用已训练两侧1×1投影到32维，不新增层。`LocalEvidenceRefiner.forward(maps, source, centers, candidate_valid, source_support, target_support)`接受任意外部目标中心[B,N,K,2]，返回first/refined/valid/probability、stage4/stage2局部证据及残差；没有GT参数、没有隐藏循环状态。
++
++原入口为`matching_foundation.run_matching`：冻结编码→候选→粗几何→全候选旧定位→`multicandidate_geometry.choose_after_refinement`→`robust_affine`。原入口本身存在跨粗假设竞争，不能直接整入口用于本轮。外部包装逐分支调用同一定位器，筛选时仅传该分支一个hypothesis及每源一个对应，不传其他分支；调用原函数即可保留其置信度、8px几何gate和最多3次分支内LS规则。跨分支排序、竞争、去重及选择均不执行。
++
++输入约定：光学源像素中心(x,y)→SAR目标像素中心，全部外部坐标、位移以原生256像素计；align_corners=False，零填充。stride4特征中心偏移1.5，stride2偏移0.5；旧sample_map直接以原图坐标构造归一化采样网格。保留旧native支持检查，不改为新共享路径的额外feature-mask规则。
++
++分支h：保留生成器selected_candidate/selected_valid和hard_valid；仅对其原已接受源点，用A_h*x初始化目标查询中心，K=1。不将投影本身视作定位输出。一级围绕该中心半径16px、间隔4px（81点）查询真实64图证据，softmax温度0.1，得到first；二级围绕同分支first半径4px、间隔1px（81点）查询真实128图证据，加入原tanh残差（上限0.5px）。源坐标不动；分支不交换位移、掩码或对应。没有可交换的神经隐藏状态。
++
++定位器资格为candidate_valid AND 两级窗口active AND 最终目标native支持；原quality sigmoid≥0.5及原选择gate8px用于后端资格。每分支单独以其粗仿射作为唯一hypothesis调用原choose_after_refinement；每源最多一个对应。原robust_affine接收该分支筛选后的source/target/quality权重：2048次采样、原三角面积和线性奇异值检查、3px内点阈值、至少6内点、3轮IRLS、源bbox面积≥255²的0.05，私有seed2026112902。失败显式返回，不回退粗仿射。
++
++权重：结构`reports/os_continuation_diagnostic_20261126/run/last.pt`，SHA`40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc`；旧定位器`reports/matching_foundation_20261129/training/shared_refiner.pt`的head，SHA`67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68`。`scripts/run_matching_foundation.py:train`保存2000步终点，投影／残差／quality均在该训练优化器中，源码有各组梯度检查。本轮运行前再核对实际文件、steps、config并strict加载全部参数，临时构造初值不参与推理。上下文与区域候选模块、DINO及SAR适配器沿用正式生成器完整来源，不扩大可训练范围；本轮所有参数冻结，无优化器。
++
++## 后来的共享路径：本轮不使用
++
++`SharedTwoScaleLocator`是实际128→256，最初256投影随机初始化；其默认review版不等于已训练定位器。`AdaptableSharedLocator`另有projection256_only／projection256_and_residual真实5000步终点，确有训练记录，不能笼统说全部未训练。两者refine_stage的optional_hypothesis_context非None仍抛NotImplemented；共享晚选入口先共享定位再按假设筛选，不符合本轮逐分支条件定位要求。本轮不使用此路径、不选其已验证结果较好的模式，也不混用其quality中性权重规则。
++
++## 归档矩阵缺口
++
++正式训练952对逐对归档仅保存分支身份、hard_valid、GT误差、选边／概率／覆盖统计、候选fingerprint及公共控制域fingerprint，没有affine_hard或任何[4,2,3]矩阵数组；全部31份运行文件的索引也无输出矩阵包。不能声称已与历史粗矩阵逐元素比较。
++
++可行补充方案：用固定终点与原版本同一推理数学做只读重放，逐对核对候选／公共域摘要、槽身份、有效标记、RMSE及成功标记，并把本轮矩阵完整归档；包装器再与独立原四分支.forward参考逐矩阵比较。原有逐对归档只读不覆盖。此方案能补充可信参考，但不等同于核对不存在的历史矩阵；是否接受该替代需明确。
++
++## 重新拟合诊断
++
++原质量资格依赖定位后的局部证据，定位前没有同一quality。因此不伪造完全独立的“仅重新拟合”旧流程。接口可用同一最终资格mask、相同quality权重及同一后端，对原生成器选中的原始候选坐标再拟合一次，作为固定终端资格下的坐标替换诊断；它依赖定位后的mask/权重，不把全链变化全部归因于定位网络。完整保存原始选中对应、仿射初始化、两级对应、最终后端输入及各mask/权重。
+diff --git a/scripts/evaluate_four_branch_localization.py b/scripts/evaluate_four_branch_localization.py
+new file mode 100644
+index 0000000..dd31b7a
+--- /dev/null
++++ b/scripts/evaluate_four_branch_localization.py
+@@ -0,0 +1,291 @@
++"""Frozen original64/128 per-branch localization; coarse replay precedes evaluation."""
++import argparse
++import copy
++import json
++import os
++from pathlib import Path
++import random
++import sys
++import time
++
++import numpy as np
++import torch
++from torch.utils.data import default_collate
++
++from sdgm.affine_hypothesis_pool import stable_seed
++from sdgm.coarse import StructuralRetriever,sample_support
++from sdgm.context_descriptors import ContextDescriptorHead,orthogonal_projection
++from sdgm.deferred_contracts import FeatureGeometry
++from sdgm.four_branch_entry import FrozenFourBranchMatching
++from sdgm.four_branch_formal_data import FullSplit,read_splits
++from sdgm.four_branch_geometry import control_grid,project
++from sdgm.four_branch_localization import localize_four
++from sdgm.four_branch_smoke_audit import object_digest
++from sdgm.local_refinement import LocalEvidenceRefiner,frozen_pyramid
++from sdgm.relation_foundation import frozen_relation_inputs
++from sdgm.structure_region_routing import StructuralRegionRouter
++from scripts.check_four_branch_zero_update import sha,state_sha
++
++
++def read(path):return json.loads(Path(path).read_text())
++def write(path,value):Path(path).write_text(json.dumps(value,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
++def append(path,value):
++    with Path(path).open('a') as f:f.write(json.dumps(value,allow_nan=False)+'\n')
++
++
++class Runtime:
++    def __init__(self,config):
++        self.cfg=config;formal=read(config['formal_config']);self.formal=formal
++        self.parent=read(formal['parent_data_config']);self.generator_config=read(formal['generator_config'])
++        self.foundation=read(formal['foundation_config']);self.opened=set();self.denied=[];self.calls={}
++        splits,self.split_receipt=read_splits(formal['family_root'],formal['data'])
++        allowed={str(Path(r[s+'_path']).resolve()) for r in splits['val'] for s in ['optical','sar']}
++        family_root=Path(formal['family_root']).resolve()
++        def audit(event,args):
++            if event!='open' or not isinstance(args[0],(str,bytes,os.PathLike)):return
++            path=Path(os.fsdecode(args[0])).resolve();name=path.name
++            forbidden=name in ['native256_test.jsonl','sample_manifest.jsonl','sample_assignments.csv','family_splits.csv','families.jsonl']
++            if family_root in path.parents and name not in ['freeze_receipt.json','native256_train.jsonl','native256_val.jsonl']:forbidden=True
++            if path.suffix.lower() in ['.png','.jpg','.jpeg','.tif','.tiff']:
++                if str(path) not in allowed:forbidden=True
++                self.opened.add(str(path))
++            if forbidden:self.denied.append(str(path));raise RuntimeError('Forbidden data read '+str(path))
++        sys.addaudithook(audit)
++        self.data=FullSplit(splits['val'],self.parent,'val',False)
++        assert len(self.data)==config['expected_pairs'] and len({r['family_id'] for r in self.data.records})==config['expected_families']
++        e=formal['execution'];os.environ['CUBLAS_WORKSPACE_CONFIG']=e['CUBLAS_WORKSPACE_CONFIG']
++        torch.set_num_threads(e['cpu_threads']);torch.set_float32_matmul_precision(e['float32_matmul_precision'])
++        torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False
++        torch.backends.cudnn.benchmark=e['cudnn_benchmark'];torch.backends.cudnn.deterministic=e['cudnn_deterministic']
++        torch.use_deterministic_algorithms(e['deterministic_algorithms'])
++        self.device=torch.device(e['device']);torch.cuda.set_device(self.device)
++        assert str(torch.cuda.get_device_properties(self.device).uuid).removeprefix('GPU-')==e['gpu_uuid'].removeprefix('GPU-')
++        random.seed(formal['initialization_seed']);np.random.seed(formal['initialization_seed']);torch.manual_seed(formal['initialization_seed'])
++        keys=['structure','context','legacy_refiner','region']
++        self.sources={formal['checkpoints'][key]['path']:formal['checkpoints'][key]['sha256'] for key in keys}
++        teacher=self.generator_config['semantics']['teacher'];self.sources[teacher['weights_path']]=teacher['weights_sha256']
++        self.sources[config['endpoint']['path']]=config['endpoint']['sha256']
++        self.sources.update(self.split_receipt['manifest_sha256']);self.sources[config['archive']]=sha(config['archive']);self.assert_sources()
++        checkpoints=formal['checkpoints']
++        model=StructuralRetriever(self.parent['temperature'],image_hw=(256,256))
++        model.load_state_dict(torch.load(checkpoints['structure']['path'],map_location='cpu',weights_only=False)['model'],strict=True)
++        context=ContextDescriptorHead();context.load_state_dict(torch.load(checkpoints['context']['path'],map_location='cpu',weights_only=False)['head'],strict=True)
++        saved_locator=torch.load(checkpoints['legacy_refiner']['path'],map_location='cpu',weights_only=False)
++        assert saved_locator['steps']==2000 and saved_locator['config']==self.foundation
++        legacy=LocalEvidenceRefiner(self.foundation['refiner']);legacy.load_state_dict(saved_locator['head'],strict=True)
++        region=read(formal['region_config']);router=StructuralRegionRouter(**region['module'])
++        router.load_state_dict(torch.load(checkpoints['region']['path'],map_location='cpu',weights_only=False)['router'],strict=True)
++        context_cfg=read(self.foundation['context_config'])
++        self.wrapper=FrozenFourBranchMatching(model,context,legacy,orthogonal_projection(context_cfg['projection_seed']),self.foundation,self.generator_config,region_router=router).to(self.device)
++        saved=torch.load(config['endpoint']['path'],map_location='cpu',weights_only=False)
++        assert saved['progress']['actual_updates']==5000 and saved['config']==formal
++        self.wrapper.generator.load_state_dict(saved['model']['generator'],strict=True)
++        self.wrapper.semantics.sar_adapter.load_state_dict(saved['model']['sar_adapter'],strict=True)
++        self.wrapper.requires_grad_(False).eval()
++        self.before=self.hashes();self.projection_before=object_digest(self.wrapper.projection)
++        for name,module in [('structure',model),('context',context),('region_generator',router),('teacher',self.wrapper.semantics.teacher)]:
++            assert state_sha(module)==saved['frozen_state_hashes'][name],name
++        self.archive={r['sample_id']:r for r in [json.loads(x) for x in Path(config['archive']).read_text().splitlines()]}
++        assert list(self.archive)==[r['sample_id'] for r in self.data.records]
++        self.wrapper.semantics.teacher.register_forward_hook(lambda *a:self.count('teacher'))
++        legacy.register_forward_hook(lambda *a:self.count('legacy_locator'))
++        # Prohibit any alternative generator/selector baseline and all optimizers.
++        import sdgm.deferred_geometry as old_pool
++        import sdgm.matching_foundation as old_pipeline
++        def forbidden(*a,**kw):raise RuntimeError('Other generators / complete pipeline / final selector forbidden')
++        old_pool.uniform_hypothesis_pool=forbidden;old_pipeline.run_matching=forbidden;old_pipeline.diverse_hypotheses=forbidden
++        self.assert_frozen()
++
++    def count(self,name):self.calls[name]=self.calls.get(name,0)+1
++    def hashes(self):return dict(wrapper=state_sha(self.wrapper),legacy_locator=state_sha(self.wrapper.refiner),generator=state_sha(self.wrapper.generator),sar_adapter=state_sha(self.wrapper.semantics.sar_adapter))
++    def assert_sources(self):
++        for path,digest in self.sources.items():assert sha(path)==digest,path
++    def assert_frozen(self):
++        assert all(not m.training for m in self.wrapper.modules())
++        assert all(not p.requires_grad and p.grad is None for p in self.wrapper.parameters())
++        assert self.hashes()==self.before and object_digest(self.wrapper.projection)==self.projection_before
++    def batch(self,indices):
++        b=default_collate([self.data[i] for i in indices])
++        return {k:v.to(self.device) if isinstance(v,torch.Tensor) else v for k,v in b.items()}
++
++    @torch.inference_mode()
++    def infer(self,optical,sar,source_support,target_support,sample_ids):
++        """GT-free inference only. Same fixed A/R candidate schedule as training."""
++        w=self.wrapper;p=frozen_pyramid(w.model,optical,sar)
++        a,_=frozen_relation_inputs(w.model,w.context,p,w.projection,source_support,target_support,'A',sample_ids,{},w.region_router)
++        r,_=frozen_relation_inputs(w.model,w.context,p,w.projection,source_support,target_support,'R',sample_ids,{},w.region_router)
++        policy=self.formal['candidate_policy']
++        choices=torch.tensor([stable_seed(policy['choice_seed'],sid,dict(namespace='generator_choice',**policy['context']))/2**64<policy['A_probability'] for sid in sample_ids],device=self.device)
++        x={key:value for key,value in a.items() if key not in ['sample_ids','sampling_context']}
++        for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
++            x[key]=torch.where(choices.reshape(len(choices),*([1]*(a[key].ndim-1))),a[key],r[key])
++        fp=object_digest({key:x[key] for key in ['source_xy','candidate_xy','candidate_logits','source_valid','candidate_valid']})
++        fields=w.semantics(optical,p['sar8'],source_support,target_support,FeatureGeometry((256,256),(32,32),(8.,8.),(3.5,3.5)))
++        result=w.generator(**x,semantic_fields=fields)
++        return result,x,p,dict(candidate_fingerprint=fp,candidate_methods=['A' if v else 'R' for v in choices.tolist()])
++
++
++def evaluation_domain(batch,inputs,config):
++    controls=control_grid((256,256),inputs['source_xy'],config['comparison']['control_grid'])
++    truth=project(batch['matrix'][:,:2][:,None],controls)[:,0]
++    valid=sample_support(batch['source_support'],controls,(256,256))&sample_support(batch['target_support'],truth,(256,256))
++    td=project(batch['matrix'][:,:2].double()[:,None],controls.double())[:,0]
++    valid=valid&torch.isfinite(td).all(-1)&(td>=0).all(-1)&(td<=255).all(-1)&torch.isfinite(controls).all(-1)&(controls>=0).all(-1)&(controls<=255).all(-1)
++    return controls,valid
++
++
++def errors(matrix,valid,controls,mask,gt):
++    pred=project(matrix.double(),controls.double());truth=project(gt[:,:2].double()[:,None],controls.double())
++    distance=(pred-truth).norm(dim=-1);records=[]
++    for i in range(len(matrix)):
++        records.append([float(distance[i,h,mask[i]].square().mean().sqrt()) if valid[i,h] and mask[i].any() and torch.isfinite(matrix[i,h]).all() else None for h in range(4)])
++    return records
++
++
++def coarse_records(runtime,batch,result,inputs,controls,valid,meta):
++    config=runtime.cfg;es=errors(result['affine_hard'],result['hard_valid'],controls,valid,batch['matrix']);records=[]
++    for i,sid in enumerate(batch['id']):
++        domain=object_digest(dict(controls=controls[i],valid=valid[i],gt=batch['matrix'][i],source_support=batch['source_support'][i],target_support=batch['target_support'][i]))
++        archive=runtime.archive[sid]
++        assert archive['family_id']==batch['family_id'][i] and archive['candidate_method']==meta['candidate_methods'][i]
++        assert archive['candidate_fingerprint']==meta['candidate_fingerprint'] and archive['domain_fingerprint']==domain
++        assert archive['valid_controls']==int(valid[i].sum())
++        old=[b['hard_gt']['rmse_px'] if b['hard_gt'] else None for b in archive['branches']]
++        hv=result['hard_valid'][i].tolist();oldv=[b['hard_valid'] for b in archive['branches']];assert hv==oldv
++        for first,second in zip(old,es[i]):
++            if first is None or second is None:assert first==second
++            else:assert np.isclose(first,second,atol=config['comparison']['coarse_rmse_atol'],rtol=config['comparison']['coarse_rmse_rtol']),(sid,first,second)
++        success=[v and e is not None and e<=3 for v,e in zip(hv,es[i])]
++        assert success==[v and e is not None and e<=3 for v,e in zip(oldv,old)]
++        records.append(dict(sample_id=sid,source_group_id=batch['family_id'][i],coarse_transform=result['affine_hard'][i].cpu().tolist(),coarse_valid=hv,
++            coarse_error=es[i],coarse_success=success,candidate_fingerprint=meta['candidate_fingerprint'],domain_fingerprint=domain,
++            historical_error=old,historical_matrix_check_available=False,historical_validity_and_error_and_inputs_matched=True))
++    return records
++
++
++@torch.inference_mode()
++def run_coarse(runtime,output):
++    root=output/'coarse_replay';root.mkdir();dest=root/'pairs.jsonl';maximum=0.
++    for begin in range(0,len(runtime.data),runtime.cfg['batch_size']):
++        batch=runtime.batch(range(begin,min(begin+runtime.cfg['batch_size'],len(runtime.data))))
++        result,inputs,pyramid,meta=runtime.infer(batch['optical'],batch['sar'],batch['source_support'],batch['target_support'],batch['id'])
++        controls,valid=evaluation_domain(batch,inputs,runtime.cfg)
++        records=coarse_records(runtime,batch,result,inputs,controls,valid,meta)
++        for row in records:
++            row['matrix_reference']='new read-only replay of fixed endpoint, not historical stored matrix'
++            maximum=max(maximum,max(abs(a-b) for a,b in zip(row['coarse_error'],row['historical_error']) if a is not None))
++            append(dest,row)
++        runtime.assert_frozen()
++        if begin%100==0:print(json.dumps(dict(phase='coarse_replay',pairs_done=begin+len(records),pairs=len(runtime.data))),flush=True)
++    rs=[json.loads(x) for x in dest.read_text().splitlines()]
++    counts=[sum(r['coarse_success'][h] for r in rs) for h in range(4)];union=sum(any(r['coarse_success']) for r in rs)
++    assert counts==runtime.cfg['expected_coarse_success'] and union==runtime.cfg['expected_coarse_union_success']
++    runtime.assert_sources();runtime.assert_frozen()
++    write(root/'receipt.json',dict(status='passed_available_archive_fields',pairs=len(rs),coarse_success=counts,coarse_union=union,
++        max_archived_rmse_absolute_difference=maximum,archived_matrix_comparison=False,matrix_reference_generated_readonly=True,
++        all_pair_ids_groups_slot_validity_success_and_fingerprints_matched=True,parameters_unchanged=True,sources_unchanged=True,
++        calls=runtime.calls,opened_images=sorted(runtime.opened),denied=runtime.denied,optimizer_constructed=False,updates=0))
++
++
++
++@torch.inference_mode()
++def execute_branches(runtime,batch):
++    torch.cuda.synchronize(runtime.device);torch.cuda.reset_peak_memory_stats(runtime.device);start=time.perf_counter()
++    result,inputs,pyramid,meta=runtime.infer(batch['optical'],batch['sar'],batch['source_support'],batch['target_support'],batch['id'])
++    maps=runtime.wrapper.refiner.project(pyramid)
++    localized=[]
++    for i in range(len(batch['id'])):
++        localized.append(localize_four(runtime.wrapper.refiner,{key:value[i:i+1] for key,value in maps.items()},
++            inputs['source_xy'][i:i+1],inputs['candidate_xy'][i:i+1],result['affine_hard'][i],result['hard_valid'][i],
++            result['selected_candidate'][i],result['selected_valid'][i],inputs['source_valid'][i:i+1],
++            batch['source_support'][i:i+1],batch['target_support'][i:i+1],runtime.foundation))
++    torch.cuda.synchronize(runtime.device);gross=time.perf_counter()-start
++    diagnostic=sum(status['conditional_refit_seconds'] for local in localized for status in local['statuses'])
++    timing=dict(batch_size=len(batch['id']),full_batch_primary_seconds=gross-diagnostic,
++        four_branch_primary_seconds_per_pair_amortized=(gross-diagnostic)/len(batch['id']),
++        conditional_refit_seconds=diagnostic,total_including_diagnostic_seconds=gross,
++        peak_cuda_allocated_bytes=torch.cuda.max_memory_allocated(runtime.device),
++        sharing='encoder/candidates/semantics once per batch; projected old local maps once; per-image four branch states serial',
++        gt_and_metric_and_io_outside_timing=True)
++    return result,inputs,meta,localized,timing
++
++
++@torch.inference_mode()
++def run_evaluation(runtime,output):
++    reference_path=output/'coarse_replay/pairs.jsonl';receipt=read(output/'coarse_replay/receipt.json')
++    assert receipt['status']=='passed_available_archive_fields' and receipt['coarse_success']==runtime.cfg['expected_coarse_success']
++    reference={r['sample_id']:r for r in [json.loads(x) for x in reference_path.read_text().splitlines()]}
++    root=output/'evaluation';root.mkdir();(root/'arrays').mkdir()
++    # Locked two-pair warmup of this same generator and same four branches.
++    before_calls=dict(runtime.calls)
++    warm=runtime.batch(range(2));execute_branches(runtime,warm)
++    warmup_calls={k:runtime.calls.get(k,0)-before_calls.get(k,0) for k in runtime.calls}
++    main_backend=diagnostic_backend=0
++    for begin in range(0,len(runtime.data),runtime.cfg['batch_size']):
++        batch=runtime.batch(range(begin,min(begin+runtime.cfg['batch_size'],len(runtime.data))))
++        result,inputs,meta,localized,timing=execute_branches(runtime,batch)
++        controls,valid=evaluation_domain(batch,inputs,runtime.cfg)
++        coarse=coarse_records(runtime,batch,result,inputs,controls,valid,meta)
++        for i,row in enumerate(coarse):
++            ref=reference[row['sample_id']]
++            assert row['coarse_valid']==ref['coarse_valid'] and row['candidate_fingerprint']==ref['candidate_fingerprint'] and row['domain_fingerprint']==ref['domain_fingerprint']
++            np.testing.assert_allclose(row['coarse_transform'],ref['coarse_transform'],atol=runtime.cfg['comparison']['matrix_replay_atol'],rtol=runtime.cfg['comparison']['matrix_replay_rtol'])
++            local=localized[i];a=local['arrays'];statuses=local['statuses']
++            matrix=torch.as_tensor(a['final_transform'],device=runtime.device)[None]
++            finalvalid=torch.as_tensor(a['final_valid'],device=runtime.device)[None]
++            es=errors(matrix,finalvalid,controls[i:i+1],valid[i:i+1],batch['matrix'][i:i+1])[0]
++            bm=torch.as_tensor(a['refit_before_transform'],device=runtime.device)[None]
++            bv=torch.as_tensor(a['refit_before_valid'],device=runtime.device)[None]
++            before_errors=errors(bm,bv,controls[i:i+1],valid[i:i+1],batch['matrix'][i:i+1])[0]
++            success=[bool(v) and e is not None and e<=3 for v,e in zip(a['final_valid'],es)]
++            main_backend+=sum(s['backend_called'] for s in statuses);diagnostic_backend+=sum(s['refit_before_backend_called'] for s in statuses)
++            a.update(control_xy=controls[i].cpu().numpy(),control_valid=valid[i].cpu().numpy(),gt_transform=batch['matrix'][i].cpu().numpy(),
++                original_candidate_xy=inputs['candidate_xy'][i].cpu().numpy(),original_candidate_valid=inputs['candidate_valid'][i].cpu().numpy(),
++                generator_selected_weight=result['selected_weight'][i].cpu().numpy(),source_valid=inputs['source_valid'][i].cpu().numpy())
++            filename='arrays/%04d.npz'%(begin+i);np.savez_compressed(root/filename,**a)
++            row.update(final_transform=a['final_transform'].tolist(),final_valid=a['final_valid'].tolist(),final_error=es,final_success=success,
++                localization_status=[s['localization_status'] for s in statuses],fit_status=[s['fit_status'] for s in statuses],
++                failure_reason=[s['failure_reason'] if s['failure_reason'] else None if ok else 'valid_transform_error_above3' for s,ok in zip(statuses,success)],
++                evaluation_status=['success' if ok else 'invalid_or_missing_control' if e is None else 'valid_transform_error_above3' for ok,e in zip(success,es)],
++                stages=statuses,diagnostic_arrays=filename,arrays_sha256=sha(root/filename),
++                conditional_refit_error=before_errors,conditional_refit_valid=a['refit_before_valid'].tolist(),
++                conditional_refit_interpretation=local['refit_before_interpretation'],timing=timing,
++                coarse_matrices_match_this_run_readonly_reference=True,historical_coarse_matrix_available=False)
++            append(root/'pairs.jsonl',row)
++        runtime.assert_frozen()
++        if begin%100==0:print(json.dumps(dict(phase='frozen_localization',pairs_done=begin+len(coarse),pairs=len(runtime.data))),flush=True)
++    runtime.assert_frozen();runtime.assert_sources()
++    write(root/'completion.json',dict(status='complete_and_stopped',pairs=len(runtime.data),frozen_before=runtime.before,frozen_after=runtime.hashes(),
++        projection_unchanged=object_digest(runtime.wrapper.projection)==runtime.projection_before,sources_unchanged=True,
++        updates=0,optimizer_created=False,backward_calls=0,warmup_pairs=2,warmup_module_calls=warmup_calls,
++        primary_backend_calls=main_backend,conditional_refit_backend_calls=diagnostic_backend,
++        calls_including_coarse_phase_only_if_same_process=runtime.calls,opened_images=sorted(runtime.opened),denied=runtime.denied,
++        historical_matrix_gap_accepted=runtime.cfg['accept_replay_matrix_reference'],coarse_reference_file_sha256=sha(reference_path),
++        no_branch_selection_or_fusion=True,sealed_reads=0,other_generator_baselines=0))
++    print(json.dumps(dict(status='complete_and_stopped',pairs=len(runtime.data),updates=0)),flush=True)
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--config',default='configs/four_branch_localization_20261203.json');parser.add_argument('--phase',choices=['coarse','evaluate'],required=True)
++    parser.add_argument('--source-manifest',default='execution_source.json');args=parser.parse_args()
++    source=read(args.source_manifest)
++    for path,digest in source['files'].items():assert sha(path)==digest,path
++    cfg=read(args.config)
++    if args.phase=='evaluate' and not cfg['accept_replay_matrix_reference']:raise RuntimeError('Historical matrices missing; user decision required before formal localization evaluation')
++    def forbidden(*a,**kw):raise RuntimeError('No optimizer may be created in this evaluation')
++    torch.optim.Optimizer.__init__=forbidden
++    out=Path(cfg['output']);out.mkdir(parents=True,exist_ok=True)
++    runtime=None
++    try:
++        runtime=Runtime(cfg)
++        write(out/(args.phase+'_locked_config.json'),cfg);write(out/(args.phase+'_execution_source.json'),source)
++        write(out/(args.phase+'_initial_receipt.json'),dict(sources=runtime.sources,frozen_hashes=runtime.before,
++            execution=runtime.formal['execution'],locator=cfg['locator'],actual_locator_steps=2000,all_weights_strict_loaded=True))
++        if args.phase=='coarse':run_coarse(runtime,out)
++        else:run_evaluation(runtime,out)
++    except BaseException as error:
++        write(out/(args.phase+'_failure.json'),dict(error=repr(error),action='stopped; no silent continuation',updates=0))
++        raise
++
++
++if __name__=='__main__':main()
+diff --git a/sdgm/four_branch_localization.py b/sdgm/four_branch_localization.py
+new file mode 100644
+index 0000000..b778da4
+--- /dev/null
++++ b/sdgm/four_branch_localization.py
+@@ -0,0 +1,132 @@
++"""Frozen external per-slot adapter for the unchanged mature64/128 locator.
++
++No GT, candidate generation, branch competition, optimizer or learned module.
++"""
++import copy
++import time
++
++import numpy as np
++import torch
++
++from .geometry import homogeneous
++from .multicandidate_geometry import choose_after_refinement,robust_affine
++
++
++@torch.inference_mode()
++def refine_one_branch(refiner,maps,source_xy,initial_xy,input_valid,source_support,target_support,chunk):
++    """Compact source rows only; original pointwise locator and windows intact."""
++    n=source_xy.shape[1];ids=torch.nonzero(input_valid,as_tuple=False).flatten()
++    result={key:np.zeros((n,2),dtype=np.float32) for key in ['first','refined','second_soft','residual']}
++    result.update({key:np.zeros(n,dtype=bool) for key in ['valid','stage4_active','stage2_active']})
++    result.update({key:np.zeros(n,dtype=np.float32) for key in ['probability','stage4_peak_probability','stage2_peak_probability']})
++    result.update({key:np.zeros(n,dtype=np.int16) for key in ['stage4_window_support','stage2_window_support']})
++    for begin in range(0,len(ids),chunk):
++        index=ids[begin:begin+chunk]
++        local=refiner(maps,source_xy[:,index],initial_xy[None,index,None],
++            torch.ones((1,len(index),1),device=source_xy.device,dtype=torch.bool),source_support,target_support)
++        ix=index.cpu().numpy()
++        for key in ['first','refined','residual']:result[key][ix]=local[key][0,:,0].cpu().numpy()
++        result['second_soft'][ix]=(local['refined']-local['residual'])[0,:,0].cpu().numpy()
++        result['valid'][ix]=local['valid'][0,:,0].cpu().numpy()
++        result['probability'][ix]=local['probability'][0,:,0].cpu().numpy()
++        for stage in ['stage4','stage2']:
++            result[stage+'_active'][ix]=local[stage]['active'][0,:,0].cpu().numpy()
++            result[stage+'_window_support'][ix]=local[stage]['valid'][0,:,0].sum(-1).cpu().numpy()
++            result[stage+'_peak_probability'][ix]=local[stage]['prob'][0,:,0].amax(-1).cpu().numpy()
++    return result
++
++
++def filter_and_fit(source,target,valid,quality,coarse,foundation):
++    """Exactly the old selection/fit calls, with ONE fixed branch and K=1."""
++    geometry=foundation['geometry']
++    selected=choose_after_refinement(source,target[:,None],valid[:,None],quality[:,None],
++        dict(matrices=[homogeneous(coarse)]),geometry,foundation['refiner']['confidence_threshold'])
++    accepted=selected['accepted']
++    final=robust_affine(source[accepted],target[accepted],quality[accepted],geometry,geometry['seed']+1)
++    inliers=np.zeros(len(source),dtype=bool)
++    if len(final.get('inliers',[])):
++        assert len(final['inliers'])==int(accepted.sum())
++        inliers[accepted]=np.asarray(final['inliers'],dtype=bool)
++    return selected,final,inliers
++
++
++@torch.inference_mode()
++def localize_four(refiner,maps,source_xy,candidate_xy,coarse_transform,coarse_valid,
++                  selected_candidate,selected_valid,source_valid,source_support,target_support,foundation):
++    """B=1, four fixed slots. Only A_h*x is used as that branch query center.
++
++    Original selected candidates remain diagnostic correspondences; generator
++    masks/choices are never overwritten. Every final fit has <=one edge/source.
++    """
++    if source_xy.ndim!=3 or len(source_xy)!=1:raise ValueError('One image pair per per-branch adapter')
++    n=source_xy.shape[1]
++    if coarse_transform.shape!=(4,2,3) or coarse_valid.shape!=(4,) or selected_valid.shape!=(4,n):raise ValueError('Four fixed slots required')
++    source=source_xy[0].cpu().numpy();cv=coarse_valid.cpu().numpy();matrices=coarse_transform.cpu().numpy()
++    arrays=dict(source_xy=source.copy(),coarse_transform=matrices.copy(),coarse_valid=cv.copy(),
++        generator_selected_candidate=selected_candidate.cpu().numpy().copy(),generator_selected_valid=selected_valid.cpu().numpy().copy(),
++        final_transform=np.zeros((4,2,3),np.float64),final_valid=np.zeros(4,bool),
++        initial_query_xy=np.zeros((4,n,2),np.float32),original_selected_xy=np.zeros((4,n,2),np.float32),
++        locator_input_valid=np.zeros((4,n),bool),fit_accepted=np.zeros((4,n),bool),backend_inliers=np.zeros((4,n),bool),
++        refit_before_transform=np.zeros((4,2,3),np.float64),refit_before_valid=np.zeros(4,bool))
++    statuses=[]
++    for h in range(4):
++        # Safe placeholders for invalid branches; not a copied/coarse fallback.
++        status=dict(branch=h+1,localization_status='not_run',fit_status='not_run',failure_reason=None,
++            localization_completed=False,fit_eligible=False,backend_called=False,backend_fit_success=False,final_transform_valid=False,
++            generated_accepted_sources=int(selected_valid[h].sum()),locator_inputs=0,localized_correspondences=0,fit_inputs=0,
++            refit_before_status='not_run',refit_before_backend_called=False,localization_seconds=0.,primary_fit_seconds=0.,conditional_refit_seconds=0.)
++        empty={key:np.zeros((n,2),np.float32) for key in ['first','refined','second_soft','residual']}
++        empty.update({key:np.zeros(n,bool) for key in ['valid','stage4_active','stage2_active']})
++        empty.update({key:np.zeros(n,np.float32) for key in ['probability','stage4_peak_probability','stage2_peak_probability']})
++        empty.update({key:np.zeros(n,np.int16) for key in ['stage4_window_support','stage2_window_support']})
++        local=copy.deepcopy(empty)
++        if not bool(cv[h]):status['failure_reason']='coarse_invalid'
++        elif not np.isfinite(matrices[h]).all():status['failure_reason']='coarse_nonfinite'
++        else:
++            centers=torch.einsum('ij,nj->ni',coarse_transform[h,:,:2],source_xy[0])+coarse_transform[h,:,2]
++            arrays['initial_query_xy'][h]=centers.cpu().numpy()
++            ids=selected_candidate[h].clamp(0,3)
++            original=candidate_xy[0,torch.arange(n,device=ids.device),ids]
++            arrays['original_selected_xy'][h]=original.cpu().numpy()
++            active=selected_valid[h]&source_valid[0]&torch.isfinite(source_xy[0]).all(-1)&torch.isfinite(centers).all(-1)
++            arrays['locator_input_valid'][h]=active.cpu().numpy();status['locator_inputs']=int(active.sum())
++            if not active.any():status['failure_reason']='no_valid_branch_queries'
++            else:
++                local_start=time.perf_counter()
++                local=refine_one_branch(refiner,maps,source_xy,centers,active,source_support,target_support,foundation['refiner']['chunk_queries'])
++                status['localization_seconds']=time.perf_counter()-local_start
++                status['localization_completed']=True;status['localized_correspondences']=int(local['valid'].sum())
++                status['localization_status']='completed' if local['valid'].any() else 'completed_no_valid_correspondences'
++                fit_start=time.perf_counter()
++                selected,final,inliers=filter_and_fit(source,local['refined'],local['valid'],local['probability'],matrices[h],foundation)
++                status['primary_fit_seconds']=time.perf_counter()-fit_start
++                accepted=selected['accepted'];arrays['fit_accepted'][h]=accepted;arrays['backend_inliers'][h]=inliers
++                status.update(selection_status=selected['reason'],fit_inputs=int(accepted.sum()),backend_called=True,
++                    fit_eligible=int(accepted.sum())>=foundation['geometry']['minimum_inliers'],
++                    fit_status=final['reason'],backend_fit_success=bool(final['valid']),backend_diagnostics=final)
++                if final['valid']:
++                    matrix=np.asarray(final['matrix'],dtype=np.float64)[:2]
++                    finite=bool(np.isfinite(matrix).all())
++                    arrays['final_transform'][h]=matrix;arrays['final_valid'][h]=finite
++                    status['final_transform_valid']=finite
++                    status['failure_reason']=None if finite else 'final_nonfinite'
++                else:status['failure_reason']='fit:'+final['reason']
++                # Conditional diagnostic: identical final eligibility and quality,
++                # same backend seed/budget; replace only target coordinates.
++                diagnostic_start=time.perf_counter()
++                before=robust_affine(source[accepted],arrays['original_selected_xy'][h,accepted],local['probability'][accepted],
++                    foundation['geometry'],foundation['geometry']['seed']+1)
++                status['conditional_refit_seconds']=time.perf_counter()-diagnostic_start
++                status['refit_before_status']=before['reason'];status['refit_before_backend_called']=True
++                status['refit_before_diagnostics']=before
++                if before['valid']:
++                    arrays['refit_before_transform'][h]=np.asarray(before['matrix'])[:2]
++                    arrays['refit_before_valid'][h]=np.isfinite(arrays['refit_before_transform'][h]).all()
++        for key,value in local.items():
++            field='locator_'+key
++            if field not in arrays:arrays[field]=np.zeros((4,*value.shape),dtype=value.dtype)
++            arrays[field][h]=value
++        statuses.append(status)
++    return dict(arrays=arrays,statuses=statuses,
++        branch_semantics='fixed slots; original legacy64/128 per-branch local evidence; no branch selection',
++        refit_before_interpretation='same final eligibility/quality weights; replace refined targets by original chosen candidate targets; conditional coordinate diagnostic, not standalone no-localization pipeline')
+diff --git a/tests/test_four_branch_localization.py b/tests/test_four_branch_localization.py
+new file mode 100644
+index 0000000..bc80c6a
+--- /dev/null
++++ b/tests/test_four_branch_localization.py
+@@ -0,0 +1,146 @@
++"""Mature locator adapter contracts; synthetic only, no optimizer or real data."""
++import copy
++import json
++from pathlib import Path
++
++import numpy as np
++import pytest
++import torch
++
++from sdgm.geometry import homogeneous
++from sdgm.local_refinement import LocalEvidenceRefiner,sample_map
++from sdgm.multicandidate_geometry import choose_after_refinement,robust_affine
++from sdgm.four_branch_localization import localize_four
++
++
++def case():
++    cfg=json.loads(Path('configs/matching_foundation.json').read_text())
++    torch.manual_seed(7);head=LocalEvidenceRefiner(cfg['refiner']).requires_grad_(False).eval()
++    # Constant matching evidence gives symmetric soft offsets. Learned quality
++    # explicitly deterministic for testing; production strictly loads old head.
++    with torch.no_grad():
++        for p in head.quality.parameters():p.zero_()
++        head.quality[-1].bias.fill_(2.)
++    maps={side+str(scale):torch.ones(1,32,256//scale,256//scale) for side in ['optical','sar'] for scale in [4,2]}
++    y,x=torch.meshgrid(torch.linspace(40,200,4),torch.linspace(40,200,4),indexing='ij')
++    source=torch.stack([x,y],-1).reshape(1,16,2)
++    matrices=torch.eye(3)[:2].expand(4,2,3).clone();matrices[:,:,2]=torch.tensor([[2.,-1.],[4.,2.],[-2.,3.],[1.,-3.]])
++    xy=source[:,:,None]+torch.tensor([[2.,-1.],[4.,2.],[-2.,3.],[1.,-3.]])
++    args=dict(refiner=head,maps=maps,source_xy=source,candidate_xy=xy,coarse_transform=matrices,
++        coarse_valid=torch.ones(4,dtype=torch.bool),selected_candidate=torch.arange(4)[:,None].expand(4,16).clone(),
++        selected_valid=torch.ones(4,16,dtype=torch.bool),source_valid=torch.ones(1,16,dtype=torch.bool),
++        source_support=torch.ones(1,1,256,256,dtype=torch.bool),target_support=torch.ones(1,1,256,256,dtype=torch.bool),foundation=cfg)
++    return args
++
++
++@pytest.mark.parametrize('stride',[4,2])
++def test_real_scale_sampling_maps_original_pixel_centers_and_affine_direction(stride):
++    y,x=torch.meshgrid(torch.arange(256//stride),torch.arange(256//stride),indexing='ij')
++    physical=torch.stack([x,y],0).float()*stride+(stride-1)/2
++    points=torch.tensor([[[43.25,86.75],[157.,186.]]])
++    actual=sample_map(physical[None],points)
++    torch.testing.assert_close(actual,points,atol=2e-5,rtol=1e-6)
++    args=case();out=localize_four(**args)
++    expected=np.einsum('hij,nj->hni',args['coarse_transform'][:,:,:2].numpy(),args['source_xy'][0].numpy())+args['coarse_transform'][:,:,2].numpy()[:,None]
++    np.testing.assert_allclose(out['arrays']['initial_query_xy'],expected,atol=1e-5)
++    assert out['arrays']['final_valid'].all()
++    np.testing.assert_allclose(out['arrays']['final_transform'],args['coarse_transform'].numpy(),atol=3e-5)
++
++
++def test_changed_legal_initialization_changes_actual_local_queries():
++    args=case();seen=[]
++    original=args['refiner'].local_cost
++    def spy(maps,source,centers,*rest):seen.append(centers.clone());return original(maps,source,centers,*rest)
++    args['refiner'].local_cost=spy
++    localize_four(**args);first=seen[0];seen.clear()
++    args['coarse_transform'][0,0,2]+=7
++    localize_four(**args)
++    assert not torch.equal(first,seen[0]);torch.testing.assert_close(seen[0][...,0],first[...,0]+7)
++
++
++def test_branch_isolation_permutation_and_frozen_buffers():
++    args=case();before={k:v.clone() for k,v in args['refiner'].state_dict().items()};maps=copy.deepcopy(args['maps'])
++    original=localize_four(**args)
++    args['coarse_transform'][0,0,2]+=5
++    changed=localize_four(**args)
++    for key in original['arrays']:
++        if key=='source_xy':continue
++        np.testing.assert_allclose(original['arrays'][key][1:],changed['arrays'][key][1:],atol=0,rtol=0)
++    order=torch.tensor([2,0,3,1]);base=case();expected=localize_four(**base)
++    for key in ['coarse_transform','coarse_valid','selected_candidate','selected_valid']:base[key]=base[key][order]
++    permuted=localize_four(**base)
++    for key in expected['arrays']:
++        if key=='source_xy':continue
++        np.testing.assert_allclose(permuted['arrays'][key],expected['arrays'][key][order],atol=0,rtol=0)
++    assert all(torch.equal(v,args['refiner'].state_dict()[k]) for k,v in before.items())
++    assert all(torch.equal(v,args['maps'][k]) for k,v in maps.items())
++    assert not args['refiner'].training and all(p.grad is None and not p.requires_grad for p in args['refiner'].parameters())
++
++
++def test_all_invalid_slots_do_not_call_locator_or_copy_valid_outputs():
++    args=case();args['coarse_valid'].zero_()
++    def forbidden(*a,**k):raise AssertionError('Invalid slot entered locator')
++    args['refiner'].forward=forbidden
++    out=localize_four(**args)
++    assert not out['arrays']['final_valid'].any() and not out['arrays']['final_transform'].any()
++    assert all(s['failure_reason']=='coarse_invalid' and not s['backend_called'] for s in out['statuses'])
++
++
++@pytest.mark.parametrize('kind',['outside','insufficient','degenerate','nonfinite','no_queries'])
++def test_explicit_safe_failures(kind):
++    args=case()
++    if kind=='outside':args['coarse_transform'][:,:,2]=10000
++    if kind=='insufficient':args['selected_valid'][:,3:]=False
++    if kind=='degenerate':args['source_xy'][0,:,1]=100
++    if kind=='nonfinite':args['coarse_transform'][:,0,0]=float('nan')
++    if kind=='no_queries':args['selected_valid'].zero_()
++    out=localize_four(**args)
++    assert not out['arrays']['final_valid'].any()
++    assert all(s['failure_reason'] for s in out['statuses'])
++
++
++def test_gt_cannot_enter_adapter_and_no_implicit_forward_access():
++    args=case();first=localize_four(**args)
++    with pytest.raises(TypeError):localize_four(**args,gt_affine=torch.eye(3))
++    # Evaluation targets are separate objects and never function arguments.
++    gt=torch.eye(3);gt[:2,2]=1000
++    second=localize_four(**args)
++    for key in first['arrays']:np.testing.assert_array_equal(first['arrays'][key],second['arrays'][key])
++
++
++def test_single_branch_calls_match_original_locator_filter_and_backend():
++    args=case();out=localize_four(**args);source=args['source_xy'][0].numpy();cfg=args['foundation']
++    h=0;center=torch.einsum('ij,nj->ni',args['coarse_transform'][h,:,:2],args['source_xy'][0])+args['coarse_transform'][h,:,2]
++    with torch.inference_mode():direct=args['refiner'](args['maps'],args['source_xy'],center[None,:,None],torch.ones(1,16,1,dtype=torch.bool),args['source_support'],args['target_support'])
++    target=direct['refined'][0].numpy();valid=direct['valid'][0].numpy();q=direct['probability'][0].numpy()
++    selected=choose_after_refinement(source,target,valid,q,dict(matrices=[homogeneous(args['coarse_transform'][h].numpy())]),cfg['geometry'],cfg['refiner']['confidence_threshold'])
++    keep=selected['accepted'];final=robust_affine(source[keep],target[:,0][keep],q[:,0][keep],cfg['geometry'],cfg['geometry']['seed']+1)
++    np.testing.assert_array_equal(out['arrays']['locator_refined'][h],target[:,0])
++    np.testing.assert_array_equal(out['arrays']['fit_accepted'][h],keep)
++    np.testing.assert_array_equal(out['arrays']['final_transform'][h],np.asarray(final['matrix'])[:2])
++
++
++def test_archive_comparison_is_pairwise_and_catches_same_total_swaps():
++    from types import SimpleNamespace
++    from scripts.evaluate_four_branch_localization import coarse_records,evaluation_domain,errors
++    args=case();src=args['source_xy'];batch=dict(id=['synthetic'],family_id=['family'],matrix=torch.eye(3)[None],source_support=args['source_support'],target_support=args['target_support'])
++    cfg=dict(comparison=dict(control_grid=[17,17],coarse_rmse_atol=1e-6,coarse_rmse_rtol=1e-4))
++    controls,valid=evaluation_domain(batch,dict(source_xy=src),cfg)
++    out=dict(affine_hard=args['coarse_transform'][None],hard_valid=args['coarse_valid'][None])
++    es=errors(out['affine_hard'],out['hard_valid'],controls,valid,batch['matrix'])[0]
++    from sdgm.four_branch_smoke_audit import object_digest
++    fp=object_digest(dict(controls=controls[0],valid=valid[0],gt=batch['matrix'][0],source_support=batch['source_support'][0],target_support=batch['target_support'][0]))
++    archive=dict(family_id='family',candidate_method='A',candidate_fingerprint='fixed',domain_fingerprint=fp,valid_controls=int(valid[0].sum()),branches=[dict(hard_valid=True,hard_gt=dict(rmse_px=e)) for e in es])
++    runtime=SimpleNamespace(cfg=cfg,archive={'synthetic':archive})
++    meta=dict(candidate_methods=['A'],candidate_fingerprint='fixed')
++    records=coarse_records(runtime,batch,out,{},controls,valid,meta)
++    assert records[0]['historical_validity_and_error_and_inputs_matched']
++    # Slot permutation preserves total successes, but per-slot replay must fail.
++    out['affine_hard']=out['affine_hard'][:,[1,0,2,3]]
++    with pytest.raises(AssertionError):coarse_records(runtime,batch,out,{},controls,valid,meta)
++
++
++def test_gt_absent_from_coarse_inference_signature():
++    import inspect
++    from scripts.evaluate_four_branch_localization import Runtime
++    assert list(inspect.signature(Runtime.infer).parameters)==['self','optical','sar','source_support','target_support','sample_ids']

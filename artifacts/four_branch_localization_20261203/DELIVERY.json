@@ -1,0 +1,21 @@
+{
+  "status": "awaiting_matrix_reference_decision",
+  "preparation_commit": "898dea5d6bc1ae63f2270571169bbe580fe909f5",
+  "coarse_replay_pairs": 952,
+  "coarse_success": [
+    337,
+    536,
+    500,
+    445
+  ],
+  "coarse_union": 601,
+  "coarse_max_error_difference_px": 1.618786030643804e-05,
+  "historical_matrices_missing": true,
+  "regenerated_matrices_saved": true,
+  "formal_localization_started": false,
+  "optimizer_created": false,
+  "updates": 0,
+  "tests_passed": 21,
+  "report": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/four_branch_localization_20261203/REPORT.md",
+  "interface_audit": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/docs/four_branch_localization_interface_20261203.md"
+}

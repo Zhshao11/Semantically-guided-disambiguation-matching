@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/structure_region_training_20261129/training/region_learned_step05000.pt": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+    "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "artifacts/four_branch_formal_20261203/run/endpoint_5000.pt": "7ef7e3972ede4e202a4c8ce8e8842ebe1634ae02f45ce0a2615a6a96c5183697",
+    "reports/os_family_baseline_20261126/native256_train.jsonl": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+    "reports/os_family_baseline_20261126/native256_val.jsonl": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
+    "artifacts/four_branch_formal_20261203/run/evaluation/development_5000.jsonl": "772528504ce419db75653d8fb67bfcad799040b9b49941c0faaaa6a62f61e1b4"
+  },
+  "frozen_hashes": {
+    "wrapper": "ffba7372290d2992e71c0545ee1e918e422af3596808c88fdc4dfe35df456e63",
+    "legacy_locator": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9",
+    "generator": "d0657adb450fe05f56bd83f35c1ab8a2b7ba9ab9d058954af05bd5b19573a975",
+    "sar_adapter": "109ea5b3d5a3f0f83a2a925f4ee3ba3eeb4d8a929e06f8f48d9fda344fe8e0cb"
+  },
+  "execution": {
+    "device": "cuda:6",
+    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "cpu_threads": 2,
+    "dtype": "float32",
+    "amp": false,
+    "allow_tf32": false,
+    "float32_matmul_precision": "highest",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "locator": "sdgm.local_refinement.LocalEvidenceRefiner",
+  "actual_locator_steps": 2000,
+  "all_weights_strict_loaded": true
+}
