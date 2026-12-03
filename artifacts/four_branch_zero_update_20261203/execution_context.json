@@ -1,0 +1,15 @@
+{
+  "remote_isolation_directory": "/mnt/sda/zhushihao/four_branch_zero_update_20261203_c404a33",
+  "remote_original_repository": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching",
+  "remote_original_head_before": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "remote_original_head_after": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "remote_original_worktree_clean_before": true,
+  "remote_original_worktree_clean_after": true,
+  "remote_execution_sources_verified_before_after": 184,
+  "actual_interpreter": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+  "execution_command": "env PYTHONPATH=. CUBLAS_WORKSPACE_CONFIG=:4096:8 /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -u scripts/check_four_branch_zero_update.py",
+  "initial_import_failure": "Initially invoked underlying conda interpreter directly; rasterio missing; failed on imports before any dataset/model/check execution. Switched to original repository venv. Traceback preserved.",
+  "completed_real_forward_backward_runs": 1,
+  "retuned_configuration": false,
+  "generator_config_sha256": "697bb4e927712b50fc3d24297f629c76155adb325f018c0a07ab02cb426fa4e9"
+}

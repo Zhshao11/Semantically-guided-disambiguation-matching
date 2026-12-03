@@ -1,0 +1,132 @@
+{
+  "integration_status": "passed; branch utilization remains unresolved",
+  "branches": [
+    {
+      "branch": 1,
+      "pair_denominator": 8,
+      "soft_valid_count": 8,
+      "hard_valid_count": 8,
+      "assigned_pairs": 8,
+      "query_gradient_nonzero_batches": 4,
+      "query_gradient_norms": [
+        0.012840193696320057,
+        0.008668447844684124,
+        0.013206196948885918,
+        0.020566383376717567
+      ],
+      "source_opportunity_denominator": 1152,
+      "rejected_sources": 0,
+      "reject_fraction": 0.0,
+      "soft_hard_rmse_px": {
+        "count": 8,
+        "mean": 31.21992802619934,
+        "minimum": 23.711584091186523,
+        "maximum": 38.82997512817383
+      },
+      "mean_entropy_nats": 1.5743675529956818
+    },
+    {
+      "branch": 2,
+      "pair_denominator": 8,
+      "soft_valid_count": 8,
+      "hard_valid_count": 8,
+      "assigned_pairs": 0,
+      "query_gradient_nonzero_batches": 0,
+      "query_gradient_norms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_opportunity_denominator": 1152,
+      "rejected_sources": 0,
+      "reject_fraction": 0.0,
+      "soft_hard_rmse_px": {
+        "count": 8,
+        "mean": 32.42903280258179,
+        "minimum": 26.031892776489258,
+        "maximum": 41.85471725463867
+      },
+      "mean_entropy_nats": 1.580146312713623
+    },
+    {
+      "branch": 3,
+      "pair_denominator": 8,
+      "soft_valid_count": 8,
+      "hard_valid_count": 8,
+      "assigned_pairs": 0,
+      "query_gradient_nonzero_batches": 0,
+      "query_gradient_norms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_opportunity_denominator": 1152,
+      "rejected_sources": 0,
+      "reject_fraction": 0.0,
+      "soft_hard_rmse_px": {
+        "count": 8,
+        "mean": 32.10775566101074,
+        "minimum": 26.022748947143555,
+        "maximum": 40.9571418762207
+      },
+      "mean_entropy_nats": 1.569641888141632
+    },
+    {
+      "branch": 4,
+      "pair_denominator": 8,
+      "soft_valid_count": 8,
+      "hard_valid_count": 8,
+      "assigned_pairs": 0,
+      "query_gradient_nonzero_batches": 0,
+      "query_gradient_norms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_opportunity_denominator": 1152,
+      "rejected_sources": 0,
+      "reject_fraction": 0.0,
+      "soft_hard_rmse_px": {
+        "count": 8,
+        "mean": 31.94833755493164,
+        "minimum": 26.010265350341797,
+        "maximum": 40.373329162597656
+      },
+      "mean_entropy_nats": 1.5767569541931152
+    }
+  ],
+  "loss_per_batch": [
+    18.19842529296875,
+    18.728168487548828,
+    19.69083023071289,
+    22.292377471923828
+  ],
+  "candidate_methods": [
+    "R",
+    "R",
+    "A",
+    "A",
+    "R",
+    "A",
+    "A",
+    "R"
+  ],
+  "optimizer_updates": 0,
+  "completed_real_runs": 1,
+  "soft_hard_domain": "generator diagnostic on full native17x17 grid; not effective-domain registration performance",
+  "control_valid_counts": [
+    223,
+    225,
+    222,
+    220,
+    225,
+    200,
+    209,
+    200
+  ],
+  "no_automatic_smoke_authorization": true,
+  "long_term_branch_utilization_claim": false
+}

@@ -1,0 +1,17 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{"batch_index": 0, "total_loss": 18.19842529296875, "winner": [0, 0], "soft_valid": [[true, true, true, true], [true, true, true, true]], "hard_valid": [[true, true, true, true], [true, true, true, true]], "query_gradient_norm": [0.012840193696320057, 0.0, 0.0, 0.0]}
+{"batch_index": 1, "total_loss": 18.728168487548828, "winner": [0, 0], "soft_valid": [[true, true, true, true], [true, true, true, true]], "hard_valid": [[true, true, true, true], [true, true, true, true]], "query_gradient_norm": [0.008668447844684124, 0.0, 0.0, 0.0]}
+{"batch_index": 2, "total_loss": 19.69083023071289, "winner": [0, 0], "soft_valid": [[true, true, true, true], [true, true, true, true]], "hard_valid": [[true, true, true, true], [true, true, true, true]], "query_gradient_norm": [0.013206196948885918, 0.0, 0.0, 0.0]}
+{"batch_index": 3, "total_loss": 22.292377471923828, "winner": [0, 0], "soft_valid": [[true, true, true, true], [true, true, true, true]], "hard_valid": [[true, true, true, true], [true, true, true, true]], "query_gradient_norm": [0.020566383376717567, 0.0, 0.0, 0.0]}
+{"status": "passed", "batches": 4, "optimizer_updates": 0, "wins": [8, 0, 0, 0], "batches_with_query_gradient": [4, 0, 0, 0]}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/sda/zhushihao/four_branch_zero_update_20261203_c404a33/scripts/check_four_branch_zero_update.py", line 29, in <module>
+    from sdgm.os_family_data import OSFamilyDataset, _load_native
+  File "/mnt/sda/zhushihao/four_branch_zero_update_20261203_c404a33/sdgm/os_family_data.py", line 15, in <module>
+    from .raw_lineage import sha256_file
+  File "/mnt/sda/zhushihao/four_branch_zero_update_20261203_c404a33/sdgm/raw_lineage.py", line 15, in <module>
+    import rasterio
+ModuleNotFoundError: No module named 'rasterio'
