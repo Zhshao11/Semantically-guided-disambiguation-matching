@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "verification_commit": "ba0fcc2992ffaa04f4db1fcf5560c8e67fa7eb4a",
+  "command_source_sha256": "6d18962487276ebd936c7cf6be48d0b57e5b50991b1b2e6ac752c7959d416114",
+  "real_teacher_forwards": 1,
+  "synthetic_pairs": 1,
+  "model_K": 4,
+  "model_H": 1,
+  "expected_output_sha256": "18037608373bce51055a1a38e7f4386d4e325b6352960aabe45ffcdad0731d6e",
+  "optimizer_objects": 0,
+  "optimizer_updates": 0,
+  "weights_and_buffers_unchanged": true,
+  "all_gradients_none": true,
+  "dataset_image_reads": 0,
+  "complete_development_evaluation": false
+}

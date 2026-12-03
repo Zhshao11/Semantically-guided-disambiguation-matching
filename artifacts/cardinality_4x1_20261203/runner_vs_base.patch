@@ -1,30 +1,588 @@
+diff --git a/configs/cardinality_4x1_20261203.json b/configs/cardinality_4x1_20261203.json
+new file mode 100644
+index 0000000..5fd17b1
+--- /dev/null
++++ b/configs/cardinality_4x1_20261203.json
+@@ -0,0 +1,163 @@
++{
++  "stage": "prepared_controlled_K4_H1_candidate_cardinality_ablation",
++  "training_authorized": false,
++  "generator_config": "configs/cardinality_4x1_generator.json",
++  "foundation_config": "configs/matching_foundation.json",
++  "parent_data_config": "configs/os_family_baseline.json",
++  "region_config": "configs/structure_region_routing.json",
++  "pipeline_config": "configs/deferred_refinement_review.json",
++  "family_root": "reports/os_family_baseline_20261126",
++  "checkpoints": {
++    "structure": {
++      "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
++      "sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
++    },
++    "context": {
++      "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
++      "sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf"
++    },
++    "legacy_refiner": {
++      "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
++      "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
++    },
++    "locator128_256": {
++      "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
++      "sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
++    },
++    "region": {
++      "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
++      "sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
++    }
++  },
++  "locator_mode": "projection256_only",
++  "candidate_policy": {
++    "A_probability": 0.5,
++    "choice_seed": 2026113002,
++    "context": {
++      "phase": "zero_update_integration",
++      "epoch": 1,
++      "optimizer_updates_before": 0
++    },
++    "basis": "existing shared A/R training input policy; generator unchanged"
++  },
++  "initialization_seed": 2026120304,
++  "execution": {
++    "device": "cuda:6",
++    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
++    "cpu_threads": 2,
++    "dtype": "float32",
++    "amp": false,
++    "allow_tf32": false,
++    "float32_matmul_precision": "highest",
++    "cudnn_benchmark": false,
++    "cudnn_deterministic": true,
++    "deterministic_algorithms": false,
++    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
++  },
++  "sealed_policy": "Only frozen train and development manifests/images; validation images only during zero/5000 evaluations; never sealed test manifest/images or UBCv2",
++  "trusted_correspondence_mask": "unavailable; native support does not certify cross-modal visibility",
++  "output": "artifacts/cardinality_4x1_20261203/run",
++  "authorization": "IMPLEMENTATION AND ZERO-UPDATE ENGINEERING CHECKS ONLY; awaiting code review. No training or full development evaluation this round.",
++  "training": {
++    "target_actual_updates": 5000,
++    "max_loops": 7500,
++    "batch_size": 2,
++    "sampler_seed": 2026113003,
++    "optimizer": {
++      "name": "AdamW",
++      "learning_rate": 0.001,
++      "weight_decay": 0.0001,
++      "betas": [
++        0.9,
++        0.999
++      ],
++      "eps": 1e-08,
++      "gradient_clip": 1.0,
++      "scheduler": "constant",
++      "foreach": false,
++      "fused": false
++    },
++    "gradient_accumulation": 1,
++    "amp": false,
++    "checkpoint_every_updates": 500,
++    "last_checkpoint_every_loops": 100,
++    "frozen_hash_every_updates": 100,
++    "monitor_updates": [
++      0,
++      1000,
++      2500,
++      5000
++    ],
++    "formal_seed_count": 1,
++    "fresh_initialization": true,
++    "smoke_states_loaded": false
++  },
++  "data": {
++    "train_pairs": 7912,
++    "train_families": 1976,
++    "development_pairs": 952,
++    "development_families": 238,
++    "train_manifest_sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
++    "development_manifest_sha256": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
++    "train_augmentation": "original OSFamilyDataset epoch-seeded affine; new shuffle each epoch; no replacement",
++    "development_augmentation": "original OSFamilyDataset training=False epoch0 evaluation_seed2026112602",
++    "coverage": "count every sample/family presentation and distinct coverage; enumerate unvisited"
++  },
++  "monitor": {
++    "selection_seed": 2026120303,
++    "families": 8,
++    "pairs_per_family": 1,
++    "epoch": 1,
++    "batch_size": 2,
++    "reference_samples": "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json"
++  },
++  "evaluation": {
++    "updates": [
++      0,
++      5000
++    ],
++    "development_full": true,
++    "batch_size": 2,
++    "success_rmse_px": 3.0,
++    "control_grid": [
++      17,
++      17
++    ],
++    "primary_reference": "independent1x1 same952 pairs and domain; paired additions/losses and238-group bootstrap",
++    "timing": "same generator plus mature64/128 and final fit; synchronized GPU timing per pair, record projection/shared feature cost, warmup and peak memory; no assumed equal-compute budget",
++    "no_final_selector": true,
++    "reference_single_pairs": "artifacts/cardinality_1x1_20261203/run/evaluation/development_5000.jsonl",
++    "additional4x4_reference": "fixed slots only; union never a single-output score",
++    "prepared_only": true
++  },
++  "resume": {
++    "only_this_run": true,
++    "restore_rng_sampler_optimizer_counts": true,
++    "extra_replay_updates": 0,
++    "artificial_probe_updates": 0,
++    "bitwise_claim": false
++  },
++  "ablation": {
++    "parent_formal_config": "configs/four_branch_formal_20261203.json",
++    "zero_initialization_path": "artifacts/cardinality_1x1_20261203/run/initial.pt",
++    "zero_initialization_sha256": "abc13cee17c5938033b2e65195552756770f3469287edc89601b8f63d353c2e3",
++    "retained_query_zero_based": 0,
++    "retained_preference": [
++      0.6,
++      0.1,
++      0.3
++    ],
++    "candidate_policy": "retain original entire frozen A/R K4 list in original order and with original masks; no top1 cut",
++    "candidate_count": 4,
++    "hypothesis_count": 1,
++    "independent_optimizer_and_training": true,
++    "trained_checkpoint_loaded": false,
++    "joint_ablation_only": false,
++    "fine_eval": "same mature64to128 locator and singleton old selector/backend; fixed endpoint only",
++    "reuse_existing_4x4_results": true,
++    "reference_single_config": "configs/cardinality_1x1_20261203.json",
++    "prepared_initialization_path": "artifacts/cardinality_4x1_20261203/initial.pt",
++    "controlled_difference": "K4 versus independent K1 at H1; query/preference/common state exactly identical to single-zero"
++  },
++  "development_evaluation_authorized": false
++}
+diff --git a/configs/cardinality_4x1_generator.json b/configs/cardinality_4x1_generator.json
+new file mode 100644
+index 0000000..894c51d
+--- /dev/null
++++ b/configs/cardinality_4x1_generator.json
+@@ -0,0 +1,93 @@
++{
++  "stage": "prepared_cardinality_K4_H1",
++  "training_authorized": false,
++  "module": {
++    "source_dim": 128,
++    "candidate_dim": 128,
++    "projection_dim": 32,
++    "hidden_dim": 128,
++    "neighbors": 8,
++    "layers": 2,
++    "source_chunk": 32,
++    "max_sources": 256,
++    "max_batch": 16,
++    "logit_scale": 10.0,
++    "preference_strength": 1.0,
++    "learnable_preferences": false,
++    "preferences": [
++      [
++        0.6,
++        0.1,
++        0.3
++      ]
++    ],
++    "residual_scale_px": 8.0,
++    "feedback_detach_affine": true,
++    "control_grid": [
++      17,
++      17
++    ],
++    "candidate_count": 4,
++    "hypothesis_count": 1
++  },
++  "semantics": {
++    "enabled": true,
++    "dimension": 384,
++    "sar_structure_dim": 128,
++    "optical_input_range": "minus_one_to_one",
++    "adapter_hidden": 128,
++    "context_radii_px": [
++      8.0,
++      16.0
++    ],
++    "teacher": {
++      "architecture": "dinov2_vits14",
++      "source_directory": "external/semantic_teacher_v1/dinov2",
++      "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
++      "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
++      "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
++      "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
++      "input_hw": [
++        252,
++        252
++      ],
++      "patch_size": 14
++    }
++  },
++  "fit": {
++    "min_unique_sources": 4,
++    "min_source_weight": 0.01,
++    "min_total_weight": 1.0,
++    "min_effective_sources": 4.0,
++    "rank_relative_tolerance": 1e-08,
++    "max_design_condition": 10000.0,
++    "min_source_coverage": 0.01,
++    "min_target_coverage": 0.01,
++    "min_linear_singular": 1e-06,
++    "max_linear_condition": 1000000.0
++  },
++  "loss": {
++    "selection_epsilon": 0.1,
++    "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
++    "positive_radius_px": 8.0,
++    "negative_radius_px": 12.0,
++    "negative_radius_status": "proposed engineering ambiguity band; not validated",
++    "distillation_weight": 1.0,
++    "auxiliary_weight": 1.0,
++    "initial_selection_weight": 1.0,
++    "final_selection_weight": 1.0,
++    "geometry_weight": 1.0,
++    "geometry_scale_px": 3.0,
++    "all_invalid_recovery": "single hypothesis receives existing averaged supervision; geometry skipped if invalid"
++  },
++  "evaluation": {
++    "success_rmse_px": 3.0,
++    "matching_radius_px": 8.0,
++    "matching_min_sources": 4,
++    "matching_success_definition": "separate coarse diagnostic: valid hard affine AND >=4 accepted GT-correct source edges at <=8px; not final refined matching performance",
++    "repeat_rmse_px": 2.0,
++    "stage": "hypothesis_output_before_any_refinement",
++    "controls": "caller-supplied existing source/GT-target effective-domain probes and mask",
++    "denominator": "same image pairs for every branch; invalid equals failure"
++  }
++}
+diff --git a/scripts/audit_cardinality_4x1_preparation.py b/scripts/audit_cardinality_4x1_preparation.py
+new file mode 100644
+index 0000000..05b05d0
+--- /dev/null
++++ b/scripts/audit_cardinality_4x1_preparation.py
+@@ -0,0 +1,37 @@
++"""Independent zero-state/config audit; no forward, optimizer, or image reads."""
++import json
++from pathlib import Path
++
++import torch
++
++from sdgm.cardinality_control import load_single_zero,prepared_reference,sha256
++from sdgm.four_branch_smoke_audit import object_digest
++
++
++root=Path('artifacts/cardinality_4x1_20261203')
++cfg=json.loads(Path('configs/cardinality_4x1_20261203.json').read_text())
++single_cfg=json.loads(Path('configs/cardinality_1x1_20261203.json').read_text())
++zero=load_single_zero(cfg['ablation']['zero_initialization_path'],cfg['ablation']['zero_initialization_sha256'])
++prepared=prepared_reference(cfg,zero)
++assert not cfg['training_authorized'] and not cfg['development_evaluation_authorized']
++for key in ['training','data','candidate_policy','execution','monitor','checkpoints']:
++    assert cfg[key]==single_cfg[key],key
++for key in ['rng','sampler','progress','optimizer','scheduler','counts','frozen_state_hashes']:
++    assert object_digest(prepared[key])==object_digest(zero[key]),key
++for name,checkpoint in cfg['checkpoints'].items():
++    assert checkpoint['sha256']==zero['sources'][checkpoint['path']],name
++mapping=json.loads((root/'initialization_mapping.json').read_text())
++assert not mapping['shape_changes'] and not mapping['new_parameters'] and not mapping['removed_parameters']
++assert len(mapping['tensors'])==74 and mapping['trainable_numel']==627434 and mapping['trainable_tensors']==73
++for entry in mapping['tensors']:
++    part,name=entry['name'].split('.',1)
++    assert entry['source_sha256']==object_digest(zero['model'][part][name])
++    assert entry['target_sha256']==object_digest(prepared['model'][part][name])
++    assert torch.equal(prepared['model'][part][name],zero['model'][part][name])
++receipt=dict(passed=True,optimizer_updates=0,model_forward_calls=0,initial_checkpoint_sha256=sha256(root/'initial.pt'),
++    exact_tensor_pairs=74,parameters=73,fixed_preference_buffers=1,trainable_numel=627434,
++    configurations_and_frozen_checkpoint_identities_match_single_zero=True,all_saved_rng_sampler_counts_equal_single_zero=True,
++    training_authorized=False,complete_evaluation_authorized=False,
++    note='This independent audit verifies stored tensors and frozen source identities. Actual real-teacher backward and synthetic legacy-locator regression have separate receipts.')
++(root/'tests/independent_initialization_audit.json').write_text(json.dumps(receipt,indent=2)+'\n')
++print(json.dumps(receipt))
+diff --git a/scripts/evaluate_cardinality_4x1.py b/scripts/evaluate_cardinality_4x1.py
+new file mode 100644
+index 0000000..f70c106
+--- /dev/null
++++ b/scripts/evaluate_cardinality_4x1.py
+@@ -0,0 +1,35 @@
++"""Prepared fixed5000 endpoint evaluation; locked false authorization by default."""
++import argparse
++import json
++from pathlib import Path
++
++import torch
++
++from scripts.train_cardinality_1x1 import evaluate
++from scripts.train_cardinality_4x1 import Runtime
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--config',default='configs/cardinality_4x1_20261203.json');args=parser.parse_args()
++    cfg=json.loads(Path(args.config).read_text())
++    if not cfg.get('development_evaluation_authorized',False):
++        raise PermissionError('Full development evaluation has not been authorized')
++    # Fixed endpoint only, no checkpoint selection and no optimizer construction.
++    checkpoint=Path(cfg['output'])/'endpoint_5000.pt'
++    state=torch.load(checkpoint,map_location='cpu',weights_only=False)
++    assert state['progress']['actual_updates']==5000
++    expected=dict(state['config']);actual=dict(cfg)
++    for key in ['training_authorized','development_evaluation_authorized']:
++        expected.pop(key,None);actual.pop(key,None)
++    assert expected==actual
++    runtime=Runtime(cfg)
++    runtime.wrapper.generator.load_state_dict(state['model']['generator'],strict=True)
++    runtime.wrapper.semantics.sar_adapter.load_state_dict(state['model']['sar_adapter'],strict=True)
++    runtime.wrapper.requires_grad_(False).eval()
++    destination=Path(cfg['output'])/'standalone_endpoint_evaluation'
++    destination.mkdir(exist_ok=False)
++    evaluate(runtime,destination,'val',5000,fine=True)
++
++
++if __name__=='__main__':main()
+diff --git a/scripts/prepare_cardinality_4x1.py b/scripts/prepare_cardinality_4x1.py
+new file mode 100644
+index 0000000..4b21d66
+--- /dev/null
++++ b/scripts/prepare_cardinality_4x1.py
+@@ -0,0 +1,158 @@
++"""Only zero-update initialization, metadata audit and one synthetic backward."""
++import copy
++import json
++from pathlib import Path
++import sys
++
++import numpy as np
++import torch
++
++from sdgm.affine_hypothesis_pool import stable_seed
++from sdgm.cardinality_control import (generator_from_single_zero,initialization_pack,load_single_zero,
++    require_preparation_only,sha256)
++from sdgm.cardinality_ablation_loss import cardinality_loss
++from sdgm.deferred_contracts import FeatureGeometry
++from sdgm.four_branch_formal_data import FullSampler
++from sdgm.four_branch_geometry import control_grid
++from sdgm.four_branch_semantics import SemanticProvider
++from sdgm.four_branch_smoke_audit import object_digest
++from scripts.check_four_branch_zero_update import output_sha,state_sha
++
++
++ROOT=Path('artifacts/cardinality_4x1_20261203')
++def write(p,v):Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
++
++
++def audit_schedule(cfg,zero):
++    source=Path('artifacts/cardinality_1x1_20261203/run/schedule.jsonl')
++    rows=[json.loads(s) for s in source.read_text().splitlines()]
++    train_path=Path('artifacts/os_family_baseline_20261126/native256_train.jsonl')
++    val_path=train_path.with_name('native256_val.jsonl')
++    assert sha256(train_path)==cfg['data']['train_manifest_sha256']
++    assert sha256(val_path)==cfg['data']['development_manifest_sha256']
++    train=[json.loads(s) for s in train_path.read_text().splitlines()]
++    val=[json.loads(s) for s in val_path.read_text().splitlines()]
++    assert len(train)==7912 and len(val)==952
++    assert len({r['family_id'] for r in train})==1976 and len({r['family_id'] for r in val})==238
++    assert not ({r['family_id'] for r in train}&{r['family_id'] for r in val})
++    assert not ({r['sample_id'] for r in train}&{r['sample_id'] for r in val})
++    sampler=FullSampler(len(train),cfg['training']['batch_size'],cfg['training']['sampler_seed'])
++    assert object_digest(sampler.state_dict())==object_digest(zero['sampler'])
++    policy=cfg['candidate_policy'];presentations=0
++    for r in rows:
++        epoch,ids=sampler.next();assert epoch==r['epoch'] and ids==r['indices']
++        sample_ids=[train[i]['sample_id'] for i in ids];assert sample_ids==r['sample_ids']
++        methods=['A' if stable_seed(policy['choice_seed'],sid,dict(namespace='generator_choice',**policy['context']))/2**64<policy['A_probability'] else 'R' for sid in sample_ids]
++        assert methods==r['candidate_methods'];presentations+=len(ids)
++    return dict(historical_rows_verified=len(rows),future_training_performed=False,metadata_presentations_verified=presentations,
++        historical_schedule_sha256=sha256(source),train_manifest_sha256=sha256(train_path),development_manifest_sha256=sha256(val_path),
++        samples_and_A_R_schedule_exact=True,source_group_isolation=True,images_read=0,
++        warning='candidate coordinates depend on frozen feature computation; exact schedule verified, no training images/candidate replay performed')
++
++
++def main():
++    cfg=json.loads(Path('configs/cardinality_4x1_20261203.json').read_text())
++    require_preparation_only(cfg)
++    ROOT.mkdir(exist_ok=True);(ROOT/'logs').mkdir(exist_ok=True);(ROOT/'tests').mkdir(exist_ok=True)
++    if (ROOT/'initial.pt').exists():raise FileExistsError('Preserve prepared zero initialization')
++    torch.set_num_threads(1)
++    def forbidden(*a,**k):raise RuntimeError('Optimizer construction is forbidden in zero-update preparation')
++    torch.optim.Optimizer.__init__=forbidden
++    source=Path(cfg['ablation']['zero_initialization_path']);denied=[];opened_images=[]
++    def file_guard(event,args):
++        if event!='open' or not isinstance(args[0],(str,bytes)):return
++        name=str(args[0])
++        if Path(name).suffix.lower() in ['.png','.jpg','.jpeg','.tif','.tiff']:
++            opened_images.append(name);raise RuntimeError('Image reads forbidden; synthetic inputs only')
++        if 'native256_test' in name or 'UBCv2' in name or 'endpoint_5000.pt' in name or name.endswith('/last.pt'):
++            denied.append(name);raise RuntimeError('Trained checkpoints or sealed data forbidden')
++    sys.addaudithook(file_guard)
++    zero=load_single_zero(source,cfg['ablation']['zero_initialization_sha256'])
++    original=json.loads(Path(cfg['ablation']['reference_single_config']).read_text())
++    assert zero['config']==original and cfg['training']==original['training'] and cfg['execution']==original['execution']
++    assert cfg['candidate_policy']==original['candidate_policy'] and cfg['data']==original['data']
++    generator_cfg=json.loads(Path(cfg['generator_config']).read_text())
++    old_generator=copy.deepcopy(generator_cfg);old_generator['module']['candidate_count']=1
++    old_generator['stage']=zero['generator_config']['stage']
++    assert old_generator==zero['generator_config']
++    schedule=audit_schedule(cfg,zero);write(ROOT/'schedule_audit.json',schedule)
++    # All shared values strictly overwrite scratch construction; restore CPU RNG
++    # around construction, independently of the archived future CUDA RNG bytes.
++    initial_cpu_rng=torch.random.get_rng_state().clone()
++    generator=generator_from_single_zero(generator_cfg,zero)
++    with torch.random.fork_rng(devices=[]):provider=SemanticProvider(generator_cfg['semantics'])
++    provider.sar_adapter.load_state_dict(zero['model']['sar_adapter'],strict=True)
++    assert torch.equal(initial_cpu_rng,torch.random.get_rng_state())
++    assert state_sha(provider.teacher)==zero['frozen_state_hashes']['teacher']
++    provider.train();generator.train()
++    mapping=[]
++    for part,module in [('generator',generator),('sar_adapter',provider.sar_adapter)]:
++        parameters=dict(module.named_parameters())
++        assert set(module.state_dict())==set(zero['model'][part])
++        for name,value in module.state_dict().items():
++            expected=zero['model'][part][name];assert value.shape==expected.shape and torch.equal(value,expected)
++            mapping.append(dict(name=part+'.'+name,kind='parameter' if name in parameters else 'buffer',shape=list(value.shape),
++                numel=value.numel(),dtype=str(value.dtype),requires_grad=bool(parameters[name].requires_grad) if name in parameters else False,
++                source_sha256=object_digest(expected),target_sha256=object_digest(value),exact=True))
++    pack=initialization_pack(zero,cfg,generator_cfg)
++    pack['sources'][str(source)]=sha256(source)
++    torch.save(pack,ROOT/'initial.pt')
++    reload=torch.load(ROOT/'initial.pt',map_location='cpu',weights_only=False)
++    assert object_digest(reload)==object_digest(pack)
++    write(ROOT/'initialization_mapping.json',dict(source=str(source),source_sha256=sha256(source),
++        tensors=mapping,shape_changes=[],new_parameters=[],removed_parameters=[],
++        trainable_numel=sum(p.numel() for p in list(generator.parameters())+list(provider.sar_adapter.parameters())),
++        trainable_tensors=sum(p.requires_grad for p in list(generator.parameters())+list(provider.sar_adapter.parameters())),
++        frozen_buffer_numel=sum(b.numel() for b in generator.buffers()),
++        shared_values_exact=True,CPU_construction_rng_unchanged=True,archived_rng_and_sampler_copied_exact=True,
++        frozen_state_hashes_reference=zero['frozen_state_hashes'],
++        real_teacher_state_sha256=state_sha(provider.teacher),
++        other_frozen_modules='reference identities preserved from1x1 zero; not instantiated in this CPU preparation. Synthetic fixtures exercise freeze contracts and mature locator interface. Actual frozen files required by future runtime strict loaders.'))
++    with torch.random.fork_rng(devices=[]):
++        torch.manual_seed(2026120304)
++        axis=torch.linspace(40,190,4);yy,xx=torch.meshgrid(axis,axis,indexing='ij');xy=torch.stack([xx,yy],-1).reshape(1,16,2)
++        sf=torch.nn.functional.normalize(torch.randn(1,16,128),dim=-1)
++        inputs=dict(source_xy=xy,candidate_xy=xy[:,:,None]+torch.tensor([[24.,0.],[0.,24.],[-20.,-12.],[8.,-7.]])[None,None],
++            candidate_logits=torch.randn(1,16,4),source_features=sf,candidate_features=torch.randn(1,16,4,128),
++            source_valid=torch.ones(1,16,dtype=torch.bool),candidate_valid=torch.ones(1,16,4,dtype=torch.bool),
++            source_image_hw=(256,256),target_image_hw=(256,256))
++        optical=(torch.rand(1,1,256,256)*2-1).requires_grad_();sar_structure=torch.randn(1,128,32,32,requires_grad=True)
++        support=torch.ones(1,1,256,256,dtype=torch.bool)
++    geometry=FeatureGeometry((256,256),(32,32),(8.,8.),(3.5,3.5))
++    before=object_digest(dict(generator=generator.state_dict(),provider=provider.state_dict()))
++    fields=provider(optical,sar_structure,support,support,geometry)
++    out=generator(**inputs,semantic_fields=fields);output_before=output_sha(out)
++    controls=control_grid((256,256),xy);gt=torch.tensor([[[1.,0.,8.],[0.,1.,-7.]]])
++    total,detail=cardinality_loss(out,inputs,gt,inputs['source_valid'],controls,
++        torch.ones(controls.shape[:2],dtype=torch.bool),generator_cfg['loss'],semantic_fields=fields)
++    total.backward()
++    assert torch.isfinite(total) and generator.queries.grad is not None and torch.isfinite(generator.queries.grad).all()
++    assert generator.queries.grad.norm()>0 and all(p.grad is None or torch.isfinite(p.grad).all() for p in list(generator.parameters())+list(provider.parameters()))
++    assert any(p.grad is not None and p.grad.norm()>0 for p in provider.sar_adapter.parameters())
++    assert all(not p.requires_grad and p.grad is None for p in provider.teacher.parameters()) and not provider.teacher.training
++    assert optical.grad is None and sar_structure.grad is None
++    gradients={prefix+'.'+name:dict(present=p.grad is not None,norm=float(p.grad.norm()) if p.grad is not None else None)
++        for prefix,module in [('generator',generator),('sar_adapter',provider.sar_adapter)] for name,p in module.named_parameters()}
++    assert before==object_digest(dict(generator=generator.state_dict(),provider=provider.state_dict()))
++    generator.zero_grad(set_to_none=True);provider.zero_grad(set_to_none=True)
++    assert all(p.grad is None for p in list(generator.parameters())+list(provider.parameters()))
++    new_generator=generator_from_single_zero(generator_cfg,reload)
++    provider.sar_adapter.load_state_dict(reload['model']['sar_adapter'],strict=True)
++    with torch.no_grad():
++        new_fields=provider(optical,sar_structure,support,support,geometry)
++        reproduced=new_generator(**inputs,semantic_fields=new_fields)
++    assert output_sha(reproduced)==output_before
++    torch.save(dict(inputs=inputs,optical=optical.detach(),sar_structure=sar_structure.detach(),support=support,
++                    expected_output_sha256=output_before,gt_for_loss_only=gt),ROOT/'synthetic_fixed_input.pt')
++    write(ROOT/'real_teacher_zero_update_check.json',dict(passed=True,synthetic_pairs=1,real_teacher_used=True,
++        teacher_state_exactly_matches_single_zero=True,teacher_eval=True,teacher_has_no_grad=True,
++        original_input_gradients_absent=True,parameters_and_buffers_unchanged=True,all_gradients_cleared=True,
++        query_gradient=gradients['generator.queries'],gradient_details=gradients,loss=float(total.detach()),
++        single_hypothesis_output_shape=list(out['affine_hard'].shape),candidate_probability_shape=list(out['final_prob'].shape),
++        reload_fixed_output_bitwise_equal=True,output_sha256=output_before,
++        initial_checkpoint_sha256=sha256(ROOT/'initial.pt'),initialization_only=True,optimizer_objects=0,optimizer_updates=0,
++        real_teacher_forwards=2,full_development_pairs_evaluated=0,images_read=opened_images,sealed_or_trained_checkpoint_reads=denied))
++    print(json.dumps(dict(prepared=True,optimizer_updates=0,trainable_parameters=sum(p.numel() for p in list(generator.parameters())+list(provider.sar_adapter.parameters())),initial_sha256=sha256(ROOT/'initial.pt'))),flush=True)
++
++
++if __name__=='__main__':main()
+diff --git a/scripts/summarize_cardinality_4x1.py b/scripts/summarize_cardinality_4x1.py
+new file mode 100644
+index 0000000..73786ca
+--- /dev/null
++++ b/scripts/summarize_cardinality_4x1.py
+@@ -0,0 +1,51 @@
++"""Prepared paired1x1/4x1 evaluation summary, no inference or checkpoint selection."""
++import argparse
++import json
++from pathlib import Path
++
++import numpy as np
++from scripts.summarize_four_branch_localization import paired_bootstrap,transitions
++
++
++def paired_summary(old,new):
++    if len(old)!=len(new):raise ValueError('Different pair denominators')
++    for a,b in zip(old,new):
++        for key in ['sample_id','source_group_id','domain_fingerprint']:
++            if a[key]!=b[key]:raise ValueError('Pair/domain identity mismatch: '+key)
++    groups=[r['source_group_id'] for r in old];result={}
++    for stage in ['coarse','final']:
++        before=np.array([r[stage+'_success'] for r in old],bool)
++        after=np.array([r[stage+'_success'] for r in new],bool)
++        result[stage]=dict(pairs=len(old),reference1x1_success=int(before.sum()),new4x1_success=int(after.sum()),
++            **transitions(before,after),paired_group_bootstrap=paired_bootstrap(before[:,None],after[:,None],groups,2026112904,2000))
++    return result
++
++
++def additional_fixed_slots(archived,new):
++    if len(archived)!=len(new):raise ValueError('Different reference denominator')
++    for a,b in zip(archived,new):
++        for key in ['sample_id','source_group_id','domain_fingerprint']:
++            if a[key]!=b[key]:raise ValueError('Fixed-slot reference identity mismatch')
++    result=[];groups=[r['source_group_id'] for r in new]
++    for stage in ['coarse','final']:
++        before=np.asarray([r[stage+'_success'] for r in archived],bool)
++        after=np.asarray([r[stage+'_success'] for r in new],bool)
++        bootstrap=paired_bootstrap(before,np.repeat(after[:,None],4,axis=1),groups,2026112904,2000)
++        for h in range(4):
++            result.append(dict(stage=stage,fixed_slot=h+1,pairs=len(new),reference_success=int(before[:,h].sum()),
++                new4x1_success=int(after.sum()),**transitions(before[:,h],after),interval95_pp=bootstrap['interval95_pp'][h]))
++    return result
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--new',default='artifacts/cardinality_4x1_20261203/run/evaluation/development_5000.jsonl')
++    parser.add_argument('--output',required=True);args=parser.parse_args()
++    old=Path('artifacts/cardinality_1x1_20261203/run/evaluation/development_5000.jsonl')
++    read=lambda p:[json.loads(s) for s in Path(p).read_text().splitlines()]
++    result=paired_summary(read(old),read(args.new))
++    result['additional4x4_fixed_slots']=additional_fixed_slots(read('artifacts/four_branch_localization_20261203/run/evaluation/pairs.jsonl'),read(args.new))
++    Path(args.output).write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
++
++
++if __name__=='__main__':main()
 diff --git a/scripts/train_cardinality_1x1.py b/scripts/train_cardinality_1x1.py
 index 6be3d93..2b51c49 100644
 --- a/scripts/train_cardinality_1x1.py
 +++ b/scripts/train_cardinality_1x1.py
-@@ -16,6 +16,7 @@ from scripts.evaluate_four_branch_localization import evaluation_domain
- from sdgm.affine_hypothesis_pool import stable_seed
- from sdgm.cardinality_ablation import CardinalityAffine,top_one_inputs
- from sdgm.cardinality_ablation_loss import cardinality_loss
+@@ -18,0 +19 @@ from sdgm.cardinality_ablation_loss import cardinality_loss
 +from sdgm.cardinality_control import refine_and_fit_single
- from sdgm.coarse import supervision_geometry,sample_support
- from sdgm.deferred_contracts import FeatureGeometry
- from sdgm.four_branch_evaluation import branch_gradient_norms
-@@ -34,9 +35,7 @@ class Runtime(FormalRuntime):
-         self.foundation=json.loads(Path(cfg['foundation_config']).read_text())
-         self.cfg=cfg;self.generator_cfg=json.loads(Path(cfg['generator_config']).read_text())
-         zero_path=cfg['ablation']['zero_initialization_path'];assert sha(zero_path)==cfg['ablation']['zero_initialization_sha256']
+@@ -37,3 +38 @@ class Runtime(FormalRuntime):
 -        zero=torch.load(zero_path,map_location='cpu',weights_only=False)
 -        assert zero['progress']['actual_updates']==0 and not zero['optimizer']['state']
 -        assert zero['config']==parent
 +        zero=self.initial_reference(cfg,parent)
-         state=copy.deepcopy(zero['model']['generator'])
-         state['queries']=state['queries'][:1].clone();state['fixed_preferences']=state['fixed_preferences'][:1].clone()
-         self.wrapper.generator=CardinalityAffine(self.generator_cfg).to(self.device)
-@@ -54,6 +53,15 @@ class Runtime(FormalRuntime):
-                 assert torch.equal(value.cpu(),target.cpu()),(part,name)
-         restore_rng(zero['rng'],self.device);self.assert_frozen(self.wrapper,hashes=True)
- 
+@@ -56,0 +56,9 @@ class Runtime(FormalRuntime):
 +    def initial_reference(self,cfg,parent):
 +        zero=torch.load(cfg['ablation']['zero_initialization_path'],map_location='cpu',weights_only=False)
 +        assert zero['progress']['actual_updates']==0 and not zero['optimizer']['state']
@@ -34,25 +592,13 @@ index 6be3d93..2b51c49 100644
 +    def candidate_view(self,full):
 +        return top_one_inputs(full)
 +
-     def frozen(self,wrapper):
-         result=super().frozen(wrapper)
-         if hasattr(self,'legacy_eval'):result['mature_legacy_eval']=self.legacy_eval
-@@ -69,9 +77,9 @@ class Runtime(FormalRuntime):
-         for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
-             full[key]=torch.where(choose.reshape(len(choose),*([1]*(a[key].ndim-1))),a[key],r[key])
-         keys=['source_xy','candidate_xy','candidate_logits','source_valid','candidate_valid']
+@@ -72 +80 @@ class Runtime(FormalRuntime):
 -        full_fp=object_digest({k:full[k] for k in keys});one,ids=top_one_inputs(full)
 +        full_fp=object_digest({k:full[k] for k in keys});one,ids=self.candidate_view(full)
-         meta=dict(sample_ids=batch['id'],candidate_methods=['A' if v else 'R' for v in choose.tolist()],full_candidate_fingerprint=full_fp,
+@@ -74 +82 @@ class Runtime(FormalRuntime):
 -            candidate_fingerprint=object_digest({k:one[k] for k in keys}),original_top1_indices=ids.tolist())
 +            candidate_fingerprint=object_digest({k:one[k] for k in keys}),original_top1_indices=None if ids is None else ids.tolist())
-         return one,meta
- 
-     def run_batch(self):
-@@ -124,13 +132,13 @@ def evaluate(runtime,out,split,update,fine=False):
-             coarse=result['affine_hard'][i,0].cpu().numpy();cv=bool(result['hard_valid'][i,0]);localized=None;final=None;selected=None;inliers=None;fine_seconds=0.
-             if fine and cv:
-                 start_fine=time.perf_counter()
+@@ -127,4 +135,4 @@ def evaluate(runtime,out,split,update,fine=False):
 -                centers=torch.einsum('ij,nj->ni',result['affine_hard'][i,0,:,:2],x['source_xy'][i])+result['affine_hard'][i,0,:,2]
 -                active=result['selected_valid'][i,0]&x['source_valid'][i]
 -                localized=refine_one_branch(runtime.legacy_eval,{k:v[i:i+1] for k,v in maps.items()},x['source_xy'][i:i+1],centers,active,batch['source_support'][i:i+1],batch['target_support'][i:i+1],runtime.foundation['refiner']['chunk_queries'])
@@ -61,27 +607,14 @@ index 6be3d93..2b51c49 100644
 +                    x['source_xy'][i:i+1],result['affine_hard'][i,0],cv,result['selected_valid'][i,0],
 +                    x['source_valid'][i:i+1],batch['source_support'][i:i+1],batch['target_support'][i:i+1],runtime.foundation)
 +                localized,selected,final,inliers=[refined[k] for k in ['localized','selected','final','inliers']]
-                 torch.cuda.synchronize(runtime.device);fine_seconds=time.perf_counter()-start_fine
-             records.append(dict(sample_id=sid,source_group_id=batch['family_id'][i],update=update,coarse_transform=coarse.tolist(),coarse_valid=cv,
+@@ -133 +141 @@ def evaluate(runtime,out,split,update,fine=False):
 -                single_candidate=True,single_hypothesis=True,candidate_method=meta['candidate_methods'][i],full_candidate_fingerprint=meta['full_candidate_fingerprint'],candidate_fingerprint=meta['candidate_fingerprint'],original_top1_indices=meta['original_top1_indices'][i],
 +                single_candidate=x['candidate_xy'].shape[2]==1,single_hypothesis=True,candidate_method=meta['candidate_methods'][i],full_candidate_fingerprint=meta['full_candidate_fingerprint'],candidate_fingerprint=meta['candidate_fingerprint'],original_top1_indices=None if meta['original_top1_indices'] is None else meta['original_top1_indices'][i],
-                 reject_fraction=float((~result['selected_valid'][i,0]&x['source_valid'][i]).sum()/x['source_valid'][i].sum().clamp_min(1)),
-                 selected_sources=int(result['selected_valid'][i,0].sum()),soft_valid=bool(result['soft_valid'][i,0]),
-                 final_transform=np.asarray(final['matrix'])[:2].tolist() if final and final['valid'] else np.zeros((2,3)).tolist(),
-@@ -139,6 +147,9 @@ def evaluate(runtime,out,split,update,fine=False):
-                 timing=dict(coarse_batch_seconds=coarse_seconds,local_projection_batch_seconds=projection_seconds,batch_size=len(batch['id']),local_and_fit_seconds=fine_seconds,full_inference_seconds_per_pair_amortized=(coarse_seconds+projection_seconds)/len(batch['id'])+fine_seconds)))
-             if fine:
-                 arrays=dict(source_xy=x['source_xy'][i].cpu().numpy(),candidate_xy=x['candidate_xy'][i].cpu().numpy(),candidate_valid=x['candidate_valid'][i].cpu().numpy(),selected_valid=result['selected_valid'][i,0].cpu().numpy(),coarse_transform=coarse)
+@@ -141,0 +150,3 @@ def evaluate(runtime,out,split,update,fine=False):
 +                if x['candidate_xy'].shape[2]==4:
 +                    arrays.update(source_ids=np.asarray(meta['source_ids'][i]),candidate_ids=np.asarray(meta['candidate_ids'][i]),
 +                                  selected_candidate=result['selected_candidate'][i,0].cpu().numpy())
-                 if localized:
-                     arrays.update({'local_'+k:v for k,v in localized.items()});arrays['fit_accepted']=selected['accepted'];arrays['backend_inliers']=inliers
-                 filename='arrays/'+name+'_%04d.npz'%(begin+i);np.savez_compressed(directory/filename,**arrays)
-@@ -168,16 +179,18 @@ def pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state
-     return copy.deepcopy(dict(model=model_state(runtime.wrapper),optimizer=optimizer.state_dict(),scheduler=scheduler.state_dict(),rng=rng_state(runtime.device),progress=progress.state_dict(),sampler=sampler.state_dict(),counts=counts,coverage=coverage,evaluation_state=eval_state,config=runtime.cfg,generator_config=runtime.generator_cfg,sources=runtime.sources,frozen_state_hashes=runtime.frozen_before,amp=False,scaler=None,gradient_accumulation=1))
- 
- 
+@@ -171,3 +182,5 @@ def pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state
 -def main():
 -    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--config',default='configs/cardinality_1x1_20261203.json');p.add_argument('--source-manifest',default='execution_source.json');args=p.parse_args()
 -    cfg=json.loads(Path(args.config).read_text());source=json.loads(Path(args.source_manifest).read_text())
@@ -90,43 +623,527 @@ index 6be3d93..2b51c49 100644
 +        raise PermissionError('Training is not authorized in this configuration; preparation only')
 +    if 'development_evaluation_authorized' in cfg and not cfg['development_evaluation_authorized']:
 +        raise PermissionError('This runner includes zero/endpoint development evaluation; that authorization is also required')
-     for path,value in source['files'].items():assert sha(path)==value,path
-     assert cfg['training']['target_actual_updates']==5000 and cfg['training']['max_loops']==7500
-     out=Path(cfg['output']);assert not out.exists();out.mkdir(parents=True)
-     runtime=None;optimizer=None;progress=SmokeProgress();counts=dict(main_step_hooks=0,amp_overflow_skips=0,other_failures=0,replay_updates=0,probe_updates=0)
-     start=time.perf_counter()
-     try:
+@@ -180 +193 @@ def main():
 -        runtime=Runtime(cfg);sampler=FullSampler(len(runtime.train),2,cfg['training']['sampler_seed'])
 +        runtime=runtime_type(cfg);sampler=FullSampler(len(runtime.train),2,cfg['training']['sampler_seed'])
-         optimizer=optimizer_for(runtime.wrapper,cfg['training']['optimizer']);scheduler=torch.optim.lr_scheduler.LambdaLR(optimizer,lambda step:1.)
-         optimizer.register_step_post_hook(lambda *a:counts.__setitem__('main_step_hooks',counts['main_step_hooks']+1))
-         coverage=dict(samples=[0]*len(runtime.train),families={r['family_id']:0 for r in runtime.train.records});eval_state={}
-@@ -198,7 +211,8 @@ def main():
-             assert progress.actual_updates==counts['main_step_hooks']==scheduler.last_epoch
-             assert all(torch.isfinite(p).all() for p in trainables(runtime.wrapper))
-             for i in ids:coverage['samples'][i]+=1;coverage['families'][runtime.train.records[i]['family_id']]+=1
+@@ -201 +214,2 @@ def main():
 -            append_json(out/'schedule.jsonl',dict(loops=progress.loops,actual_updates=progress.actual_updates,epoch=epoch,indices=ids,sample_ids=meta['sample_ids'],candidate_methods=meta['candidate_methods'],candidate_fingerprint=meta['candidate_fingerprint'],full_candidate_fingerprint=meta['full_candidate_fingerprint'],original_top1_indices=meta['original_top1_indices']))
 +            identity_meta={key:meta[key] for key in ['source_ids','candidate_ids'] if key in meta}
 +            append_json(out/'schedule.jsonl',dict(loops=progress.loops,actual_updates=progress.actual_updates,epoch=epoch,indices=ids,sample_ids=meta['sample_ids'],candidate_methods=meta['candidate_methods'],candidate_fingerprint=meta['candidate_fingerprint'],full_candidate_fingerprint=meta['full_candidate_fingerprint'],original_top1_indices=meta['original_top1_indices'],**identity_meta))
-             append_json(out/'training.jsonl',dict(**step,loss=float(loss.detach()),components={k:float(detail[k].detach()) for k in ['distillation','auxiliary','initial_selection','final_selection','geometry']},query_gradients=query,gradient_groups=gradient_groups(runtime.wrapper),supervised_queries=detail['supervised_queries'],distillation_samples=detail['distillation_log']['samples'],geometry_assignments=int(detail['branch_assignment'].sum()),all_soft_invalid=int(detail['all_soft_invalid'].sum()),reject_fraction=float((~result['selected_valid']&x['source_valid'][:,None]).float().sum()/x['source_valid'].sum().clamp_min(1)),lr=optimizer.param_groups[0]['lr'],scheduler_last_epoch=scheduler.last_epoch,step_hooks=counts['main_step_hooks']))
-             runtime.assert_frozen(runtime.wrapper,hashes=progress.actual_updates%100==0)
-             if progress.loops%100==0 or progress.actual_updates==5000:verified_save(out/'last.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
-@@ -214,7 +228,7 @@ def main():
-         write_json(out/'parameter_changes.json',changes);runtime.assert_frozen(runtime.wrapper,hashes=True);runtime.assert_sources()
-         for path,value in source['files'].items():assert sha(path)==value,path
-         verified_save(out/'last.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
+@@ -217 +231 @@ def main():
 -        write_json(out/'completion.json',dict(status='complete_and_stopped',progress=progress.state_dict(),counts=counts,scheduler=scheduler.state_dict(),frozen_before=runtime.frozen_before,frozen_after=runtime.frozen_hashes(runtime.wrapper),sources_unchanged=True,evaluation=eval_state,opened_data_paths=sorted(runtime.opened),denied=runtime.denied,sealed_reads=0,query_delta_l2=changes['queries_row_delta_l2'],seconds=time.perf_counter()-start,joint_ablation=True,independent_training=True,no_trained_state_reused=True))
 +        write_json(out/'completion.json',dict(status='complete_and_stopped',progress=progress.state_dict(),counts=counts,scheduler=scheduler.state_dict(),frozen_before=runtime.frozen_before,frozen_after=runtime.frozen_hashes(runtime.wrapper),sources_unchanged=True,evaluation=eval_state,opened_data_paths=sorted(runtime.opened),denied=runtime.denied,sealed_reads=0,query_delta_l2=changes['queries_row_delta_l2'],seconds=time.perf_counter()-start,joint_ablation=cfg['ablation']['joint_ablation_only'],independent_training=True,no_trained_state_reused=True))
-         print(json.dumps(dict(status='complete_and_stopped',**progress.state_dict())),flush=True)
-     except BaseException as e:
-         counts['other_failures']+=1
-@@ -225,4 +239,9 @@ def main():
-         raise
- 
- 
+@@ -227,0 +242,5 @@ def main():
 +def main():
 +    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--config',default='configs/cardinality_1x1_20261203.json');p.add_argument('--source-manifest',default='execution_source.json');args=p.parse_args()
 +    run_training(json.loads(Path(args.config).read_text()),json.loads(Path(args.source_manifest).read_text()))
 +
 +
- if __name__=='__main__':main()
+diff --git a/scripts/train_cardinality_4x1.py b/scripts/train_cardinality_4x1.py
+new file mode 100644
+index 0000000..91d338e
+--- /dev/null
++++ b/scripts/train_cardinality_4x1.py
+@@ -0,0 +1,42 @@
++"""Prepared K4/H1 runner. Locked false authorization stops BEFORE model/data/optimizer."""
++import argparse
++import json
++from pathlib import Path
++
++from scripts.train_cardinality_1x1 import Runtime as SingleRuntime,run_training
++from sdgm.cardinality_control import load_single_zero,native_grid_identity,original_four_inputs,prepared_reference,sha256
++
++
++class Runtime(SingleRuntime):
++    def initial_reference(self,cfg,parent):
++        zero=load_single_zero(cfg['ablation']['zero_initialization_path'],cfg['ablation']['zero_initialization_sha256'])
++        assert zero['config']==json.loads(Path(cfg['ablation']['reference_single_config']).read_text())
++        assert zero['generator_config']==json.loads(Path('configs/cardinality_1x1_generator.json').read_text())
++        prepared=prepared_reference(cfg,zero)
++        path=cfg['ablation']['prepared_initialization_path'];self.sources[path]=sha256(path)
++        return prepared
++
++    def candidate_view(self,full):
++        return original_four_inputs(full)
++
++    def inputs(self,batch,pyramid):
++        full,meta=super().inputs(batch,pyramid)
++        assert full['candidate_xy'].shape[2]==4
++        assert meta['candidate_fingerprint']==meta['full_candidate_fingerprint']
++        meta.update({k:v.tolist() for k,v in native_grid_identity(full).items()})
++        return full,meta
++
++
++def main():
++    p=argparse.ArgumentParser(description=__doc__)
++    p.add_argument('--config',default='configs/cardinality_4x1_20261203.json')
++    p.add_argument('--source-manifest',default='execution_source.json');args=p.parse_args()
++    cfg=json.loads(Path(args.config).read_text())
++    # Do not even read a deployment manifest, images or model on a denied run.
++    if not cfg.get('training_authorized',False) or not cfg.get('development_evaluation_authorized',False):
++        raise PermissionError('K4/H1 is prepared for review only; no training authorized')
++    source=json.loads(Path(args.source_manifest).read_text())
++    run_training(cfg,source,runtime_type=Runtime)
++
++
++if __name__=='__main__':main()
+diff --git a/sdgm/cardinality_control.py b/sdgm/cardinality_control.py
+new file mode 100644
+index 0000000..700bf1d
+--- /dev/null
++++ b/sdgm/cardinality_control.py
+@@ -0,0 +1,118 @@
++"""Cardinality experiment plumbing only; all model/loss/locator math is reused."""
++import copy
++import hashlib
++import json
++from pathlib import Path
++
++import torch
++
++from .cardinality_ablation import CardinalityAffine
++from .four_branch_localization import refine_one_branch,filter_and_fit
++
++
++def sha256(path):
++    with open(path,'rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
++
++
++def require_preparation_only(config):
++    if config.get('training_authorized',False) or config.get('development_evaluation_authorized',False):
++        raise PermissionError('This preparation round permits no training or complete evaluation')
++
++
++def load_single_zero(path,expected_sha256):
++    if sha256(path)!=expected_sha256:raise ValueError('Single-zero checkpoint identity mismatch')
++    state=torch.load(path,map_location='cpu',weights_only=False)
++    if state['progress']!={'loops':0,'actual_updates':0,'natural_skips':0} or state['optimizer']['state']:
++        raise ValueError('Only independently trained1x1 ZERO-update initialization is allowed')
++    if state['model']['generator']['queries'].shape!=(1,128):raise ValueError('Expected the existing single query')
++    if state['sampler']['epoch'] or state['sampler']['cursor'] or state['sampler']['order']:
++        raise ValueError('Zero data schedule required')
++    return state
++
++
++def generator_from_single_zero(config,state):
++    if config['module']['candidate_count']!=4 or config['module']['hypothesis_count']!=1:
++        raise ValueError('This controlled experiment is K4/H1 only')
++    # Module constructors may initialize scratch values; preserve caller RNG and
++    # overwrite EVERY state key strictly. K changes no parameter/buffer shapes.
++    with torch.random.fork_rng(devices=[]):
++        model=CardinalityAffine(config)
++    model.load_state_dict(state['model']['generator'],strict=True)
++    for name,value in model.state_dict().items():
++        if not torch.equal(value,state['model']['generator'][name]):raise AssertionError(name)
++    return model
++
++
++def original_four_inputs(inputs):
++    """Keep the actual original tensors/order/masks. IDs are metadata only."""
++    if inputs['candidate_xy'].shape[-2:]!=(4,2) or inputs['candidate_valid'].shape[-1]!=4:
++        raise ValueError('Original K4 bank required, no duplication or padding here')
++    return inputs,None
++
++
++def native_grid_identity(inputs):
++    """Exact original stride8,offset3.5 ID; no nearest-neighbor association."""
++    def ids(xy,valid):
++        grid=((xy.detach()-3.5)/8).round().long()
++        if ((xy.detach()-(grid.to(xy.dtype)*8+3.5)).abs().amax(-1)[valid]>1e-6).any():
++            raise ValueError('Input is not the original native structural grid')
++        index=grid[...,1]*32+grid[...,0]
++        return torch.where(valid,index,-torch.ones_like(index))
++    return dict(source_ids=ids(inputs['source_xy'],inputs['source_valid']),
++                candidate_ids=ids(inputs['candidate_xy'],inputs['candidate_valid']&inputs['source_valid'][...,None]))
++
++
++@torch.inference_mode()
++def refine_and_fit_single(refiner,maps,source_xy,coarse,coarse_valid,selected_valid,source_valid,
++                          source_support,target_support,foundation):
++    """Same accepted1x1 coarse-init -> mature64/128 -> old singleton backend.
++
++    K in the generator does not alter localization. Actual accepted coarse
++    source rows, a SINGLE A*x query per row, then actual local evidence.
++    """
++    if source_xy.ndim!=3 or len(source_xy)!=1 or coarse.shape!=(2,3):
++        raise ValueError('One pair and exactly one affine required')
++    n=source_xy.shape[1]
++    if selected_valid.shape!=(n,) or source_valid.shape!=(1,n):raise ValueError('Invalid single-source mask shape')
++    empty=dict(localized=None,selected=None,final=None,inliers=None,initial_xy=None,input_valid=None)
++    if not bool(coarse_valid):return dict(**empty,failure_reason='coarse_invalid')
++    if not torch.isfinite(coarse).all():return dict(**empty,failure_reason='coarse_nonfinite')
++    centers=torch.einsum('ij,nj->ni',coarse[:,:2],source_xy[0])+coarse[:,2]
++    active=selected_valid&source_valid[0]
++    local=refine_one_branch(refiner,maps,source_xy,centers,active,source_support,target_support,
++                            foundation['refiner']['chunk_queries'])
++    selected,final,inliers=filter_and_fit(source_xy[0].cpu().numpy(),local['refined'],local['valid'],
++                                         local['probability'],coarse.cpu().numpy(),foundation)
++    return dict(localized=local,selected=selected,final=final,inliers=inliers,
++                initial_xy=centers.cpu().numpy(),input_valid=active.cpu().numpy(),
++                failure_reason=None if final['valid'] else final['reason'])
++
++
++def initialization_pack(single_zero,config,generator_config):
++    """An initialization artifact, never a resume of a trained run."""
++    pack=copy.deepcopy(single_zero)
++    pack.update(config=copy.deepcopy(config),generator_config=copy.deepcopy(generator_config),
++                initialization_only=True,optimizer_constructed_this_round=False,
++                source_single_zero=dict(path=config['ablation']['zero_initialization_path'],
++                                        sha256=config['ablation']['zero_initialization_sha256']))
++    return pack
++
++
++def prepared_reference(config,single_zero):
++    path=Path(config['ablation']['prepared_initialization_path'])
++    receipt=json.loads(path.with_name('real_teacher_zero_update_check.json').read_text())
++    if sha256(path)!=receipt['initial_checkpoint_sha256']:raise ValueError('Prepared initialization SHA mismatch')
++    pack=torch.load(path,map_location='cpu',weights_only=False)
++    if not pack['initialization_only'] or pack['progress']!=single_zero['progress'] or pack['optimizer']['state']:
++        raise ValueError('Prepared checkpoint must have zero updates')
++    if set(pack['model'])!=set(single_zero['model']):raise ValueError('Prepared model part mismatch')
++    for part,state in single_zero['model'].items():
++        if set(state)!=set(pack['model'][part]):raise ValueError('Prepared state key mismatch')
++        for name,value in state.items():
++            if not torch.equal(value,pack['model'][part][name]):raise ValueError('Prepared state differs: '+part+'.'+name)
++    expected=dict(pack['config']);actual=dict(config)
++    for key in ['training_authorized','development_evaluation_authorized','authorization']:
++        expected.pop(key,None);actual.pop(key,None)
++    if expected!=actual:raise ValueError('Prepared training protocol differs from reviewed configuration')
++    if pack['generator_config']!=json.loads(Path(config['generator_config']).read_text()):raise ValueError('Prepared generator configuration differs')
++    return pack
+diff --git a/tests/test_cardinality_4x1.py b/tests/test_cardinality_4x1.py
+new file mode 100644
+index 0000000..2920c0c
+--- /dev/null
++++ b/tests/test_cardinality_4x1.py
+@@ -0,0 +1,330 @@
++"""K4/H1 engineering checks only: synthetic input and zero-update reference."""
++import copy
++import json
++from pathlib import Path
++from types import SimpleNamespace
++
++import numpy as np
++import pytest
++import torch
++
++from sdgm.cardinality_ablation import CardinalityAffine,top_one_inputs
++from sdgm.cardinality_ablation_loss import cardinality_loss
++from sdgm.cardinality_control import (generator_from_single_zero,load_single_zero,native_grid_identity,
++    original_four_inputs,refine_and_fit_single)
++from sdgm.four_branch_geometry import control_grid,project
++from sdgm.four_branch_smoke_audit import object_digest
++from test_four_branch_affine import fixture,semantic_fixture
++
++CFG=Path('configs/cardinality_4x1_20261203.json')
++
++
++@pytest.fixture(autouse=True)
++def zero_updates(monkeypatch):
++    threads=torch.get_num_threads();torch.set_num_threads(1)
++    monkeypatch.setattr(torch.optim.Optimizer,'__init__',lambda *a,**k:pytest.fail('Optimizer forbidden in engineering checks'))
++    with torch.random.fork_rng(devices=[]):
++        torch.manual_seed(2026120304);yield
++    torch.set_num_threads(threads)
++
++
++def case():
++    cfg,x,gt,correct=fixture(batch=1)
++    cfg['module'].update(candidate_count=4,hypothesis_count=1)
++    cfg['module']['preferences']=cfg['module']['preferences'][:1]
++    return cfg,x,gt,correct
++
++
++def loss(model,x,gt,cfg,fields=None):
++    out=model(**x,semantic_fields=fields)
++    controls=control_grid((256,256),x['source_xy'])
++    total,detail=cardinality_loss(out,x,gt,x['source_valid'],controls,torch.ones(controls.shape[:2],dtype=torch.bool),cfg['loss'],semantic_fields=fields)
++    return out,total,detail
++
++
++def test_true_shapes_and_all_fit_calls_have_only_one_hypothesis(monkeypatch):
++    import sdgm.cardinality_ablation as module
++    cfg,x,gt,_=case();model=CardinalityAffine(cfg);seen=[];original=module.weighted_affine
++    def spy(source,target,weights,*args):
++        seen.append(tuple(weights.shape));return original(source,target,weights,*args)
++    monkeypatch.setattr(module,'weighted_affine',spy)
++    out=model(**x)
++    assert model.queries.shape==(1,32) and model.fixed_preferences.shape==(1,3)
++    assert out['final_prob'].shape==(1,1,16,5) and out['affine_hard'].shape==(1,1,2,3)
++    assert seen==[(1,1,16,4)]*3  # initial soft, final soft, final hard; no four explanations
++
++
++def test_original_candidate_bank_preserved_and_native_identity():
++    cfg,x,_,_=case();full,ids=original_four_inputs(x)
++    assert full is x and ids is None
++    for name in ['candidate_xy','candidate_features','candidate_logits','candidate_valid']:
++        assert full[name].data_ptr()==x[name].data_ptr()
++    native=dict(source_xy=torch.tensor([[[3.5,3.5],[27.5,11.5]]]),source_valid=torch.ones(1,2,dtype=torch.bool),
++        candidate_xy=torch.tensor([[[[3.5,3.5],[11.5,3.5],[19.5,3.5],[27.5,3.5]],[[3.5,11.5],[11.5,11.5],[19.5,11.5],[27.5,11.5]]]]),
++        candidate_valid=torch.tensor([[[1,1,0,0],[1,1,1,1]]],dtype=torch.bool))
++    identity=native_grid_identity(native)
++    assert identity['source_ids'].tolist()==[[0,35]]
++    assert identity['candidate_ids'].tolist()==[[[0,1,-1,-1],[32,33,34,35]]]
++
++
++@pytest.mark.parametrize('method',['A','R'])
++def test_real_candidate_functions_and_schedule_match_old_single_top1(method):
++    from sdgm.coarse import StructuralRetriever
++    from sdgm.matching_foundation import generate_candidates
++    from sdgm.relation_foundation import frozen_relation_inputs
++    from sdgm.structure_region_routing import StructuralRegionRouter
++    model=StructuralRetriever(.1,image_hw=(256,256)).requires_grad_(False).eval()
++    router=StructuralRegionRouter(**json.loads(Path('configs/structure_region_routing.json').read_text())['module']).requires_grad_(False).eval()
++    pyramid=dict(optical8=torch.randn(1,128,32,32),sar8=torch.randn(1,128,32,32),scores=torch.randn(1,144,1024))
++    support=torch.ones(1,1,256,256,dtype=torch.bool);support[:,:,:12,:20]=False
++    before=object_digest(dict(model=model.state_dict(),router=router.state_dict()))
++    expected=generate_candidates(model,None,pyramid,None,support,support,method,region_router=router)
++    full,_=frozen_relation_inputs(model,None,pyramid,None,support,support,method,['synthetic'],{},router)
++    result,_=original_four_inputs(full);one,chosen=top_one_inputs(full)
++    # Execute the two actual Runtime.inputs methods without constructing a
++    # training runtime, opening images, or creating an optimizer.
++    import subprocess
++    from scripts.train_cardinality_1x1 import Runtime as CurrentRuntime
++    from scripts.train_cardinality_4x1 import Runtime as NewRuntime
++    historical=subprocess.check_output(['git','show','18b15d5b2edd7d8c4ddd3944ee10d4378fb0ec8f:scripts/train_cardinality_1x1.py'],text=True)
++    namespace={'__name__':'historical_cardinality_fixture'}
++    exec(compile(historical,'historical_train_cardinality_1x1.py','exec'),namespace)
++    OldRuntime=namespace['Runtime']
++    cfg=json.loads(CFG.read_text());cfg['candidate_policy']['A_probability']=1. if method=='A' else 0.
++    batch=dict(id=['synthetic'],source_support=support,target_support=support)
++    old=object.__new__(OldRuntime);new=object.__new__(NewRuntime);current=object.__new__(CurrentRuntime)
++    for runtime in [old,new,current]:
++        runtime.cfg=cfg;runtime.device=torch.device('cpu');runtime.wrapper=SimpleNamespace(model=model,context=None,projection=None,region_router=router)
++    ox,om=old.inputs(batch,pyramid);nx,nm=new.inputs(batch,pyramid)
++    cx,cm=current.inputs(batch,pyramid);assert cm==om
++    for key in ox:
++        if isinstance(ox[key],torch.Tensor):torch.testing.assert_close(cx[key],ox[key],atol=0,rtol=0)
++        else:assert cx[key]==ox[key]
++    assert om['full_candidate_fingerprint']==nm['candidate_fingerprint']==nm['full_candidate_fingerprint']
++    assert nm['candidate_methods']==om['candidate_methods']==[method]
++    assert nx['candidate_xy'].shape==(1,144,4,2) and ox['candidate_xy'].shape==(1,144,1,2)
++    assert nm['original_top1_indices'] is None
++    for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
++        torch.testing.assert_close(nx[key],full[key],atol=0,rtol=0)
++    for field,original in [('candidate_xy','pixel_xy'),('candidate_logits','scores'),('candidate_valid','valid')]:
++        torch.testing.assert_close(result[field],expected[original],atol=0,rtol=0)
++    ids=native_grid_identity(result)['candidate_ids']
++    torch.testing.assert_close(ids,torch.where(result['candidate_valid']&result['source_valid'][...,None],expected['indices'],-1),atol=0,rtol=0)
++    for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
++        index=chosen[...,None]
++        while index.ndim<full[key].ndim:index=index[...,None]
++        expected_one=full[key].gather(2,index.expand(*chosen.shape,1,*full[key].shape[3:]))
++        if key=='candidate_valid':expected_one=expected_one&full['source_valid'][...,None]
++        torch.testing.assert_close(one[key],expected_one,atol=0,rtol=0)
++    assert before==object_digest(dict(model=model.state_dict(),router=router.state_dict()))
++
++
++@pytest.mark.parametrize('semantics',[False,True])
++def test_masked4_regresses1_forward_loss_gradients_without_slot_leakage(semantics):
++    cfg,x,gt,_=case();one,chosen=top_one_inputs(x)
++    fields=None
++    if semantics:
++        cfg,x,gt,provider,optical,structure,fields=semantic_fixture()
++        cfg['module'].update(candidate_count=4,hypothesis_count=1)
++        cfg['module']['preferences']=cfg['module']['preferences'][:1]
++        one,chosen=top_one_inputs(x)
++    c1=copy.deepcopy(cfg);c1['module']['candidate_count']=1
++    m1=CardinalityAffine(c1);m4=CardinalityAffine(cfg);m4.load_state_dict(m1.state_dict(),strict=True)
++    masked=copy.deepcopy(x);masked['candidate_valid'].zero_()
++    masked['candidate_valid'].scatter_(2,chosen[...,None],one['candidate_valid'])
++    # Deliberately corrupt invalid slots: their values may not leak into graph or scores.
++    for key in ['candidate_xy','candidate_features','candidate_logits']:
++        mask=masked['candidate_valid']
++        while mask.ndim<masked[key].ndim:mask=mask[...,None]
++        masked[key]=torch.where(mask,masked[key],torch.full_like(masked[key],float('nan')))
++    a,la,da=loss(m1,one,gt,c1,fields);b,lb,db=loss(m4,masked,gt,cfg,fields)
++    for key in ['initial_logits','final_logits','final_prob']:
++        valid_values=b[key][...,:4].gather(-1,chosen[:,None,:,None])
++        restored=torch.cat([valid_values,b[key][...,-1:]],-1)
++        torch.testing.assert_close(restored,a[key],atol=1e-6,rtol=1e-6)
++    for key in ['hard_valid','soft_valid','selected_valid']:
++        torch.testing.assert_close(a[key],b[key],atol=0,rtol=0)
++    for key in ['affine_hard','affine_soft']:
++        torch.testing.assert_close(a[key],b[key],atol=3e-5,rtol=1e-6)
++    torch.testing.assert_close(la,lb,atol=1e-6,rtol=1e-6)
++    for key in ['auxiliary','initial_selection','final_selection','geometry']:
++        torch.testing.assert_close(da[key],db[key],atol=1e-6,rtol=1e-6)
++    la.backward(retain_graph=True);lb.backward();max_grad=0.
++    for (name,p),(other,q) in zip(m1.named_parameters(),m4.named_parameters()):
++        assert name==other
++        if p.grad is None:assert q.grad is None
++        else:
++            torch.testing.assert_close(p.grad,q.grad,atol=2e-5,rtol=1e-5)
++            max_grad=max(max_grad,float((p.grad-q.grad).abs().max()))
++    result=dict(passed=True,semantics=semantics,invalid_evidence_was_nan=True,
++        loss_absolute_difference=float((la-lb).abs().detach()),
++        hard_affine_max_element_difference=float((a['affine_hard']-b['affine_hard']).abs().max().detach()),
++        soft_affine_max_element_difference=float((a['affine_soft']-b['affine_soft']).abs().max().detach()),
++        hard_projection_RMSE_px=float((project(a['affine_hard'].double(),control_grid((256,256),x['source_xy']).double())-
++                                      project(b['affine_hard'].double(),control_grid((256,256),x['source_xy']).double())).square().sum(-1).mean().sqrt().detach()),
++        soft_projection_RMSE_px=float((project(a['affine_soft'].double(),control_grid((256,256),x['source_xy']).double())-
++                                      project(b['affine_soft'].double(),control_grid((256,256),x['source_xy']).double())).square().sum(-1).mean().sqrt().detach()),
++        parameter_gradient_max_absolute_difference=max_grad,
++        tolerances=dict(logits_loss_atol=1e-6,logits_loss_rtol=1e-6,affine_atol=3e-5,affine_rtol=1e-6,gradient_atol=2e-5,gradient_rtol=1e-5))
++    destination=Path('artifacts/cardinality_4x1_20261203/tests')
++    destination.mkdir(exist_ok=True,parents=True)
++    (destination/('masked1_regression_semantic_'+str(semantics)+'.json')).write_text(json.dumps(result,indent=2)+'\n')
++    m1.zero_grad(set_to_none=True);m4.zero_grad(set_to_none=True)
++    if semantics:provider.zero_grad(set_to_none=True)
++
++
++def controlled_scores(monkeypatch,model,correct,reject_first=False):
++    n=len(correct);scores=torch.full((1,1,n,4),-30.)
++    scores.scatter_(-1,correct[None,None,:,None],30.)
++    null=torch.full((1,1,n,1),-30.)
++    if reject_first:null[:,:,0]=60.
++    monkeypatch.setattr(model.score,'forward',lambda _:scores)
++    monkeypatch.setattr(model.reject,'forward',lambda _:null)
++    monkeypatch.setattr(model.feedback,'forward',lambda _:torch.zeros_like(scores[...,None]))
++    monkeypatch.setattr(model.feedback_reject,'forward',lambda _:torch.zeros_like(null))
++
++
++def test_mixed_candidate_numbers_one_edge_per_source_and_rejection(monkeypatch):
++    cfg,x,gt,correct=case();m=CardinalityAffine(cfg);controlled_scores(monkeypatch,m,correct,True)
++    out=m(**x);assert out['hard_valid'].all()
++    torch.testing.assert_close(out['selected_candidate'][0,0,1:],correct[1:],atol=0,rtol=0)
++    assert out['selected_candidate'][0,0,0]==-1 and not out['selected_valid'][0,0,0]
++    assert int(out['diagnostics']['hard_fit'][0][0]['distinct_sources'])==15
++    torch.testing.assert_close(out['affine_hard'],gt[:,None],atol=3e-5,rtol=1e-6)
++
++
++@pytest.mark.parametrize('kind',['all_invalid','all_reject','insufficient','collinear','valid_nonfinite','soft_invalid'])
++def test_failures_preserve_existing_rules(monkeypatch,kind):
++    cfg,x,gt,correct=case();m=CardinalityAffine(cfg)
++    if kind=='all_invalid':x['candidate_valid'].zero_()
++    if kind=='insufficient':x['source_valid'][:,3:]=False
++    if kind=='collinear':x['source_xy'][...,1]=100
++    if kind=='valid_nonfinite':
++        x['candidate_xy'][0,0,0,0]=float('nan')
++        with pytest.raises(ValueError,match='Nonfinite'):m(**x)
++        return
++    if kind in ['all_reject','soft_invalid']:
++        monkeypatch.setattr(m.reject,'forward',lambda z:torch.full((*z.shape[:-1],1),100.))
++        monkeypatch.setattr(m.feedback_reject,'forward',lambda z:torch.zeros((*z.shape[:-1],1)))
++    out,total,detail=loss(m,x,gt,cfg)
++    assert torch.isfinite(total) and not out['hard_valid'].any()
++    assert not out['affine_hard'].any()
++    if kind in ['all_invalid','all_reject','soft_invalid']:
++        assert not out['selected_valid'].any() and out['selected_candidate'].eq(-1).all()
++    if kind in ['all_invalid','soft_invalid']:
++        assert detail['all_soft_invalid'].all() and detail['recovery'].all()
++        assert not detail['branch_assignment'].any() and detail['geometry']==0
++        assert detail['selection_branch_weights'].eq(1).all()
++
++
++def test_feedback_is_one_round_original_pixel_residual_no_GT(monkeypatch):
++    import sdgm.cardinality_ablation as module
++    cfg,x,gt,_=case();m=CardinalityAffine(cfg);seen=[]
++    original=m.feedback.forward
++    def spy(value):seen.append(value.detach());return original(value)
++    monkeypatch.setattr(m.feedback,'forward',spy)
++    out=m(**x);assert len(seen)==1
++    matrix=out['diagnostics']['initial_affine_soft']
++    expected=x['candidate_xy'][:,None]-project(matrix.detach(),x['source_xy'])[:,:,:,None]
++    torch.testing.assert_close(out['diagnostics']['feedback_residual_px'],expected,atol=0,rtol=0)
++    assert out['diagnostics']['feedback_affine_detached']
++    with pytest.raises(TypeError):m(**x,gt_affine=gt)
++
++
++def test_single_epsilon_is_weight_one_in_normal_and_recovery():
++    cfg,x,gt,_=case();m=CardinalityAffine(cfg);out,total,detail=loss(m,x,gt,cfg)
++    assert detail['selection_branch_weights'].eq(1).all()
++    cfg0=copy.deepcopy(cfg);cfg0['loss']['selection_epsilon']=0
++    _,old,_=loss(m,x,gt,cfg0)
++    torch.testing.assert_close(total,old,atol=0,rtol=0)
++    a,=torch.autograd.grad(total,m.queries,retain_graph=True);b,=torch.autograd.grad(old,m.queries)
++    torch.testing.assert_close(a,b,atol=0,rtol=0)
++
++
++def test_backward_frozen_statistics_and_cleaned_gradients_no_parameter_change():
++    cfg,x,gt,provider,optical,structure,fields=semantic_fixture()
++    cfg['module'].update(candidate_count=4,hypothesis_count=1);cfg['module']['preferences']=cfg['module']['preferences'][:1]
++    m=CardinalityAffine(cfg);snapshot=object_digest(dict(generator=m.state_dict(),provider=provider.state_dict()))
++    out,total,detail=loss(m,x,gt,cfg,fields);total.backward()
++    assert torch.isfinite(m.queries.grad).all() and m.queries.grad.norm()>0
++    assert any(p.grad is not None and p.grad.norm()>0 for p in provider.sar_adapter.parameters())
++    assert all(p.grad is None or torch.isfinite(p.grad).all() for p in list(m.parameters())+list(provider.parameters()))
++    assert all(p.grad is None and not p.requires_grad for p in provider.teacher.parameters())
++    assert not provider.teacher.training and optical.grad is None and structure.grad is None
++    assert snapshot==object_digest(dict(generator=m.state_dict(),provider=provider.state_dict()))
++    m.zero_grad(set_to_none=True);provider.zero_grad(set_to_none=True)
++    assert all(p.grad is None for p in list(m.parameters())+list(provider.parameters()))
++
++
++def test_real_single_zero_mapping_rng_preservation_and_reload(tmp_path):
++    cfg=json.loads(CFG.read_text());g=json.loads(Path(cfg['generator_config']).read_text())
++    zero=load_single_zero(cfg['ablation']['zero_initialization_path'],cfg['ablation']['zero_initialization_sha256'])
++    before=torch.random.get_rng_state().clone();m=generator_from_single_zero(g,zero)
++    assert torch.equal(before,torch.random.get_rng_state())
++    for name,value in m.state_dict().items():assert torch.equal(value,zero['model']['generator'][name])
++    path=tmp_path/'initial.pt';torch.save(dict(model=m.state_dict(),config=g),path)
++    saved=torch.load(path,weights_only=False);other=CardinalityAffine(g);other.load_state_dict(saved['model'],strict=True)
++    assert saved['config']==g and object_digest(m.state_dict())==object_digest(other.state_dict())
++    broken=copy.deepcopy(zero['model']['generator']);broken['extra_unreviewed']=torch.zeros(1)
++    with pytest.raises(RuntimeError):m.load_state_dict(broken,strict=True)
++
++
++def test_prepared_zero_uses_saved_artifact_and_rejects_updated_reference(tmp_path):
++    from sdgm.cardinality_control import prepared_reference,sha256
++    cfg=json.loads(CFG.read_text());zero=load_single_zero(cfg['ablation']['zero_initialization_path'],cfg['ablation']['zero_initialization_sha256'])
++    prepared=prepared_reference(cfg,zero)
++    assert prepared['initialization_only'] and prepared['progress']['actual_updates']==0
++    updated=copy.deepcopy(zero);updated['progress']['actual_updates']=1
++    path=tmp_path/'synthetic_nonzero.pt';torch.save(updated,path)
++    with pytest.raises(ValueError,match='ZERO'):load_single_zero(path,sha256(path))
++
++
++def test_single_locator_wrapper_exact_original_chain_and_freeze():
++    from test_four_branch_localization import case as locator_case
++    from sdgm.four_branch_localization import refine_one_branch,filter_and_fit
++    args=locator_case();h=0;ref=args['refiner'];before=object_digest(ref.state_dict())
++    source=args['source_xy'];coarse=args['coarse_transform'][h];active=args['selected_valid'][h]&args['source_valid'][0]
++    centers=torch.einsum('ij,nj->ni',coarse[:,:2],source[0])+coarse[:,2]
++    direct=refine_one_branch(ref,args['maps'],source,centers,active,args['source_support'],args['target_support'],args['foundation']['refiner']['chunk_queries'])
++    selected,final,inliers=filter_and_fit(source[0].numpy(),direct['refined'],direct['valid'],direct['probability'],coarse.numpy(),args['foundation'])
++    result=refine_and_fit_single(ref,args['maps'],source,coarse,True,args['selected_valid'][h],args['source_valid'],args['source_support'],args['target_support'],args['foundation'])
++    for key in direct:np.testing.assert_array_equal(result['localized'][key],direct[key])
++    np.testing.assert_array_equal(result['selected']['accepted'],selected['accepted'])
++    np.testing.assert_array_equal(result['inliers'],inliers);assert result['final']==final
++    assert before==object_digest(ref.state_dict()) and not ref.training
++    assert all(p.grad is None and not p.requires_grad for p in ref.parameters())
++    invalid=refine_and_fit_single(ref,args['maps'],source,coarse,False,args['selected_valid'][h],args['source_valid'],args['source_support'],args['target_support'],args['foundation'])
++    assert invalid['localized'] is None and invalid['final'] is None
++
++
++def test_authorization_guards_precede_runtime_and_optimizer(monkeypatch):
++    from scripts.train_cardinality_1x1 import run_training
++    from scripts import train_cardinality_4x1,evaluate_cardinality_4x1
++    cfg=json.loads(CFG.read_text())
++    with pytest.raises(PermissionError):run_training(cfg,{},runtime_type=lambda _:pytest.fail('Runtime must not construct'))
++    train_only=copy.deepcopy(cfg);train_only['training_authorized']=True
++    with pytest.raises(PermissionError):run_training(train_only,{},runtime_type=lambda _:pytest.fail('Full evaluation remains unauthorized'))
++    monkeypatch.setattr('sys.argv',['train_cardinality_4x1'])
++    with pytest.raises(PermissionError):train_cardinality_4x1.main()
++    monkeypatch.setattr('sys.argv',['evaluate_cardinality_4x1'])
++    with pytest.raises(PermissionError):evaluate_cardinality_4x1.main()
++
++
++def test_paired_summary_keeps_pair_domain_and_success_denominators():
++    from scripts.summarize_cardinality_4x1 import paired_summary
++    old=[dict(sample_id=str(i),source_group_id='g'+str(i//2),domain_fingerprint=str(i),coarse_success=i<2,final_success=i<2) for i in range(4)]
++    new=copy.deepcopy(old);new[0]['final_success']=False;new[3]['final_success']=True
++    result=paired_summary(old,new)
++    assert result['final']['failure_to_success']==1 and result['final']['success_to_failure']==1
++    new[0]['domain_fingerprint']='changed'
++    with pytest.raises(ValueError):paired_summary(old,new)
++
++
++def test_additional4x4_summary_retains_fixed_slots_without_union_selector():
++    from scripts.summarize_cardinality_4x1 import additional_fixed_slots
++    new=[dict(sample_id=str(i),source_group_id='g'+str(i//2),domain_fingerprint=str(i),coarse_success=i<2,final_success=i<2) for i in range(4)]
++    old=copy.deepcopy(new)
++    for i,row in enumerate(old):row.update(coarse_success=[i==h for h in range(4)],final_success=[i==h for h in range(4)])
++    result=additional_fixed_slots(old,new)
++    assert len(result)==8 and [r['fixed_slot'] for r in result]==[1,2,3,4]*2
++    assert all(r['reference_success']==1 and r['new4x1_success']==2 for r in result)

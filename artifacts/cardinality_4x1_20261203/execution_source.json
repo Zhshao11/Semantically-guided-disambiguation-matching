@@ -1,5 +1,5 @@
 {
-  "execution_commit": "2d599cbefda84b3da54e457181d2b29ae9bad1c4",
+  "execution_commit": "ba0fcc2992ffaa04f4db1fcf5560c8e67fa7eb4a",
   "status": "PREPARED_ONLY_NOT_A_TRAINING_RUN",
   "files": {
     "artifacts/cardinality_1x1_20261203/run/initial.pt": "abc13cee17c5938033b2e65195552756770f3469287edc89601b8f63d353c2e3",
@@ -110,7 +110,7 @@
     "scripts/smoke_deferred_locator.py": "57384636faeecdabf305bd318a6a77107fd4582e37408b40cbef71a424563e04",
     "scripts/smoke_four_branch_100.py": "e90e098ded80cfb32fc2fd7b5678a21d86b0579f0e3a03dffa951b20614f6069",
     "scripts/summarize_candidate_relation_formal.py": "8866e5e8816f150336e495767e88753ab1b9590ddbb560a1cf6939932103dadf",
-    "scripts/summarize_cardinality_4x1.py": "bd04d18b9989cb373be478845ee417a02bb0d9ea68056ced5d15a6b444c21b51",
+    "scripts/summarize_cardinality_4x1.py": "bda86ba1765305a07dab2a4c4381115c2e2b39d1c69a293349c6917991d7300c",
     "scripts/summarize_deferred_locator_formal.py": "8bc62cc77cecd354bf7651f985c83de9c12ee3152dfe6491009722d46b3d4981",
     "scripts/summarize_dual_track.py": "f1af272e4e1dc167d29b888e73e9886ccb4b1d39bab24453b49adbee167a4940",
     "scripts/summarize_four_branch_localization.py": "c7d2b9d7570eee29c96c306f4d52026a0126e3df1dd5a96eb1bb8ab7c0725b99",
@@ -226,7 +226,12 @@
     "sdgm/semantic_teacher.py": "b366e4d1a19875033a0e9db13cb05be08db1718d5c9355bad951c4716164b27b",
     "sdgm/smoke_data.py": "c79dab081e7ccfc57959d73634d59e6c567bf23e1c27af4c2c25a0669e33c49b",
     "sdgm/structure_region_routing.py": "c9ec4ab6329bbf6bd276592009c7b789242fde43dcc66c1986fca15dc7f2ef6d",
-    "sdgm/support_centroid_probe.py": "6dae6fdfd6c4d125adc45fb5a151c4051ab6769dd7df070e1b5526015c9507b1"
+    "sdgm/support_centroid_probe.py": "6dae6fdfd6c4d125adc45fb5a151c4051ab6769dd7df070e1b5526015c9507b1",
+    "artifacts/cardinality_4x1_20261203/logs/verify_fixed_initial.py": "6d18962487276ebd936c7cf6be48d0b57e5b50991b1b2e6ac752c7959d416114",
+    "artifacts/cardinality_4x1_20261203/monitor_audit.json": "9a047eff0df56629666b08d5965d84dd16394203600231343aefc806fc09f0f0",
+    "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json": "2580006f784029124f8ed2b127d96960ed79fc3ce95640300a6d6f1ed2b1710c",
+    "tests/test_cardinality_4x1.py": "05477feae36ebe07a3eb475f83d0330c39de964dff055d355ea3a1ff259a6ade"
   },
-  "authorization": "config flags remain false; future approval requires a new locked config and source manifest, not a command-line bypass"
+  "authorization": "config flags remain false; future approval requires re-locking the authorized config and source manifest",
+  "initial_preparation_execution": "implementation worktree based on c912dfc; zero artifact independently reloaded under the fixed review code commit recorded in tests/fixed_review_commit_replay.json"
 }

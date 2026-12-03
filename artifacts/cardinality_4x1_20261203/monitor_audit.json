@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "metadata_only": true,
+  "images_read": 0,
+  "original_indices": [
+    4342,
+    7592,
+    7305,
+    3374,
+    7075,
+    2159,
+    4588,
+    146
+  ],
+  "sample_ids": [
+    "OSdataset/256/train/4969",
+    "OSdataset/256/train/7914",
+    "OSdataset/256/train/7653",
+    "OSdataset/256/train/4097",
+    "OSdataset/256/train/7435",
+    "OSdataset/256/train/3002",
+    "OSdataset/256/train/519",
+    "OSdataset/256/train/113"
+  ],
+  "source_groups": [
+    "OSF-3fc8b29a7b21b530",
+    "OSF-ce277f568a70bcb7",
+    "OSF-05936b2f443d0236",
+    "OSF-88bbb67501fb8a56",
+    "OSF-f3cae43b77726fb6",
+    "OSF-e8138b6f4049a55c",
+    "OSF-f7271c1b11691da0",
+    "OSF-f5ee7891aace95bd"
+  ],
+  "reference_sha256": "2580006f784029124f8ed2b127d96960ed79fc3ce95640300a6d6f1ed2b1710c"
+}

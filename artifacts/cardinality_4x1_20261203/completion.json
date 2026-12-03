@@ -21,5 +21,11 @@
   "complete_real_frozen_pipeline_revalidation": false,
   "limitation": "Some original frozen weight files unavailable locally; sources/hashes retained and synthetic contracts tested, no random replacement as production weights",
   "training_authorized": false,
-  "development_evaluation_authorized": false
+  "development_evaluation_authorized": false,
+  "review_code_commit": "ba0fcc2992ffaa04f4db1fcf5560c8e67fa7eb4a",
+  "fixed_review_commit_replay_passed": true,
+  "teacher_forwards_in_real_backward_check": 2,
+  "teacher_forwards_in_fixed_code_reload": 1,
+  "monitor_metadata_replay_passed": true,
+  "model_math_files_changed": false
 }
