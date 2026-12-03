@@ -158,8 +158,12 @@ def test_masked4_regresses1_forward_loss_gradients_without_slot_leakage(semantic
             max_grad=max(max_grad,float((p.grad-q.grad).abs().max()))
     result=dict(passed=True,semantics=semantics,invalid_evidence_was_nan=True,
         loss_absolute_difference=float((la-lb).abs().detach()),
-        hard_affine_max_difference_px=float((a['affine_hard']-b['affine_hard']).abs().max().detach()),
-        soft_affine_max_difference_px=float((a['affine_soft']-b['affine_soft']).abs().max().detach()),
+        hard_affine_max_element_difference=float((a['affine_hard']-b['affine_hard']).abs().max().detach()),
+        soft_affine_max_element_difference=float((a['affine_soft']-b['affine_soft']).abs().max().detach()),
+        hard_projection_RMSE_px=float((project(a['affine_hard'].double(),control_grid((256,256),x['source_xy']).double())-
+                                      project(b['affine_hard'].double(),control_grid((256,256),x['source_xy']).double())).square().sum(-1).mean().sqrt().detach()),
+        soft_projection_RMSE_px=float((project(a['affine_soft'].double(),control_grid((256,256),x['source_xy']).double())-
+                                      project(b['affine_soft'].double(),control_grid((256,256),x['source_xy']).double())).square().sum(-1).mean().sqrt().detach()),
         parameter_gradient_max_absolute_difference=max_grad,
         tolerances=dict(logits_loss_atol=1e-6,logits_loss_rtol=1e-6,affine_atol=3e-5,affine_rtol=1e-6,gradient_atol=2e-5,gradient_rtol=1e-5))
     destination=Path('artifacts/cardinality_4x1_20261203/tests')

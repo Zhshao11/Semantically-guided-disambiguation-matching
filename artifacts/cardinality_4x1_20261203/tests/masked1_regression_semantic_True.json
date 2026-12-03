@@ -3,8 +3,10 @@
   "semantics": true,
   "invalid_evidence_was_nan": true,
   "loss_absolute_difference": 0.0,
-  "hard_affine_max_difference_px": 1.5482557900836733e-16,
-  "soft_affine_max_difference_px": 1.5482557900836733e-16,
+  "hard_affine_max_element_difference": 1.5482557900836733e-16,
+  "soft_affine_max_element_difference": 1.5482557900836733e-16,
+  "hard_projection_RMSE_px": 2.564459439279379e-14,
+  "soft_projection_RMSE_px": 2.564459439279379e-14,
   "parameter_gradient_max_absolute_difference": 1.1920928955078125e-07,
   "tolerances": {
     "logits_loss_atol": 1e-06,
