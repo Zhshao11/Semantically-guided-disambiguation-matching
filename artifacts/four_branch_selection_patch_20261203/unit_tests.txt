@@ -1,0 +1,5 @@
+Command: /Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/.venv/bin/python -m pytest -q tests/test_four_branch_selection_epsilon.py tests/test_four_branch_affine.py tests/test_four_branch_zero_update.py
+................................................................         [100%]
+64 passed in 1.93s
+
+exit_code=0

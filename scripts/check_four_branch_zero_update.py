@@ -6,6 +6,7 @@ verify_freeze are deliberately not called (they would read val/test manifests).
 """
 import argparse
 import hashlib
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -25,6 +26,7 @@ from sdgm.four_branch_entry import FrozenFourBranchMatching
 from sdgm.four_branch_evaluation import branch_gradient_norms, four_branch_diagnostics
 from sdgm.four_branch_geometry import control_grid, project
 from sdgm.four_branch_loss import four_branch_loss
+from sdgm.four_branch_loss_diagnostics import common_domain_diagnostics, query_gradient_sources
 from sdgm.local_refinement import LocalEvidenceRefiner, frozen_pyramid
 from sdgm.os_family_data import OSFamilyDataset, _load_native
 from sdgm.relation_foundation import frozen_relation_inputs
@@ -43,6 +45,14 @@ def state_sha(module):
     digest = hashlib.sha256()
     for name,value in sorted(module.state_dict().items()):
         digest.update(name.encode());digest.update(value.detach().cpu().contiguous().numpy().tobytes())
+    return digest.hexdigest()
+
+
+def output_sha(output):
+    digest = hashlib.sha256()
+    for name in ['initial_logits','final_logits','final_prob','selected_candidate','selected_weight',
+                 'affine_soft','affine_hard','soft_valid','hard_valid']:
+        digest.update(name.encode());digest.update(output[name].detach().cpu().contiguous().numpy().tobytes())
     return digest.hexdigest()
 
 
@@ -127,6 +137,17 @@ def main():
         data = TrainSubset(root,parent,cfg['sample_policy'])
         assert chosen == data.original_indices
         plans = [data.transform_record(i) for i in range(len(data))]
+        extended = cfg.get('selection_patch_diagnostics',False)
+        if extended:
+            reference_root = Path(cfg['reference_zero_update_run'])
+            reference_samples = json.loads((reference_root/'samples_and_transforms.json').read_text())
+            assert reference_samples == dict(original_indices=chosen,records=data.records,plans=plans)
+            reference_receipt = json.loads((reference_root/'receipt.json').read_text())
+            reference_batches = [json.loads(line) for line in (reference_root/'batches.jsonl').read_text().splitlines()]
+            path = Path('tests/fixtures/four_branch_loss_be57bcf.py')
+            assert sha(path) == 'cf75e363104befa8643c5d41108f41111b660a1572d478ef95780eef7cf06622'
+            spec = importlib.util.spec_from_file_location('sdgm._zero_update_legacy_loss',path)
+            reference_loss_module = importlib.util.module_from_spec(spec);spec.loader.exec_module(reference_loss_module)
         (output/'samples_and_transforms.json').write_text(json.dumps(dict(original_indices=chosen,records=data.records,plans=plans),indent=2)+'\n')
         execution = cfg['execution']
         os.environ['CUBLAS_WORKSPACE_CONFIG'] = execution['CUBLAS_WORKSPACE_CONFIG']
@@ -172,6 +193,8 @@ def main():
         frozen = dict(structure=model,context=context,locator128_256=locator,region_generator=router,teacher=wrapper.semantics.teacher)
         all_modules = {**frozen,'new_generator':wrapper.generator,'new_sar_adapter':wrapper.semantics.sar_adapter}
         before = {name:state_sha(module) for name,module in all_modules.items()}
+        if extended:
+            assert before == reference_receipt['state_sha256_before']
         def forbidden(kind):
             def fail(*a,**kw):
                 calls[kind] += 1
@@ -225,10 +248,52 @@ def main():
             field_geometry = FeatureGeometry((256,256),(32,32),(8.,8.),(3.5,3.5))
             fields = wrapper.semantics(batch['optical'],pyramid['sar8'],batch['source_support'],batch['target_support'],field_geometry)
             result = wrapper.generator(**inputs,semantic_fields=fields)
+            forward_before = output_sha(result)
             loss,detail = four_branch_loss(result,inputs,batch['matrix'],geometry['supervised'],controls,control_valid,generator_cfg['loss'],semantic_fields=fields)
             assert torch.isfinite(loss) and all(torch.isfinite(detail[key]) for key in ['distillation','auxiliary','initial_selection','final_selection','geometry'])
             gradients = branch_gradient_norms(loss,result,wrapper.generator)
+            extra = {}
+            if extended:
+                zero_cfg = dict(generator_cfg['loss'],selection_epsilon=0.)
+                zero_loss,zero_detail = four_branch_loss(result,inputs,batch['matrix'],geometry['supervised'],controls,control_valid,zero_cfg,semantic_fields=fields)
+                legacy_loss,legacy_detail = reference_loss_module.four_branch_loss(result,inputs,batch['matrix'],geometry['supervised'],controls,control_valid,zero_cfg,semantic_fields=fields)
+                torch.testing.assert_close(zero_loss,legacy_loss,atol=0,rtol=0)
+                for name in ['distillation','auxiliary','geometry','winner']:
+                    torch.testing.assert_close(detail[name],zero_detail[name],atol=0,rtol=0)
+                trainable = [parameter for parameter in wrapper.parameters() if parameter.requires_grad]
+                zero_grads = torch.autograd.grad(zero_loss,trainable,retain_graph=True,allow_unused=True)
+                legacy_grads = torch.autograd.grad(legacy_loss,trainable,retain_graph=True,allow_unused=True)
+                gradient_difference = 0.
+                for first,second in zip(zero_grads,legacy_grads):
+                    assert (first is None) == (second is None)
+                    if first is not None:
+                        # CPU unit tests require exact equality. Repeated CUDA
+                        # grid_sample backward can accumulate in different order.
+                        torch.testing.assert_close(first,second,atol=1e-6,rtol=1e-5)
+                        gradient_difference = max(gradient_difference,float((first-second).abs().max()))
+                zero_diagnostics = branch_gradient_norms(zero_loss,result,wrapper.generator)
+                sources = query_gradient_sources(detail,wrapper.generator,generator_cfg['loss'])
+                domain = common_domain_diagnostics(result,inputs,batch['matrix'],controls,control_valid,detail)
+                assert batch['id'] == reference_batches[batch_index]['sample_ids']
+                assert detail['winner'].tolist() == reference_batches[batch_index]['winner']
+                torch.testing.assert_close(result['diagnostics']['soft_hard_rmse_px'],
+                    torch.tensor(reference_batches[batch_index]['soft_hard_rmse_px'],device=device),atol=1e-5,rtol=1e-5)
+                extra = dict(epsilon_zero_total_loss=float(zero_loss.detach()),epsilon_zero_gradients=zero_diagnostics,
+                    epsilon_zero_matches_frozen_original_loss_and_all_parameter_gradients=True,
+                    epsilon_zero_gradient_comparison=dict(atol=1e-6,rtol=1e-5,max_absolute_difference=gradient_difference,
+                        note='exact loss values; CPU reference tests exact gradients; CUDA backward permits accumulation-order roundoff'),
+                    gradient_sources=sources,common_gt_domain=domain,
+                    selection_branch_weights=detail['selection_branch_weights'].tolist(),
+                    forward_sha256_before_loss=forward_before,
+                    same_samples_initialization_and_winners_as_prior_run=True)
+                del zero_grads,legacy_grads,zero_loss,zero_detail,legacy_loss,legacy_detail
             loss.backward()
+            assert output_sha(result) == forward_before
+            if extended:
+                torch.testing.assert_close(wrapper.generator.queries.grad,
+                    torch.tensor(extra['gradient_sources']['summed_query_gradient'],device=device),atol=1e-7,rtol=1e-4)
+                extra['forward_sha256_after_loss_and_backward'] = output_sha(result)
+                extra['gradient_component_sum_matches_total'] = True
             for name,module in all_modules.items():
                 assert all(p.grad is None or torch.isfinite(p.grad).all() for p in module.parameters()),name
             for name,module in frozen.items():
@@ -248,7 +313,7 @@ def main():
                 target_valid_pixels=batch['target_support'].sum((1,2,3)).tolist(),control_valid_count=control_valid.sum(-1).tolist(),
                 supervised_queries=detail['supervised_queries'],distillation=detail['distillation_log'],
                 hard_fit=result['diagnostics']['hard_fit'],soft_fit=result['diagnostics']['soft_fit'],
-                pairwise=log['pairwise'],state_unchanged=True)
+                pairwise=log['pairwise'],state_unchanged=True,**extra)
             rows.append(row)
             with (output/'batches.jsonl').open('a') as file:
                 file.write(json.dumps(row,allow_nan=False)+'\n')

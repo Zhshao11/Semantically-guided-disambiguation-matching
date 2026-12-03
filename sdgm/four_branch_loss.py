@@ -1,4 +1,6 @@
 """Only GT boundary: independent losses, detached best-branch assignment."""
+import math
+
 import torch
 from torch.nn import functional as F
 
@@ -87,6 +89,9 @@ def four_branch_loss(output, inputs, gt_affine, query_supervised, control_xy, co
                      *, semantic_fields=None, trusted_correspondence=None):
     logits = output['initial_logits']
     b, h, n, _ = logits.shape
+    epsilon = config.get('selection_epsilon', 0.)
+    if not math.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError('selection_epsilon must be finite and within [0,1]')
     zero = torch.where(torch.isfinite(logits), logits, 0.).sum()*0
     labels = candidate_labels(inputs, output, gt_affine, query_supervised, config)
     aux_values = set_values(output['auxiliary_logits'], labels)
@@ -111,7 +116,22 @@ def four_branch_loss(output, inputs, gt_affine, query_supervised, control_xy, co
     recovery = all_invalid | no_controls
     responsible = assignment | recovery[:, None]
     selection_mask = responsible[:, :, None] & labels['supervised'][:, None]
+    # This is supervision weighting, never forward branch probability mixing.
+    # Recovery already supervises all branches equally: do not add epsilon to it.
+    branch_weights = assignment.to(logits.dtype)*(1-epsilon)+epsilon/h
+    branch_weights = torch.where(recovery[:, None], torch.full_like(branch_weights, 1/h), branch_weights)
+    branch_weights = branch_weights*labels['supervised'].any(-1)[:, None]
     def selection(value):
+        if epsilon > 0:
+            valid = labels['supervised'][:, None].expand(-1, h, -1)
+            count = valid.sum(-1)
+            # Normalize EACH branch over its valid supervised source items,
+            # THEN apply winner/weak weights; equal mean over eligible samples.
+            per_branch = torch.where(valid, set_values(value, labels), 0.).sum(-1)/count.clamp_min(1)
+            per_sample = (per_branch*branch_weights).sum(-1)
+            eligible = count.any(-1)
+            return per_sample[eligible].mean() if eligible.any() else zero
+        # Preserve the exact old reduction and backward path at epsilon=0.
         per_branch_count = selection_mask.sum(-1)
         per_branch = torch.where(selection_mask, set_values(value, labels), 0.).sum(-1)/per_branch_count.clamp_min(1)
         return _sample_mean(per_branch, per_branch_count > 0, zero)
@@ -133,5 +153,6 @@ def four_branch_loss(output, inputs, gt_affine, query_supervised, control_xy, co
     return total, dict(**components, labels=labels, winner=winner, branch_assignment=assignment,
         win_counts=assignment.sum(0).detach(), all_soft_invalid=all_invalid.detach(), no_controls=no_controls.detach(),
         recovery=responsible.detach() & recovery[:, None], recovery_rule='all branches averaged equally; geometry skipped',
+        selection_epsilon=float(epsilon), selection_branch_weights=branch_weights.detach(),
         soft_rmse_px=error.detach(), distillation_log=distill_log, supervised_queries=int(labels['supervised'].sum()),
         positive_radius_px=config['positive_radius_px'], negative_radius_px=config['negative_radius_px'])

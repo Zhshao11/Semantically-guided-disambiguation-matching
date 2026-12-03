@@ -1,0 +1,304 @@
+{
+  "status": "passed",
+  "scope": "one bounded real-train-input zero-update integration run",
+  "config": {
+    "stage": "selection_loss_patch_same_eight_train_pairs_zero_updates",
+    "training_authorized": false,
+    "optimizer_updates": 0,
+    "generator_config": "configs/four_branch_affine.json",
+    "foundation_config": "configs/matching_foundation.json",
+    "parent_data_config": "configs/os_family_baseline.json",
+    "region_config": "configs/structure_region_routing.json",
+    "pipeline_config": "configs/deferred_refinement_review.json",
+    "family_root": "reports/os_family_baseline_20261126",
+    "checkpoints": {
+      "structure": {
+        "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
+        "sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
+      },
+      "context": {
+        "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+        "sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf"
+      },
+      "legacy_refiner": {
+        "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+        "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
+      },
+      "locator128_256": {
+        "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
+        "sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
+      },
+      "region": {
+        "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
+        "sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
+      }
+    },
+    "locator_mode": "projection256_only",
+    "sample_policy": {
+      "split": "train",
+      "families": 8,
+      "pairs_per_family": 1,
+      "selection_seed": 2026120303,
+      "epoch": 1,
+      "batch_size": 2,
+      "expected_train_pairs": 7912,
+      "expected_train_families": 1976
+    },
+    "candidate_policy": {
+      "A_probability": 0.5,
+      "choice_seed": 2026113002,
+      "context": {
+        "phase": "zero_update_integration",
+        "epoch": 1,
+        "optimizer_updates_before": 0
+      },
+      "basis": "existing shared A/R training input policy; generator unchanged"
+    },
+    "initialization_seed": 2026120304,
+    "execution": {
+      "device": "cuda:6",
+      "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+      "cpu_threads": 2,
+      "dtype": "float32",
+      "amp": false,
+      "allow_tf32": false,
+      "float32_matmul_precision": "highest",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "deterministic_algorithms": false,
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    },
+    "sealed_policy": "Only frozen native256_train manifest and chosen training images may be opened; do not call verify_freeze which hashes val/test manifests",
+    "trusted_correspondence_mask": "unavailable; native support does not certify cross-modal visibility",
+    "output": "artifacts/four_branch_selection_patch_20261203/run",
+    "selection_patch_diagnostics": true,
+    "reference_zero_update_run": "artifacts/four_branch_zero_update_20261203/run"
+  },
+  "generator_config": {
+    "stage": "synthetic_implementation_review_only",
+    "training_authorized": false,
+    "module": {
+      "source_dim": 128,
+      "candidate_dim": 128,
+      "projection_dim": 32,
+      "hidden_dim": 128,
+      "neighbors": 8,
+      "layers": 2,
+      "source_chunk": 32,
+      "max_sources": 256,
+      "max_batch": 16,
+      "logit_scale": 10.0,
+      "preference_strength": 1.0,
+      "learnable_preferences": false,
+      "preferences": [
+        [
+          0.6,
+          0.1,
+          0.3
+        ],
+        [
+          0.25,
+          0.5,
+          0.25
+        ],
+        [
+          0.25,
+          0.1,
+          0.65
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      ],
+      "residual_scale_px": 8.0,
+      "feedback_detach_affine": true,
+      "control_grid": [
+        17,
+        17
+      ]
+    },
+    "semantics": {
+      "enabled": true,
+      "dimension": 384,
+      "sar_structure_dim": 128,
+      "optical_input_range": "minus_one_to_one",
+      "adapter_hidden": 128,
+      "context_radii_px": [
+        8.0,
+        16.0
+      ],
+      "teacher": {
+        "architecture": "dinov2_vits14",
+        "source_directory": "external/semantic_teacher_v1/dinov2",
+        "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+        "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+        "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+        "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+        "input_hw": [
+          252,
+          252
+        ],
+        "patch_size": 14
+      }
+    },
+    "fit": {
+      "min_unique_sources": 4,
+      "min_source_weight": 0.01,
+      "min_total_weight": 1.0,
+      "min_effective_sources": 4.0,
+      "rank_relative_tolerance": 1e-08,
+      "max_design_condition": 10000.0,
+      "min_source_coverage": 0.01,
+      "min_target_coverage": 0.01,
+      "min_linear_singular": 1e-06,
+      "max_linear_condition": 1000000.0
+    },
+    "loss": {
+      "selection_epsilon": 0.1,
+      "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
+      "positive_radius_px": 8.0,
+      "negative_radius_px": 12.0,
+      "negative_radius_status": "proposed engineering ambiguity band; not validated",
+      "distillation_weight": 1.0,
+      "auxiliary_weight": 1.0,
+      "initial_selection_weight": 1.0,
+      "final_selection_weight": 1.0,
+      "geometry_weight": 1.0,
+      "geometry_scale_px": 3.0,
+      "all_invalid_recovery": "all four branches receive equal averaged candidate-set supervision; skip geometry"
+    },
+    "evaluation": {
+      "success_rmse_px": 3.0,
+      "matching_radius_px": 8.0,
+      "matching_min_sources": 4,
+      "matching_success_definition": "separate coarse diagnostic: valid hard affine AND >=4 accepted GT-correct source edges at <=8px; not final refined matching performance",
+      "repeat_rmse_px": 2.0,
+      "stage": "hypothesis_output_before_any_refinement",
+      "controls": "caller-supplied existing source/GT-target effective-domain probes and mask",
+      "denominator": "same image pairs for every branch; invalid equals failure"
+    }
+  },
+  "source_files": {
+    "reports/os_continuation_diagnostic_20261126/run/last.pt": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+    "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "reports/matching_foundation_20261129/training/shared_refiner.pt": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+    "reports/shared_locator_formal_20261201/seed2026120101/last.pt": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf",
+    "reports/structure_region_training_20261129/training/region_learned_step05000.pt": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+    "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "reports/os_family_baseline_20261126/native256_train.jsonl": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe"
+  },
+  "teacher_identity": {
+    "architecture": "dinov2_vits14",
+    "source_directory": "external/semantic_teacher_v1/dinov2",
+    "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+    "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+    "input_hw": [
+      252,
+      252
+    ],
+    "patch_size": 14,
+    "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "source_python_tree_sha256": "ccacfe8ea0c2abe7bffb0a5ea348b4c61dbbceb0a7ace999bf4dbf87bb2db888",
+    "wrapper_sha256": "b366e4d1a19875033a0e9db13cb05be08db1718d5c9355bad951c4716164b27b",
+    "prototype_math_sha256": "944545e8719cbc7157fe1c7337a7a5c82f5f7fd557bd792a88b129c88cbcd931",
+    "cache_schema": "dinov2_patch_proto_v1_fp16_storage_fp32_renormalized",
+    "xformers": "disabled explicitly; official PyTorch attention fallback",
+    "torch_version": "2.11.0+cu128",
+    "expected_weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "matches_pinned_weights_sha256": true
+  },
+  "software": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]"
+  },
+  "actual_execution": {
+    "device": "cuda:6",
+    "gpu_name": "NVIDIA GeForce RTX 5090",
+    "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "threads": 2,
+    "matmul_precision": "highest",
+    "matmul_tf32": false,
+    "cudnn_tf32": false,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "amp": false,
+    "dtype": "float32"
+  },
+  "sample_count": 8,
+  "family_count": 8,
+  "batch_count": 4,
+  "optimizer_updates": 0,
+  "calls": {
+    "optimizer_construction": 0,
+    "refinement": 0,
+    "backend_or_old_selection": 0,
+    "teacher_forward": 4
+  },
+  "access": {
+    "opened": [
+      "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/os_family_baseline_20261126/freeze_receipt.json",
+      "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/reports/os_family_baseline_20261126/native256_train.jsonl",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt113.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt3002.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4097.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4969.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt519.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7435.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7653.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7914.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar113.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar3002.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4097.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4969.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar519.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7435.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7653.png",
+      "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7914.png"
+    ],
+    "denied": [],
+    "validation_or_sealed_images_opened": 0
+  },
+  "state_sha256_before": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "new_generator": "7701d57f82d743230c795ff3bef4b6024f82f9a1cf27b177b4ba06f8c65d9c49",
+    "new_sar_adapter": "6d955f153cb7a35a4fd8aef4edb36feddfe3a46f017f3826aec92bada803de41"
+  },
+  "state_sha256_after": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "new_generator": "7701d57f82d743230c795ff3bef4b6024f82f9a1cf27b177b4ba06f8c65d9c49",
+    "new_sar_adapter": "6d955f153cb7a35a4fd8aef4edb36feddfe3a46f017f3826aec92bada803de41"
+  },
+  "state_unchanged": true,
+  "total_branch_wins": [
+    8,
+    0,
+    0,
+    0
+  ],
+  "batches_with_nonzero_query_gradient": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "seconds": 5.897522489001858,
+  "peak_cuda_allocated_bytes": 560053760,
+  "limits": [
+    "Only eight real training pairs; cannot establish long-term branch utilization",
+    "No trusted cross-modal visibility mask; native support is not visibility",
+    "Publisher nominal alignment plus synthetic training affine; not certified fine registration GT",
+    "No real updates, validation, sealed tests, or full registration performance evaluation"
+  ]
+}

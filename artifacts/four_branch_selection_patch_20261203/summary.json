@@ -1,0 +1,204 @@
+{
+  "epsilon": 0.1,
+  "winner_weight": 0.925,
+  "nonwinner_weight": 0.025,
+  "optimizer_updates": 0,
+  "branch_wins": [
+    8,
+    0,
+    0,
+    0
+  ],
+  "query_gradient_nonzero_batches": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "common_domain": "same source-native AND GT-target-native effective17x17 probes; float64 offline projection",
+  "sample_count": 8,
+  "batch_count": 4,
+  "branches": [
+    {
+      "branch": 1,
+      "soft_gt_rmse_px": {
+        "count": 8,
+        "mean": 36.25919627753183,
+        "median": 35.8054080607603,
+        "p90": 41.31490320962331,
+        "p95": 41.89489845181696,
+        "minimum": 31.174586966346347,
+        "maximum": 42.4748936940106
+      },
+      "hard_gt_rmse_px": {
+        "count": 8,
+        "mean": 28.00272211433706,
+        "median": 25.40539414473304,
+        "p90": 39.93527088121318,
+        "p95": 44.45343256448065,
+        "minimum": 11.077099452257531,
+        "maximum": 48.971594247748136
+      },
+      "soft_hard_pair_rmse_px": {
+        "count": 8,
+        "mean": 28.92046483796143,
+        "median": 28.187031225401572,
+        "p90": 33.783844912357885,
+        "p95": 35.167379758262,
+        "minimum": 22.095295540533353,
+        "maximum": 36.550914604166124
+      },
+      "mean_within_pair_gap_point_p95_px": 43.49764317701819,
+      "max_candidate_probability_mean": 0.23572410471064761,
+      "null_probability_mean": 0.10358245851885942,
+      "mean_soft_target_coverage": 0.8065185974949894,
+      "mean_hard_target_coverage": 0.9200439453125,
+      "query_gradient_norms": [
+        0.012107353657484055,
+        0.008424559608101845,
+        0.012671897187829018,
+        0.01918853633105755
+      ],
+      "soft_and_hard_support_count": [
+        144,
+        144
+      ]
+    },
+    {
+      "branch": 2,
+      "soft_gt_rmse_px": {
+        "count": 8,
+        "mean": 36.80667689825313,
+        "median": 36.41154616974743,
+        "p90": 41.729177402886286,
+        "p95": 42.39193973814899,
+        "minimum": 31.849184468289263,
+        "maximum": 43.0547020734117
+      },
+      "hard_gt_rmse_px": {
+        "count": 8,
+        "mean": 42.50073689281217,
+        "median": 40.04807481427109,
+        "p90": 52.52664103474006,
+        "p95": 55.58405596601825,
+        "minimum": 33.49748137612353,
+        "maximum": 58.64147089729644
+      },
+      "soft_hard_pair_rmse_px": {
+        "count": 8,
+        "mean": 31.67266248044178,
+        "median": 30.412086820639658,
+        "p90": 39.06651141771113,
+        "p95": 39.96232025518494,
+        "minimum": 25.5165673187272,
+        "maximum": 40.85812909265875
+      },
+      "mean_within_pair_gap_point_p95_px": 40.03819769837755,
+      "max_candidate_probability_mean": 0.23031033098232,
+      "null_probability_mean": 0.11108414763455382,
+      "mean_soft_target_coverage": 0.806214597432478,
+      "mean_hard_target_coverage": 0.9052734375,
+      "query_gradient_norms": [
+        0.00025231202016584575,
+        0.00014838539937045425,
+        0.00020614285313058645,
+        0.0004575291823130101
+      ],
+      "soft_and_hard_support_count": [
+        144,
+        144
+      ]
+    },
+    {
+      "branch": 3,
+      "soft_gt_rmse_px": {
+        "count": 8,
+        "mean": 36.691852811453785,
+        "median": 36.300617817396756,
+        "p90": 41.68249540232096,
+        "p95": 42.30682048663741,
+        "minimum": 31.636833267637517,
+        "maximum": 42.93114557095387
+      },
+      "hard_gt_rmse_px": {
+        "count": 8,
+        "mean": 40.13388939520056,
+        "median": 37.547168142911005,
+        "p90": 50.0645708936977,
+        "p95": 53.435540764225095,
+        "minimum": 32.19096702253459,
+        "maximum": 56.8065106347525
+      },
+      "soft_hard_pair_rmse_px": {
+        "count": 8,
+        "mean": 31.172794660956527,
+        "median": 29.978094978899225,
+        "p90": 37.074579815179206,
+        "p95": 38.50951206356027,
+        "minimum": 25.175436929782347,
+        "maximum": 39.944444311941346
+      },
+      "mean_within_pair_gap_point_p95_px": 40.793489668661394,
+      "max_candidate_probability_mean": 0.23316629031776553,
+      "null_probability_mean": 0.09718155099027273,
+      "mean_soft_target_coverage": 0.8061875631180273,
+      "mean_hard_target_coverage": 0.8939208984375,
+      "query_gradient_norms": [
+        0.0002809142170008272,
+        0.00011696126603055745,
+        0.00023405547835864127,
+        0.0004834141000173986
+      ],
+      "soft_and_hard_support_count": [
+        144,
+        144
+      ]
+    },
+    {
+      "branch": 4,
+      "soft_gt_rmse_px": {
+        "count": 8,
+        "mean": 36.654385106106815,
+        "median": 36.245620668036125,
+        "p90": 41.6205622784717,
+        "p95": 42.25627006164601,
+        "minimum": 31.649499564273285,
+        "maximum": 42.89197784482033
+      },
+      "hard_gt_rmse_px": {
+        "count": 8,
+        "mean": 37.76203257128992,
+        "median": 35.44059277662167,
+        "p90": 48.283126030569534,
+        "p95": 51.65433518344301,
+        "minimum": 29.952393442714627,
+        "maximum": 55.0255443363165
+      },
+      "soft_hard_pair_rmse_px": {
+        "count": 8,
+        "mean": 30.760221218133275,
+        "median": 30.048241952943243,
+        "p90": 36.682603420641364,
+        "p95": 37.895627782417606,
+        "minimum": 25.14065941835085,
+        "maximum": 39.10865214419385
+      },
+      "mean_within_pair_gap_point_p95_px": 41.69495540890584,
+      "max_candidate_probability_mean": 0.2320203669886622,
+      "null_probability_mean": 0.10636230924865231,
+      "mean_soft_target_coverage": 0.8062771032530442,
+      "mean_hard_target_coverage": 0.91650390625,
+      "query_gradient_norms": [
+        0.00025818735593929887,
+        0.0001367113582091406,
+        0.00021245834068395197,
+        0.00046018772991374135
+      ],
+      "soft_and_hard_support_count": [
+        144,
+        144
+      ]
+    }
+  ],
+  "epsilon_zero_cuda_max_gradient_difference": 1.4901161193847656e-08
+}

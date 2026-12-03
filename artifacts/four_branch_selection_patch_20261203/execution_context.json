@@ -1,0 +1,20 @@
+{
+  "remote_directory": "/mnt/sda/zhushihao/four_branch_selection_patch_20261203_be57bcf",
+  "remote_original_head_before": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "remote_original_head_after": "d28a74d4d7ed10b9f018d82bd492ff1ed20c10cf",
+  "remote_original_worktree_clean_before": true,
+  "remote_original_worktree_clean_after": true,
+  "execution_files_verified_before_after": 190,
+  "completed_zero_update_runs": 1,
+  "aborted_attempts": 1,
+  "aborted_attempt_reason": "Historical loss module reference shadowed by legacy LocalEvidenceRefiner variable; failed before first backward; only harness variable renamed before retry",
+  "samples_initialization_thresholds_unchanged": true,
+  "local_test_source_sha256": {
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/tests/test_four_branch_selection_epsilon.py": "bfe271af30b9622b77389bf0e9540f0cf548fcfc9418b535226cc56b43ba0ef9",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/tests/test_four_branch_affine.py": "bbc37b95261171cb06b355f6ac5e82bd433014fe8a59713ddc4046989980d429",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/tests/test_four_branch_zero_update.py": "5009edbf1d2eddf418b32b8bffb8460acbadcf3809d2fddeee7e1ed198a9a167"
+  },
+  "optimizer_updates": 0,
+  "optimizer_created": false,
+  "real_update_smoke_started": false
+}

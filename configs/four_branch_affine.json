@@ -33,6 +33,8 @@
     "min_linear_singular": 1e-6, "max_linear_condition": 1000000.0
   },
   "loss": {
+    "selection_epsilon": 0.1,
+    "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
     "positive_radius_px": 8.0, "negative_radius_px": 12.0,
     "negative_radius_status": "proposed engineering ambiguity band; not validated",
     "distillation_weight": 1.0, "auxiliary_weight": 1.0,
