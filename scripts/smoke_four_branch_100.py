@@ -25,6 +25,7 @@ from sdgm.four_branch_loss import four_branch_loss
 from sdgm.four_branch_loss_diagnostics import common_domain_diagnostics
 from sdgm.four_branch_smoke_audit import SmokeProgress, audited_step, compare_states, has_supervision, object_digest
 from sdgm.local_refinement import LocalEvidenceRefiner, frozen_pyramid
+from sdgm.relation_foundation import frozen_relation_inputs
 from sdgm.structure_region_routing import StructuralRegionRouter
 
 

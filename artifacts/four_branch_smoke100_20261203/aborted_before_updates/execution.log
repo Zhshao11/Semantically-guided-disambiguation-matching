@@ -1,0 +1,26 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Traceback (most recent call last):
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/zhushihao/four_branch_smoke100_20261203_f8ad9fc/scripts/smoke_four_branch_100.py", line 433, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/zhushihao/four_branch_smoke100_20261203_f8ad9fc/scripts/smoke_four_branch_100.py", line 307, in main
+    monitor(runtime,wrapper,0,initial,output);counters['monitor_batches']+=4
+  File "/mnt/sda/zhushihao/four_branch_smoke100_20261203_f8ad9fc/scripts/smoke_four_branch_100.py", line 260, in monitor
+    result,inputs,loss,detail,controls,valid,meta=runtime.forward(index,wrapper)
+  File "/mnt/sda/zhushihao/four_branch_smoke100_20261203_f8ad9fc/scripts/smoke_four_branch_100.py", line 203, in forward
+    a,_=frozen_relation_inputs(wrapper.model,wrapper.context,pyramid,wrapper.projection,batch['source_support'],batch['target_support'],'A',batch['id'],{},wrapper.region_router)
+NameError: name 'frozen_relation_inputs' is not defined

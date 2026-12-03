@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "error": "NameError(\"name 'frozen_relation_inputs' is not defined\")",
+  "progress": {
+    "loops": 0,
+    "actual_updates": 0,
+    "natural_skips": 0
+  },
+  "counters": {
+    "main_optimizer_step_hooks": 0,
+    "replay_optimizer_step_hooks": 0,
+    "manual_probe_loops": 0,
+    "manual_probe_updates": 0,
+    "replay_loops": 0,
+    "replay_actual_updates": 0,
+    "replay_skips": 0,
+    "restoration_probe_episodes": 0,
+    "monitor_batches": 0
+  },
+  "note": "Do not reset/restart updates implicitly; inspect saved main checkpoints and count all existing work"
+}
