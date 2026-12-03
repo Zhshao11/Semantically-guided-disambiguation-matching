@@ -1,0 +1,16 @@
+{
+  "pid": 1082829,
+  "command": [
+    "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+    "-u",
+    "-m",
+    "scripts.train_cardinality_1x1",
+    "--source-manifest",
+    "execution_source.json"
+  ],
+  "cwd": "/mnt/sda/zhushihao/cardinality_1x1_20261203_18b15d5",
+  "execution_commit": "18b15d5b2edd7d8c4ddd3944ee10d4378fb0ec8f",
+  "independent_training": true,
+  "max_actual_updates": 5000,
+  "max_loops": 7500
+}

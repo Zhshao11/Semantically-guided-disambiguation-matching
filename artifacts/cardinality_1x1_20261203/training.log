@@ -1,0 +1,87 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{"phase": "monitor_0", "pairs_done": 2, "pairs": 8}
+{"phase": "development_0", "pairs_done": 2, "pairs": 952}
+{"phase": "development_0", "pairs_done": 102, "pairs": 952}
+{"phase": "development_0", "pairs_done": 202, "pairs": 952}
+{"phase": "development_0", "pairs_done": 302, "pairs": 952}
+{"phase": "development_0", "pairs_done": 402, "pairs": 952}
+{"phase": "development_0", "pairs_done": 502, "pairs": 952}
+{"phase": "development_0", "pairs_done": 602, "pairs": 952}
+{"phase": "development_0", "pairs_done": 702, "pairs": 952}
+{"phase": "development_0", "pairs_done": 802, "pairs": 952}
+{"phase": "development_0", "pairs_done": 902, "pairs": 952}
+{"phase": "train", "loops": 100, "actual_updates": 100, "natural_skips": 0, "loss": 4.795612335205078, "epoch": 1}
+{"phase": "train", "loops": 200, "actual_updates": 200, "natural_skips": 0, "loss": 2.6913249492645264, "epoch": 1}
+{"phase": "train", "loops": 300, "actual_updates": 300, "natural_skips": 0, "loss": 2.3302483558654785, "epoch": 1}
+{"phase": "train", "loops": 400, "actual_updates": 400, "natural_skips": 0, "loss": 2.344942092895508, "epoch": 1}
+{"phase": "train", "loops": 500, "actual_updates": 500, "natural_skips": 0, "loss": 1.2840712070465088, "epoch": 1}
+{"phase": "train", "loops": 600, "actual_updates": 600, "natural_skips": 0, "loss": 1.7712666988372803, "epoch": 1}
+{"phase": "train", "loops": 700, "actual_updates": 700, "natural_skips": 0, "loss": 1.8410921096801758, "epoch": 1}
+{"phase": "train", "loops": 800, "actual_updates": 800, "natural_skips": 0, "loss": 1.6270577907562256, "epoch": 1}
+{"phase": "train", "loops": 900, "actual_updates": 900, "natural_skips": 0, "loss": 2.777711868286133, "epoch": 1}
+{"phase": "monitor_1000", "pairs_done": 2, "pairs": 8}
+{"phase": "train", "loops": 1000, "actual_updates": 1000, "natural_skips": 0, "loss": 2.7766759395599365, "epoch": 1}
+{"phase": "train", "loops": 1100, "actual_updates": 1100, "natural_skips": 0, "loss": 1.7266480922698975, "epoch": 1}
+{"phase": "train", "loops": 1200, "actual_updates": 1200, "natural_skips": 0, "loss": 1.0026203393936157, "epoch": 1}
+{"phase": "train", "loops": 1300, "actual_updates": 1300, "natural_skips": 0, "loss": 3.6700806617736816, "epoch": 1}
+{"phase": "train", "loops": 1400, "actual_updates": 1400, "natural_skips": 0, "loss": 1.2790569067001343, "epoch": 1}
+{"phase": "train", "loops": 1500, "actual_updates": 1500, "natural_skips": 0, "loss": 3.098369598388672, "epoch": 1}
+{"phase": "train", "loops": 1600, "actual_updates": 1600, "natural_skips": 0, "loss": 1.384751796722412, "epoch": 1}
+{"phase": "train", "loops": 1700, "actual_updates": 1700, "natural_skips": 0, "loss": 1.415889024734497, "epoch": 1}
+{"phase": "train", "loops": 1800, "actual_updates": 1800, "natural_skips": 0, "loss": 1.518018126487732, "epoch": 1}
+{"phase": "train", "loops": 1900, "actual_updates": 1900, "natural_skips": 0, "loss": 0.9526963829994202, "epoch": 1}
+{"phase": "train", "loops": 2000, "actual_updates": 2000, "natural_skips": 0, "loss": 0.7000197172164917, "epoch": 1}
+{"phase": "train", "loops": 2100, "actual_updates": 2100, "natural_skips": 0, "loss": 2.0939011573791504, "epoch": 1}
+{"phase": "train", "loops": 2200, "actual_updates": 2200, "natural_skips": 0, "loss": 1.482392430305481, "epoch": 1}
+{"phase": "train", "loops": 2300, "actual_updates": 2300, "natural_skips": 0, "loss": 1.129164218902588, "epoch": 1}
+{"phase": "train", "loops": 2400, "actual_updates": 2400, "natural_skips": 0, "loss": 1.3291525840759277, "epoch": 1}
+{"phase": "monitor_2500", "pairs_done": 2, "pairs": 8}
+{"phase": "train", "loops": 2500, "actual_updates": 2500, "natural_skips": 0, "loss": 2.022578001022339, "epoch": 1}
+{"phase": "train", "loops": 2600, "actual_updates": 2600, "natural_skips": 0, "loss": 1.1331642866134644, "epoch": 1}
+{"phase": "train", "loops": 2700, "actual_updates": 2700, "natural_skips": 0, "loss": 2.1082000732421875, "epoch": 1}
+{"phase": "train", "loops": 2800, "actual_updates": 2800, "natural_skips": 0, "loss": 1.835674524307251, "epoch": 1}
+{"phase": "train", "loops": 2900, "actual_updates": 2900, "natural_skips": 0, "loss": 3.212717056274414, "epoch": 1}
+{"phase": "train", "loops": 3000, "actual_updates": 3000, "natural_skips": 0, "loss": 1.4056122303009033, "epoch": 1}
+{"phase": "train", "loops": 3100, "actual_updates": 3100, "natural_skips": 0, "loss": 1.1950557231903076, "epoch": 1}
+{"phase": "train", "loops": 3200, "actual_updates": 3200, "natural_skips": 0, "loss": 1.7146016359329224, "epoch": 1}
+{"phase": "train", "loops": 3300, "actual_updates": 3300, "natural_skips": 0, "loss": 0.9274870157241821, "epoch": 1}
+{"phase": "train", "loops": 3400, "actual_updates": 3400, "natural_skips": 0, "loss": 0.7821826934814453, "epoch": 1}
+{"phase": "train", "loops": 3500, "actual_updates": 3500, "natural_skips": 0, "loss": 1.28822660446167, "epoch": 1}
+{"phase": "train", "loops": 3600, "actual_updates": 3600, "natural_skips": 0, "loss": 1.2238686084747314, "epoch": 1}
+{"phase": "train", "loops": 3700, "actual_updates": 3700, "natural_skips": 0, "loss": 1.1373975276947021, "epoch": 1}
+{"phase": "train", "loops": 3800, "actual_updates": 3800, "natural_skips": 0, "loss": 1.5500339269638062, "epoch": 1}
+{"phase": "train", "loops": 3900, "actual_updates": 3900, "natural_skips": 0, "loss": 1.895315408706665, "epoch": 1}
+{"phase": "train", "loops": 4000, "actual_updates": 4000, "natural_skips": 0, "loss": 1.7201659679412842, "epoch": 2}
+{"phase": "train", "loops": 4100, "actual_updates": 4100, "natural_skips": 0, "loss": 1.103289246559143, "epoch": 2}
+{"phase": "train", "loops": 4200, "actual_updates": 4200, "natural_skips": 0, "loss": 0.8876004815101624, "epoch": 2}
+{"phase": "train", "loops": 4300, "actual_updates": 4300, "natural_skips": 0, "loss": 1.349415898323059, "epoch": 2}
+{"phase": "train", "loops": 4400, "actual_updates": 4400, "natural_skips": 0, "loss": 0.6466639041900635, "epoch": 2}
+{"phase": "train", "loops": 4500, "actual_updates": 4500, "natural_skips": 0, "loss": 1.6367651224136353, "epoch": 2}
+{"phase": "train", "loops": 4600, "actual_updates": 4600, "natural_skips": 0, "loss": 1.758205771446228, "epoch": 2}
+{"phase": "train", "loops": 4700, "actual_updates": 4700, "natural_skips": 0, "loss": 2.7708282470703125, "epoch": 2}
+{"phase": "train", "loops": 4800, "actual_updates": 4800, "natural_skips": 0, "loss": 1.5862979888916016, "epoch": 2}
+{"phase": "train", "loops": 4900, "actual_updates": 4900, "natural_skips": 0, "loss": 1.1735343933105469, "epoch": 2}
+{"phase": "train", "loops": 5000, "actual_updates": 5000, "natural_skips": 0, "loss": 1.3767892122268677, "epoch": 2}
+{"phase": "monitor_5000", "pairs_done": 2, "pairs": 8}
+{"phase": "development_5000", "pairs_done": 2, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 102, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 202, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 302, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 402, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 502, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 602, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 702, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 802, "pairs": 952}
+{"phase": "development_5000", "pairs_done": 902, "pairs": 952}
+{"status": "complete_and_stopped", "loops": 5000, "actual_updates": 5000, "natural_skips": 0}

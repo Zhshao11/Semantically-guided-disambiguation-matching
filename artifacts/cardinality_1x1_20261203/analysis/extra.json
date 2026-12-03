@@ -1,0 +1,15 @@
+{
+  "original4x4_union_vs_single": {
+    "success_to_success": 492,
+    "failure_to_success": 25,
+    "success_to_failure": 165,
+    "failure_to_failure": 270,
+    "net_success": -140
+  },
+  "interval95_pp": [
+    -17.22689075630252,
+    -12.184873949579831
+  ],
+  "interpretation": "reference is oracle set upper bound; no actual single-output/fusion/selector performance comparison",
+  "fine_failure_on_coarse_success": 2
+}

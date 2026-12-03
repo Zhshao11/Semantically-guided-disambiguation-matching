@@ -1,0 +1,39 @@
+{
+  "status": "complete_and_stopped",
+  "execution_commit": "18b15d5b2edd7d8c4ddd3944ee10d4378fb0ec8f",
+  "independently_trained": true,
+  "setting": "K1_H1_joint_ablation",
+  "actual_updates": 5000,
+  "loops": 5000,
+  "natural_skips": 0,
+  "coarse_success": 506,
+  "fine_success": 517,
+  "pairs": 952,
+  "fine_valid": 939,
+  "original4x4_coarse": [
+    337,
+    536,
+    500,
+    445
+  ],
+  "original4x4_fine": [
+    407,
+    572,
+    542,
+    496
+  ],
+  "original4x4_union_is_upper_bound": true,
+  "query_preference": [
+    0.6,
+    0.1,
+    0.3
+  ],
+  "retained_initial_query": 1,
+  "trained_parent_state_reused": false,
+  "original4x4_retrained": false,
+  "additional_training_started": false,
+  "report": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/cardinality_1x1_20261203/REPORT.md",
+  "summary": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/cardinality_1x1_20261203/analysis/summary.json",
+  "checkpoint": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/cardinality_1x1_20261203/run/endpoint_5000.pt",
+  "sealed_reads": 0
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "files": 979,
+  "remote_only_checkpoints": [
+    "update_5000.pt",
+    "update_1500.pt",
+    "update_3000.pt",
+    "update_4500.pt",
+    "update_2000.pt",
+    "update_0500.pt",
+    "update_1000.pt",
+    "update_2500.pt",
+    "update_3500.pt",
+    "update_4000.pt"
+  ],
+  "all_arrays_verified": true,
+  "server_stopped": true
+}

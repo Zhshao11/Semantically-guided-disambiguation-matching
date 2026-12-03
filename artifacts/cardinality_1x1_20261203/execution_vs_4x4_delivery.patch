@@ -1,0 +1,1008 @@
+diff --git a/artifacts/cardinality_1x1_20261203/checks/initial_model_tests_failed.log.gz b/artifacts/cardinality_1x1_20261203/checks/initial_model_tests_failed.log.gz
+new file mode 100644
+index 0000000..e4c69b7
+Binary files /dev/null and b/artifacts/cardinality_1x1_20261203/checks/initial_model_tests_failed.log.gz differ
+diff --git a/artifacts/cardinality_1x1_20261203/checks/lint.log b/artifacts/cardinality_1x1_20261203/checks/lint.log
+new file mode 100644
+index 0000000..1f5f344
+--- /dev/null
++++ b/artifacts/cardinality_1x1_20261203/checks/lint.log
+@@ -0,0 +1 @@
++All checks passed!
+diff --git a/artifacts/cardinality_1x1_20261203/checks/model_tests.log b/artifacts/cardinality_1x1_20261203/checks/model_tests.log
+new file mode 100644
+index 0000000..4e07255
+--- /dev/null
++++ b/artifacts/cardinality_1x1_20261203/checks/model_tests.log
+@@ -0,0 +1,2 @@
++......                                                                   [100%]
++6 passed in 1.16s
+diff --git a/configs/cardinality_1x1_20261203.json b/configs/cardinality_1x1_20261203.json
+new file mode 100644
+index 0000000..148cd17
+--- /dev/null
++++ b/configs/cardinality_1x1_20261203.json
+@@ -0,0 +1,169 @@
++{
++  "stage": "independent_1x1_joint_cardinality_ablation",
++  "training_authorized": true,
++  "generator_config": "configs/cardinality_1x1_generator.json",
++  "foundation_config": "configs/matching_foundation.json",
++  "parent_data_config": "configs/os_family_baseline.json",
++  "region_config": "configs/structure_region_routing.json",
++  "pipeline_config": "configs/deferred_refinement_review.json",
++  "family_root": "reports/os_family_baseline_20261126",
++  "checkpoints": {
++    "structure": {
++      "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
++      "sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
++    },
++    "context": {
++      "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
++      "sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf"
++    },
++    "legacy_refiner": {
++      "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
++      "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
++    },
++    "locator128_256": {
++      "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
++      "sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
++    },
++    "region": {
++      "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
++      "sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
++    }
++  },
++  "locator_mode": "projection256_only",
++  "candidate_policy": {
++    "A_probability": 0.5,
++    "choice_seed": 2026113002,
++    "context": {
++      "phase": "zero_update_integration",
++      "epoch": 1,
++      "optimizer_updates_before": 0
++    },
++    "basis": "existing shared A/R training input policy; generator unchanged"
++  },
++  "initialization_seed": 2026120304,
++  "execution": {
++    "device": "cuda:6",
++    "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
++    "cpu_threads": 2,
++    "dtype": "float32",
++    "amp": false,
++    "allow_tf32": false,
++    "float32_matmul_precision": "highest",
++    "cudnn_benchmark": false,
++    "cudnn_deterministic": true,
++    "deterministic_algorithms": false,
++    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
++  },
++  "sealed_policy": "Only frozen train and development manifests/images; validation images only during zero/5000 evaluations; never sealed test manifest/images or UBCv2",
++  "trusted_correspondence_mask": "unavailable; native support does not certify cross-modal visibility",
++  "output": "artifacts/cardinality_1x1_20261203/run",
++  "authorization": "User explicitly requests independently train1 candidate1 hypothesis then evaluate; all other existing formal configuration unchanged",
++  "training": {
++    "target_actual_updates": 5000,
++    "max_loops": 7500,
++    "batch_size": 2,
++    "sampler_seed": 2026113003,
++    "optimizer": {
++      "name": "AdamW",
++      "learning_rate": 0.001,
++      "weight_decay": 0.0001,
++      "betas": [
++        0.9,
++        0.999
++      ],
++      "eps": 1e-08,
++      "gradient_clip": 1.0,
++      "scheduler": "constant",
++      "foreach": false,
++      "fused": false
++    },
++    "gradient_accumulation": 1,
++    "amp": false,
++    "checkpoint_every_updates": 500,
++    "last_checkpoint_every_loops": 100,
++    "frozen_hash_every_updates": 100,
++    "monitor_updates": [
++      0,
++      1000,
++      2500,
++      5000
++    ],
++    "formal_seed_count": 1,
++    "fresh_initialization": true,
++    "smoke_states_loaded": false
++  },
++  "data": {
++    "train_pairs": 7912,
++    "train_families": 1976,
++    "development_pairs": 952,
++    "development_families": 238,
++    "train_manifest_sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
++    "development_manifest_sha256": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
++    "train_augmentation": "original OSFamilyDataset epoch-seeded affine; new shuffle each epoch; no replacement",
++    "development_augmentation": "original OSFamilyDataset training=False epoch0 evaluation_seed2026112602",
++    "coverage": "count every sample/family presentation and distinct coverage; enumerate unvisited"
++  },
++  "monitor": {
++    "selection_seed": 2026120303,
++    "families": 8,
++    "pairs_per_family": 1,
++    "epoch": 1,
++    "batch_size": 2,
++    "reference_samples": "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json"
++  },
++  "evaluation": {
++    "updates": [
++      0,
++      5000
++    ],
++    "development_full": true,
++    "batch_size": 2,
++    "success_rmse_px": 3.0,
++    "control_grid": [
++      17,
++      17
++    ],
++    "baseline": {
++      "entry": "sdgm.deferred_geometry.uniform_hypothesis_pool",
++      "config": "configs/deferred_refinement_review.json",
++      "numerics_config": "configs/candidate_relation_disambiguation.json",
++      "context": {
++        "phase": "synthetic_review",
++        "version": 1
++      },
++      "proposal_attempts": 256,
++      "max_slots": 4,
++      "extra_learning_weights": false
++    },
++    "primary_reference": "original uniform pool slot1 under its original support-ranked order; also report all4 baseline slots and full4x4 paired changes",
++    "timing": "CUDA synchronized module-only after shared frozen extraction/candidate preparation; report shared preparation separately; baseline CPU and no teacher vs new GPU/teacher explicit; first batch warmup excluded from timing summaries",
++    "baseline_cache": "baseline evaluated at zero only and reused at endpoint after input fingerprints match; never count cached lookup as baseline timing",
++    "no_final_selector": true
++  },
++  "resume": {
++    "only_this_run": true,
++    "restore_rng_sampler_optimizer_counts": true,
++    "extra_replay_updates": 0,
++    "artificial_probe_updates": 0,
++    "bitwise_claim": false
++  },
++  "ablation": {
++    "parent_formal_config": "configs/four_branch_formal_20261203.json",
++    "zero_initialization_path": "artifacts/four_branch_formal_20261203/run/initial.pt",
++    "zero_initialization_sha256": "88a67390bf46bd4be37c1bfc116898c725cae9f8ff59e6bc09284ec294fd35e1",
++    "retained_query_zero_based": 0,
++    "retained_preference": [
++      0.6,
++      0.1,
++      0.3
++    ],
++    "candidate_policy": "highest frozen original score; physical target-grid ID breaks ties; no GT",
++    "candidate_count": 1,
++    "hypothesis_count": 1,
++    "independent_optimizer_and_training": true,
++    "trained_checkpoint_loaded": false,
++    "joint_ablation_only": true,
++    "fine_eval": "same mature64to128 locator and singleton old selector/backend; fixed endpoint only",
++    "reuse_existing_4x4_results": true
++  }
++}
+diff --git a/configs/cardinality_1x1_generator.json b/configs/cardinality_1x1_generator.json
+new file mode 100644
+index 0000000..6d06d7f
+--- /dev/null
++++ b/configs/cardinality_1x1_generator.json
+@@ -0,0 +1,93 @@
++{
++  "stage": "independent_cardinality_ablation_K1_H1",
++  "training_authorized": false,
++  "module": {
++    "source_dim": 128,
++    "candidate_dim": 128,
++    "projection_dim": 32,
++    "hidden_dim": 128,
++    "neighbors": 8,
++    "layers": 2,
++    "source_chunk": 32,
++    "max_sources": 256,
++    "max_batch": 16,
++    "logit_scale": 10.0,
++    "preference_strength": 1.0,
++    "learnable_preferences": false,
++    "preferences": [
++      [
++        0.6,
++        0.1,
++        0.3
++      ]
++    ],
++    "residual_scale_px": 8.0,
++    "feedback_detach_affine": true,
++    "control_grid": [
++      17,
++      17
++    ],
++    "candidate_count": 1,
++    "hypothesis_count": 1
++  },
++  "semantics": {
++    "enabled": true,
++    "dimension": 384,
++    "sar_structure_dim": 128,
++    "optical_input_range": "minus_one_to_one",
++    "adapter_hidden": 128,
++    "context_radii_px": [
++      8.0,
++      16.0
++    ],
++    "teacher": {
++      "architecture": "dinov2_vits14",
++      "source_directory": "external/semantic_teacher_v1/dinov2",
++      "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
++      "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
++      "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
++      "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
++      "input_hw": [
++        252,
++        252
++      ],
++      "patch_size": 14
++    }
++  },
++  "fit": {
++    "min_unique_sources": 4,
++    "min_source_weight": 0.01,
++    "min_total_weight": 1.0,
++    "min_effective_sources": 4.0,
++    "rank_relative_tolerance": 1e-08,
++    "max_design_condition": 10000.0,
++    "min_source_coverage": 0.01,
++    "min_target_coverage": 0.01,
++    "min_linear_singular": 1e-06,
++    "max_linear_condition": 1000000.0
++  },
++  "loss": {
++    "selection_epsilon": 0.1,
++    "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
++    "positive_radius_px": 8.0,
++    "negative_radius_px": 12.0,
++    "negative_radius_status": "proposed engineering ambiguity band; not validated",
++    "distillation_weight": 1.0,
++    "auxiliary_weight": 1.0,
++    "initial_selection_weight": 1.0,
++    "final_selection_weight": 1.0,
++    "geometry_weight": 1.0,
++    "geometry_scale_px": 3.0,
++    "all_invalid_recovery": "single hypothesis receives existing averaged supervision; geometry skipped if invalid"
++  },
++  "evaluation": {
++    "success_rmse_px": 3.0,
++    "matching_radius_px": 8.0,
++    "matching_min_sources": 4,
++    "matching_success_definition": "separate coarse diagnostic: valid hard affine AND >=4 accepted GT-correct source edges at <=8px; not final refined matching performance",
++    "repeat_rmse_px": 2.0,
++    "stage": "hypothesis_output_before_any_refinement",
++    "controls": "caller-supplied existing source/GT-target effective-domain probes and mask",
++    "denominator": "same image pairs for every branch; invalid equals failure"
++  }
++}
+diff --git a/docs/cardinality_1x1_protocol_20261203.md b/docs/cardinality_1x1_protocol_20261203.md
+new file mode 100644
+index 0000000..863012a
+--- /dev/null
++++ b/docs/cardinality_1x1_protocol_20261203.md
+@@ -0,0 +1,31 @@
++# 独立1候选×1假设联合消融：启动前锁定
++
++用户明确选择独立训练1候选×1假设，再评价。本轮仅执行此联合消融，不增加1×4或4×1训练；它不能分别归因候选数与假设数的作用。基点为已完成四分支精定位交付`a7581599cb98141449d3fb866707e9fab457f0c1`。原4×4模型数学文件、既有定位器和后端不修改。
++
++## 模型差异及初始化
++
++原冻结A/R候选规则、各样本A/R身份哈希和共享输入不变；候选池出接口固定仅保留原有效结构分数最高者，同分按物理目标网格ID破平局，发生在关系图、注意力及选边之前。进入新模块的真实维度为K1，不复制或填充有效候选。底层A/R生成器仍按原实现形成池后截成top1，未改区域生成器算法，因此本实验消融模块输入候选多样性，不声称底层候选计算成本降到四分之一。
++
++假设真实维度H1，固定保留原第1查询身份与偏好[.6,.1,.3]，不按开发结果选择最佳槽，不从原训练后四槽取一个输出。孤立新实现`cardinality_ablation.py`复用原关系层/语义/加权拟合，仅将K/H常量改为维度；原4×4实现原样保留。孤立损失实现仅推广null索引为K，原多正集合/8—12px模糊区/空项/归一化/恢复/几何规则与权重不变。ε仍=.1，H1时其唯一分支选边权重自然为(.9+.1/1)=1，几何仍监督唯一有效假设；不另外调权重。
++
++同一正式初始化种子2026120304；使用原正式**零更新**initial.pt作为初始数值参考，SHA `88a67390bf46bd4be37c1bfc116898c725cae9f8ff59e6bc09284ec294fd35e1`。先确认actual_updates=0、optimizer state空；共享生成器层和SAR适配器初值逐元素相同，仅queries及fixed_preferences取首行。构造新模块后严格加载全部初值并恢复零步RNG。没有加载5000步或冒烟训练后的新增模块权重，没有继承优化器/日程/采样状态。旧冻结模块/教师加载同一既定检查点，SAR适配器仍可训练。
++
++## 固定预算与监督
++
++原完整训练7912对/1976组，开发952对/238组；划分、增强、有效域、像素坐标不变，封存测试不读取。batch2，私有采样种子2026113003无放回epoch打乱，候选选择种子2026113002、A概率.5及原context不变；同一8对监测样本、epoch1。
++
++固定5000次实际更新、7500循环安全上限，达到上限不足则保存并报告未完成。AdamW lr.001、wd.0001、betas(.9,.999)、eps1e-8、clip1、恒定LambdaLR按实际更新推进、foreach/fused=false；FP32，无AMP、无梯度累积；cuda:6及原UUID、CPU2线程、TF32关及原数值配置。整批无任何有效监督则不step，不以总损失为零替代监督资格判断。
++
++每步记录实际step hook、日程、监督数、分项损失、查询/模块梯度；每100更新核对冻结完整摘要，每100循环保存last，每500更新归档，保存零步和5000步固定终点。保存模型、优化器、日程、RNG、采样顺序/游标、计数和覆盖，保存后立即重载摘要检查。异常保存现场停止，不调参或追加预算。额外恢复回放/人工更新预算0。本轮单元测试只做前后向，无优化器更新。
++
++## 评价及对照
++
++开发仅零步/5000步，固定训练监测0/1000/2500/5000。使用同一17×17公共GT有效控制域、原像素RMSE≤3px；所有无效/非有限/缺控制点计入总分母失败。完整4候选输入摘要及控制域摘要与既有4×4开发归档逐对核对，但新top1输入、选边与变换独立，不要求复现4×4预测。
++
++固定终点另外接入同一成熟64→128旧定位器、quality≥.5、唯一粗假设内原筛选以及原robust_affine（2048提案、seed2026112902、3px、至少6内点、3轮IRLS等均不变）。只处理这一个假设，无最终选择器，不复制成四槽，不回退粗仿射冒充处理后成功。GT仅用于评价。保存粗/精变换、有效性、误差、成功及源对应/两级坐标/mask/内点诊断。
++
++复用既有4×4粗[337,536,500,445]、精[407,572,542,496]及集合601→657结果，不重新运行4×4模型或其他生成器。主要报告1×1实际单输出成功与预指定4×4分支1逐对比较，四分支其余槽仅列作上下文；4×4任一成功是集合上界，不能与1×1单输出伪装为同等推理选择性能。来源组配对bootstrap沿用seed2026112904、2000次。新增消融结果不能证明独立候选数或假设数“必要”，不能声明四槽训练优于独立单槽训练的其它未控制差异均已排除；本轮只隔离联合删减并记录查询偏好/监督职责必然变化。
++
++原4×4模块、原损失、精定位及后端源文件未编辑。新适配默认4×4模式已做前向/损失/全参数梯度逐元素回归；K1/H1的空项、恢复、ε、语义梯度、候选置换和无效输入已有专项测试。正式运行提交先固定，源码SHA清单与检查点摘要启动和结束核验。
++
++完成固定训练、评价、只读核验及交付后停止，不自动追加更新、种子或其它消融。
+diff --git a/scripts/train_cardinality_1x1.py b/scripts/train_cardinality_1x1.py
+new file mode 100644
+index 0000000..6be3d93
+--- /dev/null
++++ b/scripts/train_cardinality_1x1.py
+@@ -0,0 +1,228 @@
++"""Independent single-candidate/single-hypothesis5000-update joint ablation."""
++import argparse
++import copy
++import hashlib
++import json
++from pathlib import Path
++import time
++
++import numpy as np
++import torch
++
++from scripts.train_four_branch_formal import FormalRuntime,verified_save,coverage_report
++from scripts.smoke_four_branch_100 import model_state,optimizer_for,trainables,restore_rng,rng_state,write_json,append_json,gradient_groups,parameter_changes
++from scripts.check_four_branch_zero_update import sha
++from scripts.evaluate_four_branch_localization import evaluation_domain
++from sdgm.affine_hypothesis_pool import stable_seed
++from sdgm.cardinality_ablation import CardinalityAffine,top_one_inputs
++from sdgm.cardinality_ablation_loss import cardinality_loss
++from sdgm.coarse import supervision_geometry,sample_support
++from sdgm.deferred_contracts import FeatureGeometry
++from sdgm.four_branch_evaluation import branch_gradient_norms
++from sdgm.four_branch_formal_data import FullSplit,FullSampler
++from sdgm.four_branch_geometry import control_grid,project
++from sdgm.four_branch_localization import refine_one_branch,filter_and_fit
++from sdgm.four_branch_smoke_audit import SmokeProgress,audited_step,object_digest
++from sdgm.local_refinement import LocalEvidenceRefiner,frozen_pyramid
++from sdgm.relation_foundation import frozen_relation_inputs
++
++
++class Runtime(FormalRuntime):
++    def __init__(self,cfg):
++        parent=json.loads(Path(cfg['ablation']['parent_formal_config']).read_text())
++        super().__init__(parent)
++        self.foundation=json.loads(Path(cfg['foundation_config']).read_text())
++        self.cfg=cfg;self.generator_cfg=json.loads(Path(cfg['generator_config']).read_text())
++        zero_path=cfg['ablation']['zero_initialization_path'];assert sha(zero_path)==cfg['ablation']['zero_initialization_sha256']
++        zero=torch.load(zero_path,map_location='cpu',weights_only=False)
++        assert zero['progress']['actual_updates']==0 and not zero['optimizer']['state']
++        assert zero['config']==parent
++        state=copy.deepcopy(zero['model']['generator'])
++        state['queries']=state['queries'][:1].clone();state['fixed_preferences']=state['fixed_preferences'][:1].clone()
++        self.wrapper.generator=CardinalityAffine(self.generator_cfg).to(self.device)
++        self.wrapper.generator.load_state_dict(state,strict=True)
++        self.wrapper.semantics.sar_adapter.load_state_dict(zero['model']['sar_adapter'],strict=True)
++        self.legacy_eval=LocalEvidenceRefiner(json.loads(Path(cfg['foundation_config']).read_text())['refiner']).to(self.device)
++        self.legacy_eval.load_state_dict(torch.load(cfg['checkpoints']['legacy_refiner']['path'],map_location='cpu',weights_only=False)['head'],strict=True)
++        self.legacy_eval.requires_grad_(False).eval();self.frozen_before=self.frozen_hashes(self.wrapper)
++        self.sources[zero_path]=cfg['ablation']['zero_initialization_sha256']
++        self.wrapper.train();self.initial=copy.deepcopy(model_state(self.wrapper))
++        for part in self.initial:
++            for name,value in self.initial[part].items():
++                target=zero['model'][part][name]
++                if part=='generator' and name in ['queries','fixed_preferences']:target=target[:1]
++                assert torch.equal(value.cpu(),target.cpu()),(part,name)
++        restore_rng(zero['rng'],self.device);self.assert_frozen(self.wrapper,hashes=True)
++
++    def frozen(self,wrapper):
++        result=super().frozen(wrapper)
++        if hasattr(self,'legacy_eval'):result['mature_legacy_eval']=self.legacy_eval
++        return result
++
++    def inputs(self,batch,pyramid):
++        w=self.wrapper
++        a,_=frozen_relation_inputs(w.model,w.context,pyramid,w.projection,batch['source_support'],batch['target_support'],'A',batch['id'],{},w.region_router)
++        r,_=frozen_relation_inputs(w.model,w.context,pyramid,w.projection,batch['source_support'],batch['target_support'],'R',batch['id'],{},w.region_router)
++        p=self.cfg['candidate_policy']
++        choose=torch.tensor([stable_seed(p['choice_seed'],sid,dict(namespace='generator_choice',**p['context']))/2**64<p['A_probability'] for sid in batch['id']],device=self.device)
++        full={k:v for k,v in a.items() if k not in ['sample_ids','sampling_context']}
++        for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
++            full[key]=torch.where(choose.reshape(len(choose),*([1]*(a[key].ndim-1))),a[key],r[key])
++        keys=['source_xy','candidate_xy','candidate_logits','source_valid','candidate_valid']
++        full_fp=object_digest({k:full[k] for k in keys});one,ids=top_one_inputs(full)
++        meta=dict(sample_ids=batch['id'],candidate_methods=['A' if v else 'R' for v in choose.tolist()],full_candidate_fingerprint=full_fp,
++            candidate_fingerprint=object_digest({k:one[k] for k in keys}),original_top1_indices=ids.tolist())
++        return one,meta
++
++    def run_batch(self):
++        b=self.batches[0];w=self.wrapper
++        with torch.no_grad():
++            pyramid=frozen_pyramid(w.model,b['optical'],b['sar']);x,meta=self.inputs(b,pyramid)
++            supervised=supervision_geometry(b['matrix'],w.model.source_pixel_xy,w.model.target_pixel_xy,self.parent['positive_radius_px'],image_hw=(256,256),source_support=b['source_support'],target_support=b['target_support'])['supervised']
++            controls=control_grid((256,256),x['source_xy'],self.generator_cfg['module']['control_grid'])
++            truth=project(b['matrix'][:,:2][:,None],controls)[:,0]
++            valid=sample_support(b['source_support'],controls,(256,256)) & sample_support(b['target_support'],truth,(256,256))
++        fields=w.semantics(b['optical'],pyramid['sar8'],b['source_support'],b['target_support'],FeatureGeometry((256,256),(32,32),(8.,8.),(3.5,3.5)))
++        result=w.generator(**x,semantic_fields=fields)
++        loss,detail=cardinality_loss(result,x,b['matrix'],supervised,controls,valid,self.generator_cfg['loss'],semantic_fields=fields)
++        return result,x,loss,detail,controls,valid,meta
++
++    @torch.inference_mode()
++    def infer(self,batch):
++        w=self.wrapper;p=frozen_pyramid(w.model,batch['optical'],batch['sar']);x,meta=self.inputs(batch,p)
++        fields=w.semantics(batch['optical'],p['sar8'],batch['source_support'],batch['target_support'],FeatureGeometry((256,256),(32,32),(8.,8.),(3.5,3.5)))
++        return w.generator(**x,semantic_fields=fields),x,p,meta
++
++
++def single_errors(matrices,valid,controls,mask,gt):
++    predicted=project(matrices.double(),controls.double());truth=project(gt[:,:2].double()[:,None],controls.double())
++    distances=(predicted-truth).norm(dim=-1)
++    return [float(distances[i,0,mask[i]].square().mean().sqrt()) if bool(valid[i,0]) and bool(mask[i].any()) and torch.isfinite(matrices[i,0]).all() else None for i in range(len(matrices))]
++
++
++@torch.inference_mode()
++def evaluate(runtime,out,split,update,fine=False):
++    runtime.phase=('development_' if split=='val' else 'monitor_')+str(update)
++    data=runtime.validation if split=='val' else FullSplit([runtime.train.records[i] for i in runtime.monitor_ids],runtime.parent,'train',True)
++    if split!='val':data.set_epoch(runtime.cfg['monitor']['epoch'])
++    name='development' if split=='val' else 'train_monitor';directory=out/'evaluation';directory.mkdir(exist_ok=True)
++    path=directory/(name+'_%04d.jsonl'%update);assert not path.exists()
++    if fine:(directory/'arrays').mkdir(exist_ok=True)
++    runtime.wrapper.eval()
++    archive=None
++    if split=='val':archive={r['sample_id']:r for r in [json.loads(x) for x in Path('artifacts/four_branch_formal_20261203/run/evaluation/development_5000.jsonl').read_text().splitlines()]}
++    for begin in range(0,len(data),2):
++        runtime.batch(data,list(range(begin,min(begin+2,len(data)))));batch=runtime.batches[0]
++        torch.cuda.synchronize(runtime.device);torch.cuda.reset_peak_memory_stats(runtime.device);start=time.perf_counter()
++        result,x,pyramid,meta=runtime.infer(batch)
++        torch.cuda.synchronize(runtime.device);coarse_seconds=time.perf_counter()-start
++        project_start=time.perf_counter()
++        maps=runtime.legacy_eval.project(pyramid) if fine else None
++        torch.cuda.synchronize(runtime.device);projection_seconds=time.perf_counter()-project_start if fine else 0.
++        records=[]
++        for i,sid in enumerate(batch['id']):
++            coarse=result['affine_hard'][i,0].cpu().numpy();cv=bool(result['hard_valid'][i,0]);localized=None;final=None;selected=None;inliers=None;fine_seconds=0.
++            if fine and cv:
++                start_fine=time.perf_counter()
++                centers=torch.einsum('ij,nj->ni',result['affine_hard'][i,0,:,:2],x['source_xy'][i])+result['affine_hard'][i,0,:,2]
++                active=result['selected_valid'][i,0]&x['source_valid'][i]
++                localized=refine_one_branch(runtime.legacy_eval,{k:v[i:i+1] for k,v in maps.items()},x['source_xy'][i:i+1],centers,active,batch['source_support'][i:i+1],batch['target_support'][i:i+1],runtime.foundation['refiner']['chunk_queries'])
++                selected,final,inliers=filter_and_fit(x['source_xy'][i].cpu().numpy(),localized['refined'],localized['valid'],localized['probability'],coarse,runtime.foundation)
++                torch.cuda.synchronize(runtime.device);fine_seconds=time.perf_counter()-start_fine
++            records.append(dict(sample_id=sid,source_group_id=batch['family_id'][i],update=update,coarse_transform=coarse.tolist(),coarse_valid=cv,
++                single_candidate=True,single_hypothesis=True,candidate_method=meta['candidate_methods'][i],full_candidate_fingerprint=meta['full_candidate_fingerprint'],candidate_fingerprint=meta['candidate_fingerprint'],original_top1_indices=meta['original_top1_indices'][i],
++                reject_fraction=float((~result['selected_valid'][i,0]&x['source_valid'][i]).sum()/x['source_valid'][i].sum().clamp_min(1)),
++                selected_sources=int(result['selected_valid'][i,0].sum()),soft_valid=bool(result['soft_valid'][i,0]),
++                final_transform=np.asarray(final['matrix'])[:2].tolist() if final and final['valid'] else np.zeros((2,3)).tolist(),
++                final_valid=bool(final and final['valid']),localization_completed=localized is not None,
++                fit_status=final['reason'] if final else 'coarse_invalid_or_not_requested',backend_diagnostics=final,
++                timing=dict(coarse_batch_seconds=coarse_seconds,local_projection_batch_seconds=projection_seconds,batch_size=len(batch['id']),local_and_fit_seconds=fine_seconds,full_inference_seconds_per_pair_amortized=(coarse_seconds+projection_seconds)/len(batch['id'])+fine_seconds)))
++            if fine:
++                arrays=dict(source_xy=x['source_xy'][i].cpu().numpy(),candidate_xy=x['candidate_xy'][i].cpu().numpy(),candidate_valid=x['candidate_valid'][i].cpu().numpy(),selected_valid=result['selected_valid'][i,0].cpu().numpy(),coarse_transform=coarse)
++                if localized:
++                    arrays.update({'local_'+k:v for k,v in localized.items()});arrays['fit_accepted']=selected['accepted'];arrays['backend_inliers']=inliers
++                filename='arrays/'+name+'_%04d.npz'%(begin+i);np.savez_compressed(directory/filename,**arrays)
++                records[-1]['diagnostic_arrays']=filename;records[-1]['arrays_sha256']=sha(directory/filename)
++        # GT and controls are used only here, after all inference/selection/fits.
++        controls,mask=evaluation_domain(batch,x,dict(comparison=dict(control_grid=[17,17])))
++        es=single_errors(result['affine_hard'],result['hard_valid'],controls,mask,batch['matrix'])
++        soft=single_errors(result['affine_soft'],result['soft_valid'],controls,mask,batch['matrix'])
++        fm=torch.tensor([r['final_transform'] for r in records],device=runtime.device,dtype=torch.float64)[:,None]
++        fv=torch.tensor([r['final_valid'] for r in records],device=runtime.device)[:,None]
++        fes=single_errors(fm,fv,controls,mask,batch['matrix']) if fine else [None]*len(records)
++        for i,row in enumerate(records):
++            domain=object_digest(dict(controls=controls[i],valid=mask[i],gt=batch['matrix'][i],source_support=batch['source_support'][i],target_support=batch['target_support'][i]))
++            if archive:
++                assert row['full_candidate_fingerprint']==archive[row['sample_id']]['candidate_fingerprint']
++                assert domain==archive[row['sample_id']]['domain_fingerprint']
++            row.update(coarse_error=es[i],coarse_success=row['coarse_valid'] and es[i] is not None and es[i]<=3.,soft_error=soft[i],
++                final_error=fes[i],final_success=row['final_valid'] and fes[i] is not None and fes[i]<=3.,domain_fingerprint=domain,
++                valid_controls=int(mask[i].sum()),peak_cuda_allocated_bytes=torch.cuda.max_memory_allocated(runtime.device))
++            append_json(path,row)
++        runtime.assert_frozen(runtime.wrapper,hashes=True)
++        if begin%100==0:print(json.dumps(dict(phase=runtime.phase,pairs_done=begin+len(records),pairs=len(data))),flush=True)
++    runtime.wrapper.train();return dict(path=str(path),pairs=len(data),sha256=sha(path),fine=fine)
++
++
++def pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state):
++    return copy.deepcopy(dict(model=model_state(runtime.wrapper),optimizer=optimizer.state_dict(),scheduler=scheduler.state_dict(),rng=rng_state(runtime.device),progress=progress.state_dict(),sampler=sampler.state_dict(),counts=counts,coverage=coverage,evaluation_state=eval_state,config=runtime.cfg,generator_config=runtime.generator_cfg,sources=runtime.sources,frozen_state_hashes=runtime.frozen_before,amp=False,scaler=None,gradient_accumulation=1))
++
++
++def main():
++    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--config',default='configs/cardinality_1x1_20261203.json');p.add_argument('--source-manifest',default='execution_source.json');args=p.parse_args()
++    cfg=json.loads(Path(args.config).read_text());source=json.loads(Path(args.source_manifest).read_text())
++    for path,value in source['files'].items():assert sha(path)==value,path
++    assert cfg['training']['target_actual_updates']==5000 and cfg['training']['max_loops']==7500
++    out=Path(cfg['output']);assert not out.exists();out.mkdir(parents=True)
++    runtime=None;optimizer=None;progress=SmokeProgress();counts=dict(main_step_hooks=0,amp_overflow_skips=0,other_failures=0,replay_updates=0,probe_updates=0)
++    start=time.perf_counter()
++    try:
++        runtime=Runtime(cfg);sampler=FullSampler(len(runtime.train),2,cfg['training']['sampler_seed'])
++        optimizer=optimizer_for(runtime.wrapper,cfg['training']['optimizer']);scheduler=torch.optim.lr_scheduler.LambdaLR(optimizer,lambda step:1.)
++        optimizer.register_step_post_hook(lambda *a:counts.__setitem__('main_step_hooks',counts['main_step_hooks']+1))
++        coverage=dict(samples=[0]*len(runtime.train),families={r['family_id']:0 for r in runtime.train.records});eval_state={}
++        write_json(out/'execution_source.json',source);write_json(out/'locked_config.json',cfg);write_json(out/'split_isolation.json',runtime.split_receipt)
++        write_json(out/'initialization_receipt.json',dict(zero_reference=cfg['ablation'],trainable=[dict(name=n,shape=list(p.shape),numel=p.numel()) for n,p in runtime.wrapper.named_parameters() if p.requires_grad],all_shared_initial_values_equal_formal_zero=True,optimizer_empty=not optimizer.state,initial_digest=object_digest(model_state(runtime.wrapper)),frozen_hashes=runtime.frozen_before))
++        verified_save(out/'initial.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
++        for split in ['train','val']:eval_state[split+'_0']=evaluate(runtime,out,split,0)
++        while progress.actual_updates<5000 and progress.loops<7500:
++            runtime.phase='train';runtime.wrapper.train();optimizer.zero_grad(set_to_none=True)
++            epoch,ids=sampler.next();runtime.train.set_epoch(epoch);runtime.batch(runtime.train,ids)
++            result,x,loss,detail,controls,valid,meta=runtime.run_batch()
++            query=branch_gradient_norms(loss,result,runtime.wrapper.generator)
++            def check():
++                runtime.assert_frozen(runtime.wrapper)
++                assert all(p.grad is None or torch.isfinite(p.grad).all() for p in trainables(runtime.wrapper))
++            step=audited_step(loss,detail,trainables(runtime.wrapper),optimizer,runtime.generator_cfg['loss'],progress,1.,check)
++            if not step['skipped']:scheduler.step()
++            assert progress.actual_updates==counts['main_step_hooks']==scheduler.last_epoch
++            assert all(torch.isfinite(p).all() for p in trainables(runtime.wrapper))
++            for i in ids:coverage['samples'][i]+=1;coverage['families'][runtime.train.records[i]['family_id']]+=1
++            append_json(out/'schedule.jsonl',dict(loops=progress.loops,actual_updates=progress.actual_updates,epoch=epoch,indices=ids,sample_ids=meta['sample_ids'],candidate_methods=meta['candidate_methods'],candidate_fingerprint=meta['candidate_fingerprint'],full_candidate_fingerprint=meta['full_candidate_fingerprint'],original_top1_indices=meta['original_top1_indices']))
++            append_json(out/'training.jsonl',dict(**step,loss=float(loss.detach()),components={k:float(detail[k].detach()) for k in ['distillation','auxiliary','initial_selection','final_selection','geometry']},query_gradients=query,gradient_groups=gradient_groups(runtime.wrapper),supervised_queries=detail['supervised_queries'],distillation_samples=detail['distillation_log']['samples'],geometry_assignments=int(detail['branch_assignment'].sum()),all_soft_invalid=int(detail['all_soft_invalid'].sum()),reject_fraction=float((~result['selected_valid']&x['source_valid'][:,None]).float().sum()/x['source_valid'].sum().clamp_min(1)),lr=optimizer.param_groups[0]['lr'],scheduler_last_epoch=scheduler.last_epoch,step_hooks=counts['main_step_hooks']))
++            runtime.assert_frozen(runtime.wrapper,hashes=progress.actual_updates%100==0)
++            if progress.loops%100==0 or progress.actual_updates==5000:verified_save(out/'last.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
++            if not step['skipped'] and progress.actual_updates%500==0:verified_save(out/('update_%04d.pt'%progress.actual_updates),pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
++            if not step['skipped'] and progress.actual_updates in [1000,2500]:eval_state['train_'+str(progress.actual_updates)]=evaluate(runtime,out,'train',progress.actual_updates)
++            if progress.loops%100==0:print(json.dumps(dict(phase='train',**progress.state_dict(),loss=float(loss.detach()),epoch=epoch)),flush=True)
++        write_json(out/'data_coverage.json',coverage_report(runtime,coverage));runtime.assert_frozen(runtime.wrapper,hashes=True)
++        verified_save(out/'endpoint_5000.pt' if progress.actual_updates==5000 else out/'incomplete.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
++        if progress.actual_updates!=5000:
++            write_json(out/'incomplete.json',dict(status='budget_incomplete',progress=progress.state_dict()));return
++        for split in ['train','val']:eval_state[split+'_5000']=evaluate(runtime,out,split,5000,True)
++        changes=parameter_changes(runtime.wrapper,runtime.initial);assert changes['queries_row_delta_l2'][0]>0
++        write_json(out/'parameter_changes.json',changes);runtime.assert_frozen(runtime.wrapper,hashes=True);runtime.assert_sources()
++        for path,value in source['files'].items():assert sha(path)==value,path
++        verified_save(out/'last.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
++        write_json(out/'completion.json',dict(status='complete_and_stopped',progress=progress.state_dict(),counts=counts,scheduler=scheduler.state_dict(),frozen_before=runtime.frozen_before,frozen_after=runtime.frozen_hashes(runtime.wrapper),sources_unchanged=True,evaluation=eval_state,opened_data_paths=sorted(runtime.opened),denied=runtime.denied,sealed_reads=0,query_delta_l2=changes['queries_row_delta_l2'],seconds=time.perf_counter()-start,joint_ablation=True,independent_training=True,no_trained_state_reused=True))
++        print(json.dumps(dict(status='complete_and_stopped',**progress.state_dict())),flush=True)
++    except BaseException as e:
++        counts['other_failures']+=1
++        if runtime is not None and optimizer is not None:
++            try:verified_save(out/'failure_state.pt',pack(runtime,optimizer,scheduler,progress,sampler,counts,coverage,eval_state))
++            except BaseException:pass
++        write_json(out/'failure.json',dict(error=repr(e),progress=progress.state_dict(),counts=counts,action='stop, no silent continuation'))
++        raise
++
++
++if __name__=='__main__':main()
+diff --git a/sdgm/cardinality_ablation.py b/sdgm/cardinality_ablation.py
+new file mode 100644
+index 0000000..8819ef9
+--- /dev/null
++++ b/sdgm/cardinality_ablation.py
+@@ -0,0 +1,244 @@
++"""Isolated K/H cardinality ablation; defaults exactly reproduce reviewed4x4 math."""
++import copy
++import math
++import torch
++from torch import nn
++from torch.nn import functional as F
++from .candidate_relation_disambiguation import masked_mean,normalize_coordinates,source_knn,sizes_tensor
++from .four_branch_affine import SparseRelationLayer
++from .four_branch_geometry import control_grid,project,projection_rmse,weighted_affine
++from .four_branch_semantics import sample_context
++
++
++def prepare_inputs(source_xy,candidate_xy,candidate_logits,source_features,candidate_features,source_valid,candidate_valid,source_image_hw,target_image_hw,module_config):
++    b,n,k=candidate_valid.shape
++    if k!=module_config.get('candidate_count',4) or k not in (1,4):raise ValueError('Locked K1 or K4 required')
++    if source_xy.shape!=(b,n,2) or candidate_xy.shape!=(b,n,k,2) or candidate_logits.shape!=(b,n,k):raise ValueError('Candidate shape mismatch')
++    if source_features.shape!=(b,n,module_config['source_dim']) or candidate_features.shape!=(b,n,k,module_config['candidate_dim']):raise ValueError('Structural feature shape mismatch')
++    if source_valid.shape!=(b,n) or source_valid.dtype!=torch.bool or candidate_valid.dtype!=torch.bool:raise ValueError('Boolean masks required')
++    if n>module_config['max_sources'] or b>module_config['max_batch']:raise ValueError('Resource bound exceeded')
++    if any(t.device!=source_xy.device or t.dtype!=source_xy.dtype for t in [candidate_xy,candidate_logits,source_features,candidate_features]):raise ValueError('Evidence dtype/device mismatch')
++    sh=sizes_tensor(source_image_hw,b,source_xy);th=sizes_tensor(target_image_hw,b,source_xy)
++    sv=source_valid.detach();cv=candidate_valid.detach()&sv[...,None]
++    def clean(value,mask):
++        while mask.ndim<value.ndim:mask=mask[...,None]
++        result=torch.where(mask,value.detach(),torch.zeros_like(value))
++        if not torch.isfinite(result).all():raise ValueError('Nonfinite valid evidence')
++        return result
++    source=clean(source_xy,sv);target=clean(candidate_xy,cv)
++    for xy,mask,hw in [(source,sv,sh),(target,cv,th)]:
++        extent=hw.flip(-1)-1
++        while extent.ndim<xy.ndim:extent=extent.unsqueeze(1)
++        if (mask&~((xy>=0).all(-1)&(xy<=extent).all(-1))).any():raise ValueError('Valid coordinates outside image')
++    return dict(source_xy=source,candidate_xy=target,candidate_logits=clean(candidate_logits,cv),source_features=clean(source_features,sv),candidate_features=clean(candidate_features,cv),source_valid=sv,candidate_valid=cv,source_image_hw=sh,target_image_hw=th)
++
++
++def top_one_inputs(inputs):
++    """Highest original frozen structural score, ties by physical target(y,x).
++
++    Return TRUE K1 tensors before graph/attention/selection, not4 copies.
++    An all-invalid source remains invalid and retains its source-valid flag.
++    """
++    valid=inputs['candidate_valid']&inputs['source_valid'][...,None]
++    xy=inputs['candidate_xy'];score=inputs['candidate_logits']
++    ids=((xy[...,1]-3.5)/8).round().long()*32+((xy[...,0]-3.5)/8).round().long()
++    canonical=ids.masked_fill(~valid,torch.iinfo(torch.long).max).argsort(dim=-1,stable=True)
++    ordered=score.gather(-1,canonical).masked_fill(~valid.gather(-1,canonical),-torch.inf)
++    best=canonical.gather(-1,ordered.argmax(-1,keepdim=True))
++    result=dict(inputs)
++    for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:
++        value=inputs[key];index=best
++        while index.ndim<value.ndim:index=index[...,None]
++        result[key]=value.gather(2,index.expand(*best.shape,*value.shape[3:]))
++    result['candidate_valid']=valid.any(-1,keepdim=True)
++    return result,best.squeeze(-1)
++
++
++def geometry_knn(source, valid, count, chunk, tie_evidence=None):
++    """Break equal-distance ties by source (y,x), not input row number.
++
++    Native source grids have distinct coordinates. For exact duplicate source
++    positions only, compare full detached evidence with candidates canonically
++    ordered; identical rows are interchangeable. No index/slot embeddings.
++    """
++    order = source[..., 0].argsort(dim=-1, stable=True)
++    y = source[..., 1].gather(1, order)
++    order = order.gather(1, y.argsort(dim=-1, stable=True))
++    ordered = source.gather(1, order[..., None].expand(-1, -1, 2))
++    if tie_evidence is not None and source.shape[1] > 1:
++        duplicate = (ordered[:, 1:] == ordered[:, :-1]).all(-1)
++        if duplicate.any():
++            order = order.clone()
++            for batch in range(len(source)):
++                if not duplicate[batch].any():
++                    continue
++                ids = order[batch].tolist()
++                coordinates = source[batch].detach().cpu().tolist()
++                sf = tie_evidence['source_features'][batch].detach().cpu().tolist()
++                target = tie_evidence['candidate_xy'][batch].detach().cpu().tolist()
++                score = tie_evidence['candidate_logits'][batch].detach().cpu().tolist()
++                features = tie_evidence['candidate_features'][batch].detach().cpu().tolist()
++                cv = tie_evidence['candidate_valid'][batch].detach().cpu().tolist()
++                def key(i):
++                    edges = sorted((cv[i][k], *target[i][k], score[i][k], *features[i][k]) for k in range(tie_evidence['candidate_valid'].shape[-1]))
++                    return (*coordinates[i][::-1], *sf[i], tuple(edges))
++                order[batch] = torch.tensor(sorted(ids, key=key), device=source.device)
++            ordered = source.gather(1, order[..., None].expand(-1, -1, 2))
++    ordered_valid = valid.gather(1, order)
++    ids, keeps = source_knn(ordered, ordered_valid, count, chunk)
++    mapped = order.gather(1, ids.flatten(1)).reshape_as(ids)
++    inverse = order.argsort(1)
++    return (mapped.gather(1, inverse[..., None].expand_as(mapped)),
++            keeps.gather(1, inverse[..., None].expand_as(keeps)))
++
++
++class CardinalityAffine(nn.Module):
++    def __init__(self, config):
++        super().__init__()
++        self.config = copy.deepcopy(config)
++        c, s = config['module'], config['semantics']
++        d, p = c['hidden_dim'], c['projection_dim']
++        hypotheses=int(c.get('hypothesis_count',4))
++        if hypotheses not in (1,4):raise ValueError('Only fixed H1/H4')
++        if min(d, p, c['source_chunk']) < 1 or not 0 <= c['neighbors'] <= 8 or c['layers'] < 1:
++            raise ValueError('Positive dimensions/layers and 0..8 source neighbors required')
++        if min(c['logit_scale'], c['residual_scale_px']) <= 0:
++            raise ValueError('Positive evidence and residual scales required')
++        if c['source_dim'] != c['candidate_dim']:
++            raise ValueError('Named structural cosine requires same-dimensional descriptors')
++        self.source_projection = nn.Linear(c['source_dim'], p)
++        self.target_projection = nn.Linear(c['candidate_dim'], p)
++        self.semantic_enabled = s['enabled']
++        self.semantic_samples = 1+4*len(s['context_radii_px'])
++        semantic_input = 0
++        if self.semantic_enabled:
++            self.semantic_projection = nn.Linear(s['dimension'], p)
++            semantic_input = self.semantic_samples*(2*p+1)
++        self.encoder = nn.Sequential(nn.Linear(4*p+8+semantic_input, d), nn.GELU(), nn.Linear(d, d), nn.LayerNorm(d))
++        self.relations = nn.ModuleList([SparseRelationLayer(d) for _ in range(c['layers'])])
++        self.queries = nn.Parameter(torch.randn(hypotheses, d)/math.sqrt(d))
++        self.key = nn.Linear(d, d, bias=False)
++        self.value = nn.Linear(d, d, bias=False)
++        self.branch_state = nn.Sequential(nn.Linear(2*d, d), nn.GELU())
++        self.score = nn.Sequential(nn.Linear(2*d, d), nn.GELU(), nn.Linear(d, 1))
++        self.reject = nn.Sequential(nn.Linear(2*d, d), nn.GELU(), nn.Linear(d, 1))
++        self.feedback = nn.Sequential(nn.Linear(2*d+4, d), nn.GELU(), nn.Linear(d, 1))
++        self.feedback_reject = nn.Sequential(nn.Linear(2*d+4, d), nn.GELU(), nn.Linear(d, 1))
++        self.auxiliary = nn.Linear(d, 1)
++        self.auxiliary_reject = nn.Linear(d, 1)
++        preferences = torch.tensor(c['preferences'], dtype=torch.float32)
++        if preferences.shape != (hypotheses, 3) or not torch.isfinite(preferences).all() or (preferences <= 0).any():
++            raise ValueError('Four positive structure/semantic/neighborhood preferences required')
++        preferences = preferences/preferences.sum(-1, keepdim=True)
++        if c['learnable_preferences']:
++            self.preference_logits = nn.Parameter(preferences.log())
++        else:
++            self.register_buffer('fixed_preferences', preferences)
++
++    def forward(self, source_xy, candidate_xy, candidate_logits, source_features, candidate_features,
++                source_valid, candidate_valid, source_image_hw, target_image_hw, *, semantic_fields=None):
++        c = self.config['module']
++        x = prepare_inputs(source_xy, candidate_xy, candidate_logits, source_features, candidate_features,
++                           source_valid, candidate_valid, source_image_hw, target_image_hw, c)
++        sv, cv = x['source_valid'], x['candidate_valid']
++        b, n, k = cv.shape
++        h=self.queries.shape[0]
++        sx = normalize_coordinates(x['source_xy'], x['source_image_hw'])
++        ty = normalize_coordinates(x['candidate_xy'], x['target_image_hw'])
++        sf = F.normalize(self.source_projection(x['source_features']), dim=-1)[:, :, None].expand(-1, -1, k, -1)
++        tf = F.normalize(self.target_projection(x['candidate_features']), dim=-1)
++        # Explicit structural evidence has named, bounded physical inputs:
++        # equal mean of descriptor cosine mapped to[0,1] and sigmoid(raw/T).
++        cosine = (F.normalize(x['source_features'], dim=-1)[:, :, None]*
++                  F.normalize(x['candidate_features'], dim=-1)).sum(-1).clamp(-1, 1)
++        structure = .5*((cosine+1)/2+torch.sigmoid(x['candidate_logits']/c['logit_scale']))
++        score = torch.tanh(x['candidate_logits']/c['logit_scale'])
++        parts = [sf, tf, sf-tf, sf*tf, score[..., None], structure[..., None],
++                 sx[:, :, None].expand(-1, -1, k, -1), ty, cv[..., None].to(score.dtype),
++                 (score-masked_mean(score[..., None], cv, 2).squeeze(-1)[..., None])[..., None]]
++        semantic, semantic_available = torch.zeros_like(score), torch.zeros_like(cv)
++        semantic_sample_valid = cv.new_zeros((b, n, k, self.semantic_samples))
++        if self.semantic_enabled:
++            if semantic_fields is None:
++                raise ValueError('Enabled semantics requires explicit optical-teacher and SAR-adapter fields')
++            radii = self.config['semantics']['context_radii_px']
++            optical_field = dict(semantic_fields['optical'])
++            optical_field['feature'] = optical_field['feature'].detach()
++            so, so_valid = sample_context(optical_field, x['source_xy'], radii)
++            st, st_valid = sample_context(semantic_fields['sar'], x['candidate_xy'], radii)
++            semantic_sample_valid = so_valid[:, :, None] & st_valid & cv[..., None]
++            so = so[:, :, None].expand_as(st)
++            cosine_sem = (F.normalize(so, dim=-1)*F.normalize(st, dim=-1)).sum(-1).clamp(-1, 1)
++            semantic = (((cosine_sem+1)/2)*semantic_sample_valid).sum(-1)/semantic_sample_valid.sum(-1).clamp_min(1)
++            semantic_available = semantic_sample_valid.any(-1)
++            # Keep continuous two-sided context, not only the scalar cosine.
++            ps = self.semantic_projection(so)*semantic_sample_valid[..., None]
++            pt = self.semantic_projection(st)*semantic_sample_valid[..., None]
++            parts.append(torch.cat([ps, pt, semantic_sample_valid[..., None].to(score.dtype)], -1).flatten(-2))
++        elif semantic_fields is not None:
++            raise ValueError('Explicit semantic ablation cannot silently consume semantic fields')
++        nodes = torch.where(cv[..., None], self.encoder(torch.cat(parts, -1)), 0.)
++        neighbors, neighbor_valid = geometry_knn(x['source_xy'], sv, c['neighbors'], c['source_chunk'], x)
++        support, support_available = torch.zeros_like(score), torch.zeros_like(cv)
++        for layer in self.relations:
++            nodes, support, support_available = layer(nodes, sx, ty, cv, neighbors, neighbor_valid)
++        evidence = torch.stack([structure, semantic, support], -1)*cv[..., None]
++        available = torch.stack([cv, semantic_available, support_available], -1)
++        preferences = self.preference_logits.softmax(-1) if c['learnable_preferences'] else self.fixed_preferences
++        effective = preferences[None, :, None, None]*available[:, None]
++        effective = effective/effective.sum(-1, keepdim=True).clamp_min(1e-12)
++        flat, legal = nodes.flatten(1, 2), cv.flatten(1, 2)
++        attention = torch.einsum('hd,bmd->bhm', self.queries, self.key(flat))/math.sqrt(nodes.shape[-1])
++        # Null attention token makes empty/all-invalid pairs finite.
++        attention = torch.cat([attention.masked_fill(~legal[:, None], -torch.inf), attention.new_zeros((b, h, 1))], -1).softmax(-1)
++        state = torch.einsum('bhm,bmd->bhd', attention[..., :-1], self.value(flat))
++        state = self.branch_state(torch.cat([state, self.queries[None].expand(b, -1, -1)], -1))
++        branch_nodes = nodes[:, None].expand(-1, h, -1, -1, -1)
++        z = state[:, :, None, None].expand_as(branch_nodes)
++        context = masked_mean(nodes, cv, 2)
++        null_input = torch.cat([context[:, None].expand(-1, h, -1, -1), state[:, :, None].expand(-1, -1, n, -1)], -1)
++        initial_scores = self.score(torch.cat([branch_nodes, z], -1)).squeeze(-1)
++        initial_scores = initial_scores+c['preference_strength']*(effective*evidence[:, None]).sum(-1)
++        initial = torch.cat([initial_scores.masked_fill(~cv[:, None], -torch.inf), self.reject(null_input)], -1)
++        fit_args = (x['source_xy'], x['candidate_xy'])
++        first, first_valid, first_log = weighted_affine(*fit_args, initial.softmax(-1)[..., :k],
++                                                        x['source_image_hw'], x['target_image_hw'], self.config['fit'])
++        feedback_matrix = first.detach() if c['feedback_detach_affine'] else first
++        residual = x['candidate_xy'][:, None]-project(feedback_matrix, x['source_xy'])[:, :, :, None]
++        scaled = torch.tanh(residual/c['residual_scale_px'])*first_valid[:, :, None, None, None]
++        length = torch.tanh(torch.linalg.vector_norm(residual, dim=-1)/c['residual_scale_px'])*first_valid[:, :, None, None]
++        geometry = torch.cat([scaled, length[..., None], first_valid[:, :, None, None, None].expand(-1, -1, n, k, -1)], -1)
++        feedback_input = torch.cat([branch_nodes, z, geometry], -1)
++        candidate_update = self.feedback(feedback_input).squeeze(-1)
++        null_update = self.feedback_reject(masked_mean(feedback_input, cv[:, None].expand(-1, h, -1, -1), 3))
++        final = initial+torch.cat([candidate_update, null_update], -1)
++        probability = final.softmax(-1)
++        soft, soft_valid, soft_log = weighted_affine(*fit_args, probability[..., :k],
++                                                     x['source_image_hw'], x['target_image_hw'], self.config['fit'])
++        choice = probability.argmax(-1)
++        selected_valid = (choice < k) & sv[:, None] & cv[:, None].expand(-1, h, -1, -1).gather(-1, choice.clamp_max(k-1)[..., None]).squeeze(-1)
++        selected = torch.where(selected_valid, choice, -torch.ones_like(choice))
++        selected_weight = probability.gather(-1, choice[..., None]).squeeze(-1)*selected_valid
++        hard_weights = F.one_hot(choice.clamp_max(k-1), k).to(probability.dtype)*selected_weight[..., None]
++        hard, hard_valid, hard_log = weighted_affine(*fit_args, hard_weights,
++                                                     x['source_image_hw'], x['target_image_hw'], self.config['fit'])
++        controls = control_grid(x['source_image_hw'], x['source_xy'], c['control_grid'])
++        both_valid = soft_valid & hard_valid
++        gap = torch.where(both_valid, projection_rmse(soft.detach(), hard.detach(), controls), 0.)
++        auxiliary = torch.cat([self.auxiliary(nodes).squeeze(-1).masked_fill(~cv, -torch.inf), self.auxiliary_reject(context)], -1)
++        return dict(edge_features=nodes, explicit_evidence=evidence, semantic_available=semantic_available,
++                    initial_logits=initial, final_logits=final, final_prob=probability,
++                    auxiliary_logits=auxiliary, selected_candidate=selected, selected_valid=selected_valid,
++                    selected_weight=selected_weight, affine_soft=soft, affine_hard=hard,
++                    soft_valid=soft_valid, hard_valid=hard_valid,
++                    diagnostics=dict(initial_affine_soft=first, initial_soft_valid=first_valid,
++                        initial_fit=first_log, soft_fit=soft_log, hard_fit=hard_log,
++                        source_valid=sv, candidate_valid=cv, branch_state=state,
++                        preference_weights=preferences.detach(), effective_preference_weights=effective.detach(),
++                        evidence_available=available, semantic_sample_valid=semantic_sample_valid,
++                        semantic_enabled=self.semantic_enabled, semantic_metadata=None if semantic_fields is None else semantic_fields['metadata'],
++                        neighbor_indices=neighbors, neighbor_valid=neighbor_valid,
++                        repeat_rmse_px=self.config['evaluation']['repeat_rmse_px'],
++                        feedback_residual_px=residual, feedback_affine_detached=c['feedback_detach_affine'],
++                        soft_hard_rmse_px=gap, soft_hard_valid=both_valid, control_xy=controls,
++                        slots='fixed retained query identities; invalid ZERO matrices; no selection or deduplication'))
+diff --git a/sdgm/cardinality_ablation_loss.py b/sdgm/cardinality_ablation_loss.py
+new file mode 100644
+index 0000000..8c1bb42
+--- /dev/null
++++ b/sdgm/cardinality_ablation_loss.py
+@@ -0,0 +1,91 @@
++"""Same supervision and loss, dimension-only null-index generalization."""
++import math
++import torch
++from torch.nn import functional as F
++from .candidate_relation_disambiguation import sizes_tensor
++from .candidate_relation_loss import _inside,_sample_mean
++from .four_branch_geometry import project
++from .four_branch_loss import candidate_labels,semantic_distillation
++
++def dynamic_set_values(logits, labels):
++    allowed, targets = labels['allowed'], labels['target_set']
++    supervised = labels['supervised']
++    while allowed.ndim < logits.ndim:
++        allowed, targets, supervised = allowed[:, None], targets[:, None], supervised[:, None]
++    # Ignored queries have a harmless null target to keep logsumexp finite.
++    safe_target = targets | (~supervised[..., None] & F.one_hot(torch.tensor(logits.shape[-1]-1, device=logits.device), logits.shape[-1]).bool())
++    safe = logits.masked_fill(~allowed, -torch.inf)
++    return torch.logsumexp(safe, -1)-torch.logsumexp(safe.masked_fill(~safe_target, -torch.inf), -1)
++
++
++def cardinality_loss(output, inputs, gt_affine, query_supervised, control_xy, control_valid, config,
++                     *, semantic_fields=None, trusted_correspondence=None):
++    logits = output['initial_logits']
++    b, h, n, _ = logits.shape
++    epsilon = config.get('selection_epsilon', 0.)
++    if not math.isfinite(epsilon) or not 0 <= epsilon <= 1:
++        raise ValueError('selection_epsilon must be finite and within [0,1]')
++    zero = torch.where(torch.isfinite(logits), logits, 0.).sum()*0
++    labels = candidate_labels(inputs, output, gt_affine, query_supervised, config)
++    aux_values = dynamic_set_values(output['auxiliary_logits'], labels)
++    auxiliary = _sample_mean(aux_values, labels['supervised'], zero)
++    if control_xy.ndim != 3 or control_xy.shape[0] != b or control_xy.shape[-1] != 2 or control_valid.shape != control_xy.shape[:2] or control_valid.dtype != torch.bool:
++        raise ValueError('Expected B,M,2 common controls and B,M boolean validity')
++    points = control_xy.detach()
++    sh, th = sizes_tensor(inputs['source_image_hw'], b, points), sizes_tensor(inputs['target_image_hw'], b, points)
++    safe_points = torch.nan_to_num(points)
++    target = project(labels['gt'][:, None], safe_points)[:, 0]
++    keep = control_valid.detach() & labels['gt_finite'][:, None] & _inside(points, sh) & _inside(target, th)
++    prediction = project(output['affine_soft'], safe_points)
++    squared = (prediction-target[:, None]).square().sum(-1)
++    error = (torch.where(keep[:, None], squared.detach(), 0.).sum(-1)/keep.sum(-1).clamp_min(1)[:, None]).sqrt()
++    geometric = output['soft_valid'].detach() & keep.any(-1)[:, None]
++    winner = error.masked_fill(~geometric, torch.inf).argmin(-1).detach()
++    winner = torch.where(geometric.any(-1), winner, -torch.ones_like(winner))
++    assignment = F.one_hot(winner.clamp_min(0), h).bool() & (winner >= 0)[:, None]
++    all_invalid = ~output['soft_valid'].any(-1)
++    no_controls = ~keep.any(-1)
++    # Recovery supervises all branches EQUALLY; it does not fabricate a winner.
++    recovery = all_invalid | no_controls
++    responsible = assignment | recovery[:, None]
++    selection_mask = responsible[:, :, None] & labels['supervised'][:, None]
++    # This is supervision weighting, never forward branch probability mixing.
++    # Recovery already supervises all branches equally: do not add epsilon to it.
++    branch_weights = assignment.to(logits.dtype)*(1-epsilon)+epsilon/h
++    branch_weights = torch.where(recovery[:, None], torch.full_like(branch_weights, 1/h), branch_weights)
++    branch_weights = branch_weights*labels['supervised'].any(-1)[:, None]
++    def selection(value):
++        if epsilon > 0:
++            valid = labels['supervised'][:, None].expand(-1, h, -1)
++            count = valid.sum(-1)
++            # Normalize EACH branch over its valid supervised source items,
++            # THEN apply winner/weak weights; equal mean over eligible samples.
++            per_branch = torch.where(valid, dynamic_set_values(value, labels), 0.).sum(-1)/count.clamp_min(1)
++            per_sample = (per_branch*branch_weights).sum(-1)
++            eligible = count.any(-1)
++            return per_sample[eligible].mean() if eligible.any() else zero
++        # Preserve the exact old reduction and backward path at epsilon=0.
++        per_branch_count = selection_mask.sum(-1)
++        per_branch = torch.where(selection_mask, dynamic_set_values(value, labels), 0.).sum(-1)/per_branch_count.clamp_min(1)
++        return _sample_mean(per_branch, per_branch_count > 0, zero)
++    initial = selection(logits)
++    final = selection(output['final_logits'])
++    geometry_values = F.smooth_l1_loss(prediction/config['geometry_scale_px'],
++        target[:, None].expand_as(prediction)/config['geometry_scale_px'], reduction='none').sum(-1)
++    chosen_values = torch.where(keep[:, None], geometry_values, 0.).sum(-1)/keep.sum(-1).clamp_min(1)[:, None]
++    geometry = _sample_mean(chosen_values, assignment, zero)
++    distillation, distill_log = zero, dict(samples=0, disabled=not output['diagnostics']['semantic_enabled'])
++    if output['diagnostics']['semantic_enabled']:
++        if semantic_fields is None:
++            raise ValueError('Enabled semantics needs its original fields for explicit distillation loss')
++        distillation, distill_log = semantic_distillation(semantic_fields, inputs, gt_affine, query_supervised, trusted_correspondence)
++    components = dict(distillation=distillation, auxiliary=auxiliary, initial_selection=initial, final_selection=final, geometry=geometry)
++    total = sum(config[name+'_weight']*value for name, value in components.items())
++    if not torch.isfinite(total):
++        raise FloatingPointError('Nonfinite four-branch loss')
++    return total, dict(**components, labels=labels, winner=winner, branch_assignment=assignment,
++        win_counts=assignment.sum(0).detach(), all_soft_invalid=all_invalid.detach(), no_controls=no_controls.detach(),
++        recovery=responsible.detach() & recovery[:, None], recovery_rule='all branches averaged equally; geometry skipped',
++        selection_epsilon=float(epsilon), selection_branch_weights=branch_weights.detach(),
++        soft_rmse_px=error.detach(), distillation_log=distill_log, supervised_queries=int(labels['supervised'].sum()),
++        positive_radius_px=config['positive_radius_px'], negative_radius_px=config['negative_radius_px'])
+diff --git a/tests/test_cardinality_ablation.py b/tests/test_cardinality_ablation.py
+new file mode 100644
+index 0000000..4275521
+--- /dev/null
++++ b/tests/test_cardinality_ablation.py
+@@ -0,0 +1,91 @@
++"""Cardinality-only generalization, original4x4 regression, no optimizer updates."""
++import copy
++import json
++from pathlib import Path
++
++import torch
++
++from sdgm.cardinality_ablation import CardinalityAffine,top_one_inputs
++from sdgm.cardinality_ablation_loss import cardinality_loss
++from sdgm.four_branch_affine import FourBranchAffine
++from sdgm.four_branch_loss import four_branch_loss
++from sdgm.four_branch_geometry import control_grid
++from test_four_branch_affine import fixture
++
++
++def test_default4x4_forward_loss_and_gradients_regress_original():
++    cfg,x,gt,_=fixture();cfg['semantics']['enabled']=False
++    torch.manual_seed(123);old=FourBranchAffine(cfg);new=CardinalityAffine(cfg);new.load_state_dict(old.state_dict(),strict=True)
++    a=old(**x);b=new(**x)
++    for key in ['initial_logits','final_logits','final_prob','affine_hard','affine_soft','selected_valid','hard_valid','selected_candidate']:
++        torch.testing.assert_close(a[key],b[key],atol=0,rtol=0)
++    controls=control_grid((256,256),x['source_xy']);valid=torch.ones(controls.shape[:2],dtype=torch.bool)
++    la,da=four_branch_loss(a,x,gt,x['source_valid'],controls,valid,cfg['loss'])
++    lb,db=cardinality_loss(b,x,gt,x['source_valid'],controls,valid,cfg['loss'])
++    torch.testing.assert_close(la,lb,atol=0,rtol=0);la.backward();lb.backward()
++    for (na,pa),(nb,pb) in zip(old.named_parameters(),new.named_parameters()):
++        assert na==nb
++        if pa.grad is None:assert pb.grad is None
++        else:torch.testing.assert_close(pa.grad,pb.grad,atol=0,rtol=0)
++
++
++def test_one_candidate_chosen_before_graph_topscore_no_valid_invention_and_ties():
++    _,x,_,_=fixture();x=copy.deepcopy(x)
++    x['candidate_logits'].fill_(0.);x['candidate_valid'][:,0]=False
++    one,ids=top_one_inputs(x)
++    assert one['candidate_xy'].shape[-2]==one['candidate_features'].shape[-2]==1
++    assert not one['candidate_valid'][:,0].any() and torch.equal(one['source_valid'],x['source_valid'])
++    for i in range(1,x['source_xy'].shape[1]):
++        xy=x['candidate_xy'][:,i];targetid=((xy[...,1]-3.5)/8).round().long()*32+((xy[...,0]-3.5)/8).round().long()
++        torch.testing.assert_close(ids[:,i],targetid.argmin(-1))
++
++
++def single_case():
++    cfg,x,gt,_=fixture();cfg['semantics']['enabled']=False;cfg['module'].update(candidate_count=1,hypothesis_count=1)
++    cfg['module']['preferences']=cfg['module']['preferences'][:1];one,_=top_one_inputs(x)
++    model=CardinalityAffine(cfg);out=model(**one);controls=control_grid((256,256),one['source_xy']);valid=torch.ones(controls.shape[:2],dtype=torch.bool)
++    return cfg,one,gt,model,out,controls,valid
++
++
++def test_single_true_cardinality_gradients_and_epsilon_reduces_to_weight_one():
++    cfg,x,gt,m,o,c,v=single_case()
++    assert o['final_prob'].shape[1]==1 and o['final_prob'].shape[-1]==2 and m.queries.shape[0]==1
++    loss,detail=cardinality_loss(o,x,gt,x['source_valid'],c,v,cfg['loss'])
++    assert torch.isfinite(loss) and torch.all(detail['selection_branch_weights']==1)
++    conf=copy.deepcopy(cfg['loss']);conf['selection_epsilon']=0.
++    old,_=cardinality_loss(o,x,gt,x['source_valid'],c,v,conf)
++    torch.testing.assert_close(loss,old,atol=0,rtol=0)
++    ga,=torch.autograd.grad(loss,m.queries,retain_graph=True);gb,=torch.autograd.grad(old,m.queries,retain_graph=True)
++    torch.testing.assert_close(ga,gb,atol=0,rtol=0);assert torch.isfinite(ga).all() and ga.norm()>0
++
++
++def test_single_all_invalid_keeps_null_and_invalid_transform_without_fake_match():
++    cfg,x,gt,m,o,c,v=single_case();x['candidate_valid'].zero_();o=m(**x)
++    loss,detail=cardinality_loss(o,x,gt,x['source_valid'],c,v,cfg['loss'])
++    assert torch.isfinite(loss) and not o['hard_valid'].any() and not o['selected_valid'].any()
++    assert o['selected_candidate'].eq(-1).all() and o['final_prob'][...,-1].eq(1).all()
++    assert detail['all_soft_invalid'].all()
++
++
++def test_single_semantic_path_and_adapter_get_gradients_teacher_and_images_frozen():
++    from test_four_branch_affine import semantic_fixture
++    cfg,x,gt,provider,optical,structure,fields=semantic_fixture()
++    cfg['module'].update(candidate_count=1,hypothesis_count=1);cfg['module']['preferences']=cfg['module']['preferences'][:1]
++    one,_=top_one_inputs(x);m=CardinalityAffine(cfg);o=m(**one,semantic_fields=fields)
++    assert o['diagnostics']['semantic_sample_valid'].shape==(1,16,1,9)
++    controls=control_grid((256,256),one['source_xy']);valid=torch.ones(controls.shape[:2],dtype=torch.bool)
++    loss,detail=cardinality_loss(o,one,gt,one['source_valid'],controls,valid,cfg['loss'],semantic_fields=fields)
++    loss.backward()
++    assert torch.isfinite(m.queries.grad).all() and m.queries.grad.norm()>0
++    assert any(p.grad is not None and p.grad.norm()>0 for p in provider.sar_adapter.parameters())
++    assert any(p.grad is not None and p.grad.norm()>0 for p in m.semantic_projection.parameters())
++    assert not provider.teacher.training and all(p.grad is None for p in provider.teacher.parameters())
++    assert optical.grad is None and structure.grad is None
++
++
++def test_top1_source_candidate_permutation_keeps_same_physical_candidate():
++    cfg,x,gt,_=fixture();one,_=top_one_inputs(x)
++    order=torch.tensor([2,0,3,1]);z=copy.deepcopy(x)
++    for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:z[key]=z[key][:,:,order]
++    other,_=top_one_inputs(z)
++    for key in ['candidate_xy','candidate_logits','candidate_features','candidate_valid']:torch.testing.assert_close(one[key],other[key],atol=0,rtol=0)

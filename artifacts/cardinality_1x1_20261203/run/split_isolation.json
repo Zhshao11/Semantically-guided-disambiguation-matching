@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": {
+    "reports/os_family_baseline_20261126/native256_train.jsonl": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+    "reports/os_family_baseline_20261126/native256_val.jsonl": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26"
+  },
+  "overlaps": {
+    "sample_id": 0,
+    "family_id": 0,
+    "joint_pixel_sha256": 0,
+    "paired_paths": 0
+  },
+  "geographic_independence_proven": false
+}
