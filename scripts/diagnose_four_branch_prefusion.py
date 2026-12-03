@@ -148,7 +148,7 @@ def run(protocol_path, output):
     with (output/'summary.csv').open('w',newline='') as f:
         fields=['level','subgroup','metric','pair_count','available_count','missing_count','missing_reasons',
                 'mean','p25','median','p75','p90','sum','denominator']
-        w=csv.DictWriter(f,fields);w.writeheader();w.writerows(summary_rows)
+        w=csv.DictWriter(f,fields,lineterminator='\n');w.writeheader();w.writerows(summary_rows)
     with (output/'per_pair.jsonl').open('w') as f:
         for r in pairs:f.write(json.dumps(r,ensure_ascii=False,sort_keys=True,allow_nan=False)+'\n')
     summary=dict(pairs=952,source_groups=len(names),final_success=np.sum([r['transform']['success'] for r in pairs],0).tolist(),
