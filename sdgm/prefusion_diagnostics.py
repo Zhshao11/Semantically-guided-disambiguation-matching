@@ -115,7 +115,7 @@ def support_statistics(correct, usable, support, cells, q, success):
 
 
 def correspondence_diagnostics(ids, source_xy, targets, localization_valid, fit_eligible,
-                               backend_inlier, q, gt, success, radius=3., image_hw=(256, 256)):
+                               backend_inlier, q, gt, success, radius=2., image_hw=(256, 256)):
     ids, xy, y, loc, fit, inlier, q = canonicalize(ids, source_xy, targets, localization_valid,
                                                  fit_eligible, backend_inlier, q)
     q = q.astype(bool); loc = loc.astype(np.int8); fit = fit.astype(np.int8); inlier = inlier.astype(np.int8)

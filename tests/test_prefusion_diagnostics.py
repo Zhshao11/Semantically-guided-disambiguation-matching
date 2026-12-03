@@ -43,6 +43,16 @@ class DiagnosticsTest(unittest.TestCase):
         self.assertEqual(r['error_cosine'],[None]*6)
         self.assertEqual(r['error_cosine_missing_reason'],['nearzero_GT_error']*6)
 
+    def test_general_affine_and_exact_thresholds(self):
+        gt=np.array([[1.1,.2,4.5],[-.1,.9,-2.25],[0,0,1.]])
+        a=np.tile(gt[:2],(4,1,1));a[1,0,2]+=3
+        np.testing.assert_allclose(project(gt,self.xy),self.xy@gt[:2,:2].T+gt[:2,2])
+        r=transform_diagnostics(a,[1]*4,self.xy,[1]*4,gt)
+        self.assertTrue(r['success'][1]);self.assertAlmostEqual(r['rmse'][1],3)
+        y=np.tile(self.xy,(4,1,1));y[0,:,0]+=2
+        c,_,_=self.corr(targets=y)
+        self.assertEqual(c['supports']['union']['correct_count'][0],4)
+
     def test_invalid_transform_and_empty_controls(self):
         a=np.tile(self.gt[:2],(4,1,1));a[1]=np.nan
         r=transform_diagnostics(a,[0,1,1,1],self.xy,[1]*4,self.gt)

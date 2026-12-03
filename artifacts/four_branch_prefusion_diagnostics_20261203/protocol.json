@@ -1161,9 +1161,9 @@
   "thresholds": {
     "transform_success_rmse_px": 3.0,
     "transform_operator": "<=",
-    "point_correct_radius_px": 3.0,
+    "point_correct_radius_px": 2.0,
     "point_operator": "<=",
-    "point_radius_source": "configs/matching_foundation.json:training.correct_local_px (original trained local correspondence correctness criterion)",
+    "point_radius_source": "user explicit fallback2px: no previously locked correspondence-diagnostic radius found; matching_foundation training.correct_local_px=3 is training-label criterion, not diagnostic radius",
     "direction_nearzero_rmse_px": 1e-06,
     "source_grid_validation_atol_px": 1e-06,
     "spatial_grid": [
@@ -1521,5 +1521,14 @@
     "configs/os_family_baseline.json": "69b92e50178af821415162262a1206f12f28c5292515d86c8dfd585ca01cebe3",
     "configs/four_branch_formal_20261203.json": "2328059e1c474277eba3218438469d2026802e040d21f1ae0133519cf02703bc",
     "configs/four_branch_affine.json": "4d0ad04b16a7e63d130848d3f87c2e15f3fb29e693556f2d9367c1b618e430f3"
+  },
+  "protocol_correction": {
+    "reason": "initial audit mistook frozen training-label radius3 for an existing diagnostic definition; corrected to explicit user fallback2, not selected from outcomes",
+    "superseded_protocol_sha256": "cc5165ece89d45d1e8f56e7931f33aae2850d153c91cfaa4db9d014136e24627",
+    "superseded_archive": "artifacts/four_branch_prefusion_diagnostics_20261203/logs/superseded_radius_provenance_error.tar.gz",
+    "superseded_archive_sha256": "f7c17900eb46581d8bf4f7ddaf5cb3f11b8982ebb1d19500ad0c1dd95a798767",
+    "previous_statistics_invalid_for_requested_protocol": true,
+    "no_radius_scan": true,
+    "transform_success_rmse_unchanged": 3.0
   }
 }
