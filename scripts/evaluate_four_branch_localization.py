@@ -189,9 +189,25 @@ def run_coarse(runtime,output):
 
 
 @torch.inference_mode()
-def execute_branches(runtime,batch):
+def execute_branches(runtime,batch,reference):
     torch.cuda.synchronize(runtime.device);torch.cuda.reset_peak_memory_stats(runtime.device);start=time.perf_counter()
     result,inputs,pyramid,meta=runtime.infer(batch['optical'],batch['sar'],batch['source_support'],batch['target_support'],batch['id'])
+    torch.cuda.synchronize(runtime.device);check_start=time.perf_counter()
+    controls,control_valid=evaluation_domain(batch,inputs,runtime.cfg)
+    coarse_records(runtime,batch,result,inputs,controls,control_valid,meta)
+    locked=[];locked_valid=[]
+    for i,sid in enumerate(batch['id']):
+        ref=reference[sid]
+        np.testing.assert_allclose(result['affine_hard'][i].cpu().numpy(),ref['coarse_transform'],
+            atol=runtime.cfg['comparison']['matrix_replay_atol'],rtol=runtime.cfg['comparison']['matrix_replay_rtol'])
+        assert result['hard_valid'][i].tolist()==ref['coarse_valid']
+        archive=runtime.archive[sid]
+        assert result['selected_valid'][i].sum(-1).tolist()==[b['accepted_sources'] for b in archive['branches']]
+        locked.append(ref['coarse_transform']);locked_valid.append(ref['coarse_valid'])
+    # Both before metrics and actual local query centers consume THIS exact reference.
+    result['affine_hard']=torch.tensor(locked,device=runtime.device,dtype=result['affine_hard'].dtype)
+    result['hard_valid']=torch.tensor(locked_valid,device=runtime.device,dtype=torch.bool)
+    torch.cuda.synchronize(runtime.device);reference_check_seconds=time.perf_counter()-check_start
     maps=runtime.wrapper.refiner.project(pyramid)
     localized=[]
     for i in range(len(batch['id'])):
@@ -201,8 +217,9 @@ def execute_branches(runtime,batch):
             batch['source_support'][i:i+1],batch['target_support'][i:i+1],runtime.foundation))
     torch.cuda.synchronize(runtime.device);gross=time.perf_counter()-start
     diagnostic=sum(status['conditional_refit_seconds'] for local in localized for status in local['statuses'])
-    timing=dict(batch_size=len(batch['id']),full_batch_primary_seconds=gross-diagnostic,
-        four_branch_primary_seconds_per_pair_amortized=(gross-diagnostic)/len(batch['id']),
+    timing=dict(batch_size=len(batch['id']),full_batch_primary_seconds=gross-diagnostic-reference_check_seconds,
+        four_branch_primary_seconds_per_pair_amortized=(gross-diagnostic-reference_check_seconds)/len(batch['id']),
+        reference_check_seconds=reference_check_seconds,
         conditional_refit_seconds=diagnostic,total_including_diagnostic_seconds=gross,
         peak_cuda_allocated_bytes=torch.cuda.max_memory_allocated(runtime.device),
         sharing='encoder/candidates/semantics once per batch; projected old local maps once; per-image four branch states serial',
@@ -212,18 +229,19 @@ def execute_branches(runtime,batch):
 
 @torch.inference_mode()
 def run_evaluation(runtime,output):
-    reference_path=output/'coarse_replay/pairs.jsonl';receipt=read(output/'coarse_replay/receipt.json')
+    reference_path=Path(runtime.cfg['locked_coarse_reference']['path']);assert sha(reference_path)==runtime.cfg['locked_coarse_reference']['sha256']
+    receipt=read(output/'coarse_replay/receipt.json')
     assert receipt['status']=='passed_available_archive_fields' and receipt['coarse_success']==runtime.cfg['expected_coarse_success']
     reference={r['sample_id']:r for r in [json.loads(x) for x in reference_path.read_text().splitlines()]}
     root=output/'evaluation';root.mkdir();(root/'arrays').mkdir()
     # Locked two-pair warmup of this same generator and same four branches.
     before_calls=dict(runtime.calls)
-    warm=runtime.batch(range(2));execute_branches(runtime,warm)
+    warm=runtime.batch(range(2));execute_branches(runtime,warm,reference)
     warmup_calls={k:runtime.calls.get(k,0)-before_calls.get(k,0) for k in runtime.calls}
     main_backend=diagnostic_backend=0
     for begin in range(0,len(runtime.data),runtime.cfg['batch_size']):
         batch=runtime.batch(range(begin,min(begin+runtime.cfg['batch_size'],len(runtime.data))))
-        result,inputs,meta,localized,timing=execute_branches(runtime,batch)
+        result,inputs,meta,localized,timing=execute_branches(runtime,batch,reference)
         controls,valid=evaluation_domain(batch,inputs,runtime.cfg)
         coarse=coarse_records(runtime,batch,result,inputs,controls,valid,meta)
         for i,row in enumerate(coarse):
@@ -250,11 +268,13 @@ def run_evaluation(runtime,output):
                 stages=statuses,diagnostic_arrays=filename,arrays_sha256=sha(root/filename),
                 conditional_refit_error=before_errors,conditional_refit_valid=a['refit_before_valid'].tolist(),
                 conditional_refit_interpretation=local['refit_before_interpretation'],timing=timing,
-                coarse_matrices_match_this_run_readonly_reference=True,historical_coarse_matrix_available=False)
+                coarse_matrices_match_this_run_readonly_reference=True,historical_coarse_matrix_available=False,
+                coarse_reference_source=runtime.cfg['locked_coarse_reference'])
             append(root/'pairs.jsonl',row)
         runtime.assert_frozen()
         if begin%100==0:print(json.dumps(dict(phase='frozen_localization',pairs_done=begin+len(coarse),pairs=len(runtime.data))),flush=True)
     runtime.assert_frozen();runtime.assert_sources()
+    assert sha(reference_path)==runtime.cfg['locked_coarse_reference']['sha256']
     write(root/'completion.json',dict(status='complete_and_stopped',pairs=len(runtime.data),frozen_before=runtime.before,frozen_after=runtime.hashes(),
         projection_unchanged=object_digest(runtime.wrapper.projection)==runtime.projection_before,sources_unchanged=True,
         updates=0,optimizer_created=False,backward_calls=0,warmup_pairs=2,warmup_module_calls=warmup_calls,

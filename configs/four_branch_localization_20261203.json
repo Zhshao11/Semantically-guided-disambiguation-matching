@@ -84,9 +84,18 @@
     "data_decode_and_gt_and_diagnostics_and_io_excluded": true
   },
   "archived_matrices_missing": true,
-  "accept_replay_matrix_reference": false,
+  "accept_replay_matrix_reference": true,
   "updates": 0,
   "optimizer_created": false,
   "read_sealed": false,
-  "other_generator_baselines": false
+  "other_generator_baselines": false,
+  "locked_coarse_reference": {
+    "path": "artifacts/four_branch_localization_20261203/run/coarse_replay/pairs.jsonl",
+    "sha256": "be626334ccb03d598878a1124a51e666eb70181070ba61e6455e12813d03b1de",
+    "execution_commit": "898dea5d6bc1ae63f2270571169bbe580fe909f5",
+    "delivery_commit": "2b86156142f7ad2bc7414028cf464143842ddacc",
+    "description": "冻结5000步终点权重、本轮只读重放生成的粗矩阵；非历史原始矩阵",
+    "historical_matrix_elementwise_equivalence_unverifiable": true
+  },
+  "user_reference_acceptance": "User explicitly accepted readonly replay matrix reference and authorized952 evaluation; existing21 checks/coarse replay not repeated"
 }
