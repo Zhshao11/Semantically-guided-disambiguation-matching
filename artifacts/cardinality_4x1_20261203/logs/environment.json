@@ -1,0 +1,7 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "torch": "2.15.0",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "cuda_available": false,
+  "actual_device": "CPU for engineering checks; prepared training CUDA6/UUID unchanged and not used"
+}

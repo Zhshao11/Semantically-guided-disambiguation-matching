@@ -314,3 +314,13 @@ def test_paired_summary_keeps_pair_domain_and_success_denominators():
     assert result['final']['failure_to_success']==1 and result['final']['success_to_failure']==1
     new[0]['domain_fingerprint']='changed'
     with pytest.raises(ValueError):paired_summary(old,new)
+
+
+def test_additional4x4_summary_retains_fixed_slots_without_union_selector():
+    from scripts.summarize_cardinality_4x1 import additional_fixed_slots
+    new=[dict(sample_id=str(i),source_group_id='g'+str(i//2),domain_fingerprint=str(i),coarse_success=i<2,final_success=i<2) for i in range(4)]
+    old=copy.deepcopy(new)
+    for i,row in enumerate(old):row.update(coarse_success=[i==h for h in range(4)],final_success=[i==h for h in range(4)])
+    result=additional_fixed_slots(old,new)
+    assert len(result)==8 and [r['fixed_slot'] for r in result]==[1,2,3,4]*2
+    assert all(r['reference_success']==1 and r['new4x1_success']==2 for r in result)

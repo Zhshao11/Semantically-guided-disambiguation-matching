@@ -1,0 +1,44 @@
+{
+  "checkpoints": {
+    "structure": {
+      "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
+      "expected_sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+      "exists_locally": false,
+      "identity_matches_single_zero_sources": true
+    },
+    "context": {
+      "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+      "expected_sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+      "exists_locally": false,
+      "identity_matches_single_zero_sources": true
+    },
+    "legacy_refiner": {
+      "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+      "expected_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+      "exists_locally": false,
+      "identity_matches_single_zero_sources": true
+    },
+    "locator128_256": {
+      "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
+      "expected_sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf",
+      "exists_locally": true,
+      "identity_matches_single_zero_sources": true
+    },
+    "region": {
+      "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
+      "expected_sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+      "exists_locally": false,
+      "identity_matches_single_zero_sources": true
+    },
+    "teacher": {
+      "path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+      "exists_locally": true,
+      "real_state_hash_matches_single_zero": true
+    }
+  },
+  "not_substituted_with_random_weights": true,
+  "full_real_frozen_pipeline_rerun": false,
+  "synthetic_locator_contract_tests_only": true,
+  "real_teacher_zero_update_check": true,
+  "remote_lookup": "read-only; hnu proxy unavailable/EOF; i5 reachable but configured paths absent and bounded filename inventory did not recover weights; no SSH config edited"
+}
