@@ -1,0 +1,16 @@
+{
+  "pid": 778811,
+  "command": [
+    "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+    "-u",
+    "-m",
+    "scripts.train_four_branch_formal",
+    "--config",
+    "configs/four_branch_formal_20261203.json",
+    "--source-manifest",
+    "execution_source.json"
+  ],
+  "cwd": "/mnt/sda/zhushihao/four_branch_formal_20261203_975e9de",
+  "execution_commit": "975e9de449b2a24202ba8ff7da6a7d2a922acd8a",
+  "original_repository_unchanged": true
+}
