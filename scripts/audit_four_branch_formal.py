@@ -8,6 +8,8 @@ from pathlib import Path
 import numpy as np
 import torch
 
+from sdgm.affine_hypothesis_pool import stable_seed
+from sdgm.raw_tiles import sample_seed
 from sdgm.four_branch_formal_data import FullSampler
 from sdgm.four_branch_smoke_audit import object_digest
 
@@ -130,11 +132,18 @@ def main():
     cfg=read(run/'locked_config.json');train=rows(run/'training.jsonl');schedule=rows(run/'schedule.jsonl')
     manifests=read(run/'locked_manifests.json');coverage=read(run/'data_coverage.json')
     sampler=FullSampler(len(manifests['train']),2,cfg['training']['sampler_seed']);stream='0'*64
+    parent=read(Path(cfg['parent_data_config']))
     visits=[0]*len(manifests['train']);wins=np.zeros(4,dtype=int);positive_queries=np.zeros(4,dtype=int);group_positive={}
     previous_updates=0
     for i,(t,s) in enumerate(zip(train,schedule)):
         assert t['loops']==s['loops']==i+1 and t['actual_updates']==t['step_hooks']==t['scheduler_last_epoch']
         epoch,ids=sampler.next();assert ids==s['indices'] and epoch==s['epoch']
+        expected_ids=[manifests['train'][j]['sample_id'] for j in ids]
+        assert s['sample_ids']==expected_ids
+        assert s['families']==[manifests['train'][j]['family_id'] for j in ids]
+        assert s['transform_seeds']==[sample_seed(parent['seed'],'train_epoch',sid,epoch) for sid in expected_ids]
+        policy=cfg['candidate_policy']
+        assert s['candidate_methods']==['A' if stable_seed(policy['choice_seed'],sid,dict(namespace='generator_choice',**policy['context']))/2**64<policy['A_probability'] else 'R' for sid in expected_ids]
         for index in ids:visits[index]+=1
         d={k:v for k,v in s.items() if k!='stream_digest'}
         stream=hashlib.sha256((stream+json.dumps(d,sort_keys=True,separators=(',',':'))).encode()).hexdigest()
@@ -152,6 +161,12 @@ def main():
     assert len(train)==len(schedule)==p['loops'] and stream==completion['stream_digest']
     assert coverage['sample_counts']=={row['sample_id']:count for row,count in zip(manifests['train'],visits)}
     assert coverage['presentations']==sum(visits) and coverage['distinct_samples']==sum(x>0 for x in visits)
+    family_counts={row['family_id']:0 for row in manifests['train']}
+    for row,count in zip(manifests['train'],visits):family_counts[row['family_id']]+=count
+    assert family_counts==coverage['family_counts']
+    assert coverage['distinct_families']==sum(x>0 for x in family_counts.values())
+    assert coverage['unvisited_samples']==[row['sample_id'] for row,count in zip(manifests['train'],visits) if not count]
+    assert coverage['unvisited_families']==[family for family,count in family_counts.items() if not count]
     checkpoints={name:torch.load(run/name,map_location='cpu',weights_only=False) for name in ['initial.pt','endpoint_5000.pt','last.pt']}
     initial=checkpoints['initial.pt'];endpoint=checkpoints['endpoint_5000.pt'];last=checkpoints['last.pt']
     assert initial['progress']['actual_updates']==0 and initial['optimizer']['state']=={}
