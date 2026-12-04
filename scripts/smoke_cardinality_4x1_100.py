@@ -44,7 +44,7 @@ class CheckRuntime(PreparedRuntime):
 
 from scripts.smoke_four_branch_100 import (trainables,optimizer_for,rng_state,load_model,parameter_changes,module_groups,save_pack)
 from sdgm.four_branch_smoke_audit import SmokeProgress,audited_step,has_supervision,compare_states
-from sdgm.cardinality_smoke_audit import validate_smoke,assert_update_clock
+from sdgm.cardinality_smoke_audit import validate_smoke,assert_update_clock,parameter_group_changes
 
 
 def setup(cfg,output,source_manifest,access,calls):
@@ -341,11 +341,7 @@ def main():
         main_snapshot=checkpoint(state,optimizer,scheduler,progress,counts,cfg)
         monitor_rng=rng_state(device);monitor(state,100,output,calls);restore_rng(monitor_rng,device)
         changes=parameter_changes(wrapper,state['initial']);write(output/'parameter_changes.json',changes)
-        group_changes={}
-        for name,module in module_groups(wrapper).items():
-            prefix='sar_adapter.' if name=='sar_adapter' else 'generator.'+name
-            values=[v['l2'] for k,v in changes['parameters'].items() if k==prefix or k.startswith(prefix+'.')]
-            group_changes[name]=sum(v*v for v in values)**.5
+        group_changes=parameter_group_changes(changes,module_groups(wrapper))
         assert changes['queries_row_delta_l2'][0]>0
         main_rows=[json.loads(line) for line in (output/'main.jsonl').read_text().splitlines()]
         for name,delta in group_changes.items():

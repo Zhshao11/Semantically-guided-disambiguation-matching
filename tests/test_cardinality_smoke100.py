@@ -62,3 +62,10 @@ def test_loop_cap_counts_skips_and_tolerance_does_not_hide_errors():
     for _ in range(150):p.advance(True)
     assert p.state_dict()==dict(loops=150,actual_updates=0,natural_skips=150)
     with pytest.raises(AssertionError):compare_states(torch.tensor([1.]),torch.tensor([1.1]),1e-6,1e-4)
+
+
+def test_sar_group_prefix_counts_real_parameters_without_double_dot():
+    from sdgm.cardinality_smoke_audit import parameter_group_changes
+    changes=dict(parameters={'sar_adapter.0.weight':dict(l2=3.),'sar_adapter.2.weight':dict(l2=4.),'generator.queries':dict(l2=2.)})
+    assert parameter_group_changes(changes,['sar_adapter','queries'])==dict(sar_adapter=5.,queries=2.)
+    with pytest.raises(ValueError):parameter_group_changes(changes,['missing'])

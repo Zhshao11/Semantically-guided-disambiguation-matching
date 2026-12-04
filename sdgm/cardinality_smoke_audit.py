@@ -30,3 +30,13 @@ def assert_update_clock(optimizer,scheduler,progress,step_hooks):
         if step is not None:
             assert torch.isfinite(step) and 0<int(step)<=progress.actual_updates
     assert all(group['lr']==.001 for group in optimizer.param_groups)
+
+
+def parameter_group_changes(changes,names):
+    result={}
+    for name in names:
+        prefix='sar_adapter' if name=='sar_adapter' else 'generator.'+name
+        values=[v['l2'] for k,v in changes['parameters'].items() if k==prefix or k.startswith(prefix+'.')]
+        if not values:raise ValueError('No parameters matched audit group: '+name)
+        result[name]=sum(v*v for v in values)**.5
+    return result

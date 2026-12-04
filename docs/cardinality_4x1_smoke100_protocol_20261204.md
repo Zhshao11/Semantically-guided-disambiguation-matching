@@ -24,3 +24,16 @@ PYTHONPATH=. /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.ven
 ```
 
 正式5000次训练尚未授权启动。后续须重新加载锁定零步、创建全新优化器和正式日程，不能续用本轮冒烟状态。工程合格、8对优化响应、泛化性能三个结论不得互相替代。
+
+## 第100步后审计异常及定点续接
+
+7347927主链100步及两次监测已完成，随后SAR模块分组汇总因前缀额外拼接一个点而误计变化0，产生AssertionError；真实sar_adapter逐参数变化已保存且非零。主链更新、冻结和计数未受影响。原失败记录、100步状态和监测全部保留，不覆盖。
+
+修正仅涉及审计分组前缀，并新增有真实SAR键名的回归测试。独立完成入口只允许读取该特定失败状态：严格重载冻结权重，验证已保存100步与failure_state一致，读取既有零步/终点，不增加主链更新、不重复监测；仅执行此前未运行的2次50→52恢复回放，最后重新载入100步状态。原目录逐文件SHA运行前后必须一致。原异常计入other_failures=1，不能写成无异常运行。
+
+```sh
+PYTHONPATH=. /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python \
+  -u -m scripts.complete_cardinality_4x1_smoke_audit \
+  --original-run /mnt/sda/zhushihao/cardinality_4x1_smoke100_20261204_7347927/run \
+  --source-manifest execution_source.json
+```
