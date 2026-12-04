@@ -1,0 +1,20 @@
+{
+  "exit_code": 0,
+  "counters": {
+    "image_open_attempts": 0,
+    "image_decoder_attempts": 0,
+    "disk_weight_load_attempts": 0,
+    "optimizer_construction_attempts": 0,
+    "synthetic_memory_reloads": 1,
+    "synthetic_backward_calls": 18
+  },
+  "training": false,
+  "real_validation": false,
+  "real_test": false,
+  "timing": false,
+  "optimizer_updates": 0,
+  "synthetic_fixture_state": "fixed preset model parameters, never trained or stepped; memory-only save/reload",
+  "permitted_backward": "synthetic no-update losses only",
+  "base_rebuild": false,
+  "initialization_exposure_audit_repeated": false
+}

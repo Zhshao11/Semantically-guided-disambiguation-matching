@@ -214,3 +214,60 @@ def export_pair(directory,row,arrays,metadata):
     row=dict(row,arrays=str(directory/'candidates.npz'),arrays_sha256=binding['arrays_sha256'],
              metadata_sha256=sha256(directory/'metadata.json'))
     return row
+
+
+def checkpoint_correctness(trace, reference_affine, *, candidate_radius_px=2., registration_result=None):
+    """Offline synthetic/GT labels for GT-free checkpoints; never used to infer.
+
+    Promotion, identity recovery, refined-new correctness, endpoint correctness
+    and registration success are DISTINCT fields. Missing raw-correct options
+    cannot count as recovery of an existing correct nonwinner.
+    """
+    if not np.isfinite(candidate_radius_px) or candidate_radius_px <= 0:
+        raise ValueError('Positive finite diagnostic radius required')
+    a = np.asarray(reference_affine, np.float64)
+    if a.shape == (3, 3):
+        a = a[:2]
+    if a.shape != (2, 3) or not np.isfinite(a).all():
+        raise ValueError('Finite reference affine required only by offline diagnostics')
+    rows = []
+    for source in trace['records']:
+        truth = np.asarray(source['source_xy']) @ a[:, :2].T+a[:, 2]
+        raw_correct, active_correct = [], []
+        for c in source['candidates']:
+            def correct(xy, valid):
+                point = np.asarray(xy, np.float64)
+                return bool(valid and np.isfinite(point).all() and np.linalg.norm(point-truth) <= candidate_radius_px)
+            raw_correct.append(correct(c['raw_xy'], c['raw_valid']))
+            active_correct.append(correct(c['active_xy'], c['active_valid']))
+        before = source['stages']['before_correction']['option_slot']
+        after = source['stages']['after_correction']['option_slot']
+        chosen = source['model_selected_slot']
+        good_before = before is not None and active_correct[before]
+        promoted = after is not None and after != before
+        existing_recovery = bool(promoted and not good_before and raw_correct[after] and active_correct[after])
+        refined_new = bool(promoted and not good_before and not raw_correct[after] and active_correct[after])
+        final = source['final_correspondence']
+        endpoint_correct = None
+        if final['present']:
+            target = np.asarray(final['target_xy'], np.float64)
+            endpoint_correct = bool(final['eligible'] and np.isfinite(target).all() and np.linalg.norm(target-truth) <= candidate_radius_px)
+        rows.append(dict(source_id=source['source_id'], raw_correct_ids=[c['candidate_id'] for c, good in zip(source['candidates'], raw_correct) if good],
+            active_correct_ids=[c['candidate_id'] for c, good in zip(source['candidates'], active_correct) if good],
+            raw_pool_has_correct=any(raw_correct), active_pool_has_correct=any(active_correct),
+            nonwinner_becomes_winner=promoted, promoted_existing_correct_identity=existing_recovery,
+            promoted_newly_refined_correct_identity=refined_new,
+            feedback_cancels_correct_promotion=bool((existing_recovery or refined_new) and (chosen is None or not active_correct[chosen])),
+            selected_active_candidate_correct=bool(chosen is not None and active_correct[chosen]),
+            final_eligible_endpoint_correct=endpoint_correct,
+            recovered_identity_reaches_final=bool(existing_recovery and final['present'] and final['eligible'] and final['candidate_id'] == source['candidates'][after]['candidate_id'])))
+    rmse = None if registration_result is None else registration_result.get('registration_rmse')
+    registration_valid = bool(registration_result is not None and registration_result.get('evaluation_success') and rmse is not None and np.isfinite(rmse))
+    return dict(pair_id=trace['pair_id'], candidate_radius_px=candidate_radius_px, candidate_boundary='<=; independent of8/12training andstrict3/5registration',
+        final_endpoint_observed_sources=sum(r['final_eligible_endpoint_correct'] is not None for r in rows),
+        sources=rows, counts={key:sum(bool(r[key]) for r in rows) for key in ['raw_pool_has_correct','active_pool_has_correct',
+            'nonwinner_becomes_winner','promoted_existing_correct_identity','promoted_newly_refined_correct_identity',
+            'feedback_cancels_correct_promotion','selected_active_candidate_correct','final_eligible_endpoint_correct','recovered_identity_reaches_final']},
+        registration_observed=registration_result is not None,
+        registration_success_SR3=(bool(registration_valid and rmse < 3) if registration_result is not None else None),
+        registration_success_SR5=(bool(registration_valid and rmse < 5) if registration_result is not None else None))

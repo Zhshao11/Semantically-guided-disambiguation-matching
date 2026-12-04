@@ -1,0 +1,261 @@
+{
+  "scope": "synthetic no-update backward",
+  "controlled_readout_note": "B1/B2 new circuit fixture stubs score/null/feedback to isolate support; null grads there are expected. Existing un-stubbed shared scoring/backward and B3 zero-final/upstream checks also pass.",
+  "details": {
+    "B3_gradients": {
+      "native_five_loss_active8_12_backward": true,
+      "correction_gradients": {
+        "network.0.weight": 12.463181495666504,
+        "network.0.bias": 1.8051806688308716,
+        "network.2.weight": 1.553968906402588,
+        "network.2.bias": 0.2941206693649292
+      },
+      "frozen_locator_gradients_none": true,
+      "model_and_locator_unchanged": true,
+      "optimizer_updates": 0
+    },
+    "B1_gradients": {
+      "native_five_loss_backward": true,
+      "gradients": {
+        "queries": null,
+        "source_projection.weight": 0.18812303245067596,
+        "source_projection.bias": 0.5472790598869324,
+        "target_projection.weight": 0.4351828992366791,
+        "target_projection.bias": 0.2997595965862274,
+        "encoder.0.weight": 0.8489733338356018,
+        "encoder.0.bias": 0.3193913400173187,
+        "encoder.2.weight": 0.8633175492286682,
+        "encoder.2.bias": 1.0277299880981445,
+        "encoder.3.weight": 0.15264330804347992,
+        "encoder.3.bias": 0.13264459371566772,
+        "relations.0.left.weight": 0.014804717153310776,
+        "relations.0.left.bias": 0.0025855046696960926,
+        "relations.0.right.weight": 0.013883164152503014,
+        "relations.0.relative.weight": 0.0008656832505948842,
+        "relations.0.support_score.weight": 0.0007654919754713774,
+        "relations.0.support_score.bias": 0.0002488382160663605,
+        "relations.0.no_support.weight": 0.0021110419183969498,
+        "relations.0.no_support.bias": 0.00024883818696253,
+        "relations.0.message.weight": 0.0207075085490942,
+        "relations.0.message.bias": 0.006064880173653364,
+        "relations.0.update.0.weight": 0.19369597733020782,
+        "relations.0.update.0.bias": 0.028260577470064163,
+        "relations.0.update.2.weight": 0.10298267006874084,
+        "relations.0.update.2.bias": 0.13023030757904053,
+        "relations.0.norm.weight": 0.14487166702747345,
+        "relations.0.norm.bias": 0.12966637313365936,
+        "relations.1.left.weight": 4.873668670654297,
+        "relations.1.left.bias": 0.9150445461273193,
+        "relations.1.right.weight": 4.912069797515869,
+        "relations.1.relative.weight": 0.11787921190261841,
+        "relations.1.support_score.weight": 0.0004701837315224111,
+        "relations.1.support_score.bias": 0.11422410607337952,
+        "relations.1.no_support.weight": 0.00011037197691621259,
+        "relations.1.no_support.bias": 2.0352636056486517e-05,
+        "relations.1.message.weight": 0.0002917166566476226,
+        "relations.1.message.bias": 0.03660552576184273,
+        "relations.1.update.0.weight": 0.26640474796295166,
+        "relations.1.update.0.bias": 0.03735010698437691,
+        "relations.1.update.2.weight": 0.14745929837226868,
+        "relations.1.update.2.bias": 0.12833528220653534,
+        "relations.1.norm.weight": 0.1579188108444214,
+        "relations.1.norm.bias": 0.1338246613740921,
+        "key.weight": null,
+        "value.weight": null,
+        "branch_state.0.weight": null,
+        "branch_state.0.bias": null,
+        "score.0.weight": null,
+        "score.0.bias": null,
+        "score.2.weight": null,
+        "score.2.bias": null,
+        "reject.0.weight": null,
+        "reject.0.bias": null,
+        "reject.2.weight": null,
+        "reject.2.bias": null,
+        "feedback.0.weight": null,
+        "feedback.0.bias": null,
+        "feedback.2.weight": null,
+        "feedback.2.bias": null,
+        "feedback_reject.0.weight": null,
+        "feedback_reject.0.bias": null,
+        "feedback_reject.2.weight": null,
+        "feedback_reject.2.bias": null,
+        "auxiliary.weight": 1.0100929737091064,
+        "auxiliary.bias": 0.14890041947364807,
+        "auxiliary_reject.weight": 0.7937576174736023,
+        "auxiliary_reject.bias": 0.14890044927597046,
+        "correction.network.0.weight": 9.945757865905762,
+        "correction.network.0.bias": 0.9421235918998718,
+        "correction.network.2.weight": 4.911600112915039,
+        "correction.network.2.bias": 5.032585620880127
+      },
+      "all_finite": true,
+      "parameters_buffers_unchanged": true,
+      "optimizer_updates": 0
+    },
+    "B2_gradients": {
+      "native_five_loss_backward": true,
+      "gradients": {
+        "queries": null,
+        "source_projection.weight": 0.18304553627967834,
+        "source_projection.bias": 0.5275375843048096,
+        "target_projection.weight": 0.4272611737251282,
+        "target_projection.bias": 0.2804807424545288,
+        "encoder.0.weight": 0.8460017442703247,
+        "encoder.0.bias": 0.3157151937484741,
+        "encoder.2.weight": 0.8655297756195068,
+        "encoder.2.bias": 1.025977373123169,
+        "encoder.3.weight": 0.15302208065986633,
+        "encoder.3.bias": 0.1323205679655075,
+        "relations.0.left.weight": 0.014850247651338577,
+        "relations.0.left.bias": 0.002592769917100668,
+        "relations.0.right.weight": 0.013921873643994331,
+        "relations.0.relative.weight": 0.0008664833731018007,
+        "relations.0.support_score.weight": 0.000820424291305244,
+        "relations.0.support_score.bias": 0.0002826243289746344,
+        "relations.0.no_support.weight": 0.0022404228802770376,
+        "relations.0.no_support.bias": 0.0002826243289746344,
+        "relations.0.message.weight": 0.020738009363412857,
+        "relations.0.message.bias": 0.006079238839447498,
+        "relations.0.update.0.weight": 0.1935167908668518,
+        "relations.0.update.0.bias": 0.028171122074127197,
+        "relations.0.update.2.weight": 0.1030488908290863,
+        "relations.0.update.2.bias": 0.1299215406179428,
+        "relations.0.norm.weight": 0.14557252824306488,
+        "relations.0.norm.bias": 0.12935619056224823,
+        "relations.1.left.weight": 0.021265434101223946,
+        "relations.1.left.bias": 0.003596278140321374,
+        "relations.1.right.weight": 0.01927177421748638,
+        "relations.1.relative.weight": 0.001372282742522657,
+        "relations.1.support_score.weight": 0.0013885749503970146,
+        "relations.1.support_score.bias": 0.0004621681000571698,
+        "relations.1.no_support.weight": 0.002553641563281417,
+        "relations.1.no_support.bias": 0.0004621680127456784,
+        "relations.1.message.weight": 0.025717001408338547,
+        "relations.1.message.bias": 0.009996545501053333,
+        "relations.1.update.0.weight": 0.25816163420677185,
+        "relations.1.update.0.bias": 0.034849051386117935,
+        "relations.1.update.2.weight": 0.1519564986228943,
+        "relations.1.update.2.bias": 0.12684457004070282,
+        "relations.1.norm.weight": 0.1581890732049942,
+        "relations.1.norm.bias": 0.13246119022369385,
+        "key.weight": null,
+        "value.weight": null,
+        "branch_state.0.weight": null,
+        "branch_state.0.bias": null,
+        "score.0.weight": null,
+        "score.0.bias": null,
+        "score.2.weight": null,
+        "score.2.bias": null,
+        "reject.0.weight": null,
+        "reject.0.bias": null,
+        "reject.2.weight": null,
+        "reject.2.bias": null,
+        "feedback.0.weight": null,
+        "feedback.0.bias": null,
+        "feedback.2.weight": null,
+        "feedback.2.bias": null,
+        "feedback_reject.0.weight": null,
+        "feedback_reject.0.bias": null,
+        "feedback_reject.2.weight": null,
+        "feedback_reject.2.bias": null,
+        "auxiliary.weight": 1.0093035697937012,
+        "auxiliary.bias": 0.14738337695598602,
+        "auxiliary_reject.weight": 0.7860396504402161,
+        "auxiliary_reject.bias": 0.14738337695598602,
+        "correction.network.0.weight": 10.275545120239258,
+        "correction.network.0.bias": 0.9091911315917969,
+        "correction.network.2.weight": 2.96518611907959,
+        "correction.network.2.bias": 4.4061808586120605
+      },
+      "all_finite": true,
+      "parameters_buffers_unchanged": true,
+      "optimizer_updates": 0
+    }
+  },
+  "additional_passed_cases": [
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_real_native_loss_backward_no_updates_and_support_readout_gradients[candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_real_native_loss_backward_no_updates_and_support_readout_gradients[affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_active_zero_head_and_nonzero_test_state_gradients[candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_active_zero_head_and_nonzero_test_state_gradients[affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b3_distinct_queries_pixel_units_frozen_reuse_and_failure",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b3_active_coordinates_features_feedback_diagnostics_and_gradients",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_label_boundaries_and_ambiguity_apply_to_all_selection_losses[distances0-positive0-negative0-ambiguous0-True-False]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_label_boundaries_and_ambiguity_apply_to_all_selection_losses[distances1-positive1-negative1-ambiguous1-False-False]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_label_boundaries_and_ambiguity_apply_to_all_selection_losses[distances2-positive2-negative2-ambiguous2-True-True]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_loss_qualification_and_tolerance_mismatch_fail_closed",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_common_hook_regresses_executed_old_forward_loss_and_gradients[baseline_continue]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_common_hook_regresses_executed_old_forward_loss_and_gradients[candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_common_hook_regresses_executed_old_forward_loss_and_gradients[affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_all_invalid_still_uses_real_gt_distillation_sar_gradients_and_frozen_teacher",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_loss_backward_reaches_shared_scoring_and_new_head_without_state_change",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_frozen_digest_and_matrix_tampering_denied",
+      "status": "passed"
+    }
+  ],
+  "optimizer_constructed": false,
+  "optimizer_updates": 0,
+  "real_weight_gradient_check": false
+}

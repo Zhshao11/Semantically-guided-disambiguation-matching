@@ -1,0 +1,466 @@
+{
+  "module_method_adapter.numpy": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 16
+  },
+  "module_method_adapter.validate_b3_contract": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 20
+  },
+  "module_method_adapter.predicted_endpoint_export": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 38
+  },
+  "module_method_adapter.extract_for_common_fit": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 86
+  },
+  "module_method_adapter.ModuleMethodAdapter": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 137
+  },
+  "module_method_adapter.ModuleMethodAdapter.__init__": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 139
+  },
+  "module_method_adapter.ModuleMethodAdapter._forward_tensors": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 145
+  },
+  "module_method_adapter.ModuleMethodAdapter.predict_tensors": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 195
+  },
+  "module_method_adapter.ModuleMethodAdapter.training_loss": {
+    "file": "sdgm/module_method_adapter.py",
+    "line": 217
+  },
+  "relation_foundation.frozen_relation_inputs": {
+    "file": "sdgm/relation_foundation.py",
+    "line": 24
+  },
+  "relation_foundation.run_relation_matching": {
+    "file": "sdgm/relation_foundation.py",
+    "line": 50
+  },
+  "relation_foundation.prepared_four_way": {
+    "file": "sdgm/relation_foundation.py",
+    "line": 149
+  },
+  "matching_foundation.generate_candidates": {
+    "file": "sdgm/matching_foundation.py",
+    "line": 16
+  },
+  "matching_foundation.run_matching": {
+    "file": "sdgm/matching_foundation.py",
+    "line": 42
+  },
+  "local_refinement.frozen_pyramid": {
+    "file": "sdgm/local_refinement.py",
+    "line": 11
+  },
+  "local_refinement.sample_map": {
+    "file": "sdgm/local_refinement.py",
+    "line": 24
+  },
+  "local_refinement.offsets": {
+    "file": "sdgm/local_refinement.py",
+    "line": 33
+  },
+  "local_refinement.masked_probabilities": {
+    "file": "sdgm/local_refinement.py",
+    "line": 39
+  },
+  "local_refinement.LocalEvidenceRefiner": {
+    "file": "sdgm/local_refinement.py",
+    "line": 46
+  },
+  "local_refinement.LocalEvidenceRefiner.__init__": {
+    "file": "sdgm/local_refinement.py",
+    "line": 47
+  },
+  "local_refinement.LocalEvidenceRefiner.project": {
+    "file": "sdgm/local_refinement.py",
+    "line": 60
+  },
+  "local_refinement.LocalEvidenceRefiner.local_cost": {
+    "file": "sdgm/local_refinement.py",
+    "line": 64
+  },
+  "local_refinement.LocalEvidenceRefiner.forward": {
+    "file": "sdgm/local_refinement.py",
+    "line": 74
+  },
+  "local_refinement.shared_refinement_loss": {
+    "file": "sdgm/local_refinement.py",
+    "line": 90
+  },
+  "cardinality_ablation.prepare_inputs": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 13
+  },
+  "cardinality_ablation.top_one_inputs": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 36
+  },
+  "cardinality_ablation.geometry_knn": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 57
+  },
+  "cardinality_ablation.CardinalityAffine": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 95
+  },
+  "cardinality_ablation.CardinalityAffine.__init__": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 96
+  },
+  "cardinality_ablation.CardinalityAffine._prefit_adjustment": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 138
+  },
+  "cardinality_ablation.CardinalityAffine._feedback_geometry": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 144
+  },
+  "cardinality_ablation.CardinalityAffine.forward": {
+    "file": "sdgm/cardinality_ablation.py",
+    "line": 148
+  },
+  "four_branch_affine.geometry_knn": {
+    "file": "sdgm/four_branch_affine.py",
+    "line": 18
+  },
+  "four_branch_affine.SparseRelationLayer": {
+    "file": "sdgm/four_branch_affine.py",
+    "line": 56
+  },
+  "four_branch_affine.SparseRelationLayer.__init__": {
+    "file": "sdgm/four_branch_affine.py",
+    "line": 57
+  },
+  "four_branch_affine.SparseRelationLayer.forward": {
+    "file": "sdgm/four_branch_affine.py",
+    "line": 68
+  },
+  "four_branch_affine.FourBranchAffine": {
+    "file": "sdgm/four_branch_affine.py",
+    "line": 96
+  },
+  "four_branch_affine.FourBranchAffine.__init__": {
+    "file": "sdgm/four_branch_affine.py",
+    "line": 97
+  },
+  "four_branch_affine.FourBranchAffine.forward": {
+    "file": "sdgm/four_branch_affine.py",
+    "line": 137
+  },
+  "candidate_mechanisms.MechanismAffine": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 23
+  },
+  "candidate_mechanisms.MechanismAffine.__init__": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 24
+  },
+  "candidate_mechanisms.MechanismAffine.load_endpoint": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 45
+  },
+  "candidate_mechanisms.MechanismAffine.forward": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 58
+  },
+  "candidate_mechanisms.MechanismAffine._feedback_geometry": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 75
+  },
+  "candidate_mechanisms.MechanismAffine._prefit_adjustment": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 80
+  },
+  "candidate_mechanisms.review_candidates": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 108
+  },
+  "candidate_mechanisms.mechanism_forward": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 200
+  },
+  "candidate_mechanisms.mechanism_loss": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 219
+  },
+  "candidate_mechanisms.terminal_once": {
+    "file": "sdgm/candidate_mechanisms.py",
+    "line": 252
+  },
+  "candidate_support.BoundedScoreHead": {
+    "file": "sdgm/candidate_support.py",
+    "line": 16
+  },
+  "candidate_support.BoundedScoreHead.__init__": {
+    "file": "sdgm/candidate_support.py",
+    "line": 17
+  },
+  "candidate_support.BoundedScoreHead.forward": {
+    "file": "sdgm/candidate_support.py",
+    "line": 28
+  },
+  "candidate_support.joint_support": {
+    "file": "sdgm/candidate_support.py",
+    "line": 32
+  },
+  "candidate_support.source_triangles": {
+    "file": "sdgm/candidate_support.py",
+    "line": 69
+  },
+  "candidate_support.affine_support": {
+    "file": "sdgm/candidate_support.py",
+    "line": 156
+  },
+  "four_branch_geometry.project": {
+    "file": "sdgm/four_branch_geometry.py",
+    "line": 11
+  },
+  "four_branch_geometry.control_grid": {
+    "file": "sdgm/four_branch_geometry.py",
+    "line": 15
+  },
+  "four_branch_geometry.projection_rmse": {
+    "file": "sdgm/four_branch_geometry.py",
+    "line": 23
+  },
+  "four_branch_geometry.weighted_affine": {
+    "file": "sdgm/four_branch_geometry.py",
+    "line": 27
+  },
+  "cardinality_control.sha256": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 13
+  },
+  "cardinality_control.require_preparation_only": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 20
+  },
+  "cardinality_control.load_single_zero": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 25
+  },
+  "cardinality_control.generator_from_single_zero": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 36
+  },
+  "cardinality_control.original_four_inputs": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 49
+  },
+  "cardinality_control.native_grid_identity": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 56
+  },
+  "cardinality_control.refine_and_fit_single": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 69
+  },
+  "cardinality_control.initialization_pack": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 94
+  },
+  "cardinality_control.prepared_reference": {
+    "file": "sdgm/cardinality_control.py",
+    "line": 104
+  },
+  "four_branch_localization.refine_one_branch": {
+    "file": "sdgm/four_branch_localization.py",
+    "line": 16
+  },
+  "four_branch_localization.filter_and_fit": {
+    "file": "sdgm/four_branch_localization.py",
+    "line": 39
+  },
+  "four_branch_localization.localize_four": {
+    "file": "sdgm/four_branch_localization.py",
+    "line": 54
+  },
+  "multicandidate_geometry.probe_points": {
+    "file": "sdgm/multicandidate_geometry.py",
+    "line": 8
+  },
+  "multicandidate_geometry.affine_proposals": {
+    "file": "sdgm/multicandidate_geometry.py",
+    "line": 13
+  },
+  "multicandidate_geometry.proposal_support": {
+    "file": "sdgm/multicandidate_geometry.py",
+    "line": 37
+  },
+  "multicandidate_geometry.diverse_hypotheses": {
+    "file": "sdgm/multicandidate_geometry.py",
+    "line": 50
+  },
+  "multicandidate_geometry.choose_after_refinement": {
+    "file": "sdgm/multicandidate_geometry.py",
+    "line": 67
+  },
+  "multicandidate_geometry.robust_affine": {
+    "file": "sdgm/multicandidate_geometry.py",
+    "line": 105
+  },
+  "module_evaluation.Correspondences": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 23
+  },
+  "module_evaluation.Correspondences.validate": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 34
+  },
+  "module_evaluation.convert_scores": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 45
+  },
+  "module_evaluation.restore_correspondences": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 67
+  },
+  "module_evaluation.restore_transform": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 79
+  },
+  "module_evaluation.feature_centers": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 83
+  },
+  "module_evaluation.mask_at": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 88
+  },
+  "module_evaluation.estimate_common": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 99
+  },
+  "module_evaluation.evaluate_pair": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 148
+  },
+  "module_evaluation.complete_records": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 185
+  },
+  "module_evaluation.errors_of": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 201
+  },
+  "module_evaluation.bootstrap_values": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 215
+  },
+  "module_evaluation.summarize": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 226
+  },
+  "module_evaluation.paired_change": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 247
+  },
+  "module_evaluation.registered_summary": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 263
+  },
+  "module_evaluation.bind_pair_record": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 285
+  },
+  "module_evaluation.registered_paired_change": {
+    "file": "sdgm/module_evaluation.py",
+    "line": 299
+  },
+  "cardinality_ablation_loss.dynamic_set_values": {
+    "file": "sdgm/cardinality_ablation_loss.py",
+    "line": 10
+  },
+  "cardinality_ablation_loss.cardinality_loss": {
+    "file": "sdgm/cardinality_ablation_loss.py",
+    "line": 21
+  },
+  "four_branch_loss.detached_gt": {
+    "file": "sdgm/four_branch_loss.py",
+    "line": 14
+  },
+  "four_branch_loss.candidate_labels": {
+    "file": "sdgm/four_branch_loss.py",
+    "line": 26
+  },
+  "four_branch_loss.set_values": {
+    "file": "sdgm/four_branch_loss.py",
+    "line": 52
+  },
+  "four_branch_loss.semantic_distillation": {
+    "file": "sdgm/four_branch_loss.py",
+    "line": 63
+  },
+  "four_branch_loss.four_branch_loss": {
+    "file": "sdgm/four_branch_loss.py",
+    "line": 88
+  },
+  "candidate_mechanism_checkpoints._array": {
+    "file": "sdgm/candidate_mechanism_checkpoints.py",
+    "line": 13
+  },
+  "candidate_mechanism_checkpoints._value": {
+    "file": "sdgm/candidate_mechanism_checkpoints.py",
+    "line": 19
+  },
+  "candidate_mechanism_checkpoints._ranks": {
+    "file": "sdgm/candidate_mechanism_checkpoints.py",
+    "line": 33
+  },
+  "candidate_mechanism_checkpoints._stage": {
+    "file": "sdgm/candidate_mechanism_checkpoints.py",
+    "line": 38
+  },
+  "candidate_mechanism_checkpoints._tree_arrays": {
+    "file": "sdgm/candidate_mechanism_checkpoints.py",
+    "line": 48
+  },
+  "candidate_mechanism_checkpoints.mechanism_checkpoints": {
+    "file": "sdgm/candidate_mechanism_checkpoints.py",
+    "line": 58
+  },
+  "candidate_mechanism_checkpoints.export_checkpoints": {
+    "file": "sdgm/candidate_mechanism_checkpoints.py",
+    "line": 224
+  },
+  "candidate_mechanism_diagnostics.array_tree": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 13
+  },
+  "candidate_mechanism_diagnostics.rank": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 25
+  },
+  "candidate_mechanism_diagnostics.chosen_correct": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 30
+  },
+  "candidate_mechanism_diagnostics.grid_coverage": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 35
+  },
+  "candidate_mechanism_diagnostics.review_coverage_nodes": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 43
+  },
+  "candidate_mechanism_diagnostics.pair_diagnostics": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 74
+  },
+  "candidate_mechanism_diagnostics.export_pair": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 206
+  },
+  "candidate_mechanism_diagnostics.checkpoint_correctness": {
+    "file": "sdgm/candidate_mechanism_diagnostics.py",
+    "line": 219
+  }
+}

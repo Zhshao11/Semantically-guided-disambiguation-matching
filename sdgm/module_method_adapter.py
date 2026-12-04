@@ -84,7 +84,7 @@ def predicted_endpoint_export(method, output, raw, active, local, index, source_
 
 
 def extract_for_common_fit(method, output, raw, active, local, index, source_ids, candidate_ids,
-                           refiner, maps, source_support, target_support, foundation):
+                           refiner, maps, source_support, target_support, foundation, *, checkpoint_details=None):
     """Future tensor adapter: unchanged locator/selection, omit native final fit.
 
     This function is not called on real images in this delivery.
@@ -98,6 +98,8 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
     valid_coarse = bool(output['hard_valid'][index, 0])
     n = raw['source_xy'].shape[1]
     if not valid_coarse:
+        if checkpoint_details is not None:
+            checkpoint_details.update(native_selection_status='internal_hard_affine_invalid', locator_forward_calls=0)
         return predicted_endpoint_export(method, output, raw, active, local, index, source_ids, candidate_ids)
     with torch.no_grad():
         source = active['source_xy'][index:index+1]
@@ -119,6 +121,15 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
             target, eligibility, quality = localized['refined'], localized['valid'], localized['probability']
         selected = choose_after_refinement(source[0].cpu().numpy(), target[:, None], eligibility[:, None], quality[:, None],
             dict(matrices=[homogeneous(matrix.cpu().numpy())]), foundation['geometry'], foundation['refiner']['confidence_threshold'])
+        if checkpoint_details is not None:
+            checkpoint_details.update(native_selection_status=selected.get('reason', 'status_not_supplied'),
+                local_valid=eligibility.copy(), quality_pass=quality >= foundation['refiner']['confidence_threshold'],
+                native_accepted=selected['accepted'].copy(), locator_forward_calls=0 if method == 'B3' else None)
+            if method != 'B3':
+                checkpoint_details['query_centers'] = centers.detach().cpu().numpy().copy()
+                for stage in ['stage4_active', 'stage2_active']:
+                    if stage in localized:
+                        checkpoint_details[stage] = localized[stage].copy()
         return predicted_endpoint_export(method, output, raw, active, local, index, source_ids, candidate_ids,
                                          localized=localized, native_accepted=selected['accepted'])
 
@@ -182,15 +193,26 @@ class ModuleMethodAdapter:
                     source_support=source_support, target_support=target_support)
 
     def predict_tensors(self, optical_unit, sar_aug_unit, valid0, valid1, pair_ids,
-                        *, execution_config, action='module_val'):
+                        *, execution_config, action='module_val', checkpoint_sink=None, checkpoint_arrays=False):
         """Future authorized inference, gray[0,1] and support only; NO GT argument."""
         if action not in ['module_val', 'module_test', 'engineering_zero']:
             raise ValueError('Inference action must be registered')
         item = self._forward_tensors(optical_unit, sar_aug_unit, valid0, valid1, pair_ids,
                                      execution_config=execution_config, action=action, training=False)
-        return [extract_for_common_fit(self.method, item['output'], item['raw'], item['active'], item['local'], i,
-            item['ids']['source_ids'][i].tolist(), item['ids']['candidate_ids'][i].tolist(), self.locator, item['maps'],
-            item['source_support'], item['target_support'], self.foundation) for i in range(len(pair_ids))]
+        packets = []
+        for i in range(len(pair_ids)):
+            details = None if checkpoint_sink is None else {}
+            packet = extract_for_common_fit(self.method, item['output'], item['raw'], item['active'], item['local'], i,
+                item['ids']['source_ids'][i].tolist(), item['ids']['candidate_ids'][i].tolist(), self.locator, item['maps'],
+                item['source_support'], item['target_support'], self.foundation, checkpoint_details=details)
+            packets.append(packet)
+            if checkpoint_sink is not None:
+                from .candidate_mechanism_checkpoints import mechanism_checkpoints
+                checkpoint_sink.append(mechanism_checkpoints(self.method, item['output'], item['raw'], item['active'],
+                    item['local'], dict(sample_ids=pair_ids, source_ids=item['ids']['source_ids'].tolist(),
+                    candidate_ids=item['ids']['candidate_ids'].tolist()), i, packet=packet, postselection=details,
+                    enabled=True, export_arrays=checkpoint_arrays))
+        return packets
 
     def training_loss(self, optical_unit, sar_aug_unit, valid0, valid1, pair_ids, A_forward,
                       *, execution_config):

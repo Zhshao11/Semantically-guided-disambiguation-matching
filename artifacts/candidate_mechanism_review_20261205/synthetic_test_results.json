@@ -1,0 +1,570 @@
+{
+  "status": "passed",
+  "passed": 111,
+  "failed": 0,
+  "skipped": 0,
+  "command": "PYTHONPATH=. .venv/bin/python scripts/check_candidate_mechanism_review.py",
+  "scope": "synthetic CPU only; no optimizer; no dataset images or disk weights",
+  "device": "CPU",
+  "cases": [
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_nonwinner_evidence_reaches_mixed_correct_slots_and_changes_actual_scores[candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_nonwinner_evidence_reaches_mixed_correct_slots_and_changes_actual_scores[affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_trace_off_on_no_rng_state_changes_dense_export_off_and_gt_isolated[baseline_continue-B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_trace_off_on_no_rng_state_changes_dense_export_off_and_gt_isolated[candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_trace_off_on_no_rng_state_changes_dense_export_off_and_gt_isolated[affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_identity_survives_source_and_per_source_candidate_reordering",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_missing_correct_pool_and_newly_refined_correct_are_not_existing_recovery",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_B1_candidate_duplicates_one_source_vote_and_invalid_poison_no_effect",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_B2_duplicate_anchors_near_collinear_and_factor_participants",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[empty_sources-baseline_continue-B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[empty_sources-candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[empty_sources-affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[all_invalid-baseline_continue-B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[all_invalid-candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[all_invalid-affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[insufficient-baseline_continue-B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[insufficient-candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[insufficient-affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[all_reject-baseline_continue-B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[all_reject-candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[all_reject-affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[nonfinite_valid-baseline_continue-B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[nonfinite_valid-candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_boundary_inputs_explicit_behaviour[nonfinite_valid-affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_B3_actual_synthetic_feature_queries_nonwinners_evidence_rescores_and_reuses",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_real_native_loss_backward_no_updates_and_support_readout_gradients[candidate_joint_support-B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_real_native_loss_backward_no_updates_and_support_readout_gradients[affine_higher_order_support-B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_B0_previous_core_and_adapter_exact_output_rng_and_memory_save_reload",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_candidate_choice_and_registration_success_separate",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_actual_extraction_previous_version_and_optional_predict_sink_exact[B0-baseline_continue]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_actual_extraction_previous_version_and_optional_predict_sink_exact[B1-candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_actual_extraction_previous_version_and_optional_predict_sink_exact[B2-affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_final_candidate_identity_actual_endpoint_and_common_filter_inlier_trace",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_B3_trace_review_failure_reasons_active_coordinates_and_off_on[False]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_B3_trace_review_failure_reasons_active_coordinates_and_off_on[True]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanism_checkpoints",
+      "name": "test_B2_masked_nonfinite_candidates_do_not_change_scores_or_geometry",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_bypass_exact_rng_diagnostics_and_checkpoint[baseline_continue]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_bypass_exact_rng_diagnostics_and_checkpoint[candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_bypass_exact_rng_diagnostics_and_checkpoint[affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_bypass_exact_rng_diagnostics_and_checkpoint[refine_before_select]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_active_zero_head_and_nonzero_test_state_gradients[candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_active_zero_head_and_nonzero_test_state_gradients[affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_permutation_equivariance_and_all_invalid[baseline_continue]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_permutation_equivariance_and_all_invalid[candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_permutation_equivariance_and_all_invalid[affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b1_one_vote_per_neighbor_no_probability_gating_or_order_chain",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b2_affine_invariance_shuffled_candidate_ids_and_factor_accounting[linear0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b2_affine_invariance_shuffled_candidate_ids_and_factor_accounting[linear1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b2_affine_invariance_shuffled_candidate_ids_and_factor_accounting[linear2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b2_degenerate_and_coefficient_checks",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b3_distinct_queries_pixel_units_frozen_reuse_and_failure",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b3_outside_and_empty_safe_raw_preserved",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b3_active_coordinates_features_feedback_diagnostics_and_gradients",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b2_shared_anchor_conflicts_and_insufficient_masks",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b1_low_rank_candidate_receives_ungated_support",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_uneven_batch_masks_all_reject_and_loss_gt_boundary[baseline_continue]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_uneven_batch_masks_all_reject_and_loss_gt_boundary[candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_uneven_batch_masks_all_reject_and_loss_gt_boundary[affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_future_actions_fail_before_optimization_and_resume",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b3_nonzero_two_scale_offsets_are_original_pixels",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_b3_permutation_equivariance_including_refined_endpoints",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_recovery_requires_same_candidate_identity_already_correct",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_candidate_mechanisms",
+      "name": "test_disabled_offline_diagnostics_is_noop",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_raw_correct_failed_review_is_excluded_everywhere_and_new_refined_correct_is_positive",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_all_active_invalid_null_supervision_finite_recovery_and_no_terminal_call",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_label_boundaries_and_ambiguity_apply_to_all_selection_losses[distances0-positive0-negative0-ambiguous0-True-False]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_label_boundaries_and_ambiguity_apply_to_all_selection_losses[distances1-positive1-negative1-ambiguous1-False-False]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_label_boundaries_and_ambiguity_apply_to_all_selection_losses[distances2-positive2-negative2-ambiguous2-True-True]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_loss_qualification_and_tolerance_mismatch_fail_closed",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_failed_raw_correct_coverage_loss_and_newly_correct_are_separate_nodes",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_nonfinite_and_outside_refined_endpoint_becomes_ineligible",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_common_hook_regresses_executed_old_forward_loss_and_gradients[baseline_continue]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_common_hook_regresses_executed_old_forward_loss_and_gradients[candidate_joint_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_common_hook_regresses_executed_old_forward_loss_and_gradients[affine_higher_order_support]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_all_invalid_still_uses_real_gt_distillation_sar_gradients_and_frozen_teacher",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_active_loss_backward_reaches_shared_scoring_and_new_head_without_state_change",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_terminal_refuses_changed_active_endpoints_before_calling_backend",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_failed_raw_positive_does_not_override_active_ambiguity",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_preselection_diagnostic_choices_obey_same_active_eligibility[False]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_preselection_diagnostic_choices_obey_same_active_eligibility[True]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_b3_active_eligibility",
+      "name": "test_review_coverage_loss_cause_separates_failed_moved_and_mixed",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_role_whitelist_side_hashes_groups_and_unused_paths",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_frozen_digest_and_matrix_tampering_denied",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_parent8044_filter_tokens_microbatch_and_resume_no_duplicates",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_parent_online_local_rng_draw_order_and_no_public_rng_use",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix3]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_strict_boundaries_and_predicted_out_of_bounds_not_dropped[3.0-False-True]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_strict_boundaries_and_predicted_out_of_bounds_not_dropped[5.0-False-False]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_common_backend_locked_parameters_float32_rng_reset_and_minimum_inliers",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_failures_missing_no_probes_nonfinite_degenerate_keep_planned_denominator",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_common_filter_boundaries_support_finite_duplicates_no_topk",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_two_epoch_val_selection_tie_earlier_test_freeze_authorization_once",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_independent_recompute_unequal_groups_bootstrap_and_paired_samples",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_accumulation_presentation_budget_not_750_hard_target_and_resume_contract",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_all_real_permissions_fail_before_any_decoding_or_model_call",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_b3_active_export_coordinates_eligibility_identity_and_mismatch",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_public_adapter_regression_uses_actual_localized_endpoints_no_virtual_points[B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_public_adapter_regression_uses_actual_localized_endpoints_no_virtual_points[B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_public_adapter_regression_uses_actual_localized_endpoints_no_virtual_points[B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_reference_changes_only_evaluation_not_inference_geometry",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B2]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B3]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_common_rejects_nonfinite_rank_deficient_fitted_outputs",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_registered_main_table_blocks_native_seen_base_and_unpaired_budgets",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_saved_matrix_hash_is_consumed_without_redraw_and_index_cannot_be_replaced",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_module_v3_protocol",
+      "name": "test_initialization_admission_requires_every_inherited_dependency_and_shared_state",
+      "status": "passed"
+    }
+  ],
+  "real_image_adapter": "not_executed",
+  "real_efficacy": "not_evaluated",
+  "final_run": "synthetic_test_log.txt",
+  "initial_attempt": "initial_test_log.txt.gz (preserved fixture failures; corrected before final run)"
+}

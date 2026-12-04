@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "python_executable": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/.venv/bin/python",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "device": "CPU",
+  "execution_host": "local workspace; no SSH experiment run",
+  "GPU_used": false,
+  "CUDA_tested": false,
+  "benchmark_executed": false,
+  "resource_proxy": "not_measured",
+  "deterministic_limit": "same CPU environment bitwise checks only; no GPU/cross-platform guarantee"
+}
