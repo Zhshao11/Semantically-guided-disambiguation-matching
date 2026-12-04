@@ -1,0 +1,589 @@
+{
+  "zero_reference": {
+    "parent_formal_config": "configs/four_branch_formal_20261203.json",
+    "zero_initialization_path": "artifacts/cardinality_1x1_20261203/run/initial.pt",
+    "zero_initialization_sha256": "abc13cee17c5938033b2e65195552756770f3469287edc89601b8f63d353c2e3",
+    "retained_query_zero_based": 0,
+    "retained_preference": [
+      0.6,
+      0.1,
+      0.3
+    ],
+    "candidate_policy": "retain original entire frozen A/R K4 list in original order and with original masks; no top1 cut",
+    "candidate_count": 4,
+    "hypothesis_count": 1,
+    "independent_optimizer_and_training": true,
+    "trained_checkpoint_loaded": false,
+    "joint_ablation_only": false,
+    "fine_eval": "same mature64to128 locator and singleton old selector/backend; fixed endpoint only",
+    "reuse_existing_4x4_results": true,
+    "reference_single_config": "configs/cardinality_1x1_20261203.json",
+    "prepared_initialization_path": "artifacts/cardinality_4x1_20261203/initial.pt",
+    "controlled_difference": "K4 versus independent K1 at H1; query/preference/common state exactly identical to single-zero"
+  },
+  "trainable": [
+    {
+      "name": "generator.queries",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.source_projection.weight",
+      "shape": [
+        32,
+        128
+      ],
+      "numel": 4096
+    },
+    {
+      "name": "generator.source_projection.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32
+    },
+    {
+      "name": "generator.target_projection.weight",
+      "shape": [
+        32,
+        128
+      ],
+      "numel": 4096
+    },
+    {
+      "name": "generator.target_projection.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32
+    },
+    {
+      "name": "generator.semantic_projection.weight",
+      "shape": [
+        32,
+        384
+      ],
+      "numel": 12288
+    },
+    {
+      "name": "generator.semantic_projection.bias",
+      "shape": [
+        32
+      ],
+      "numel": 32
+    },
+    {
+      "name": "generator.encoder.0.weight",
+      "shape": [
+        128,
+        721
+      ],
+      "numel": 92288
+    },
+    {
+      "name": "generator.encoder.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.encoder.2.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.encoder.2.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.encoder.3.weight",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.encoder.3.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.left.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.0.left.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.right.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.0.relative.weight",
+      "shape": [
+        128,
+        4
+      ],
+      "numel": 512
+    },
+    {
+      "name": "generator.relations.0.support_score.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.support_score.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.relations.0.no_support.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.no_support.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.relations.0.message.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.0.message.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.update.0.weight",
+      "shape": [
+        128,
+        384
+      ],
+      "numel": 49152
+    },
+    {
+      "name": "generator.relations.0.update.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.update.2.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.0.update.2.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.norm.weight",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.0.norm.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.left.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.1.left.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.right.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.1.relative.weight",
+      "shape": [
+        128,
+        4
+      ],
+      "numel": 512
+    },
+    {
+      "name": "generator.relations.1.support_score.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.support_score.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.relations.1.no_support.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.no_support.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.relations.1.message.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.1.message.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.update.0.weight",
+      "shape": [
+        128,
+        384
+      ],
+      "numel": 49152
+    },
+    {
+      "name": "generator.relations.1.update.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.update.2.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.relations.1.update.2.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.norm.weight",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.relations.1.norm.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.key.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.value.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "generator.branch_state.0.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "numel": 32768
+    },
+    {
+      "name": "generator.branch_state.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.score.0.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "numel": 32768
+    },
+    {
+      "name": "generator.score.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.score.2.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.score.2.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.reject.0.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "numel": 32768
+    },
+    {
+      "name": "generator.reject.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.reject.2.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.reject.2.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.feedback.0.weight",
+      "shape": [
+        128,
+        260
+      ],
+      "numel": 33280
+    },
+    {
+      "name": "generator.feedback.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.feedback.2.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.feedback.2.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.feedback_reject.0.weight",
+      "shape": [
+        128,
+        260
+      ],
+      "numel": 33280
+    },
+    {
+      "name": "generator.feedback_reject.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.feedback_reject.2.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.feedback_reject.2.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.auxiliary.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.auxiliary.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "generator.auxiliary_reject.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "generator.auxiliary_reject.bias",
+      "shape": [
+        1
+      ],
+      "numel": 1
+    },
+    {
+      "name": "semantics.sar_adapter.0.weight",
+      "shape": [
+        128,
+        128,
+        1,
+        1
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "semantics.sar_adapter.0.bias",
+      "shape": [
+        128
+      ],
+      "numel": 128
+    },
+    {
+      "name": "semantics.sar_adapter.2.weight",
+      "shape": [
+        384,
+        128,
+        1,
+        1
+      ],
+      "numel": 49152
+    },
+    {
+      "name": "semantics.sar_adapter.2.bias",
+      "shape": [
+        384
+      ],
+      "numel": 384
+    }
+  ],
+  "all_shared_initial_values_equal_formal_zero": true,
+  "optimizer_empty": true,
+  "initial_digest": "016aac66bcca9104450767eb1b656868d582fb65a220d0446b83bb8457e9398e",
+  "frozen_hashes": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9"
+  }
+}

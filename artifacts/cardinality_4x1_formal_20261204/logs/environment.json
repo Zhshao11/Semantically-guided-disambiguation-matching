@@ -1,0 +1,12 @@
+{
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6",
+  "opencv": "5.0.0",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+  "device": "cuda:6",
+  "cuda_runtime": "12.8",
+  "scope": "read-only dependency inventory only; no model/image/optimizer access"
+}

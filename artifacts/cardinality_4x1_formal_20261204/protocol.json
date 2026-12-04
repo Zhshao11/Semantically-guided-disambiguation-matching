@@ -1,0 +1,221 @@
+{
+  "execution_commit": "822a791985982a5485a7bc85ee64724c58a346f6",
+  "configuration": {
+    "stage": "authorized_independent_K4_H1_formal5000_fixed_endpoint",
+    "training_authorized": true,
+    "generator_config": "configs/cardinality_4x1_generator.json",
+    "foundation_config": "configs/matching_foundation.json",
+    "parent_data_config": "configs/os_family_baseline.json",
+    "region_config": "configs/structure_region_routing.json",
+    "pipeline_config": "configs/deferred_refinement_review.json",
+    "family_root": "reports/os_family_baseline_20261126",
+    "checkpoints": {
+      "structure": {
+        "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
+        "sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
+      },
+      "context": {
+        "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+        "sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf"
+      },
+      "legacy_refiner": {
+        "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+        "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
+      },
+      "locator128_256": {
+        "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
+        "sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
+      },
+      "region": {
+        "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
+        "sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
+      }
+    },
+    "locator_mode": "projection256_only",
+    "candidate_policy": {
+      "A_probability": 0.5,
+      "choice_seed": 2026113002,
+      "context": {
+        "phase": "zero_update_integration",
+        "epoch": 1,
+        "optimizer_updates_before": 0
+      },
+      "basis": "existing shared A/R training input policy; generator unchanged"
+    },
+    "initialization_seed": 2026120304,
+    "execution": {
+      "device": "cuda:6",
+      "gpu_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+      "cpu_threads": 2,
+      "dtype": "float32",
+      "amp": false,
+      "allow_tf32": false,
+      "float32_matmul_precision": "highest",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "deterministic_algorithms": false,
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+    },
+    "sealed_policy": "Only frozen train and development manifests/images; validation images only during zero/5000 evaluations; never sealed test manifest/images or UBCv2",
+    "trusted_correspondence_mask": "unavailable; native support does not certify cross-modal visibility",
+    "output": "artifacts/cardinality_4x1_formal_20261204/run",
+    "authorization": "User authorizes one independent formal5000 actual-update K4/H1 run and paired952 development evaluation; fresh locked zero/new optimizer/formal schedule; stop after delivery",
+    "training": {
+      "target_actual_updates": 5000,
+      "max_loops": 7500,
+      "batch_size": 2,
+      "sampler_seed": 2026113003,
+      "optimizer": {
+        "name": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "gradient_clip": 1.0,
+        "scheduler": "constant",
+        "foreach": false,
+        "fused": false
+      },
+      "gradient_accumulation": 1,
+      "amp": false,
+      "checkpoint_every_updates": 500,
+      "last_checkpoint_every_loops": 100,
+      "frozen_hash_every_updates": 100,
+      "monitor_updates": [
+        0,
+        1000,
+        2500,
+        5000
+      ],
+      "formal_seed_count": 1,
+      "fresh_initialization": true,
+      "smoke_states_loaded": false
+    },
+    "data": {
+      "train_pairs": 7912,
+      "train_families": 1976,
+      "development_pairs": 952,
+      "development_families": 238,
+      "train_manifest_sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+      "development_manifest_sha256": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26",
+      "train_augmentation": "original OSFamilyDataset epoch-seeded affine; new shuffle each epoch; no replacement",
+      "development_augmentation": "original OSFamilyDataset training=False epoch0 evaluation_seed2026112602",
+      "coverage": "count every sample/family presentation and distinct coverage; enumerate unvisited"
+    },
+    "monitor": {
+      "selection_seed": 2026120303,
+      "families": 8,
+      "pairs_per_family": 1,
+      "epoch": 1,
+      "batch_size": 2,
+      "reference_samples": "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json"
+    },
+    "evaluation": {
+      "updates": [
+        0,
+        5000
+      ],
+      "development_full": true,
+      "batch_size": 2,
+      "success_rmse_px": 3.0,
+      "control_grid": [
+        17,
+        17
+      ],
+      "primary_reference": "independent1x1 same952 pairs and domain; paired additions/losses and238-group bootstrap",
+      "timing": "same generator plus mature64/128 and final fit; synchronized GPU timing per pair, record projection/shared feature cost, warmup and peak memory; no assumed equal-compute budget",
+      "no_final_selector": true,
+      "reference_single_pairs": "artifacts/cardinality_1x1_20261203/run/evaluation/development_5000.jsonl",
+      "additional4x4_reference": "fixed slots only; union never a single-output score",
+      "prepared_only": false
+    },
+    "resume": {
+      "only_this_run": true,
+      "restore_rng_sampler_optimizer_counts": true,
+      "extra_replay_updates": 0,
+      "artificial_probe_updates": 0,
+      "bitwise_claim": false
+    },
+    "ablation": {
+      "parent_formal_config": "configs/four_branch_formal_20261203.json",
+      "zero_initialization_path": "artifacts/cardinality_1x1_20261203/run/initial.pt",
+      "zero_initialization_sha256": "abc13cee17c5938033b2e65195552756770f3469287edc89601b8f63d353c2e3",
+      "retained_query_zero_based": 0,
+      "retained_preference": [
+        0.6,
+        0.1,
+        0.3
+      ],
+      "candidate_policy": "retain original entire frozen A/R K4 list in original order and with original masks; no top1 cut",
+      "candidate_count": 4,
+      "hypothesis_count": 1,
+      "independent_optimizer_and_training": true,
+      "trained_checkpoint_loaded": false,
+      "joint_ablation_only": false,
+      "fine_eval": "same mature64to128 locator and singleton old selector/backend; fixed endpoint only",
+      "reuse_existing_4x4_results": true,
+      "reference_single_config": "configs/cardinality_1x1_20261203.json",
+      "prepared_initialization_path": "artifacts/cardinality_4x1_20261203/initial.pt",
+      "controlled_difference": "K4 versus independent K1 at H1; query/preference/common state exactly identical to single-zero"
+    },
+    "development_evaluation_authorized": true
+  },
+  "source_checkpoint_sha256": {
+    "structure": {
+      "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
+      "sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc"
+    },
+    "context": {
+      "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+      "sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf"
+    },
+    "legacy_refiner": {
+      "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+      "sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68"
+    },
+    "locator128_256": {
+      "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
+      "sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf"
+    },
+    "region": {
+      "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
+      "sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3"
+    }
+  },
+  "prepared_initial_sha256": "a48bd245059163e0a46c6e4a0bdf06ba047a48032921cea5ace7671ed6610133",
+  "initial_and_endpoint_sha256": {
+    "initial.pt": "eb93d14dc2f973b650ada69884f26f8b447f6e6ea432d91c4efe08e1985f1a16",
+    "endpoint_5000.pt": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b",
+    "last.pt": "614e3dc8df7a6ae92968fe59eb160cc95f3f4de896258c0bb58d20968fd808dd"
+  },
+  "main_budget": {
+    "actual_updates": 5000,
+    "max_loops": 7500
+  },
+  "data_manifest_sha256": {
+    "train": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+    "development": "69dd9de3b62072ad0be7757048943f4f78469996fa91dd021dcd66d6ab592e26"
+  },
+  "primary_endpoint": "final_success_rate_4x1_minus1x1",
+  "success": "GT projection RMSE<=3 original pixels, same17x17 valid controls, invalid fails, fixed952 denominator",
+  "bootstrap": {
+    "seed": 2026112904,
+    "replicates": 2000,
+    "unit": "source_group_id",
+    "source_groups": 238,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "primary_endpoint": "final_success_rate_difference_4x1_minus1x1",
+    "one_model_seed": true
+  },
+  "cost_conditions": "same batch2, synchronized CUDA wall time, shared frozen encoding/A-R candidates; training optimizer remains resident; decode/GT/disk excluded; prior fixed train monitor fine warmup; different shared-GPU execution times",
+  "sealed_reads": 0,
+  "formal_optimizer_updates": 5000,
+  "extra_optimizer_updates": 0,
+  "stopped": true
+}

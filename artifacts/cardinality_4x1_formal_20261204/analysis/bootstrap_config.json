@@ -1,0 +1,12 @@
+{
+  "seed": 2026112904,
+  "replicates": 2000,
+  "unit": "source_group_id",
+  "source_groups": 238,
+  "percentiles": [
+    2.5,
+    97.5
+  ],
+  "primary_endpoint": "final_success_rate_difference_4x1_minus1x1",
+  "one_model_seed": true
+}

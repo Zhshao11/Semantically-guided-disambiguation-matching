@@ -1,0 +1,3056 @@
+{
+  "all_exact": true,
+  "tensors": [
+    {
+      "module": "structure",
+      "name": "source_feature_xy",
+      "shape": [
+        144,
+        2
+      ],
+      "dtype": "torch.int64",
+      "exact": true,
+      "source_digest": "ea4d8ab3a33f1cf50e5dc63f8249a327f98a04a8e7ee24ee50e2f0b13e90bead",
+      "loaded_digest": "ea4d8ab3a33f1cf50e5dc63f8249a327f98a04a8e7ee24ee50e2f0b13e90bead"
+    },
+    {
+      "module": "structure",
+      "name": "target_feature_xy",
+      "shape": [
+        1024,
+        2
+      ],
+      "dtype": "torch.int64",
+      "exact": true,
+      "source_digest": "0bb45f842bc502898658be184b3d931ca5a1cbfc5cc9130fc021b18c43349bef",
+      "loaded_digest": "0bb45f842bc502898658be184b3d931ca5a1cbfc5cc9130fc021b18c43349bef"
+    },
+    {
+      "module": "structure",
+      "name": "optical_adapter.0.weight",
+      "shape": [
+        16,
+        1,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e0fbfdfcbcc9ee99ade317ddd340b83543ab8f2f5f5fe436a3706ac54225f653",
+      "loaded_digest": "e0fbfdfcbcc9ee99ade317ddd340b83543ab8f2f5f5fe436a3706ac54225f653"
+    },
+    {
+      "module": "structure",
+      "name": "optical_adapter.1.weight",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "b63ef6d7855856a91152740f40c4f17c21dba5a2125fd0f86b7785a97eddb763",
+      "loaded_digest": "b63ef6d7855856a91152740f40c4f17c21dba5a2125fd0f86b7785a97eddb763"
+    },
+    {
+      "module": "structure",
+      "name": "optical_adapter.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "618563ea0cf44aac93089f9b04bda02cae4de551031eee00af7b107536fd7b8b",
+      "loaded_digest": "618563ea0cf44aac93089f9b04bda02cae4de551031eee00af7b107536fd7b8b"
+    },
+    {
+      "module": "structure",
+      "name": "sar_adapter.0.weight",
+      "shape": [
+        16,
+        1,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "788a58e6762b4032037b36b81f59e5477cc0da468139188e98f0c3cdcdfa64db",
+      "loaded_digest": "788a58e6762b4032037b36b81f59e5477cc0da468139188e98f0c3cdcdfa64db"
+    },
+    {
+      "module": "structure",
+      "name": "sar_adapter.1.weight",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c9c85f161a34cc6ba25aca4a27c03440b37ff88ef64f41b9b685dbfa1abbf05a",
+      "loaded_digest": "c9c85f161a34cc6ba25aca4a27c03440b37ff88ef64f41b9b685dbfa1abbf05a"
+    },
+    {
+      "module": "structure",
+      "name": "sar_adapter.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "597f1f2acf4d7f5c50c227b468bc76452744a01be35ccab672971be1722ba442",
+      "loaded_digest": "597f1f2acf4d7f5c50c227b468bc76452744a01be35ccab672971be1722ba442"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.1.weight",
+      "shape": [
+        32,
+        16,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a0f17e5c47eeb0639e9d6459e9e7c249e56be4faab496948e008369743ea9f18",
+      "loaded_digest": "a0f17e5c47eeb0639e9d6459e9e7c249e56be4faab496948e008369743ea9f18"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.2.weight",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "638b16b848314f25fa5448d8348e86ab64cd49abb53a56b52d7b7d9efb4cd3b8",
+      "loaded_digest": "638b16b848314f25fa5448d8348e86ab64cd49abb53a56b52d7b7d9efb4cd3b8"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.2.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d64b49a6dc3e865b0470b9f56ee6b28621781cc42e62cc82c32f2de3148e134d",
+      "loaded_digest": "d64b49a6dc3e865b0470b9f56ee6b28621781cc42e62cc82c32f2de3148e134d"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.4.layers.0.weight",
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ebc7e6c89d4fa176586d93fc99bc268b2c94dae12667f68ceb80207735ac94bc",
+      "loaded_digest": "ebc7e6c89d4fa176586d93fc99bc268b2c94dae12667f68ceb80207735ac94bc"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.4.layers.1.weight",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "4bd6781e0681015df3e2e88588e16243c6c88a482926b33eb4b05a4eddd61c22",
+      "loaded_digest": "4bd6781e0681015df3e2e88588e16243c6c88a482926b33eb4b05a4eddd61c22"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.4.layers.1.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3f843977d76ec288c999c15c6de36f1edb9c01829763e901cb337864a15d20a2",
+      "loaded_digest": "3f843977d76ec288c999c15c6de36f1edb9c01829763e901cb337864a15d20a2"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.4.layers.3.weight",
+      "shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3b8cf8f0ad6f9785d9538b4588f7b495e65530a65baae1db2fb1dd98c7c8a3dd",
+      "loaded_digest": "3b8cf8f0ad6f9785d9538b4588f7b495e65530a65baae1db2fb1dd98c7c8a3dd"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.4.layers.4.weight",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d27acb42c68b4693e955d666b70c7453901aaa560326486962b3851bdb1b0c42",
+      "loaded_digest": "d27acb42c68b4693e955d666b70c7453901aaa560326486962b3851bdb1b0c42"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.4.layers.4.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "bb961e04ab590f5f8bc82b6be36510156ff303bbb5fb0efad99ecfc84fec2428",
+      "loaded_digest": "bb961e04ab590f5f8bc82b6be36510156ff303bbb5fb0efad99ecfc84fec2428"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.6.weight",
+      "shape": [
+        64,
+        32,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "70a5c47e200e188b6ee9eaede2b94c5e047631e9418781649db674e1fd25f795",
+      "loaded_digest": "70a5c47e200e188b6ee9eaede2b94c5e047631e9418781649db674e1fd25f795"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.7.weight",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "322997c792a4bb5f44d90bec2a67df6d72f71d1acba29c7e9e0716bc9b93b521",
+      "loaded_digest": "322997c792a4bb5f44d90bec2a67df6d72f71d1acba29c7e9e0716bc9b93b521"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.7.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ec5eb3570fe55ffdc7c4ab57f28b93f9cada951fd71332902769f9966f1b22ef",
+      "loaded_digest": "ec5eb3570fe55ffdc7c4ab57f28b93f9cada951fd71332902769f9966f1b22ef"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.9.layers.0.weight",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f1c2082f4740a5bbcf29824c43b48359b5ee6ad37828a0d51e0b8374ba975a70",
+      "loaded_digest": "f1c2082f4740a5bbcf29824c43b48359b5ee6ad37828a0d51e0b8374ba975a70"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.9.layers.1.weight",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3885c78ce79afdf723437561ef9690f8d4d9d8852563a712375c3ffc66d7b214",
+      "loaded_digest": "3885c78ce79afdf723437561ef9690f8d4d9d8852563a712375c3ffc66d7b214"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.9.layers.1.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1b6c00eea80b8b46ae38ae456b59231a6e8e68fa606c160720b4e985cfaeb5a9",
+      "loaded_digest": "1b6c00eea80b8b46ae38ae456b59231a6e8e68fa606c160720b4e985cfaeb5a9"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.9.layers.3.weight",
+      "shape": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7cc97ba8fd8de7c2550e50ff78a8e37485938ff2c50060cdc31e5e07b428c7fd",
+      "loaded_digest": "7cc97ba8fd8de7c2550e50ff78a8e37485938ff2c50060cdc31e5e07b428c7fd"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.9.layers.4.weight",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "269919188cdc30be5441fade3392848f7992179f73e0210852e79af6440d3027",
+      "loaded_digest": "269919188cdc30be5441fade3392848f7992179f73e0210852e79af6440d3027"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.9.layers.4.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3b3e4340f532e7efd04e6917a1a01db8efb01da0ca6ff128dc164c5c5f4d14ee",
+      "loaded_digest": "3b3e4340f532e7efd04e6917a1a01db8efb01da0ca6ff128dc164c5c5f4d14ee"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.11.weight",
+      "shape": [
+        128,
+        64,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "fa937bc57ebbd9537155891e11ca1e5ded949addfceb54b2b265d125952ae73a",
+      "loaded_digest": "fa937bc57ebbd9537155891e11ca1e5ded949addfceb54b2b265d125952ae73a"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.12.weight",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6002f6e46418c4351bff4c4dbe3de9bee8b73f12f145f43d5902a8dad109a027",
+      "loaded_digest": "6002f6e46418c4351bff4c4dbe3de9bee8b73f12f145f43d5902a8dad109a027"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.12.bias",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "0fe855b263da62019f88caf083d48cbe36780d38263cd8c9c52bd3bdaa7b7895",
+      "loaded_digest": "0fe855b263da62019f88caf083d48cbe36780d38263cd8c9c52bd3bdaa7b7895"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.14.layers.0.weight",
+      "shape": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "747899bb54cb58ba043d10b37ca3fd1fa3ddcf7c0a15a54c3a2033a36d8c3951",
+      "loaded_digest": "747899bb54cb58ba043d10b37ca3fd1fa3ddcf7c0a15a54c3a2033a36d8c3951"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.14.layers.1.weight",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "dd37b5a31523f2dcc9d0df9d835fdea6f7ca2f79f36ed30fc32c08557c6504ea",
+      "loaded_digest": "dd37b5a31523f2dcc9d0df9d835fdea6f7ca2f79f36ed30fc32c08557c6504ea"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.14.layers.1.bias",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "88f6047a8b7321795adc9e4ce86d0a0b5bb95fdac395d1f35c7b3ddae7c9fb9e",
+      "loaded_digest": "88f6047a8b7321795adc9e4ce86d0a0b5bb95fdac395d1f35c7b3ddae7c9fb9e"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.14.layers.3.weight",
+      "shape": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3d515376029fd51ef57329b91e0a7b4e1035602d0ebbac86f4df7fb4662fee5a",
+      "loaded_digest": "3d515376029fd51ef57329b91e0a7b4e1035602d0ebbac86f4df7fb4662fee5a"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.14.layers.4.weight",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "87abb14ff4a40bfd018dd6f93c9b7d6f33d5579dfbb99614cbd8b250608f7906",
+      "loaded_digest": "87abb14ff4a40bfd018dd6f93c9b7d6f33d5579dfbb99614cbd8b250608f7906"
+    },
+    {
+      "module": "structure",
+      "name": "encoder.14.layers.4.bias",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "aa5d371032c77b61252f083381f33f9f5766b80096481757e17bdf8cea119ba0",
+      "loaded_digest": "aa5d371032c77b61252f083381f33f9f5766b80096481757e17bdf8cea119ba0"
+    },
+    {
+      "module": "context",
+      "name": "optical_head.0.weight",
+      "shape": [
+        256,
+        640
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f842ab9d189b3d61ca761b744ec96f0116e0f46e76d60d237769f6148e587253",
+      "loaded_digest": "f842ab9d189b3d61ca761b744ec96f0116e0f46e76d60d237769f6148e587253"
+    },
+    {
+      "module": "context",
+      "name": "optical_head.0.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "33df8c7105cdc911b3605e34e5ad2412f1c73ec6b7b670fce6a75776801063d7",
+      "loaded_digest": "33df8c7105cdc911b3605e34e5ad2412f1c73ec6b7b670fce6a75776801063d7"
+    },
+    {
+      "module": "context",
+      "name": "optical_head.2.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "84176518141cc1ade2309f9dc42ef90964708b46233e755b05f6ff3242f74962",
+      "loaded_digest": "84176518141cc1ade2309f9dc42ef90964708b46233e755b05f6ff3242f74962"
+    },
+    {
+      "module": "context",
+      "name": "optical_head.2.bias",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1380374165d80f4b4adebaf7b1e02b1836be21860980f0105cb6a2379c418142",
+      "loaded_digest": "1380374165d80f4b4adebaf7b1e02b1836be21860980f0105cb6a2379c418142"
+    },
+    {
+      "module": "context",
+      "name": "sar_head.0.weight",
+      "shape": [
+        256,
+        640
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6bf35417a097d6ade52dae3430055db2a38092e941ef32b1a3643a04536b192b",
+      "loaded_digest": "6bf35417a097d6ade52dae3430055db2a38092e941ef32b1a3643a04536b192b"
+    },
+    {
+      "module": "context",
+      "name": "sar_head.0.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a79027957a5c5d17766f9c7622d0ee3497e64d734da0503a860a15d225aaeda2",
+      "loaded_digest": "a79027957a5c5d17766f9c7622d0ee3497e64d734da0503a860a15d225aaeda2"
+    },
+    {
+      "module": "context",
+      "name": "sar_head.2.weight",
+      "shape": [
+        128,
+        256
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d4a5ec9d9d6ff26f66e0884f7d2f28dfe03e2732358a92c07514c24eada68262",
+      "loaded_digest": "d4a5ec9d9d6ff26f66e0884f7d2f28dfe03e2732358a92c07514c24eada68262"
+    },
+    {
+      "module": "context",
+      "name": "sar_head.2.bias",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f74c806d6944adca640240d0f66ebc408765e0ff012fa58c1f0a5b641d8028f2",
+      "loaded_digest": "f74c806d6944adca640240d0f66ebc408765e0ff012fa58c1f0a5b641d8028f2"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection128.optical.weight",
+      "shape": [
+        32,
+        32,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9411c0cf01729aaf782aac1766df5d61cd20a2cd09832cacfe894c06f8555eb0",
+      "loaded_digest": "9411c0cf01729aaf782aac1766df5d61cd20a2cd09832cacfe894c06f8555eb0"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection128.optical.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1a9551644cbab9c3c7b9487a76741776f3f52fd34b10a50398cb5d8d08aefeb8",
+      "loaded_digest": "1a9551644cbab9c3c7b9487a76741776f3f52fd34b10a50398cb5d8d08aefeb8"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection128.sar.weight",
+      "shape": [
+        32,
+        32,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "efa567d8bcf1b0e751e69b5b61d0154df2c38c6568d4a0ed05eafd20a8cf5c38",
+      "loaded_digest": "efa567d8bcf1b0e751e69b5b61d0154df2c38c6568d4a0ed05eafd20a8cf5c38"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection128.sar.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d7de07e8aac629a173185f0908703938eb8e789ebd7d0a20a9e8c63726dd691f",
+      "loaded_digest": "d7de07e8aac629a173185f0908703938eb8e789ebd7d0a20a9e8c63726dd691f"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection256.optical.weight",
+      "shape": [
+        32,
+        16,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c3167711eb38fd68141d4407a3fc26b96f61c536cd2466809e130a8cf1f6d937",
+      "loaded_digest": "c3167711eb38fd68141d4407a3fc26b96f61c536cd2466809e130a8cf1f6d937"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection256.optical.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ef6089a2e26151d7c85640ed1ee29cee8c54a63a04557120605e96b620f8bbae",
+      "loaded_digest": "ef6089a2e26151d7c85640ed1ee29cee8c54a63a04557120605e96b620f8bbae"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection256.sar.weight",
+      "shape": [
+        32,
+        16,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9fd33853f78d24462b670d3b60affa86a8aa5373eb62afe1a433e49cc1a2371b",
+      "loaded_digest": "9fd33853f78d24462b670d3b60affa86a8aa5373eb62afe1a433e49cc1a2371b"
+    },
+    {
+      "module": "locator128_256",
+      "name": "projection256.sar.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a15af7ba65c4a92aff0f1dfe6f6917e3075b8c24d443e61cf839e99607cead97",
+      "loaded_digest": "a15af7ba65c4a92aff0f1dfe6f6917e3075b8c24d443e61cf839e99607cead97"
+    },
+    {
+      "module": "locator128_256",
+      "name": "residual.0.weight",
+      "shape": [
+        64,
+        81
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e64763e0c5a7c261e1e3159040cc3456a3e96c656debf7a169b1a51e099810f2",
+      "loaded_digest": "e64763e0c5a7c261e1e3159040cc3456a3e96c656debf7a169b1a51e099810f2"
+    },
+    {
+      "module": "locator128_256",
+      "name": "residual.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6f0ffc295be1ed5b43ffe3bc8775707632e31535ea36825e468961f00456a955",
+      "loaded_digest": "6f0ffc295be1ed5b43ffe3bc8775707632e31535ea36825e468961f00456a955"
+    },
+    {
+      "module": "locator128_256",
+      "name": "residual.2.weight",
+      "shape": [
+        2,
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "2817f6f40a88461bbdf35907dfe62242e4a43af11cfe73287acb76b52ea69066",
+      "loaded_digest": "2817f6f40a88461bbdf35907dfe62242e4a43af11cfe73287acb76b52ea69066"
+    },
+    {
+      "module": "locator128_256",
+      "name": "residual.2.bias",
+      "shape": [
+        2
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "381707e82e5907020af6711928659c5584d993dd34e86c924b3b9607989aec22",
+      "loaded_digest": "381707e82e5907020af6711928659c5584d993dd34e86c924b3b9607989aec22"
+    },
+    {
+      "module": "locator128_256",
+      "name": "quality.0.weight",
+      "shape": [
+        64,
+        166
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "50866c121cfd9f504cc19efe92cf2ab9b14ace448d395514c4c76aaa5f945934",
+      "loaded_digest": "50866c121cfd9f504cc19efe92cf2ab9b14ace448d395514c4c76aaa5f945934"
+    },
+    {
+      "module": "locator128_256",
+      "name": "quality.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "536ff9fd7e5b8b438d0c597a7b93ff215c0418b370c943c11cb228158a252c71",
+      "loaded_digest": "536ff9fd7e5b8b438d0c597a7b93ff215c0418b370c943c11cb228158a252c71"
+    },
+    {
+      "module": "locator128_256",
+      "name": "quality.2.weight",
+      "shape": [
+        1,
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "b99ab5551edeb6526a4100539cdcac54d18daa24efa3fa63c4623ed8105078d2",
+      "loaded_digest": "b99ab5551edeb6526a4100539cdcac54d18daa24efa3fa63c4623ed8105078d2"
+    },
+    {
+      "module": "locator128_256",
+      "name": "quality.2.bias",
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9d49a7ce851ca0a8bcf7f87c394f0c309e0054e93050e7f5b5f79cfbca2eb6af",
+      "loaded_digest": "9d49a7ce851ca0a8bcf7f87c394f0c309e0054e93050e7f5b5f79cfbca2eb6af"
+    },
+    {
+      "module": "region_generator",
+      "name": "raw_strength",
+      "shape": [],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "8427ab3fd1a86985b963e620ab05b1e0f2e02b23b5b8efe52e118a5fe8f3f130",
+      "loaded_digest": "8427ab3fd1a86985b963e620ab05b1e0f2e02b23b5b8efe52e118a5fe8f3f130"
+    },
+    {
+      "module": "region_generator",
+      "name": "alpha_max",
+      "shape": [],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5514b7b3b59d9871b78f708350fe2aa6f43f9bc2f1f79ebd0a65644c9d5ea18a",
+      "loaded_digest": "5514b7b3b59d9871b78f708350fe2aa6f43f9bc2f1f79ebd0a65644c9d5ea18a"
+    },
+    {
+      "module": "region_generator",
+      "name": "optical.phi.weight",
+      "shape": [
+        64,
+        128,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9f02d3df311539c9990547869cc86bc9295fd00c15ff363318b7ac6799a7404e",
+      "loaded_digest": "9f02d3df311539c9990547869cc86bc9295fd00c15ff363318b7ac6799a7404e"
+    },
+    {
+      "module": "region_generator",
+      "name": "optical.phi.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ca00360f59a1ed47d8737e83066a897290ea80115d0f3ac96569161b378b64f5",
+      "loaded_digest": "ca00360f59a1ed47d8737e83066a897290ea80115d0f3ac96569161b378b64f5"
+    },
+    {
+      "module": "region_generator",
+      "name": "optical.assignment.weight",
+      "shape": [
+        64,
+        128,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3c68e7f6d90803cc75a624bda46ae4e0e9bf1416af6a3b3fd5771b9a9e19e64a",
+      "loaded_digest": "3c68e7f6d90803cc75a624bda46ae4e0e9bf1416af6a3b3fd5771b9a9e19e64a"
+    },
+    {
+      "module": "region_generator",
+      "name": "optical.assignment.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "8721f162fd8563ee7032ae76b4e429c293fa534cffe1df8d7f68dd69fb26b4c8",
+      "loaded_digest": "8721f162fd8563ee7032ae76b4e429c293fa534cffe1df8d7f68dd69fb26b4c8"
+    },
+    {
+      "module": "region_generator",
+      "name": "sar.phi.weight",
+      "shape": [
+        64,
+        128,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "657cb08a2f220b8d6fa8de1dd91ce9ab32a96cf61d1c78a6537b85d4ce30d0cf",
+      "loaded_digest": "657cb08a2f220b8d6fa8de1dd91ce9ab32a96cf61d1c78a6537b85d4ce30d0cf"
+    },
+    {
+      "module": "region_generator",
+      "name": "sar.phi.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f205ddadfff259ae6ceeab221a808982429090e99bcfc917759f4d7327f6458f",
+      "loaded_digest": "f205ddadfff259ae6ceeab221a808982429090e99bcfc917759f4d7327f6458f"
+    },
+    {
+      "module": "region_generator",
+      "name": "sar.assignment.weight",
+      "shape": [
+        64,
+        128,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5350f72b979cf738e2a9a4f69fee82629441f7d950a8ec254b19a0265affb3d6",
+      "loaded_digest": "5350f72b979cf738e2a9a4f69fee82629441f7d950a8ec254b19a0265affb3d6"
+    },
+    {
+      "module": "region_generator",
+      "name": "sar.assignment.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "afab089c7fc9b7405637f5d75e2a932497f716dc985d76fa4baba6de8e707589",
+      "loaded_digest": "afab089c7fc9b7405637f5d75e2a932497f716dc985d76fa4baba6de8e707589"
+    },
+    {
+      "module": "region_generator",
+      "name": "compatibility_o.weight",
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "93eee6f61bbe19d4970633b2259781dc0a9adb769784b0bc616d299df2ac56c0",
+      "loaded_digest": "93eee6f61bbe19d4970633b2259781dc0a9adb769784b0bc616d299df2ac56c0"
+    },
+    {
+      "module": "region_generator",
+      "name": "compatibility_s.weight",
+      "shape": [
+        64,
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "4a4c94b6bf377d5a7cdede6d47c920f7ea1fe386dff4829f047d317a01f1a037",
+      "loaded_digest": "4a4c94b6bf377d5a7cdede6d47c920f7ea1fe386dff4829f047d317a01f1a037"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.cls_token",
+      "shape": [
+        1,
+        1,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c50e95ee0a99d3b825b6d67bffe1753dc796d855b2c599c016579a58458701dc",
+      "loaded_digest": "c50e95ee0a99d3b825b6d67bffe1753dc796d855b2c599c016579a58458701dc"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.pos_embed",
+      "shape": [
+        1,
+        1370,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "37465a6de4a15025a2cae1115032bb120e55c0511b67a9803ef5221fa62a86df",
+      "loaded_digest": "37465a6de4a15025a2cae1115032bb120e55c0511b67a9803ef5221fa62a86df"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.mask_token",
+      "shape": [
+        1,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d69ec325a0e6d5f523ade45afce1a102739a7d9aac5eff0e1a9491e13d19506f",
+      "loaded_digest": "d69ec325a0e6d5f523ade45afce1a102739a7d9aac5eff0e1a9491e13d19506f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.patch_embed.proj.weight",
+      "shape": [
+        384,
+        3,
+        14,
+        14
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5ba9f2d598a01e9107be0c3db2214ec6b34d266c1376e63ee79f32594b8bd482",
+      "loaded_digest": "5ba9f2d598a01e9107be0c3db2214ec6b34d266c1376e63ee79f32594b8bd482"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.patch_embed.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "254819529e5c604232866e410e3b0df2ab4a79d8887edd15f4747b970947448b",
+      "loaded_digest": "254819529e5c604232866e410e3b0df2ab4a79d8887edd15f4747b970947448b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "20e1ba7b2e0508600a0657b66dc7be474b2692320d3cd0303c84a8fdc638d5ba",
+      "loaded_digest": "20e1ba7b2e0508600a0657b66dc7be474b2692320d3cd0303c84a8fdc638d5ba"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e5890305fe8947c8432cdaadda46e37c73b04984834957ec3d786059673c84ad",
+      "loaded_digest": "e5890305fe8947c8432cdaadda46e37c73b04984834957ec3d786059673c84ad"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "59caf87c2c29b8fa625b5fc9988e7af76c83aede9cac8cfe997a65624bddc3c0",
+      "loaded_digest": "59caf87c2c29b8fa625b5fc9988e7af76c83aede9cac8cfe997a65624bddc3c0"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7c00fb27623a377e64daf982e1f6f207dfd18d70cec26a7be61684d4af411075",
+      "loaded_digest": "7c00fb27623a377e64daf982e1f6f207dfd18d70cec26a7be61684d4af411075"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "11f40a72ccd179341e979c502cda8d0b150ec287426ec5aa842d75f0b4a6ff07",
+      "loaded_digest": "11f40a72ccd179341e979c502cda8d0b150ec287426ec5aa842d75f0b4a6ff07"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "15b58dedc5fd16e8f171c67e6701de21762349d44cbbbbdeef89c4ad63827cb7",
+      "loaded_digest": "15b58dedc5fd16e8f171c67e6701de21762349d44cbbbbdeef89c4ad63827cb7"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "250ab47d8af7c78d5205ed9b0fe40798c9be99a7ae703b8d1103d5610ae6ca6d",
+      "loaded_digest": "250ab47d8af7c78d5205ed9b0fe40798c9be99a7ae703b8d1103d5610ae6ca6d"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "aefcc4fc8d5e60ce8a6e02357f0992f826aef2b4c9b5a94698c525133a75ee27",
+      "loaded_digest": "aefcc4fc8d5e60ce8a6e02357f0992f826aef2b4c9b5a94698c525133a75ee27"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "702c0c392beb8895fc6280b8ec8703c79ebccf76837cc66808747ab52cf22bda",
+      "loaded_digest": "702c0c392beb8895fc6280b8ec8703c79ebccf76837cc66808747ab52cf22bda"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6706659c81e9d323586a27c0cb4171042a2b0e0f934f0b9b310711fbec08f3ed",
+      "loaded_digest": "6706659c81e9d323586a27c0cb4171042a2b0e0f934f0b9b310711fbec08f3ed"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "0fdf405f953af0599b79f8f64b8a25168b36af1cddfe437434ff254e4dac91f0",
+      "loaded_digest": "0fdf405f953af0599b79f8f64b8a25168b36af1cddfe437434ff254e4dac91f0"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e505240fa7fd7340d495e7ccb302d47d1a25f7c53c454ba96ca3963739e9e791",
+      "loaded_digest": "e505240fa7fd7340d495e7ccb302d47d1a25f7c53c454ba96ca3963739e9e791"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3cac14fdce55844fa74d1294af9f134a04481bf29d7577f0b1526c6cf3368e2c",
+      "loaded_digest": "3cac14fdce55844fa74d1294af9f134a04481bf29d7577f0b1526c6cf3368e2c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.0.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7072b705496abe3ba9ee1071dd1b07e7e64eb9cd45c550604ece54dc04a6fa4f",
+      "loaded_digest": "7072b705496abe3ba9ee1071dd1b07e7e64eb9cd45c550604ece54dc04a6fa4f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "4a090f8ca8b52abe3d16bf255b697e0192870ecccabf7e8481f8a43cfa192397",
+      "loaded_digest": "4a090f8ca8b52abe3d16bf255b697e0192870ecccabf7e8481f8a43cfa192397"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7f5ddabcaf5044e9665bef6c20ad92a13a6875aca4a7ec8e49e455aa800d839b",
+      "loaded_digest": "7f5ddabcaf5044e9665bef6c20ad92a13a6875aca4a7ec8e49e455aa800d839b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ed9199795ade9887ed04b1400cb9574ad2b9337449e10f83de67f5fdbea25c9a",
+      "loaded_digest": "ed9199795ade9887ed04b1400cb9574ad2b9337449e10f83de67f5fdbea25c9a"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "2823253b7939555112690df83cee2b96759858dd6fb8ef8f6159f2987f827585",
+      "loaded_digest": "2823253b7939555112690df83cee2b96759858dd6fb8ef8f6159f2987f827585"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "afc44702bec314dc88c564aa2d2f1016223411b7aaa285b359452ed54fe46cd7",
+      "loaded_digest": "afc44702bec314dc88c564aa2d2f1016223411b7aaa285b359452ed54fe46cd7"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "b7733f4da44b1db8aa5dcdaf745d7599aaaafc5f1c3f55f4acd6280afa329bfa",
+      "loaded_digest": "b7733f4da44b1db8aa5dcdaf745d7599aaaafc5f1c3f55f4acd6280afa329bfa"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5604f9b50268d82c69aef292736efb25f6e08bb0650e82637e65ef8ee9a5f4d3",
+      "loaded_digest": "5604f9b50268d82c69aef292736efb25f6e08bb0650e82637e65ef8ee9a5f4d3"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e89a535c2908b888c56a18c3433d9ffc25611b8a5405289423f2a6874da7e7ba",
+      "loaded_digest": "e89a535c2908b888c56a18c3433d9ffc25611b8a5405289423f2a6874da7e7ba"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7cf5773db1638f442e97134c29b60f6dca9204ca00d84aaeb337f1551cf13462",
+      "loaded_digest": "7cf5773db1638f442e97134c29b60f6dca9204ca00d84aaeb337f1551cf13462"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c523be5cb502306aeac2b5cd3d2e3f1f40b405bd1f5431810bcef7ed528fab1e",
+      "loaded_digest": "c523be5cb502306aeac2b5cd3d2e3f1f40b405bd1f5431810bcef7ed528fab1e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "24e13afc7db16c8a50b9d18ca2d9645cbd47cd30bd630b4527fb597876c2b557",
+      "loaded_digest": "24e13afc7db16c8a50b9d18ca2d9645cbd47cd30bd630b4527fb597876c2b557"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "81df7c944d79533f2db4f6eda8991946608841e3f7a4bc4240c38cdc0454f05c",
+      "loaded_digest": "81df7c944d79533f2db4f6eda8991946608841e3f7a4bc4240c38cdc0454f05c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a6f0f2555ac1a80cdcb3e1178e9e1e85d18296b117cb42996a1a1ea2ad94632c",
+      "loaded_digest": "a6f0f2555ac1a80cdcb3e1178e9e1e85d18296b117cb42996a1a1ea2ad94632c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.1.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1348d99949cf1ff2ef14bb88d7be19fd9d32d2662db211b38f98f5237f1b1f87",
+      "loaded_digest": "1348d99949cf1ff2ef14bb88d7be19fd9d32d2662db211b38f98f5237f1b1f87"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "490f5c0fb36fc440d443f487f20017f608f726eec84b6a71b62f928bc8664fd5",
+      "loaded_digest": "490f5c0fb36fc440d443f487f20017f608f726eec84b6a71b62f928bc8664fd5"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a49a04915fbb2db4395853f79c44d87be938a0f0d2530506ef7d62a89ce4454b",
+      "loaded_digest": "a49a04915fbb2db4395853f79c44d87be938a0f0d2530506ef7d62a89ce4454b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "64753783d08cd9413864707e7984a62b0441577e784133142b84292722b88cff",
+      "loaded_digest": "64753783d08cd9413864707e7984a62b0441577e784133142b84292722b88cff"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ec52109287cbea62df217a4d5963c59f413d2a4ed5ec4b4ab9a78d5d4e3c8011",
+      "loaded_digest": "ec52109287cbea62df217a4d5963c59f413d2a4ed5ec4b4ab9a78d5d4e3c8011"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "849a9521b7f0c6ebe4891e8358a4818676a3f0334bd3aa8b0f354ab2fc93496e",
+      "loaded_digest": "849a9521b7f0c6ebe4891e8358a4818676a3f0334bd3aa8b0f354ab2fc93496e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6dfa0e9897ce54d5a98f6bca855ede7f980085634179f7d15902cf56d21b8fe1",
+      "loaded_digest": "6dfa0e9897ce54d5a98f6bca855ede7f980085634179f7d15902cf56d21b8fe1"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "97735d00d9769da4f013df20b1200b2da3e62bbb85de85ba22f8aeb8e740b715",
+      "loaded_digest": "97735d00d9769da4f013df20b1200b2da3e62bbb85de85ba22f8aeb8e740b715"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c41f35d824a5935392b0e4b87c840b70bfce48485977ee8b3f4f27e6fb281aca",
+      "loaded_digest": "c41f35d824a5935392b0e4b87c840b70bfce48485977ee8b3f4f27e6fb281aca"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "88adcac13e6b450d65762053229d8d52ddb2708d09398c9e263d1632b966bc07",
+      "loaded_digest": "88adcac13e6b450d65762053229d8d52ddb2708d09398c9e263d1632b966bc07"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "607fd513219f6a083eb57869a2b9ded12a249f072a53cb1d64d85fdf3ba1d956",
+      "loaded_digest": "607fd513219f6a083eb57869a2b9ded12a249f072a53cb1d64d85fdf3ba1d956"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "25c6544c525dc963e86761911f1054bde158d9b7b07ed588b5c0beec18377c47",
+      "loaded_digest": "25c6544c525dc963e86761911f1054bde158d9b7b07ed588b5c0beec18377c47"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "dce8ee93576ff4dff9cc511af28d04f99235e819c540b6b1dbb19c4824208e26",
+      "loaded_digest": "dce8ee93576ff4dff9cc511af28d04f99235e819c540b6b1dbb19c4824208e26"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "987d9ef5808124dcbf9e71692ca6be2f891da52e9df530aa1a489e22c237b274",
+      "loaded_digest": "987d9ef5808124dcbf9e71692ca6be2f891da52e9df530aa1a489e22c237b274"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.2.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7e85a675c1a6f4707c2dd7b74208025c5ccadd1f61cff7536fc02cb2d1b45eff",
+      "loaded_digest": "7e85a675c1a6f4707c2dd7b74208025c5ccadd1f61cff7536fc02cb2d1b45eff"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "85ad8996f63eac98b712219cdee5e7988d8b2c0cab72cfa57a7d76f6cca5ef84",
+      "loaded_digest": "85ad8996f63eac98b712219cdee5e7988d8b2c0cab72cfa57a7d76f6cca5ef84"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a608fac5725d0bd5de13dac4238a92a1b42e720e2708a983387d37626c33a93f",
+      "loaded_digest": "a608fac5725d0bd5de13dac4238a92a1b42e720e2708a983387d37626c33a93f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a95de020043e66c3ce61db74407195d1004ea3b27a079254c6cef82e409d708f",
+      "loaded_digest": "a95de020043e66c3ce61db74407195d1004ea3b27a079254c6cef82e409d708f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ca935f5e10315a0269383fab5aaf8fb285c98293da89ef120f677cd51608b9ae",
+      "loaded_digest": "ca935f5e10315a0269383fab5aaf8fb285c98293da89ef120f677cd51608b9ae"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "89cd59cb6f35cb4bb5f5d54072f0277dd7db7a0f1fb4217a335653c0d4ef8474",
+      "loaded_digest": "89cd59cb6f35cb4bb5f5d54072f0277dd7db7a0f1fb4217a335653c0d4ef8474"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5783917e88b950547654e4ac21548316b134237e955964f74419f5c9616af947",
+      "loaded_digest": "5783917e88b950547654e4ac21548316b134237e955964f74419f5c9616af947"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "887e2ed327fb0eec9fe882f254ffad5e30b0b0050cb157d9d79914b64466da7c",
+      "loaded_digest": "887e2ed327fb0eec9fe882f254ffad5e30b0b0050cb157d9d79914b64466da7c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "0d81f99dcae530db31398e0f6a0489554c56b0efc72d1f7ba35250618b8d296d",
+      "loaded_digest": "0d81f99dcae530db31398e0f6a0489554c56b0efc72d1f7ba35250618b8d296d"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f939898e96a522889b0fac5ac6ac2b4d71b2bc055d2f6dcc2b31362462c90310",
+      "loaded_digest": "f939898e96a522889b0fac5ac6ac2b4d71b2bc055d2f6dcc2b31362462c90310"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "78c05876418cea7a38b3bbbd51e010d68235dca215b6addda4d1314d7f37cbda",
+      "loaded_digest": "78c05876418cea7a38b3bbbd51e010d68235dca215b6addda4d1314d7f37cbda"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "b0bd4dff897f9748ef4bd31cfcc44094a794207ff0ebb8fa3dc062d9a2762933",
+      "loaded_digest": "b0bd4dff897f9748ef4bd31cfcc44094a794207ff0ebb8fa3dc062d9a2762933"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6692db214376012334f06a3a236b03f4d308c0c748d2c50a9a8c5d0f46f79589",
+      "loaded_digest": "6692db214376012334f06a3a236b03f4d308c0c748d2c50a9a8c5d0f46f79589"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6748a763dfb2f920b7f2433b798e627ad96d01acf4b181d884d99c7777428fcc",
+      "loaded_digest": "6748a763dfb2f920b7f2433b798e627ad96d01acf4b181d884d99c7777428fcc"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.3.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5daeeb7d5fd6585fd69b1a4a67d5392b83eb29c214bf83e9e52c098c8243e76f",
+      "loaded_digest": "5daeeb7d5fd6585fd69b1a4a67d5392b83eb29c214bf83e9e52c098c8243e76f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f2f6e79e6cd0d724bd89f9dcb04d923c4879a6629538a340c14d4c1104c9542d",
+      "loaded_digest": "f2f6e79e6cd0d724bd89f9dcb04d923c4879a6629538a340c14d4c1104c9542d"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9969f5bbd6e42d917adf54fa632910e727fe93c5da2723e3dbeebcc7a6ec62e6",
+      "loaded_digest": "9969f5bbd6e42d917adf54fa632910e727fe93c5da2723e3dbeebcc7a6ec62e6"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a7e8a65e8df8eab6fd888e283a2f135c4b2787f32282e2199c851339fea2448d",
+      "loaded_digest": "a7e8a65e8df8eab6fd888e283a2f135c4b2787f32282e2199c851339fea2448d"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "19789be7e23e00d8118df7bb332e96874f6205f265f435253bc6769d21cce55c",
+      "loaded_digest": "19789be7e23e00d8118df7bb332e96874f6205f265f435253bc6769d21cce55c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ea2186da065ab5710316912c3c426daef94788bb5aaeb37573d5570e7bc81f96",
+      "loaded_digest": "ea2186da065ab5710316912c3c426daef94788bb5aaeb37573d5570e7bc81f96"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "2b01fefa261ce5b65a0ca957ee8a7460e50eff8befd9850e609047a65cd7725b",
+      "loaded_digest": "2b01fefa261ce5b65a0ca957ee8a7460e50eff8befd9850e609047a65cd7725b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "651c916bde3183b90cdea48698d211eab118f91c2dda787e6a4932b2cb79c749",
+      "loaded_digest": "651c916bde3183b90cdea48698d211eab118f91c2dda787e6a4932b2cb79c749"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "bcc422355fb6667dce7125337a96d0bb9a6b17f1e411409cee64689e55d8eb21",
+      "loaded_digest": "bcc422355fb6667dce7125337a96d0bb9a6b17f1e411409cee64689e55d8eb21"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c9e9abd88b12cd73ddc65161961e6b53d7282d2bada53b2f3b05e3a0da1121f8",
+      "loaded_digest": "c9e9abd88b12cd73ddc65161961e6b53d7282d2bada53b2f3b05e3a0da1121f8"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "4ae1320f42246e699f0ba96982de91a48453df6db5da1537b55e9c7546477c1c",
+      "loaded_digest": "4ae1320f42246e699f0ba96982de91a48453df6db5da1537b55e9c7546477c1c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ea846b4a11decdcc52505377aaf039fd0d6d09a48f34d3e764583469945205df",
+      "loaded_digest": "ea846b4a11decdcc52505377aaf039fd0d6d09a48f34d3e764583469945205df"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "bec103810ed1bcd61fb0196f879ef6f55a180f0af2cf0c5e755688067615294e",
+      "loaded_digest": "bec103810ed1bcd61fb0196f879ef6f55a180f0af2cf0c5e755688067615294e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3006a3cb032bc7120195b29002d30965c033109b8a688382e473c63606dedc8e",
+      "loaded_digest": "3006a3cb032bc7120195b29002d30965c033109b8a688382e473c63606dedc8e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.4.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "099290cc4ef04ea15165d8f53938f2e807aa01c066ba2f725110c7b127b31ff2",
+      "loaded_digest": "099290cc4ef04ea15165d8f53938f2e807aa01c066ba2f725110c7b127b31ff2"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f122925b96d4c76ad8ec84749b4e6520bfcd8dd3e8a299a599230a346d51e1ba",
+      "loaded_digest": "f122925b96d4c76ad8ec84749b4e6520bfcd8dd3e8a299a599230a346d51e1ba"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ccaba78b31a9fa5d909466b9ec340eff0f696198816067e3999ac4a0e42b1203",
+      "loaded_digest": "ccaba78b31a9fa5d909466b9ec340eff0f696198816067e3999ac4a0e42b1203"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "0038c55c7092aaefd26a1b79c36a59a8f4da93418abd656d1a9c0920592a284d",
+      "loaded_digest": "0038c55c7092aaefd26a1b79c36a59a8f4da93418abd656d1a9c0920592a284d"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "93f6eceb4b48da9a86d8e411c259b21b63eb459b62538f84353c956f52214e2b",
+      "loaded_digest": "93f6eceb4b48da9a86d8e411c259b21b63eb459b62538f84353c956f52214e2b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "85fc8b7b0fc54b8c0f9d8a8cad6ce6a9a49eca5c435d977d1c3f90615b994618",
+      "loaded_digest": "85fc8b7b0fc54b8c0f9d8a8cad6ce6a9a49eca5c435d977d1c3f90615b994618"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "36c39ade831d4b1346805fca28a22838dea56692541f93d0bce858b577a7afce",
+      "loaded_digest": "36c39ade831d4b1346805fca28a22838dea56692541f93d0bce858b577a7afce"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "cd8e696c23cc0f3ea646f031168aecdc3846739e6552c5eb53dcffc813ee7f15",
+      "loaded_digest": "cd8e696c23cc0f3ea646f031168aecdc3846739e6552c5eb53dcffc813ee7f15"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9cbc67ff8a0b23287e2c99c21b0b03cd369c61a56a40aa01e27f2e4852abcf69",
+      "loaded_digest": "9cbc67ff8a0b23287e2c99c21b0b03cd369c61a56a40aa01e27f2e4852abcf69"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "12ab4e4c337ebb9cda109ed9214fd04c62111e06a59712371444cda307d5bb60",
+      "loaded_digest": "12ab4e4c337ebb9cda109ed9214fd04c62111e06a59712371444cda307d5bb60"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e95998699116bcf7d1d07cd62cdd07394927b7ecb1916ea99f8d84dc21f52e8e",
+      "loaded_digest": "e95998699116bcf7d1d07cd62cdd07394927b7ecb1916ea99f8d84dc21f52e8e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "32ecfc56cb256d64dae10a6726fe846ed35a2bea413520db0d4b1a9e83784648",
+      "loaded_digest": "32ecfc56cb256d64dae10a6726fe846ed35a2bea413520db0d4b1a9e83784648"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "90bd1f929ed80f2248d7498d7073783849ed46f12419e31c08ebc5cbb1f40be6",
+      "loaded_digest": "90bd1f929ed80f2248d7498d7073783849ed46f12419e31c08ebc5cbb1f40be6"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "eb8f7291938c174870d85bba40a6647bcb9b6b0fd9f54e0748648575e8d2cb62",
+      "loaded_digest": "eb8f7291938c174870d85bba40a6647bcb9b6b0fd9f54e0748648575e8d2cb62"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.5.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "531f1f3a002ba25fc228f204c9c05fedfa22e4d47edb8a334bfa62feeb284837",
+      "loaded_digest": "531f1f3a002ba25fc228f204c9c05fedfa22e4d47edb8a334bfa62feeb284837"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a91855a78d453bdb69baa433d77cef79ea1d97503c173fc838c33e09074e0666",
+      "loaded_digest": "a91855a78d453bdb69baa433d77cef79ea1d97503c173fc838c33e09074e0666"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "24aca706a4a9f27019cb6561f22c295f75f808d8ad5d6e81e4401cc456849cd7",
+      "loaded_digest": "24aca706a4a9f27019cb6561f22c295f75f808d8ad5d6e81e4401cc456849cd7"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f63a69fe60b09b52e47a40ff8bd2fb9b0417a62923fdfd6a67bcaa1275c91d35",
+      "loaded_digest": "f63a69fe60b09b52e47a40ff8bd2fb9b0417a62923fdfd6a67bcaa1275c91d35"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ebc66152c34492456c85a9a41b27286f8f6ceb294b078d4f0653e5c06efa8264",
+      "loaded_digest": "ebc66152c34492456c85a9a41b27286f8f6ceb294b078d4f0653e5c06efa8264"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6c024fc1ac6191322b0b5cb78bfa0a0d485c1e0767b7a58225c4ec2d6e7ed521",
+      "loaded_digest": "6c024fc1ac6191322b0b5cb78bfa0a0d485c1e0767b7a58225c4ec2d6e7ed521"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "232a14065478f610217a30dadfd4e5e2fcc62b5b28c6f729abeb6f77e556e085",
+      "loaded_digest": "232a14065478f610217a30dadfd4e5e2fcc62b5b28c6f729abeb6f77e556e085"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ce809297144d6db044499e1297d6bc51389b76ce85f55f21ad528c26e07bb07b",
+      "loaded_digest": "ce809297144d6db044499e1297d6bc51389b76ce85f55f21ad528c26e07bb07b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "078746670cda6cbf55a7f47163084aef5bd925a7c146fddc08aed55bc0c11dbc",
+      "loaded_digest": "078746670cda6cbf55a7f47163084aef5bd925a7c146fddc08aed55bc0c11dbc"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d7d8893bace52d1de8d0882eec34ed74ddc14e453cea5eb4328e1b95ca1ea126",
+      "loaded_digest": "d7d8893bace52d1de8d0882eec34ed74ddc14e453cea5eb4328e1b95ca1ea126"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "eb78e8c3730a3bcb6971fc85fed096bac0c2bf9a1f79b5493e161cda354c6158",
+      "loaded_digest": "eb78e8c3730a3bcb6971fc85fed096bac0c2bf9a1f79b5493e161cda354c6158"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "3c13744f7cdb0fe7a6bae757786023ace172e7a881f47d248d5285f06389338e",
+      "loaded_digest": "3c13744f7cdb0fe7a6bae757786023ace172e7a881f47d248d5285f06389338e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1b2143bc8a0a0cb5e89054c2d17e6e4deaed619d14ea13713a31aafa20d83e7d",
+      "loaded_digest": "1b2143bc8a0a0cb5e89054c2d17e6e4deaed619d14ea13713a31aafa20d83e7d"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "86cc1a17603f886dff821485455af97404d40d194c355dd6eeec5049f11c5481",
+      "loaded_digest": "86cc1a17603f886dff821485455af97404d40d194c355dd6eeec5049f11c5481"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.6.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "4758d4dc87683da59408185351c7fe094cff144a459fec6494cdd9da81d3aa86",
+      "loaded_digest": "4758d4dc87683da59408185351c7fe094cff144a459fec6494cdd9da81d3aa86"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "62e44051c24a3716e153525cff750e6eb2265d56754137beef93bc425e3be813",
+      "loaded_digest": "62e44051c24a3716e153525cff750e6eb2265d56754137beef93bc425e3be813"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "01ae9b706024c13e7ee989cc87c20f87d41f8d730775f3f029439fdcd46e534e",
+      "loaded_digest": "01ae9b706024c13e7ee989cc87c20f87d41f8d730775f3f029439fdcd46e534e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9d3fa20a0547a7ec367ecb1973e084ef656eb241aba71d2e1053c2e4d22ca1bb",
+      "loaded_digest": "9d3fa20a0547a7ec367ecb1973e084ef656eb241aba71d2e1053c2e4d22ca1bb"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6ebed689a8035b50d4d776846dabe6f7997cde4f092dec0a0d800a0394a64a1a",
+      "loaded_digest": "6ebed689a8035b50d4d776846dabe6f7997cde4f092dec0a0d800a0394a64a1a"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a566704cf63ee4c2c13910e1c1c3921e248bac51707a18b761f8da93e214454b",
+      "loaded_digest": "a566704cf63ee4c2c13910e1c1c3921e248bac51707a18b761f8da93e214454b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "cc7a96ff714b403cc4dc8eac465a758cde4e51f18b36683963abaced3eee5ebc",
+      "loaded_digest": "cc7a96ff714b403cc4dc8eac465a758cde4e51f18b36683963abaced3eee5ebc"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "fb01bda9718da8a731cc4880ded1c1aa084c86fbffb910470585470b6663106e",
+      "loaded_digest": "fb01bda9718da8a731cc4880ded1c1aa084c86fbffb910470585470b6663106e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "2204e6e16980d55f3fea71a853d5691bacbec7052cdcfcc333947e3f9a8d5ecf",
+      "loaded_digest": "2204e6e16980d55f3fea71a853d5691bacbec7052cdcfcc333947e3f9a8d5ecf"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "92a7a7e2ad95526e107fde038e63c7866247659548948125a8319de1116cc30a",
+      "loaded_digest": "92a7a7e2ad95526e107fde038e63c7866247659548948125a8319de1116cc30a"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ae706bcfbed1be6ed737a68cb406db936655e4510f5040a7ef6fad52efa5ccf4",
+      "loaded_digest": "ae706bcfbed1be6ed737a68cb406db936655e4510f5040a7ef6fad52efa5ccf4"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "87d117aba98360ada247476f90bd47f7b54443106066ff09ddf4129b5dd62e47",
+      "loaded_digest": "87d117aba98360ada247476f90bd47f7b54443106066ff09ddf4129b5dd62e47"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "687c7d89987f366d72d538e2d312d520628f201578cdc069ac0e97277580bf18",
+      "loaded_digest": "687c7d89987f366d72d538e2d312d520628f201578cdc069ac0e97277580bf18"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "902f0d8c44eadcdc8b32ba0f8423973bf14b459845d1999c458a3c33192678a6",
+      "loaded_digest": "902f0d8c44eadcdc8b32ba0f8423973bf14b459845d1999c458a3c33192678a6"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.7.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1b2c294240dbd6e9e9071eb008afd1a7bb2df4b731368226699c734f4a7bebc3",
+      "loaded_digest": "1b2c294240dbd6e9e9071eb008afd1a7bb2df4b731368226699c734f4a7bebc3"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f6e2c604f0cefde095d8a3b4d4f4172a3542c71ea97bcabf692d20d5d8d1b333",
+      "loaded_digest": "f6e2c604f0cefde095d8a3b4d4f4172a3542c71ea97bcabf692d20d5d8d1b333"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9309e770210f5d38ca57aadb438f6cea16048475c13d7ea5957b60ea93bb4b83",
+      "loaded_digest": "9309e770210f5d38ca57aadb438f6cea16048475c13d7ea5957b60ea93bb4b83"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "dbab147ddefa574e889ed336a91d4c8a4cd87e381c6ce4993de38718783a63b5",
+      "loaded_digest": "dbab147ddefa574e889ed336a91d4c8a4cd87e381c6ce4993de38718783a63b5"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5e01ee479ba0e17483ecebb23079beb3c82ed9d53f494e1e0fc73befdabf9c57",
+      "loaded_digest": "5e01ee479ba0e17483ecebb23079beb3c82ed9d53f494e1e0fc73befdabf9c57"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "bf2ca2d31668cf45734b7babbe3ef4906bd4f809f66ebb458928d70345e38f72",
+      "loaded_digest": "bf2ca2d31668cf45734b7babbe3ef4906bd4f809f66ebb458928d70345e38f72"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "02afe6f40203825aac46c2d2b55321ab1656d6b89a290d1cade41ccd166ab363",
+      "loaded_digest": "02afe6f40203825aac46c2d2b55321ab1656d6b89a290d1cade41ccd166ab363"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f3371dc29d11a12424dcaa39bb16e794a62a9909a70cee247c793d22951125b8",
+      "loaded_digest": "f3371dc29d11a12424dcaa39bb16e794a62a9909a70cee247c793d22951125b8"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ac671a26753f972776e4a7c4d45d1ddb1bc8e5194299826b9fb9b30232ea38ad",
+      "loaded_digest": "ac671a26753f972776e4a7c4d45d1ddb1bc8e5194299826b9fb9b30232ea38ad"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e7437c2b38c0471968d9b503f00d405b012c83c0bbb217e34ceaa3044d5fbc2e",
+      "loaded_digest": "e7437c2b38c0471968d9b503f00d405b012c83c0bbb217e34ceaa3044d5fbc2e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ee51f9b2b83f27d1872f09d33af1df0ee1f0b201608224ce62e7e5fdd191f2f8",
+      "loaded_digest": "ee51f9b2b83f27d1872f09d33af1df0ee1f0b201608224ce62e7e5fdd191f2f8"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "fdb1d3d232280864d92140e0a843e359310c36d4eaba29cb7eeb4f1ed3459bc0",
+      "loaded_digest": "fdb1d3d232280864d92140e0a843e359310c36d4eaba29cb7eeb4f1ed3459bc0"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "003d72f0a2a97e94ff2ee5683f1e49de94c136d6ac02ae1365f268e79c4fa5c2",
+      "loaded_digest": "003d72f0a2a97e94ff2ee5683f1e49de94c136d6ac02ae1365f268e79c4fa5c2"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "35a2bf0e7b23999eabbb76cb99699c5723fe0c376b51bcb143c690dc5b87c656",
+      "loaded_digest": "35a2bf0e7b23999eabbb76cb99699c5723fe0c376b51bcb143c690dc5b87c656"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.8.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ca087e361aa35ddc1a88ee92ffd48f3c52f9b0dc8ba301a03a3c81f1d5f53c1c",
+      "loaded_digest": "ca087e361aa35ddc1a88ee92ffd48f3c52f9b0dc8ba301a03a3c81f1d5f53c1c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7b169526a257c638e144bbea510d398b2bac32a082a4cd8066857a1565db3281",
+      "loaded_digest": "7b169526a257c638e144bbea510d398b2bac32a082a4cd8066857a1565db3281"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d43b80d0c55e592d73a8d24cd1671cbf1d2193aea5f3a506ce6b143951908d38",
+      "loaded_digest": "d43b80d0c55e592d73a8d24cd1671cbf1d2193aea5f3a506ce6b143951908d38"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f6a76bf65975b01752ccb3e345412d6a72a7bcaf9078b942f501100ab97afbf3",
+      "loaded_digest": "f6a76bf65975b01752ccb3e345412d6a72a7bcaf9078b942f501100ab97afbf3"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1c0ebc6557104eef965c3449d96f4e60b694d734b0445c652445d9c7c336a827",
+      "loaded_digest": "1c0ebc6557104eef965c3449d96f4e60b694d734b0445c652445d9c7c336a827"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ffdef0675ed1f4a32fa490b2682fc8ed65d7439598a26ed7d8dbe0d83a80602e",
+      "loaded_digest": "ffdef0675ed1f4a32fa490b2682fc8ed65d7439598a26ed7d8dbe0d83a80602e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "61efb68b875190033c305b6745bdf8041224ce4deefa81880b03c035c7e0a9f5",
+      "loaded_digest": "61efb68b875190033c305b6745bdf8041224ce4deefa81880b03c035c7e0a9f5"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "37ba5da4fed29367fc5a38bf71ae77d6842d72b1dcdc6c2f94ef00614e0540ab",
+      "loaded_digest": "37ba5da4fed29367fc5a38bf71ae77d6842d72b1dcdc6c2f94ef00614e0540ab"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "4b733026870491c4767a5202add2da3f2f3c7d3a589be690a78164623ecb7615",
+      "loaded_digest": "4b733026870491c4767a5202add2da3f2f3c7d3a589be690a78164623ecb7615"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a9912559dc380e41b6accd8184199621d2f88c58b561fe49f63f490d74b836d7",
+      "loaded_digest": "a9912559dc380e41b6accd8184199621d2f88c58b561fe49f63f490d74b836d7"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "573e86a0e2c07ae8d03216ad094e9b5ca2deb6c1f084960f3f7d2fcb6e0dadcc",
+      "loaded_digest": "573e86a0e2c07ae8d03216ad094e9b5ca2deb6c1f084960f3f7d2fcb6e0dadcc"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "412e795d4ddda8852051a165427e74d5ebde24d90fa92a4fe0bc8d0dc78cb85a",
+      "loaded_digest": "412e795d4ddda8852051a165427e74d5ebde24d90fa92a4fe0bc8d0dc78cb85a"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "493b75d0377422d2114434c900593123c21ef9aadf82480e6b7831cacd0feac3",
+      "loaded_digest": "493b75d0377422d2114434c900593123c21ef9aadf82480e6b7831cacd0feac3"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "df612466a7f6ac65e16ac8651b4a14df13bf46426560d78b7878d3dce3875a0f",
+      "loaded_digest": "df612466a7f6ac65e16ac8651b4a14df13bf46426560d78b7878d3dce3875a0f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.9.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "24c07876ab6c2639fb40cc3b003756d2ee2567b90427c83eac85465b8fac809e",
+      "loaded_digest": "24c07876ab6c2639fb40cc3b003756d2ee2567b90427c83eac85465b8fac809e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "45d146e4240301b0bf20c32518ef712ea080ce2101586c3279f3978f3689161b",
+      "loaded_digest": "45d146e4240301b0bf20c32518ef712ea080ce2101586c3279f3978f3689161b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "0b7ba8936f974b2625c581024067ee25e65c9812d738043cbd2a8521566aa271",
+      "loaded_digest": "0b7ba8936f974b2625c581024067ee25e65c9812d738043cbd2a8521566aa271"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "de52f70b9fd1a07dc8c4e344eccd46d78de2ae4fdca642892d13723ab8716d28",
+      "loaded_digest": "de52f70b9fd1a07dc8c4e344eccd46d78de2ae4fdca642892d13723ab8716d28"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "adf98290b9a086d64cdcb36e9b4d0eef03bd7c5dd7707f44e8a08296f48176f3",
+      "loaded_digest": "adf98290b9a086d64cdcb36e9b4d0eef03bd7c5dd7707f44e8a08296f48176f3"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e74bd5aa2a36a174c263d44940ede1943d5f771c9199293eaf8a486e7a98eab9",
+      "loaded_digest": "e74bd5aa2a36a174c263d44940ede1943d5f771c9199293eaf8a486e7a98eab9"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "8a4cb06b12d713faa58f0520a5c1c77f3e46f5fc2dd68907c91f703accf3f0ce",
+      "loaded_digest": "8a4cb06b12d713faa58f0520a5c1c77f3e46f5fc2dd68907c91f703accf3f0ce"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "0272ae8824fa7277a124ba7196ec6f93b32b12707b5ffc9d2f0ada598d33aa21",
+      "loaded_digest": "0272ae8824fa7277a124ba7196ec6f93b32b12707b5ffc9d2f0ada598d33aa21"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "214b2e061339549b323004d5d62be4e6b760284cc581ac8098efcfe98d554d9b",
+      "loaded_digest": "214b2e061339549b323004d5d62be4e6b760284cc581ac8098efcfe98d554d9b"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "b820e6ed0bce4c3830143b091a0ac31d2c260af2f622f5864c8da1b0cd486ca9",
+      "loaded_digest": "b820e6ed0bce4c3830143b091a0ac31d2c260af2f622f5864c8da1b0cd486ca9"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "0c69531911e81164eac8a00181732d6a8ed6cab4111dbead6ad5ebc74c307b3c",
+      "loaded_digest": "0c69531911e81164eac8a00181732d6a8ed6cab4111dbead6ad5ebc74c307b3c"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "950a69123493d83c51343a64b95a52f1a50ef52057df0f120e59adf7cc8020c4",
+      "loaded_digest": "950a69123493d83c51343a64b95a52f1a50ef52057df0f120e59adf7cc8020c4"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a442e7dcf126816877354c6f6d5f7d1205e9c8443234155f3507bf21454569a1",
+      "loaded_digest": "a442e7dcf126816877354c6f6d5f7d1205e9c8443234155f3507bf21454569a1"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d70de06f49e058e39d24773afcf01e5ca74eecd1c7f0b2bec9ae7a2042387c51",
+      "loaded_digest": "d70de06f49e058e39d24773afcf01e5ca74eecd1c7f0b2bec9ae7a2042387c51"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.10.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "a8daf3165cca34d7a6a2921e658b243387219e4cec8712af3a0463257b9ccdf9",
+      "loaded_digest": "a8daf3165cca34d7a6a2921e658b243387219e4cec8712af3a0463257b9ccdf9"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.norm1.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "88a2075a35bcd443bd53d435b3687c69a8729545dfa5409227e62b6cb5419953",
+      "loaded_digest": "88a2075a35bcd443bd53d435b3687c69a8729545dfa5409227e62b6cb5419953"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.norm1.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c7d1789a314c26c8216dbb2c3b14a743920888b8a9ca705a390d2635281a531f",
+      "loaded_digest": "c7d1789a314c26c8216dbb2c3b14a743920888b8a9ca705a390d2635281a531f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.attn.qkv.weight",
+      "shape": [
+        1152,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "96e5d0ed69ef5afb69ccd92d1c02dcb45d46f290afeb18e36e58d635776b55a9",
+      "loaded_digest": "96e5d0ed69ef5afb69ccd92d1c02dcb45d46f290afeb18e36e58d635776b55a9"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.attn.qkv.bias",
+      "shape": [
+        1152
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "967fc7991d52b668367ed568517d7e3fd24c4630e6c0fc3a92b88a2865e575d1",
+      "loaded_digest": "967fc7991d52b668367ed568517d7e3fd24c4630e6c0fc3a92b88a2865e575d1"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.attn.proj.weight",
+      "shape": [
+        384,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "48aa269cd2a8705dc61a5a788b167dd62f6559a6e8c38991f3935a8806757dd8",
+      "loaded_digest": "48aa269cd2a8705dc61a5a788b167dd62f6559a6e8c38991f3935a8806757dd8"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.attn.proj.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5b28b473db0346d56ea91963c1a6c4cb8056a771967384c939ebc06521f22049",
+      "loaded_digest": "5b28b473db0346d56ea91963c1a6c4cb8056a771967384c939ebc06521f22049"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.ls1.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "23762afd008be46e7056d9ad269f5d3d33cb0894f741d146d6618b7ef6b58a4d",
+      "loaded_digest": "23762afd008be46e7056d9ad269f5d3d33cb0894f741d146d6618b7ef6b58a4d"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.norm2.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7fe13c1b10a33ac797dbab119127b03807357e746e6a042503d9d4f4c93d9fd4",
+      "loaded_digest": "7fe13c1b10a33ac797dbab119127b03807357e746e6a042503d9d4f4c93d9fd4"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.norm2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d1affe4e5710d96b7842932cb8b653c3fd00b330f5c5223c51835349143e6453",
+      "loaded_digest": "d1affe4e5710d96b7842932cb8b653c3fd00b330f5c5223c51835349143e6453"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.mlp.fc1.weight",
+      "shape": [
+        1536,
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "25fe0ee3ee1063f5e66cae475f8d16219e19b4cdf764a1909c1c865159a9359e",
+      "loaded_digest": "25fe0ee3ee1063f5e66cae475f8d16219e19b4cdf764a1909c1c865159a9359e"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.mlp.fc1.bias",
+      "shape": [
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ea3426b38fc40467459d7948eece67ce859ecbf7414e906a820040e1a025692f",
+      "loaded_digest": "ea3426b38fc40467459d7948eece67ce859ecbf7414e906a820040e1a025692f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.mlp.fc2.weight",
+      "shape": [
+        384,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5bfd91ec5044d429dc42b2d316d4c482a89bef4edf6a9da69eeda38fb648479f",
+      "loaded_digest": "5bfd91ec5044d429dc42b2d316d4c482a89bef4edf6a9da69eeda38fb648479f"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.mlp.fc2.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7fc1dc71386902020f4febff580ad1d1d054dc054c7ed4455f8a7f1936da79b6",
+      "loaded_digest": "7fc1dc71386902020f4febff580ad1d1d054dc054c7ed4455f8a7f1936da79b6"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.blocks.11.ls2.gamma",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "b73fbb44713a057bece5f992c89f68aa2dc17f54af9fc04cecdde692bdfa8c41",
+      "loaded_digest": "b73fbb44713a057bece5f992c89f68aa2dc17f54af9fc04cecdde692bdfa8c41"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.norm.weight",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e0d15d35ce5c25ad7e3b680144dfa0b0cd24bfd10b950a2a854459fbd6456056",
+      "loaded_digest": "e0d15d35ce5c25ad7e3b680144dfa0b0cd24bfd10b950a2a854459fbd6456056"
+    },
+    {
+      "module": "teacher",
+      "name": "backbone.norm.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "7000683dd06822e994c971e68fa35658da9a75552568d4a184c84e300a2e1367",
+      "loaded_digest": "7000683dd06822e994c971e68fa35658da9a75552568d4a184c84e300a2e1367"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "offset4",
+      "shape": [
+        81,
+        2
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "5e9ea36232d4ea318e26805419e4f276bb1afa4c737f9c4801d2d24114b1e561",
+      "loaded_digest": "5e9ea36232d4ea318e26805419e4f276bb1afa4c737f9c4801d2d24114b1e561"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "offset2",
+      "shape": [
+        81,
+        2
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "36f389a6682f0a1b8951dd502921abd2eb387008bda48e7bfab10b4bf672791a",
+      "loaded_digest": "36f389a6682f0a1b8951dd502921abd2eb387008bda48e7bfab10b4bf672791a"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "optical.0.weight",
+      "shape": [
+        32,
+        64,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "f8878c3fbe61c753f1a67e4ab0249850668e9bc89c3c251f2e539e47e700a58b",
+      "loaded_digest": "f8878c3fbe61c753f1a67e4ab0249850668e9bc89c3c251f2e539e47e700a58b"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "optical.0.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "ab6098ecdc2fc9c3631fef2fb0e62761897f9f68f323dec57d282eda3ecea018",
+      "loaded_digest": "ab6098ecdc2fc9c3631fef2fb0e62761897f9f68f323dec57d282eda3ecea018"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "optical.1.weight",
+      "shape": [
+        32,
+        32,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9411c0cf01729aaf782aac1766df5d61cd20a2cd09832cacfe894c06f8555eb0",
+      "loaded_digest": "9411c0cf01729aaf782aac1766df5d61cd20a2cd09832cacfe894c06f8555eb0"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "optical.1.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "1a9551644cbab9c3c7b9487a76741776f3f52fd34b10a50398cb5d8d08aefeb8",
+      "loaded_digest": "1a9551644cbab9c3c7b9487a76741776f3f52fd34b10a50398cb5d8d08aefeb8"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "sar.0.weight",
+      "shape": [
+        32,
+        64,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "c23658e85dca6c8ae2c148231c360fba4f80b82c4c755ace834c3cda85d1e0a9",
+      "loaded_digest": "c23658e85dca6c8ae2c148231c360fba4f80b82c4c755ace834c3cda85d1e0a9"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "sar.0.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "854d658e9ef0a7427864ca1dd0d176fcc3427fee6fc135e0e0392c12b8b4b2e0",
+      "loaded_digest": "854d658e9ef0a7427864ca1dd0d176fcc3427fee6fc135e0e0392c12b8b4b2e0"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "sar.1.weight",
+      "shape": [
+        32,
+        32,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "efa567d8bcf1b0e751e69b5b61d0154df2c38c6568d4a0ed05eafd20a8cf5c38",
+      "loaded_digest": "efa567d8bcf1b0e751e69b5b61d0154df2c38c6568d4a0ed05eafd20a8cf5c38"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "sar.1.bias",
+      "shape": [
+        32
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "d7de07e8aac629a173185f0908703938eb8e789ebd7d0a20a9e8c63726dd691f",
+      "loaded_digest": "d7de07e8aac629a173185f0908703938eb8e789ebd7d0a20a9e8c63726dd691f"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "residual.0.weight",
+      "shape": [
+        64,
+        81
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "e64763e0c5a7c261e1e3159040cc3456a3e96c656debf7a169b1a51e099810f2",
+      "loaded_digest": "e64763e0c5a7c261e1e3159040cc3456a3e96c656debf7a169b1a51e099810f2"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "residual.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "6f0ffc295be1ed5b43ffe3bc8775707632e31535ea36825e468961f00456a955",
+      "loaded_digest": "6f0ffc295be1ed5b43ffe3bc8775707632e31535ea36825e468961f00456a955"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "residual.2.weight",
+      "shape": [
+        2,
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "2817f6f40a88461bbdf35907dfe62242e4a43af11cfe73287acb76b52ea69066",
+      "loaded_digest": "2817f6f40a88461bbdf35907dfe62242e4a43af11cfe73287acb76b52ea69066"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "residual.2.bias",
+      "shape": [
+        2
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "381707e82e5907020af6711928659c5584d993dd34e86c924b3b9607989aec22",
+      "loaded_digest": "381707e82e5907020af6711928659c5584d993dd34e86c924b3b9607989aec22"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "quality.0.weight",
+      "shape": [
+        64,
+        166
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "50866c121cfd9f504cc19efe92cf2ab9b14ace448d395514c4c76aaa5f945934",
+      "loaded_digest": "50866c121cfd9f504cc19efe92cf2ab9b14ace448d395514c4c76aaa5f945934"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "quality.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "536ff9fd7e5b8b438d0c597a7b93ff215c0418b370c943c11cb228158a252c71",
+      "loaded_digest": "536ff9fd7e5b8b438d0c597a7b93ff215c0418b370c943c11cb228158a252c71"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "quality.2.weight",
+      "shape": [
+        1,
+        64
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "b99ab5551edeb6526a4100539cdcac54d18daa24efa3fa63c4623ed8105078d2",
+      "loaded_digest": "b99ab5551edeb6526a4100539cdcac54d18daa24efa3fa63c4623ed8105078d2"
+    },
+    {
+      "module": "mature_legacy_eval",
+      "name": "quality.2.bias",
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "exact": true,
+      "source_digest": "9d49a7ce851ca0a8bcf7f87c394f0c309e0054e93050e7f5b5f79cfbca2eb6af",
+      "loaded_digest": "9d49a7ce851ca0a8bcf7f87c394f0c309e0054e93050e7f5b5f79cfbca2eb6af"
+    }
+  ],
+  "state_sha256": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9"
+  }
+}

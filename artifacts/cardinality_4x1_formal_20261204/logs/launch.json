@@ -1,0 +1,17 @@
+{
+  "start_utc": "2026-12-04T01:09:43.110525+00:00",
+  "command": [
+    "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+    "-u",
+    "-m",
+    "scripts.train_cardinality_4x1_formal",
+    "--config",
+    "configs/cardinality_4x1_formal_20261204.json",
+    "--source-manifest",
+    "execution_source.json"
+  ],
+  "cwd": "/mnt/sda/zhushihao/cardinality_4x1_formal_20261204_822a791",
+  "launch_pid": 1599006,
+  "fresh_only": true,
+  "child_pid": 1599007
+}
