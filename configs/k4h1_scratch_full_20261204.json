@@ -1,0 +1,438 @@
+{
+  "schema": "k4h1_all_project_components_scratch.v1",
+  "track": "full",
+  "training_authorized": true,
+  "evaluation_authorized": true,
+  "human_authorization": "2026-12-04 user: full K4H1 training/evaluation then new-module config independently from scratch; all project components retrained; public DINO teacher retained",
+  "seed": 20261204,
+  "epochs": 30,
+  "references": "data/full",
+  "reference_hashes": {
+    "plan.json": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+    "groups.json": "dda1fa5451f8d86b815769da8c9b7bc86c34b6aa692718a18370766da37cae80",
+    "data_config.json": "a52d8c6fa66b19c26c916f7669fb60e7f76614859e5c0bf38acda735c5c569ad",
+    "freeze.json": "d47152957e35fe91f8f315a94e3c4acfcde38399908a4fdb46b7cd7a9c2f6631"
+  },
+  "dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+  "output": "runs/full",
+  "generator": {
+    "stage": "prepared_cardinality_K4_H1",
+    "training_authorized": true,
+    "module": {
+      "source_dim": 128,
+      "candidate_dim": 128,
+      "projection_dim": 32,
+      "hidden_dim": 128,
+      "neighbors": 8,
+      "layers": 2,
+      "source_chunk": 32,
+      "max_sources": 256,
+      "max_batch": 16,
+      "logit_scale": 10.0,
+      "preference_strength": 1.0,
+      "learnable_preferences": false,
+      "preferences": [
+        [
+          0.6,
+          0.1,
+          0.3
+        ]
+      ],
+      "residual_scale_px": 8.0,
+      "feedback_detach_affine": true,
+      "control_grid": [
+        17,
+        17
+      ],
+      "candidate_count": 4,
+      "hypothesis_count": 1
+    },
+    "semantics": {
+      "enabled": true,
+      "dimension": 384,
+      "sar_structure_dim": 128,
+      "optical_input_range": "zero_to_255",
+      "adapter_hidden": 128,
+      "context_radii_px": [
+        8.0,
+        16.0
+      ],
+      "teacher": {
+        "architecture": "dinov2_vits14",
+        "source_directory": "external/semantic_teacher_v1/dinov2",
+        "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+        "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+        "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+        "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+        "input_hw": [
+          252,
+          252
+        ],
+        "patch_size": 14
+      }
+    },
+    "fit": {
+      "min_unique_sources": 4,
+      "min_source_weight": 0.01,
+      "min_total_weight": 1.0,
+      "min_effective_sources": 4.0,
+      "rank_relative_tolerance": 1e-08,
+      "max_design_condition": 10000.0,
+      "min_source_coverage": 0.01,
+      "min_target_coverage": 0.01,
+      "min_linear_singular": 1e-06,
+      "max_linear_condition": 1000000.0
+    },
+    "loss": {
+      "selection_epsilon": 0.1,
+      "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
+      "positive_radius_px": 8.0,
+      "negative_radius_px": 12.0,
+      "negative_radius_status": "proposed engineering ambiguity band; not validated",
+      "distillation_weight": 1.0,
+      "auxiliary_weight": 1.0,
+      "initial_selection_weight": 1.0,
+      "final_selection_weight": 1.0,
+      "geometry_weight": 1.0,
+      "geometry_scale_px": 3.0,
+      "all_invalid_recovery": "single hypothesis receives existing averaged supervision; geometry skipped if invalid"
+    },
+    "evaluation": {
+      "success_rmse_px": 3.0,
+      "matching_radius_px": 8.0,
+      "matching_min_sources": 4,
+      "matching_success_definition": "separate coarse diagnostic: valid hard affine AND >=4 accepted GT-correct source edges at <=8px; not final refined matching performance",
+      "repeat_rmse_px": 2.0,
+      "stage": "hypothesis_output_before_any_refinement",
+      "controls": "caller-supplied existing source/GT-target effective-domain probes and mask",
+      "denominator": "same image pairs for every branch; invalid equals failure"
+    }
+  },
+  "router": {
+    "channels": 128,
+    "region_dim": 64,
+    "compatibility_dim": 64,
+    "anchor_hw": [
+      8,
+      8
+    ],
+    "neighbor_radius": 1,
+    "distance_weight": 1.0,
+    "mass_epsilon": 1e-06,
+    "image_hw": [
+      256,
+      256
+    ],
+    "reference_structural_std": 1.0,
+    "max_residual_std_ratio": 0.1,
+    "initial_strength_fraction": 0.1,
+    "route_temperature": 0.1,
+    "nms_radius_px": 24.0
+  },
+  "foundation": {
+    "output": "reports/matching_foundation_20261129",
+    "context_config": "configs/os_context_descriptor.json",
+    "structure_context_checkpoint": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+    "structure_context_sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+    "candidate_policy": "A original4structure; B first2structure+2structure_context, original1024grid/144sources/24px sequentialNMS; downstream never uses heterogeneous generator scores or generator identity",
+    "context_endpoint_policy": "first preregistered context seed2706, fixed5000 endpoint, not selected by validation quality",
+    "geometry": {
+      "model": "affine development only",
+      "proposal_trials": 4096,
+      "coarse_threshold_px": 12.0,
+      "hypotheses": 8,
+      "diversity_px": 4.0,
+      "minimum_source_triangle_area": 32.0,
+      "minimum_linear_singular": 0.1,
+      "maximum_linear_singular": 10.0,
+      "fine_geometry_sigma_px": 4.0,
+      "selection_gate_px": 8.0,
+      "hypothesis_relative_margin": 0.01,
+      "final_trials": 2048,
+      "final_threshold_px": 3.0,
+      "minimum_inliers": 6,
+      "minimum_source_bbox_area_fraction": 0.05,
+      "irls_iterations": 3,
+      "seed": 2026112901
+    },
+    "refiner": {
+      "feature_scales": [
+        4,
+        2
+      ],
+      "channels": [
+        64,
+        32
+      ],
+      "projection_dim": 32,
+      "stage1_radius_px": 16,
+      "stage1_spacing_px": 4,
+      "stage2_radius_px": 4,
+      "stage2_spacing_px": 1,
+      "temperature": 0.1,
+      "continuous_residual_bound_px": 0.5,
+      "confidence_threshold": 0.5,
+      "chunk_queries": 48,
+      "interpretation": "local evidence from actual stride4/stride2 feature maps, learned soft coordinates plus bounded fine residual; no claim of native base-label precision"
+    },
+    "training": {
+      "seed": 2026112902,
+      "sampler_seed": 2026112903,
+      "batch_size": 4,
+      "queries_per_pair": 24,
+      "steps": 2000,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "gradient_clip": 1.0,
+      "scheduler": "constant",
+      "capture_radius_px": 12.0,
+      "heatmap_sigma_px": [
+        2.0,
+        0.75
+      ],
+      "coordinate_weight": 0.25,
+      "confidence_weight": 0.5,
+      "correct_local_px": 3.0,
+      "source_policy": "same sampled source points for both complete candidate pools, equal A/B loss weighting; no GT candidate injection; only train split, original epoch affine augmentation",
+      "smoke_pairs": 32,
+      "smoke_steps": 200,
+      "reset_after_smoke": true
+    },
+    "development": {
+      "validation": "all fixed952 validation pairs, perturbations unchanged, never official test",
+      "primary_metric": "RMSE of estimated vs synthetic optical->SAR displacement on fixed17x17 source probes with valid GT overlap",
+      "success_thresholds_px": [
+        1.0,
+        2.0,
+        3.0,
+        5.0
+      ],
+      "primary_success_px": 3.0,
+      "failure_policy": "report operational abstention separately from estimated-transform errors above threshold; all attempted pairs in denominator",
+      "timing": "warmup then CUDA synchronize; A/B alternate first; each includes frozen extraction/generation/coarse geometry/refinement/selection/robust fit; data loading/render excluded, per-stage saved",
+      "not_paper_protocol": true,
+      "formal_paper_dataset_methods_evaluation": "unconfirmed; requires explicit protocol confirmation before formal experiments"
+    },
+    "bootstrap": {
+      "seed": 2026112904,
+      "replicates": 2000
+    },
+    "cuda_device": 6,
+    "sealed": "OS final test and UBCv2 remain sealed; WHU/SRIF/SpaceNet9 not added to this development experiment"
+  },
+  "locator_training": {
+    "seed": 2026112902,
+    "sampler_seed": 2026112903,
+    "batch_size": 4,
+    "queries_per_pair": 24,
+    "steps": 2000,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "gradient_clip": 1.0,
+    "scheduler": "constant",
+    "capture_radius_px": 12.0,
+    "heatmap_sigma_px": [
+      2.0,
+      0.75
+    ],
+    "coordinate_weight": 0.25,
+    "confidence_weight": 0.5,
+    "correct_local_px": 3.0,
+    "source_policy": "same sampled source points for both complete candidate pools, equal A/B loss weighting; no GT candidate injection; only train split, original epoch affine augmentation",
+    "smoke_pairs": 32,
+    "smoke_steps": 200,
+    "reset_after_smoke": true
+  },
+  "data": {
+    "seed": 20261204,
+    "augmentation": {
+      "rotation_deg": [
+        -10,
+        10
+      ],
+      "uniform_scale": [
+        0.9,
+        1.1
+      ],
+      "translation_px_each_axis": [
+        -16,
+        16
+      ],
+      "shear_deg_each_axis": [
+        -5,
+        5
+      ],
+      "valid_mask_min_weight": 0.999
+    }
+  },
+  "evaluation": {
+    "probe_grid": [
+      16,
+      16
+    ],
+    "minimum_match_score": 0.0,
+    "ransac_threshold_px": 3.0,
+    "ransac_max_iterations": 5000,
+    "ransac_confidence": 0.999,
+    "ransac_min_inliers": 6
+  },
+  "resources": {
+    "host_reference": "zzvr",
+    "GPU_reference": "NVIDIA GeForce RTX5090约32GB",
+    "physical_GPU_rule": "同一比较表在同一物理GPU测量；当前已完成的资源基准使用GPU6，迁移时记录GPU UUID而非只记编号。",
+    "exclusive_GPU": true,
+    "CPU_exclusive": false,
+    "process": "每个实现独立新进程；无训练优化器、其他模型或旧计算图残留。",
+    "CPU_threads": {
+      "torch": 4,
+      "OpenCV_main": 1,
+      "OMP_NUM_THREADS": 4,
+      "OPENBLAS_NUM_THREADS": 4,
+      "MKL_NUM_THREADS": 4
+    },
+    "batch_size": 1,
+    "inputs": "验证集固定24对，使用同一冻结变换；预先得到CPU uint8影像及有效支持。",
+    "pair_ids": [
+      "osdataset/256/val/1",
+      "osdataset/256/val/42",
+      "osdataset/256/val/83",
+      "osdataset/256/val/125",
+      "osdataset/256/val/166",
+      "osdataset/256/val/207",
+      "osdataset/256/val/249",
+      "osdataset/256/val/290",
+      "osdataset/256/val/331",
+      "osdataset/256/val/373",
+      "osdataset/256/val/414",
+      "osdataset/256/val/455",
+      "osdataset/256/val/497",
+      "osdataset/256/val/538",
+      "osdataset/256/val/579",
+      "osdataset/256/val/621",
+      "osdataset/256/val/662",
+      "osdataset/256/val/703",
+      "osdataset/256/val/745",
+      "osdataset/256/val/786",
+      "osdataset/256/val/827",
+      "osdataset/256/val/869",
+      "osdataset/256/val/910",
+      "osdataset/256/val/952"
+    ],
+    "rounds": 3,
+    "warmup_per_pair_per_round": 3,
+    "repeats_per_pair_per_round": 5,
+    "measured_E2E_runs": 360,
+    "measured_network_runs": 360,
+    "order": "每轮按所列pair_id顺序；同一对先预热，再交替测一次E2E与一次驻留输入的网络前向，重复5次。多个实现的轮次顺序另记，不挑最好轮。",
+    "E2E": {
+      "start": "CPU内存中uint8源图/目标图和可用有效支持",
+      "end": "最终原256配准映射及失败状态可供CPU使用",
+      "include": [
+        "缩放/通道/归一化等必要预处理",
+        "H2D",
+        "特征/网络/匹配/精化",
+        "D2H及坐标恢复",
+        "有效过滤",
+        "公共几何估计"
+      ],
+      "exclude": [
+        "磁盘读取",
+        "模型/权重加载",
+        "合成变换生成",
+        "GT误差计算",
+        "可视化"
+      ],
+      "timer": "起点前和终点前CUDA同步；time.perf_counter墙钟"
+    },
+    "network_forward": {
+      "start": "预处理完并驻留GPU的两个输入tensor",
+      "end": "完整原生前向输出生成",
+      "timer": "同一流CUDA事件，等待结束事件完成再读取；有CPU/混合执行时注明事件口径的局限。",
+      "exclude": [
+        "外部CPU预处理",
+        "H2D",
+        "外部几何估计",
+        "GT评价"
+      ]
+    },
+    "latency_summary": [
+      "median_ms",
+      "P90_ms",
+      "mean_ms",
+      "pair_id/round/repeat逐次记录"
+    ],
+    "GPU_memory": {
+      "allocated": "torch.cuda.max_memory_allocated()/2**20",
+      "reserved": "torch.cuda.max_memory_reserved()/2**20",
+      "warmup_reset": "每对每轮预热完成、释放上次输出、同步并reset_peak_memory_stats；保留常驻模型，取所有规定测量中的最大峰值。",
+      "include": [
+        "全部常驻权重",
+        "必需输入",
+        "实际激活和工作区"
+      ],
+      "do_not_subtract_weights": true,
+      "not_total_driver_usage": true
+    },
+    "CPU_memory": "Linux resource.getrusage(RUSAGE_SELF).ru_maxrss/1024，MiB，进程生命周期峰值含初始化；不要冒充只计在线阶段的增量RSS。",
+    "deployment": "冻结输入尺寸、精度、内部autocast、融合/编译和缓存状态；每一配置的精度、延迟、内存必须共同实测。",
+    "no_profiler_hooks_in_main_timing": true,
+    "missing_device_or_other_processes": "等待可比较设备；独占条件中途改变时标记该轮无效/不完整并记录，不能作为正式公平测速。",
+    "per_pair_timeout_seconds": null,
+    "timeout_note": "现有配置没有额外逐对墙钟超时上限，仅几何求解迭代上限；新增超时预算须单独登记为新实验设置。",
+    "enabled": true
+  },
+  "training_contract": {
+    "active_modules": [
+      "structure",
+      "router",
+      "locator",
+      "generator",
+      "sar_adapter"
+    ],
+    "teacher_frozen": true,
+    "initialization": "independent random all project parameters; no old checkpoints or full-to-module state",
+    "optimizer": "AdamW",
+    "lr_structure": 0.0003,
+    "lr_others": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "clip": 1.0,
+    "microbatch": 2,
+    "gradient_accumulation": 2,
+    "effective_batch": 4,
+    "scheduler": "constant",
+    "amp": false,
+    "tf32": false,
+    "losses": "sum(original structure neighborhood mass + router mass + equally weighted A/R shared local loss + original cardinality loss)",
+    "labels": {
+      "retrieval_positive_px": 8.0,
+      "cardinality_positive_px": 8.0,
+      "cardinality_negative_px": 12.0
+    },
+    "locator_queries_per_pair": 24,
+    "loss_interfaces_detached": true,
+    "observational_budget_not_convergence": true,
+    "input": "gray uint8/255, teacher explicit x255",
+    "AR_policy": "SHA256(K4H1-AR-v1/pair_id) < 2^63 selectsA elseR, independent of GT/augmentation/epoch",
+    "region_strength": "max0.1 initial0.01; fixed engineering1.0 reference_std, no old train calibration",
+    "inactive_not_instantiated": [
+      "context_B",
+      "old128_256_locator"
+    ],
+    "val": "each epoch SR5 strict; tie earlier",
+    "test": "once after budget and best checkpoint freeze"
+  },
+  "source_protocol_sha256": "226cd6b47315549caaf78e6326b74eec3f28d566ead5ee86506cb61930eacfa7"
+}
