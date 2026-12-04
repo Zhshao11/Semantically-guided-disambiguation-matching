@@ -11,10 +11,13 @@ from .candidate_support import BoundedScoreHead, joint_support, affine_support
 from .four_branch_localization import filter_and_fit
 from .cardinality_control import refine_and_fit_single
 from .local_refinement import sample_map
+from .coarse import sample_support
+from .candidate_relation_disambiguation import sizes_tensor
 
 
 METHODS = ('baseline_continue', 'candidate_joint_support',
            'affine_higher_order_support', 'refine_before_select')
+B3_LABEL_POLICY = 'b3_active_candidates_8_12_v1'
 
 
 class MechanismAffine(CardinalityAffine):
@@ -52,6 +55,28 @@ class MechanismAffine(CardinalityAffine):
             if not torch.equal(self.state_dict()[key].cpu(), value.cpu()):
                 raise ValueError('Common endpoint state differs: '+key)
 
+    def forward(self, *args, mechanism_context=None, **kwargs):
+        active_b3 = self.mechanism_config['method'] == 'refine_before_select' and not self.mechanism_config['bypass']
+        if active_b3:
+            if args or mechanism_context is None:
+                raise ValueError('B3 requires named active inputs and actual review context')
+            valid = kwargs['candidate_valid'] & kwargs['source_valid'][..., None]
+            if not torch.equal(valid, mechanism_context['candidate_valid_active']):
+                raise ValueError('B3 candidate eligibility differs from reviewed active set')
+            if not torch.equal(kwargs['candidate_xy'], mechanism_context['candidate_xy_active']):
+                raise ValueError('B3 coordinates differ from reviewed active endpoints')
+        output = super().forward(*args, mechanism_context=mechanism_context, **kwargs)
+        if active_b3:
+            output['diagnostics'].update(active_candidate_contract=B3_LABEL_POLICY,
+                candidate_valid_active=valid.detach().clone(),
+                candidate_xy_active=kwargs['candidate_xy'].detach().clone())
+        return output
+
+    def _feedback_geometry(self, geometry, candidate_valid, mechanism_context):
+        if self.mechanism_config['method'] == 'refine_before_select' and not self.mechanism_config['bypass']:
+            return torch.where(candidate_valid[:, None, :, :, None], geometry, 0.)
+        return geometry
+
     def _prefit_adjustment(self, inputs, nodes, relation_input, neighbors, neighbor_valid, scores, mechanism_context):
         cfg = self.mechanism_config
         method = cfg['method']
@@ -72,7 +97,7 @@ class MechanismAffine(CardinalityAffine):
                 raise NotImplementedError('Independent/matched-query controls reserved for review')
             if mechanism_context is None:
                 raise ValueError('B3 requires genuine frozen locator evidence')
-            usable = valid  # Failed reviews remain identifiable and can be rejected by the head.
+            usable = valid  # One active mask is already applied before encoding/selection.
             features = torch.cat([nodes, mechanism_context['evidence'].detach()], -1)
             log = dict(local=mechanism_context)
         delta = self.correction(features, usable)
@@ -85,7 +110,7 @@ def review_candidates(refiner, maps, inputs, source_support, target_support, chu
 
     Source windows stride4/2 have physical centers s*i+(s-1)/2. Offsets and
     residuals already use ORIGINAL pixel units. Failed endpoints retain raw
-    coordinates and IDs; final eligibility still requires refine_valid.
+    coordinates and IDs for diagnostics, but are ineligible at EVERY later node.
     """
     if refiner.training or any(p.requires_grad for p in refiner.parameters()):
         raise ValueError('Mature locator must be frozen/eval')
@@ -126,7 +151,14 @@ def review_candidates(refiner, maps, inputs, source_support, target_support, chu
         for stage in ['stage4','stage2']:
             for key in result[stage]:
                 result[stage][key][:,begin:end] = local[stage][key]
-    refine_valid = valid & result['valid'] & torch.isfinite(result['refined']).all(-1)
+    hw = sizes_tensor(inputs.get('target_image_hw', (256, 256)), b, raw)
+    inside = ((result['refined'] >= 0) & (result['refined'] <= (hw.flip(-1)-1)[:, None, None])).all(-1)
+    finite = torch.stack([torch.isfinite(result[key]).all(-1) for key in ['first', 'refined', 'residual']], -1).all(-1)
+    finite &= torch.isfinite(result['quality_logit']) & torch.isfinite(result['probability'])
+    endpoint_support = sample_support(target_support, torch.nan_to_num(result['refined']).flatten(1, 2),
+                                      tuple(target_support.shape[-2:])).reshape_as(valid)
+    refine_valid = (valid & result['valid'] & result['stage4']['active'] & result['stage2']['active'] &
+                    finite & inside & endpoint_support)
     active = torch.where(refine_valid[...,None], result['refined'], clean)
     evidence = []
     for key in ['peak','gap','entropy','fraction']:
@@ -145,10 +177,17 @@ def review_candidates(refiner, maps, inputs, source_support, target_support, chu
     evidence.extend([(result['first']-clean).norm(dim=-1)/8,
                      (result['refined']-result['residual']-result['first']).norm(dim=-1)/8,
                      result['residual'].norm(dim=-1)/2, result['probability'], refine_valid.to(raw.dtype)])
-    evidence = torch.stack(evidence,-1)*valid[...,None]
+    evidence = torch.stack(evidence,-1)
+    # Failed coordinates may be nonfinite. Preserve raw outputs in diagnostics,
+    # exclude them before learned scoring; no NaN*0 masking.
+    evidence = torch.where(refine_valid[..., None], evidence, 0.)
     if evidence.shape[-1] != 13 or not torch.isfinite(evidence).all():
         raise FloatingPointError('Invalid actual locator evidence')
     return dict(**result, evidence=evidence, refine_valid=refine_valid,
+                candidate_valid_raw=valid, candidate_valid_active=refine_valid,
+                eligibility_checks=dict(locator_valid=result['valid'], stage4_active=result['stage4']['active'],
+                    stage2_active=result['stage2']['active'], finite_endpoint_and_quality=finite,
+                    endpoint_inside=inside, endpoint_support=endpoint_support),
                 candidate_xy_refined=result['refined'], candidate_xy_active=active,
                 active_from_refined=refine_valid, initial_centers=clean,
                 requested_valid_candidate_queries=int(valid.sum()), actual_candidate_queries=query_count,
@@ -169,6 +208,7 @@ def mechanism_forward(generator, inputs, *, semantic_fields=None, refiner=None, 
         clean = prepare_inputs(**inputs, module_config=generator.config['module'])
         local = review_candidates(refiner,maps,clean,source_support,target_support,chunk)
         active['candidate_xy'] = local['candidate_xy_active']
+        active['candidate_valid'] = local['candidate_valid_active']
         # Original frozen retrieval logits remain raw provenance. Resample the
         # actual stride8 descriptor at the active location for consistent nodes.
         active['candidate_features'] = sample_map(pyramid['sar8'].detach(), active['candidate_xy']).detach()
@@ -177,20 +217,46 @@ def mechanism_forward(generator, inputs, *, semantic_fields=None, refiner=None, 
 
 
 def mechanism_loss(output, active_inputs, *args, method, label_policy=None, **kwargs):
-    """Explicit review boundary: B3 labels must be defined on active coordinates.
+    """Existing FIVE losses, all selection labels on the same eligible endpoints.
 
-    No implicit old-coordinate targets. User left this protocol pending review.
-    This interface is prepared, not an authorization to train.
+    Positive <=8px, negative >12px; eligible8<d<=12 ambiguous. No positive
+    plus any ambiguous edge is ignored. An empty active pool has a null target
+    on otherwise supervised native queries: reject CURRENT ACTIVE options,
+    never certify raw-bank absence. Distillation stays at GT(x), independent
+    of candidate availability. Geometry/recovery/reductions remain unchanged.
+    Computing this loss does not authorize an optimizer or parameter updates.
     """
-    if method == 'refine_before_select' and label_policy != 'active_8_12_explicitly_reviewed':
-        raise PermissionError('B3 active-coordinate 8/12px label protocol awaits code review')
-    return cardinality_loss(output, active_inputs, *args, **kwargs)
+    if method == 'refine_before_select':
+        if label_policy != B3_LABEL_POLICY:
+            raise PermissionError('Explicit B3 active-coordinate label policy required')
+        config = kwargs.get('config', args[4] if len(args) >= 5 else None)
+        if config is None or (config['positive_radius_px'], config['negative_radius_px']) != (8., 12.):
+            raise ValueError('B3 keeps the locked8/12px training tolerances')
+        d = output['diagnostics']
+        valid = active_inputs['candidate_valid'] & active_inputs['source_valid'][..., None]
+        if d.get('active_candidate_contract') != B3_LABEL_POLICY or not torch.equal(valid, d['candidate_valid_active']):
+            raise ValueError('Loss candidate eligibility differs from B3 inference')
+        if not torch.equal(valid, d['candidate_valid']) or not torch.equal(active_inputs['candidate_xy'], d['candidate_xy_active']):
+            raise ValueError('Loss must use exact B3 active coordinates and mask')
+    total, detail = cardinality_loss(output, active_inputs, *args, **kwargs)
+    if method == 'refine_before_select':
+        detail.update(label_protocol=B3_LABEL_POLICY,
+            null_semantics='reject the current eligible active pool; not raw-bank absence',
+            shared_labels_for=['auxiliary', 'initial_selection', 'final_selection'],
+            geometry_semantics='same active-coordinate soft affine; existing validity/recovery',
+            distillation_semantics='unchanged optical(x) vs SAR(GT(x)) with native support')
+    return total, detail
 
 
 @torch.inference_mode()
 def terminal_once(method, output, inputs, raw_inputs, local, index, refiner, maps,
                   source_support, target_support, foundation, *, bypass=False):
     """One singleton original backend; B3 reuses endpoints, no second locator."""
+    if method == 'refine_before_select' and not bypass:
+        if local is None or not torch.equal(inputs['candidate_valid'], local['candidate_valid_active']):
+            raise ValueError('Terminal candidate eligibility differs from B3 active set')
+        if not torch.equal(inputs['candidate_xy'], local['candidate_xy_active']):
+            raise ValueError('Terminal coordinates differ from reviewed active endpoints')
     coarse = output['affine_hard'][index,0]
     valid = bool(output['hard_valid'][index,0])
     if not valid:
@@ -205,7 +271,8 @@ def terminal_once(method, output, inputs, raw_inputs, local, index, refiner, map
     choice = output['selected_candidate'][index,0].clamp_min(0)
     rows = torch.arange(source.shape[1],device=source.device)
     targets = inputs['candidate_xy'][index,rows,choice]
-    eligible = output['selected_valid'][index,0] & local['refine_valid'][index,rows,choice]
+    active_valid = inputs['candidate_valid'][index]
+    eligible = output['selected_valid'][index,0] & active_valid[rows,choice]
     quality = local['probability'][index,rows,choice]
     selected, final, inliers = filter_and_fit(source[0].cpu().numpy(),targets.cpu().numpy(),
         eligible.cpu().numpy(),quality.cpu().numpy(),coarse.cpu().numpy(),foundation)

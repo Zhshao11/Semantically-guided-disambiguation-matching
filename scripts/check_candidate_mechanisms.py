@@ -23,7 +23,7 @@ from scripts.evaluate_four_branch_localization import evaluation_domain
 from sdgm.cardinality_ablation import CardinalityAffine
 from sdgm.cardinality_control import sha256
 from sdgm.cardinality_zero_update import TrainOnlyAccess,strict_state_load,verify_sources
-from sdgm.candidate_mechanisms import MechanismAffine,mechanism_forward,mechanism_loss,terminal_once
+from sdgm.candidate_mechanisms import MechanismAffine,mechanism_forward,mechanism_loss,terminal_once,B3_LABEL_POLICY
 from sdgm.candidate_mechanism_diagnostics import pair_diagnostics,export_pair
 from sdgm.coarse import StructuralRetriever,supervision_geometry,sample_support
 from sdgm.context_descriptors import ContextDescriptorHead,orthogonal_projection
@@ -188,7 +188,7 @@ def main():
                 wrapper.generator.mechanism_config['bypass']=False
                 for key in ['initial_logits','final_logits','final_prob','affine_soft','affine_hard','selected_candidate']:
                     torch.testing.assert_close(original[key],bypass[key],atol=0,rtol=0)
-            # Explicit original loss only for unchanged-coordinate B0/B1/B2.
+            # Existing real losses; B3 uses explicitly versioned active-coordinate labels.
             controls=control_grid((256,256),x['source_xy'],gcfg['module']['control_grid'])
             with torch.no_grad():
                 truth=project(batch['matrix'][:,:2][:,None],controls)[:,0]
@@ -196,20 +196,27 @@ def main():
                 supervised=supervision_geometry(batch['matrix'],model.source_pixel_xy,model.target_pixel_xy,parent['positive_radius_px'],
                     image_hw=(256,256),source_support=batch['source_support'],target_support=batch['target_support'])['supervised']
             method=cfg['mechanism']['method']
+            loss,detail=mechanism_loss(out,active,batch['matrix'],supervised,controls,loss_valid,gcfg['loss'],
+                method=method,label_policy=cfg['label_policy'].get('b3_loss'),semantic_fields=fields)
+            backward_kind=('full_real_training_loss_active_8_12' if method=='refine_before_select'
+                           else 'unchanged_original_loss_raw_coordinates')
+            loss_components={key:float(detail[key].detach()) for key in
+                             ['distillation','auxiliary','initial_selection','final_selection','geometry']}
+            label_arrays={key:value.detach().cpu().numpy() for key,value in detail['labels'].items() if isinstance(value,torch.Tensor)}
             if method=='refine_before_select':
-                finite=torch.where(torch.isfinite(out['initial_logits']),out['initial_logits'],0.)
-                # Clearly NOT a proposed loss: asymmetric deterministic weights
-                # check head reachability without defining GT training labels.
-                weights=torch.linspace(.1,1.,finite.numel(),device=device).reshape_as(finite)
-                loss=(finite*weights).mean()
-                backward_kind='label_free_gradient_reachability_probe_not_training_loss'
-            else:
-                loss,detail=mechanism_loss(out,active,batch['matrix'],supervised,controls,loss_valid,gcfg['loss'],method=method,semantic_fields=fields)
-                backward_kind='unchanged_original_loss_raw_coordinates'
+                assert detail['label_protocol']==B3_LABEL_POLICY
+                assert torch.equal(out['diagnostics']['candidate_valid'],active['candidate_valid'] & active['source_valid'][...,None])
+                assert not (detail['labels']['positive'] & ~active['candidate_valid']).any()
+                assert not (out['final_prob'][...,:4] * ~active['candidate_valid'][:,None]).any()
+            np.savez_compressed(output/('batch_%02d_training_labels.npz'%bi),**label_arrays)
             loss.backward()
             gradients=gradient_summary(wrapper.generator)
+            sar_gradients=gradient_summary(wrapper.semantics.sar_adapter)
+            assert all(v['finite'] for v in sar_gradients.values())
+            if detail['distillation_log']['samples']>0:
+                assert sum(v['norm'] for v in sar_gradients.values())>0
             assert all(v['finite'] for v in gradients.values())
-            if method!='baseline_continue':
+            if method!='baseline_continue' and active['candidate_valid'].any():
                 assert sum(v['norm'] for k,v in gradients.items() if k.startswith('correction.network.2.'))>0
             for name,module in modules.items():
                 assert all(not child.training for child in module.modules()),name
@@ -219,19 +226,21 @@ def main():
             assert object_digest(wrapper.projection)==projection_before
             # A separate NON-PERSISTENT test state proves upstream reachability.
             activation_probe=None
-            if method!='baseline_continue':
+            if method!='baseline_continue' and active['candidate_valid'].any():
                 saved=copy.deepcopy(wrapper.generator.correction.state_dict())
                 wrapper.zero_grad(set_to_none=True)
                 with torch.no_grad():wrapper.generator.correction.network[-1].weight.fill_(.02)
                 context=local
                 probe=wrapper.generator(**active,semantic_fields={side:({k:(v.detach() if isinstance(v,torch.Tensor) else v) for k,v in fields[side].items()}) for side in ['optical','sar']}|{'metadata':fields['metadata']},mechanism_context=context)
-                finite=torch.where(torch.isfinite(probe['initial_logits']),probe['initial_logits'],0.)
-                finite.mean().backward()
+                probe_loss,probe_detail=mechanism_loss(probe,active,batch['matrix'],supervised,controls,loss_valid,gcfg['loss'],
+                    method=method,label_policy=cfg['label_policy'].get('b3_loss'),
+                    semantic_fields={side:({k:(v.detach() if isinstance(v,torch.Tensor) else v) for k,v in fields[side].items()}) for side in ['optical','sar']}|{'metadata':fields['metadata']})
+                probe_loss.backward()
                 probe_grad=gradient_summary(wrapper.generator.correction)
                 assert probe_grad['network.0.weight']['norm']>0
                 delta=probe['diagnostics']['mechanism']['delta']
                 assert delta.abs().max()>0
-                activation_probe=dict(state='temporary_final_layer_fill_0.02_not_checkpoint',gradients=probe_grad,
+                activation_probe=dict(state='temporary_final_layer_fill_0.02_not_checkpoint',backward='same_real_training_loss',loss=float(probe_loss.detach()),gradients=probe_grad,
                                       max_abs_score_change=float(delta.detach().abs().max()))
                 wrapper.generator.correction.load_state_dict(saved,strict=True)
             wrapper.zero_grad(set_to_none=True)
@@ -257,7 +266,12 @@ def main():
             assert object_digest(model_state(wrapper))==model_before
             assert object_digest(torch.random.get_rng_state())==rng_start
             batches.append(dict(batch=bi,loss_or_probe=float(loss.detach()),backward_kind=backward_kind,
-                gradients=gradients,activation_probe=activation_probe,common_input_fingerprint=meta['candidate_fingerprint'],
+                loss_components=loss_components,label_protocol=detail.get('label_protocol','unchanged_original'),
+                supervised_queries=detail['supervised_queries'],positive_candidates=int(detail['labels']['positive'].sum()),
+                negative_candidates=int(detail['labels']['negative'].sum()),ambiguous_candidates=int(detail['labels']['ambiguous'].sum()),
+                supervised_null_queries=int((detail['labels']['null_target'] & detail['labels']['supervised']).sum()),
+                label_array='batch_%02d_training_labels.npz'%bi,
+                gradients=gradients,sar_adapter_gradients=sar_gradients,activation_probe=activation_probe,common_input_fingerprint=meta['candidate_fingerprint'],
                 bypass_exact=True,parameters_buffers_unchanged=True,rng_unchanged=True,gradients_cleared=True))
             resources.append(dict(batch=bi,forward_seconds=forward_seconds,terminal_seconds=terminal_seconds,
                 max_cuda_allocated_bytes=torch.cuda.max_memory_allocated(device),
@@ -278,9 +292,11 @@ def main():
             frozen_before=before,frozen_after=after,model_before=model_before,model_after=object_digest(model_state(wrapper)),
             common_endpoint_digests=common_actual,endpoint_sha256=sources[cfg['endpoint']['path']],
             review_initial_sha256=sha256(output/'review_initial.pt'),
+            all_frozen_modules_eval_no_grad=True,
+            supervised_loss_kind='full_real_training_loss' if cfg['mechanism']['method']=='refine_before_select' else 'original_loss',
             source_files_unchanged=True,opened_training_images=sorted(access.opened_images),denied_reads=access.denied,
             development_images_read=0,sealed_test_images_read=0,all_gradients_cleared=all(p.grad is None for p in wrapper.parameters()),
-            label_policy='pending_review_B3_loss_blocked',seconds=time.perf_counter()-started))
+            label_policy=cfg['label_policy'],training_authorized=False,seconds=time.perf_counter()-started))
         with (output/'summary.csv').open('w') as file:
             keys=['pair_id','raw_correct_unique_sources','active_correct_unique_sources','accepted_sources','terminal_inliers','coarse_success','final_success','failure_stage']
             writer=csv.DictWriter(file,fieldnames=keys);writer.writeheader();writer.writerows({k:r[k] for k in keys} for r in rows)

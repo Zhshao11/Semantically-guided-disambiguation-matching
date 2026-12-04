@@ -40,6 +40,33 @@ def grid_coverage(source, keep):
     return result
 
 
+def review_coverage_nodes(correct_raw, correct_active, candidate_valid_active, *, source_valid=None):
+    """Offline mask/coordinate attribution, never inference evidence.
+
+    Keep candidate-level losses separate from unique-source coverage: another
+    candidate may rescue a source whose raw-correct candidate failed review.
+    """
+    failed_raw_correct = correct_raw & ~candidate_valid_active
+    raw_surviving = correct_raw & candidate_valid_active
+    raw_coverage = correct_raw.any(-1)
+    active_coverage = correct_active.any(-1)
+    native = torch.ones_like(raw_coverage) if source_valid is None else source_valid
+    masks = dict(raw_correct_review_failed=failed_raw_correct,
+        raw_correct_survives_eligibility=raw_surviving,
+        raw_coverage_lost_at_eligibility=raw_coverage & ~raw_surviving.any(-1),
+        raw_coverage_lost_after_review=raw_coverage & ~active_coverage,
+        net_coverage_loss_with_failed_raw_correct=raw_coverage & ~active_coverage & failed_raw_correct.any(-1),
+        newly_correct_refined_candidate=correct_active & ~correct_raw,
+        newly_covered_after_review=~raw_coverage & active_coverage,
+        all_active_candidates_invalid=native & ~candidate_valid_active.any(-1))
+    # Failed review retains its raw position for provenance. Such a position
+    # must not inflate coverage merely because its fallback coordinate is good.
+    before_eligibility = correct_active | failed_raw_correct
+    masks['fallback_coordinate_coverage_removed_by_eligibility'] = before_eligibility.any(-1) & ~active_coverage
+    counts = {name: int(value.sum()) for name, value in masks.items()}
+    return masks, counts
+
+
 def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index,
                      gt, controls, control_valid, *, radius_px=2., enabled=True):
     """Radius is a clearly recorded offline protocol, not a training label."""
@@ -47,11 +74,12 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
         return None, None
     i=index;k=4
     cv=raw['candidate_valid'][i] & raw['source_valid'][i,:,None]
+    active_cv=active['candidate_valid'][i] & active['source_valid'][i,:,None]
     truth=project(gt[i:i+1,:2].double()[:,None],raw['source_xy'][i:i+1].double())[0,0]
     distance_raw=(raw['candidate_xy'][i].double()-truth[:,None]).norm(dim=-1)
     distance_active=(active['candidate_xy'][i].double()-truth[:,None]).norm(dim=-1)
     correct_raw=cv & (distance_raw<=radius_px)
-    correct_active=cv & (distance_active<=radius_px)
+    correct_active=active_cv & (distance_active<=radius_px)
     base_logits=baseline['final_logits'][i,0]
     initial=output['initial_logits'][i,0]
     final=output['final_logits'][i,0]
@@ -61,6 +89,7 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
     stages={}
     arrays=dict(source_xy=raw['source_xy'][i],candidate_xy_raw=raw['candidate_xy'][i],
         candidate_xy_active=active['candidate_xy'][i],candidate_valid_raw=cv,
+        candidate_valid_active=active_cv,
         source_id=torch.as_tensor(meta['source_ids'][i],device=cv.device),candidate_id=torch.as_tensor(meta['candidate_ids'][i],device=cv.device),
         truth_xy=truth,distance_raw_px=distance_raw,distance_active_px=distance_active,
         correct_raw=correct_raw,correct_active=correct_active,
@@ -72,12 +101,20 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
         active_coverage_grid8=grid_coverage(raw['source_xy'][i],correct_active.any(-1)))
     previous=base_ok
     first_loss=torch.full_like(base_choice,-1)
+    if local is not None:
+        masks, counts = review_coverage_nodes(correct_raw, correct_active, active_cv, source_valid=raw['source_valid'][i])
+        arrays.update(masks)
+        stages['review_eligibility'] = dict(**counts,
+            raw_correct_unique_sources=int(correct_raw.any(-1).sum()),
+            active_correct_unique_sources=int(correct_active.any(-1).sum()))
+        # A raw-correct chosen edge losing ALL available correct alternatives
+        # is lost before scoring, not incorrectly attributed to score fusion.
+        first_loss=torch.where(base_ok & ~correct_active.any(-1), 0, first_loss)
     for step,(name,logits) in enumerate([('before_support',before),('after_correction',initial),('after_feedback',final)]):
         good,choice=chosen_correct(logits,correct_active)
-        keep=cv & (choice<k)[:,None]
-        arrays.update({name+'_logits':logits,name+'_ranks':rank(logits[:,:4],cv),name+'_choice':choice,
+        arrays.update({name+'_logits':logits,name+'_ranks':rank(logits[:,:4],active_cv).masked_fill(~active_cv,-1),name+'_choice':choice,
                        name+'_correct_grid8':grid_coverage(raw['source_xy'][i],good)})
-        first_loss=torch.where((first_loss<0)&previous&~good,step,first_loss)
+        first_loss=torch.where((first_loss<0)&previous&~good,step+1,first_loss)
         chosen_was_raw_correct=(choice<k)&correct_raw.gather(-1,choice.clamp_max(k-1)[...,None]).squeeze(-1)
         recover=(~base_ok)&good&chosen_was_raw_correct
         stages[name]=dict(correct_unique_sources=int(good.sum()),recovered_baseline_nonwinner=int(recover.sum()),
@@ -142,7 +179,8 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
         final_error=float((pred[keep]-target[keep]).square().sum(-1).mean().sqrt())
     projection=single_projection_diagnostics(output,i,gt,controls,control_valid)
     row=dict(pair_id=meta['sample_ids'][i],source_count=source_count,
-        candidate_diagnostic_radius_px=radius_px,diagnostic_label_status='requested 2px offline; training label protocol pending review',
+        candidate_diagnostic_radius_px=radius_px,diagnostic_label_status='2px offline diagnostic; separate active8/12px training labels',
+        first_lost_stage_legend={'0':'review_eligibility','1':'before_support','2':'after_correction','3':'after_feedback','-1':'not_lost_at_recorded_nodes'},
         candidate_recovery_definition='selected identity was already raw-correct, baseline selected edge was not correct, active selected edge is correct',
         raw_correct_candidates=int(correct_raw.sum()),raw_correct_unique_sources=int(correct_raw.any(-1).sum()),
         active_correct_unique_sources=int(correct_active.any(-1).sum()),stages=stages,
@@ -150,7 +188,7 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
         final_valid=final_valid,final_rmse_px=final_error,final_success=bool(final_error is not None and final_error<=3.),
         failure_stage=terminal['failure_stage'] if not final_valid else (None if final_error is not None and final_error<=3 else 'unknown_valid_output_error'),
         projection=projection,coarse_success=bool(projection['hard_GT_RMSE_px'] is not None and projection['hard_GT_RMSE_px']<=3),
-        train_label_policy='pending review; B3 no original loss evaluated',
+        train_label_policy=output['diagnostics'].get('active_candidate_contract','unchanged raw-coordinate labels'),
         correct_radius_is_not_original_8px_loss=True)
     return row,arrays
 

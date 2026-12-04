@@ -12,12 +12,17 @@
   },
   "zero_check": "configs/cardinality_4x1_zero_update_20261204.json",
   "label_policy": {
-    "status": "pending_user_code_review",
+    "status": "implemented_for_zero_update_review_training_locked",
     "original_positive_px": 8.0,
     "original_negative_px": 12.0,
     "requested_offline_radius_px": 2.0,
     "final_rmse_px": 3.0,
-    "b3_loss": null
+    "b3_loss": "b3_active_candidates_8_12_v1",
+    "positive": "eligible active endpoint distance<=8px",
+    "negative": "eligible active endpoint distance>12px",
+    "ambiguous": "eligible active endpoint8<distance<=12px; no positive with any ambiguous=>ignore selection label",
+    "null": "on otherwise supervised query: no eligible positive and no eligible ambiguous; reject CURRENT active pool, not raw-bank absence",
+    "losses": "same active labels for aux/initial/final; same active soft geometry; original GT-location semantic distillation and reductions"
   },
   "diagnostics": {
     "enabled": true,
@@ -131,5 +136,6 @@
     },
     "initialization_status": "engineering initial values; final residual layer zero; no extra zero gate",
     "numeric_basis": "sigma8 inherited coarse tolerance, min area64 one stride8 cell, coefficient and condition conservative engineering bounds, no development tuning"
-  }
+  },
+  "review_revision": "B3 active eligibility/real loss revision20261204; training and optimizers remain prohibited"
 }

@@ -141,6 +141,10 @@ class CardinalityAffine(nn.Module):
             raise ValueError('Baseline does not consume mechanism evidence')
         return scores, {}
 
+    def _feedback_geometry(self, geometry, candidate_valid, mechanism_context):
+        """Identity for existing paths; B3 masks unusable candidate evidence."""
+        return geometry
+
     def forward(self, source_xy, candidate_xy, candidate_logits, source_features, candidate_features,
                 source_valid, candidate_valid, source_image_hw, target_image_hw, *, semantic_fields=None,
                 mechanism_context=None):
@@ -219,6 +223,7 @@ class CardinalityAffine(nn.Module):
         scaled = torch.tanh(residual/c['residual_scale_px'])*first_valid[:, :, None, None, None]
         length = torch.tanh(torch.linalg.vector_norm(residual, dim=-1)/c['residual_scale_px'])*first_valid[:, :, None, None]
         geometry = torch.cat([scaled, length[..., None], first_valid[:, :, None, None, None].expand(-1, -1, n, k, -1)], -1)
+        geometry = self._feedback_geometry(geometry, cv, mechanism_context)
         feedback_input = torch.cat([branch_nodes, z, geometry], -1)
         candidate_update = self.feedback(feedback_input).squeeze(-1)
         null_update = self.feedback_reject(masked_mean(feedback_input, cv[:, None].expand(-1, h, -1, -1), 3))
@@ -253,5 +258,6 @@ class CardinalityAffine(nn.Module):
                         neighbor_indices=neighbors, neighbor_valid=neighbor_valid,
                         repeat_rmse_px=self.config['evaluation']['repeat_rmse_px'],
                         feedback_residual_px=residual, feedback_affine_detached=c['feedback_detach_affine'],
+                        feedback_geometry=geometry, feedback_candidate_valid=cv,
                         soft_hard_rmse_px=gap, soft_hard_valid=both_valid, control_xy=controls,
                         slots='fixed retained query identities; invalid ZERO matrices; no selection or deduplication'))
