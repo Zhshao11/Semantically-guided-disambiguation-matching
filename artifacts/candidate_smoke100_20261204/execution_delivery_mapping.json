@@ -1,0 +1,20 @@
+{
+  "configuration_base_commit": "33db5e17e9981244d31f35baa11a6cf31ac12fec",
+  "mechanism_review_base_commit": "2fad43040379b10c7a00617e5122a19505248264",
+  "execution_commit": "5218844e5f23fde1a72654c4e2b8c87e707f56a7",
+  "preflight_failure_commit": "40e5b1adce44d2309cfc543ec90a077fe116bf42",
+  "preflight_failure_actual_updates": 0,
+  "configuration_locked": true,
+  "smoke_execution_authorized": true,
+  "formal_training_authorized": false,
+  "main_actual_updates": 400,
+  "recovery_extra_actual_updates": 8,
+  "natural_skips": 0,
+  "artificial_probe_updates": 0,
+  "supervisor_state": "exited",
+  "remote_root": "zzvr:/mnt/sda/zhushihao/candidate_smoke100_20261204_5218844",
+  "evidence_archive_sha256": "f3024bc66fda4dea1705f698eee2526355bb9ad2e8fae2f90e946f8bc8934853",
+  "source_manifest_sha256": "e0f88b64e54372e9b8046f59f24652a779fedb492b7d27e9f23ab53d93589ec5",
+  "checkpoint_originals_retained_remote": 32,
+  "note": "Delivery adds only saved evidence and report; no source/config changes or further model execution."
+}

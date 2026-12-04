@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "checks": {
+    "eight_independent_sequential_processes": true,
+    "all_291_archived_evidence_hashes_verified": true,
+    "immutable_config_and_inventory_hashes_verified": true,
+    "no_live_smoke_processes": true,
+    "same_common_endpoint": true,
+    "same_frozen_modules": true,
+    "parameter_whitelists_exact": true,
+    "actual_main_updates_400": true,
+    "recovery_extra_updates_8": true,
+    "frozen_checks_every_main_and_recovery_step": true,
+    "source_candidate_schedule_shared": true,
+    "no_development_or_test_images": true,
+    "no_artificial_probe_updates": true,
+    "full_exports_zero_and100_only": true,
+    "all_recovery_checks_passed": true,
+    "stopped_no_formal_training": true
+  },
+  "totals": {
+    "main_loops": 400,
+    "main_actual_updates": 400,
+    "main_natural_skips": 0,
+    "artificial_probe_actual_updates": 0,
+    "recovery_extra_loops": 8,
+    "recovery_extra_actual_updates": 8,
+    "recovery_extra_natural_skips": 0
+  },
+  "methods": {
+    "B0": {
+      "changed_tensors": 73,
+      "upstream_data_first": null,
+      "recovery_max_model_delta": 5.960464477539063e-08
+    },
+    "B1": {
+      "changed_tensors": 77,
+      "upstream_data_first": 2,
+      "recovery_max_model_delta": 2.9802322387695312e-08
+    },
+    "B2": {
+      "changed_tensors": 77,
+      "upstream_data_first": 2,
+      "recovery_max_model_delta": 2.9802322387695312e-08
+    },
+    "B3": {
+      "changed_tensors": 77,
+      "upstream_data_first": 2,
+      "recovery_max_model_delta": 5.960464477539063e-08
+    }
+  }
+}

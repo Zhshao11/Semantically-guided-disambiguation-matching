@@ -1,0 +1,1525 @@
+{
+  "execution_commit": "5218844e5f23fde1a72654c4e2b8c87e707f56a7",
+  "configuration_base_commit": "33db5e17e9981244d31f35baa11a6cf31ac12fec",
+  "totals": {
+    "main_loops": 400,
+    "main_actual_updates": 400,
+    "main_natural_skips": 0,
+    "artificial_probe_actual_updates": 0,
+    "recovery_extra_loops": 8,
+    "recovery_extra_actual_updates": 8,
+    "recovery_extra_natural_skips": 0
+  },
+  "methods": {
+    "B0": {
+      "main_counts": {
+        "main_loops": 100,
+        "main_actual_updates": 100,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 0,
+        "recovery_extra_actual_updates": 0,
+        "recovery_extra_natural_skips": 0
+      },
+      "recovery_counts": {
+        "main_loops": 0,
+        "main_actual_updates": 0,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 2,
+        "recovery_extra_actual_updates": 2,
+        "recovery_extra_natural_skips": 0
+      },
+      "frozen_state_tensors": 264,
+      "environment": {
+        "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+        "torch": "2.11.0+cu128",
+        "cuda": "12.8",
+        "cudnn": 91900,
+        "device": "cuda:6",
+        "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "execution": {
+          "device": "cuda:6",
+          "physical_GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+          "interpreter": "zzvr:/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+          "expected_environment": "Python3.10.20/PyTorch2.11.0+cu128/RTX5090; verify and record actual environment before admitting run",
+          "dtype": "FP32",
+          "affine_solver_dtype": "float64",
+          "amp": false,
+          "tf32": false,
+          "CPU_threads": 2,
+          "cudnn_benchmark": false,
+          "cudnn_deterministic": true,
+          "deterministic_algorithms": false,
+          "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+          "method_order": [
+            "B0",
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "separate_processes": true,
+          "bitwise_cuda_resume_claim": false,
+          "determinism": "same device/UUID/config and exact restored RNG; compare floats only at preregistered tolerance; CUDA reductions can differ",
+          "resource_scope": "engineering counters only, shared-device wall time not a fair speed benchmark; never terminate other jobs"
+        },
+        "bitwise_CUDA_claim": false,
+        "executable": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python"
+      },
+      "recovery_comparison": {
+        "passed": true,
+        "comparisons": {
+          "model": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 5.960464477539063e-08,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "optimizer": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 1.1175870895385742e-08,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "scheduler": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 0.0,
+            "bitwise": true,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          }
+        },
+        "exact_identity_rng_schedule_counters": true,
+        "loss_comparison": true,
+        "counts": {
+          "main_loops": 0,
+          "main_actual_updates": 0,
+          "main_natural_skips": 0,
+          "artificial_probe_actual_updates": 0,
+          "recovery_extra_loops": 2,
+          "recovery_extra_actual_updates": 2,
+          "recovery_extra_natural_skips": 0
+        },
+        "main_endpoint_not_overwritten": true,
+        "attempts": 1
+      },
+      "parameter_tensors": 73,
+      "parameter_numel": 627434,
+      "first_upstream_nonzero_data_gradient": null,
+      "first_upstream_parameter_change": null,
+      "first_step_upstream_gradient": false,
+      "first_step_upstream_delta": false,
+      "all_frozen_exact": true,
+      "all_gradients_cleared": true,
+      "monitors": {
+        "0": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 2.6910001434168116,
+            "P90": 6.459893474172336
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 2.7737082654027776,
+            "P90": 6.450338449335495
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.17006724525712164,
+            "P90": 0.3939254825653506
+          },
+          "final_valid": 8,
+          "final_rmse_median": 2.2534767385880228,
+          "final_success_descriptive_only": 5,
+          "failure_stages": {
+            "success": 5,
+            "unknown_valid_output_error": 3
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 78,
+            "active_correct_grid8_cells": 78
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 78,
+            "terminal_correct_grid8_cells_sum": 146
+          },
+          "review": {},
+          "terminal_correct_retention": {
+            "correct_unique_sources": 186,
+            "qualified_correct_unique_sources": 136,
+            "inlier_correct_unique_sources": 121
+          },
+          "mechanism_array_totals": {},
+          "mechanism_batches": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        "100": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 1.4684971875990842,
+            "P90": 2.522439828748791
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 1.4799414781750382,
+            "P90": 2.5153177462028067
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.024516055793424314,
+            "P90": 0.061587002313463604
+          },
+          "final_valid": 8,
+          "final_rmse_median": 1.2635975735795402,
+          "final_success_descriptive_only": 5,
+          "failure_stages": {
+            "success": 5,
+            "unknown_valid_output_error": 3
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 78,
+            "active_correct_grid8_cells": 78
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 78,
+            "terminal_correct_grid8_cells_sum": 188
+          },
+          "review": {},
+          "terminal_correct_retention": {
+            "correct_unique_sources": 252,
+            "qualified_correct_unique_sources": 167,
+            "inlier_correct_unique_sources": 164
+          },
+          "mechanism_array_totals": {},
+          "mechanism_batches": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      },
+      "nontrainable_generator_buffers_unchanged": true,
+      "changed_parameter_tensors": 73,
+      "unchanged_parameters": [],
+      "changed_new_module_tensors": 0
+    },
+    "B1": {
+      "main_counts": {
+        "main_loops": 100,
+        "main_actual_updates": 100,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 0,
+        "recovery_extra_actual_updates": 0,
+        "recovery_extra_natural_skips": 0
+      },
+      "recovery_counts": {
+        "main_loops": 0,
+        "main_actual_updates": 0,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 2,
+        "recovery_extra_actual_updates": 2,
+        "recovery_extra_natural_skips": 0
+      },
+      "frozen_state_tensors": 264,
+      "environment": {
+        "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+        "torch": "2.11.0+cu128",
+        "cuda": "12.8",
+        "cudnn": 91900,
+        "device": "cuda:6",
+        "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "execution": {
+          "device": "cuda:6",
+          "physical_GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+          "interpreter": "zzvr:/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+          "expected_environment": "Python3.10.20/PyTorch2.11.0+cu128/RTX5090; verify and record actual environment before admitting run",
+          "dtype": "FP32",
+          "affine_solver_dtype": "float64",
+          "amp": false,
+          "tf32": false,
+          "CPU_threads": 2,
+          "cudnn_benchmark": false,
+          "cudnn_deterministic": true,
+          "deterministic_algorithms": false,
+          "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+          "method_order": [
+            "B0",
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "separate_processes": true,
+          "bitwise_cuda_resume_claim": false,
+          "determinism": "same device/UUID/config and exact restored RNG; compare floats only at preregistered tolerance; CUDA reductions can differ",
+          "resource_scope": "engineering counters only, shared-device wall time not a fair speed benchmark; never terminate other jobs"
+        },
+        "bitwise_CUDA_claim": false,
+        "executable": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python"
+      },
+      "recovery_comparison": {
+        "passed": true,
+        "comparisons": {
+          "model": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 2.9802322387695312e-08,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "optimizer": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 3.259629011154175e-09,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "scheduler": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 0.0,
+            "bitwise": true,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          }
+        },
+        "exact_identity_rng_schedule_counters": true,
+        "loss_comparison": true,
+        "counts": {
+          "main_loops": 0,
+          "main_actual_updates": 0,
+          "main_natural_skips": 0,
+          "artificial_probe_actual_updates": 0,
+          "recovery_extra_loops": 2,
+          "recovery_extra_actual_updates": 2,
+          "recovery_extra_natural_skips": 0
+        },
+        "main_endpoint_not_overwritten": true,
+        "attempts": 1
+      },
+      "parameter_tensors": 77,
+      "parameter_numel": 631627,
+      "first_upstream_nonzero_data_gradient": 2,
+      "first_upstream_parameter_change": 2,
+      "first_step_upstream_gradient": false,
+      "first_step_upstream_delta": true,
+      "all_frozen_exact": true,
+      "all_gradients_cleared": true,
+      "monitors": {
+        "0": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 2.6910001434168116,
+            "P90": 6.459893474172336
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 2.7737082654027776,
+            "P90": 6.450338449335495
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.17006724525712164,
+            "P90": 0.3939254825653506
+          },
+          "final_valid": 8,
+          "final_rmse_median": 2.2534767385880228,
+          "final_success_descriptive_only": 5,
+          "failure_stages": {
+            "success": 5,
+            "unknown_valid_output_error": 3
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 78,
+            "active_correct_grid8_cells": 78,
+            "candidate_support_spread_mean": 1.33901746571064,
+            "sources_with_different_candidate_support": 1152
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 78,
+            "terminal_correct_grid8_cells_sum": 146
+          },
+          "review": {},
+          "terminal_correct_retention": {
+            "correct_unique_sources": 186,
+            "qualified_correct_unique_sources": 136,
+            "inlier_correct_unique_sources": 121
+          },
+          "mechanism_array_totals": {
+            "max_abs_delta": 0
+          },
+          "mechanism_batches": [
+            {
+              "support": {
+                "mean": 0.8260334730148315,
+                "min": 0.2168651670217514,
+                "max": 0.9999961853027344,
+                "std": 0.15922841429710388,
+                "sum": 951.590576171875
+              },
+              "neighbor_support": {
+                "mean": 0.8260334730148315,
+                "min": 0.0007498575141653419,
+                "max": 1.0,
+                "std": 0.2690505385398865,
+                "sum": 7612.724609375
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.8986086249351501,
+                "min": 0.26783955097198486,
+                "max": 0.999998927116394,
+                "std": 0.14166896045207977,
+                "sum": 1035.1971435546875
+              },
+              "neighbor_support": {
+                "mean": 0.8986086249351501,
+                "min": 0.003462342545390129,
+                "max": 1.0,
+                "std": 0.2252461463212967,
+                "sum": 8281.5771484375
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.7951748967170715,
+                "min": 0.17149856686592102,
+                "max": 0.9999993443489075,
+                "std": 0.1961512267589569,
+                "sum": 916.04150390625
+              },
+              "neighbor_support": {
+                "mean": 0.7951748967170715,
+                "min": 0.0007684815209358931,
+                "max": 1.0,
+                "std": 0.3163379430770874,
+                "sum": 7328.33203125
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.8352782130241394,
+                "min": 0.1506575345993042,
+                "max": 0.9999792575836182,
+                "std": 0.1872818022966385,
+                "sum": 962.240478515625
+              },
+              "neighbor_support": {
+                "mean": 0.8352782726287842,
+                "min": 0.0015772448386996984,
+                "max": 1.0,
+                "std": 0.26239892840385437,
+                "sum": 7697.92431640625
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            }
+          ]
+        },
+        "100": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 1.3551749029359925,
+            "P90": 2.085280135625382
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 1.3662050667234693,
+            "P90": 2.094139347118427
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.027168444389946835,
+            "P90": 0.09499401811631844
+          },
+          "final_valid": 8,
+          "final_rmse_median": 1.2862688032748624,
+          "final_success_descriptive_only": 7,
+          "failure_stages": {
+            "success": 7,
+            "unknown_valid_output_error": 1
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 78,
+            "active_correct_grid8_cells": 78,
+            "candidate_support_spread_mean": 0.9277846142649651,
+            "sources_with_different_candidate_support": 1152
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 78,
+            "terminal_correct_grid8_cells_sum": 197
+          },
+          "review": {},
+          "terminal_correct_retention": {
+            "correct_unique_sources": 258,
+            "qualified_correct_unique_sources": 167,
+            "inlier_correct_unique_sources": 162
+          },
+          "mechanism_array_totals": {
+            "max_abs_delta": 0.2543201446533203
+          },
+          "mechanism_batches": [
+            {
+              "support": {
+                "mean": 0.8458459973335266,
+                "min": 0.2908463478088379,
+                "max": 0.9999998807907104,
+                "std": 0.15700753033161163,
+                "sum": 974.4146118164062
+              },
+              "neighbor_support": {
+                "mean": 0.8458459973335266,
+                "min": 0.007470664568245411,
+                "max": 1.0,
+                "std": 0.2648560404777527,
+                "sum": 7795.31689453125
+              },
+              "delta": {
+                "mean": -0.14229445159435272,
+                "min": -0.2388930469751358,
+                "max": 0.1893460899591446,
+                "std": 0.14289823174476624,
+                "sum": -163.92320251464844
+              }
+            },
+            {
+              "support": {
+                "mean": 0.9434801936149597,
+                "min": 0.44028520584106445,
+                "max": 0.9999998807907104,
+                "std": 0.09684744477272034,
+                "sum": 1086.88916015625
+              },
+              "neighbor_support": {
+                "mean": 0.9434801936149597,
+                "min": 0.020828532055020332,
+                "max": 1.0,
+                "std": 0.16994601488113403,
+                "sum": 8695.11328125
+              },
+              "delta": {
+                "mean": -0.1245485171675682,
+                "min": -0.244441419839859,
+                "max": 0.18998607993125916,
+                "std": 0.15748265385627747,
+                "sum": -143.47988891601562
+              }
+            },
+            {
+              "support": {
+                "mean": 0.8284577131271362,
+                "min": 0.28238236904144287,
+                "max": 0.9999994039535522,
+                "std": 0.1635253131389618,
+                "sum": 954.38330078125
+              },
+              "neighbor_support": {
+                "mean": 0.8284576535224915,
+                "min": 0.0036215304862707853,
+                "max": 1.0,
+                "std": 0.30063948035240173,
+                "sum": 7635.0654296875
+              },
+              "delta": {
+                "mean": -0.14040926098823547,
+                "min": -0.25353890657424927,
+                "max": 0.19090858101844788,
+                "std": 0.14188428223133087,
+                "sum": -161.75146484375
+              }
+            },
+            {
+              "support": {
+                "mean": 0.8182483315467834,
+                "min": 0.27831971645355225,
+                "max": 0.9999980926513672,
+                "std": 0.15662488341331482,
+                "sum": 942.6220703125
+              },
+              "neighbor_support": {
+                "mean": 0.8182482719421387,
+                "min": 0.011430385522544384,
+                "max": 1.0,
+                "std": 0.2624075412750244,
+                "sum": 7540.97607421875
+              },
+              "delta": {
+                "mean": -0.1526096612215042,
+                "min": -0.2543201446533203,
+                "max": 0.18484073877334595,
+                "std": 0.12304843217134476,
+                "sum": -175.80633544921875
+              }
+            }
+          ]
+        }
+      },
+      "nontrainable_generator_buffers_unchanged": true,
+      "changed_parameter_tensors": 77,
+      "unchanged_parameters": [],
+      "changed_new_module_tensors": 4
+    },
+    "B2": {
+      "main_counts": {
+        "main_loops": 100,
+        "main_actual_updates": 100,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 0,
+        "recovery_extra_actual_updates": 0,
+        "recovery_extra_natural_skips": 0
+      },
+      "recovery_counts": {
+        "main_loops": 0,
+        "main_actual_updates": 0,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 2,
+        "recovery_extra_actual_updates": 2,
+        "recovery_extra_natural_skips": 0
+      },
+      "frozen_state_tensors": 264,
+      "environment": {
+        "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+        "torch": "2.11.0+cu128",
+        "cuda": "12.8",
+        "cudnn": 91900,
+        "device": "cuda:6",
+        "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "execution": {
+          "device": "cuda:6",
+          "physical_GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+          "interpreter": "zzvr:/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+          "expected_environment": "Python3.10.20/PyTorch2.11.0+cu128/RTX5090; verify and record actual environment before admitting run",
+          "dtype": "FP32",
+          "affine_solver_dtype": "float64",
+          "amp": false,
+          "tf32": false,
+          "CPU_threads": 2,
+          "cudnn_benchmark": false,
+          "cudnn_deterministic": true,
+          "deterministic_algorithms": false,
+          "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+          "method_order": [
+            "B0",
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "separate_processes": true,
+          "bitwise_cuda_resume_claim": false,
+          "determinism": "same device/UUID/config and exact restored RNG; compare floats only at preregistered tolerance; CUDA reductions can differ",
+          "resource_scope": "engineering counters only, shared-device wall time not a fair speed benchmark; never terminate other jobs"
+        },
+        "bitwise_CUDA_claim": false,
+        "executable": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python"
+      },
+      "recovery_comparison": {
+        "passed": true,
+        "comparisons": {
+          "model": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 2.9802322387695312e-08,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "optimizer": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 6.51925802230835e-09,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "scheduler": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 0.0,
+            "bitwise": true,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          }
+        },
+        "exact_identity_rng_schedule_counters": true,
+        "loss_comparison": true,
+        "counts": {
+          "main_loops": 0,
+          "main_actual_updates": 0,
+          "main_natural_skips": 0,
+          "artificial_probe_actual_updates": 0,
+          "recovery_extra_loops": 2,
+          "recovery_extra_actual_updates": 2,
+          "recovery_extra_natural_skips": 0
+        },
+        "main_endpoint_not_overwritten": true,
+        "attempts": 1
+      },
+      "parameter_tensors": 77,
+      "parameter_numel": 631691,
+      "first_upstream_nonzero_data_gradient": 2,
+      "first_upstream_parameter_change": 2,
+      "first_step_upstream_gradient": false,
+      "first_step_upstream_delta": true,
+      "all_frozen_exact": true,
+      "all_gradients_cleared": true,
+      "monitors": {
+        "0": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 2.6910001434168116,
+            "P90": 6.459893474172336
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 2.7737082654027776,
+            "P90": 6.450338449335495
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.17006724525712164,
+            "P90": 0.3939254825653506
+          },
+          "final_valid": 8,
+          "final_rmse_median": 2.2534767385880228,
+          "final_success_descriptive_only": 5,
+          "failure_stages": {
+            "success": 5,
+            "unknown_valid_output_error": 3
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 78,
+            "active_correct_grid8_cells": 78,
+            "candidate_support_spread_mean": 4.033593714237213,
+            "sources_with_different_candidate_support": 1152
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 78,
+            "terminal_correct_grid8_cells_sum": 146
+          },
+          "review": {},
+          "terminal_correct_retention": {
+            "correct_unique_sources": 186,
+            "qualified_correct_unique_sources": 136,
+            "inlier_correct_unique_sources": 121
+          },
+          "mechanism_array_totals": {
+            "valid_triangles": 4608,
+            "factor_conflicts": 4950,
+            "factor_comparisons": 9216,
+            "max_abs_delta": 0
+          },
+          "mechanism_batches": [
+            {
+              "support": {
+                "mean": 0.6731007695198059,
+                "min": 2.120756285995511e-19,
+                "max": 0.9930003881454468,
+                "std": 0.2670609951019287,
+                "sum": 775.412109375
+              },
+              "support_per_factor": {
+                "mean": 0.6731007099151611,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.3605445623397827,
+                "sum": 3101.64794921875
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0850694179534912,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7958568930625916,
+                "sum": 1250.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.6539071202278137,
+                "min": 1.6197313499469646e-27,
+                "max": 0.9971095323562622,
+                "std": 0.29567790031433105,
+                "sum": 753.301025390625
+              },
+              "support_per_factor": {
+                "mean": 0.6539071202278137,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.3792155385017395,
+                "sum": 3013.2041015625
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0868055820465088,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7769014835357666,
+                "sum": 1252.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.6456799507141113,
+                "min": 0.0,
+                "max": 0.9914860129356384,
+                "std": 0.2666753828525543,
+                "sum": 743.8233032226562
+              },
+              "support_per_factor": {
+                "mean": 0.6456799507141113,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.37252330780029297,
+                "sum": 2975.293212890625
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0512152910232544,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7938447594642639,
+                "sum": 1211.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.6353882551193237,
+                "min": 5.5754105476346315e-37,
+                "max": 0.9923843145370483,
+                "std": 0.27127838134765625,
+                "sum": 731.96728515625
+              },
+              "support_per_factor": {
+                "mean": 0.6353882551193237,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.3733769357204437,
+                "sum": 2927.869140625
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0737847089767456,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7964375615119934,
+                "sum": 1237.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            }
+          ]
+        },
+        "100": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 1.3541557375100755,
+            "P90": 2.3731266251043417
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 1.348793430800312,
+            "P90": 2.3799734703860107
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.10446642608367376,
+            "P90": 0.17180196627404887
+          },
+          "final_valid": 8,
+          "final_rmse_median": 1.2265815478488733,
+          "final_success_descriptive_only": 6,
+          "failure_stages": {
+            "success": 6,
+            "unknown_valid_output_error": 2
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 78,
+            "active_correct_grid8_cells": 78,
+            "candidate_support_spread_mean": 4.033593714237213,
+            "sources_with_different_candidate_support": 1152
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 78,
+            "terminal_correct_grid8_cells_sum": 196
+          },
+          "review": {},
+          "terminal_correct_retention": {
+            "correct_unique_sources": 266,
+            "qualified_correct_unique_sources": 178,
+            "inlier_correct_unique_sources": 172
+          },
+          "mechanism_array_totals": {
+            "valid_triangles": 4608,
+            "factor_conflicts": 4950,
+            "factor_comparisons": 9216,
+            "max_abs_delta": 0.16985729336738586
+          },
+          "mechanism_batches": [
+            {
+              "support": {
+                "mean": 0.6731007695198059,
+                "min": 2.120756285995511e-19,
+                "max": 0.9930003881454468,
+                "std": 0.2670609951019287,
+                "sum": 775.412109375
+              },
+              "support_per_factor": {
+                "mean": 0.6731007099151611,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.3605445623397827,
+                "sum": 3101.64794921875
+              },
+              "delta": {
+                "mean": -0.08328551799058914,
+                "min": -0.14973708987236023,
+                "max": 0.1228448897600174,
+                "std": 0.08691481500864029,
+                "sum": -95.94491577148438
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0850694179534912,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7958568930625916,
+                "sum": 1250.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.6539071202278137,
+                "min": 1.6197313499469646e-27,
+                "max": 0.9971095323562622,
+                "std": 0.29567790031433105,
+                "sum": 753.301025390625
+              },
+              "support_per_factor": {
+                "mean": 0.6539071202278137,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.3792155385017395,
+                "sum": 3013.2041015625
+              },
+              "delta": {
+                "mean": -0.0711875632405281,
+                "min": -0.1577812284231186,
+                "max": 0.12422829121351242,
+                "std": 0.09774758666753769,
+                "sum": -82.00807189941406
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0868055820465088,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7769014835357666,
+                "sum": 1252.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.6456799507141113,
+                "min": 0.0,
+                "max": 0.9914860129356384,
+                "std": 0.2666753828525543,
+                "sum": 743.8233032226562
+              },
+              "support_per_factor": {
+                "mean": 0.6456799507141113,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.37252330780029297,
+                "sum": 2975.293212890625
+              },
+              "delta": {
+                "mean": -0.08299966901540756,
+                "min": -0.16584429144859314,
+                "max": 0.1196129247546196,
+                "std": 0.08736716210842133,
+                "sum": -95.61561584472656
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0512152910232544,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7938447594642639,
+                "sum": 1211.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            },
+            {
+              "support": {
+                "mean": 0.6353882551193237,
+                "min": 5.5754105476346315e-37,
+                "max": 0.9923843145370483,
+                "std": 0.27127838134765625,
+                "sum": 731.96728515625
+              },
+              "support_per_factor": {
+                "mean": 0.6353882551193237,
+                "min": 0.0,
+                "max": 1.0,
+                "std": 0.3733769357204437,
+                "sum": 2927.869140625
+              },
+              "delta": {
+                "mean": -0.09029946476221085,
+                "min": -0.16985729336738586,
+                "max": 0.1175343245267868,
+                "std": 0.07579536736011505,
+                "sum": -104.02498626708984
+              },
+              "shared_anchor_conflict_count": {
+                "mean": 1.0737847089767456,
+                "min": 0.0,
+                "max": 2.0,
+                "std": 0.7964375615119934,
+                "sum": 1237.0
+              },
+              "shared_anchor_comparison_count": {
+                "mean": 2.0,
+                "min": 2.0,
+                "max": 2.0,
+                "std": 0.0,
+                "sum": 2304.0
+              }
+            }
+          ]
+        }
+      },
+      "nontrainable_generator_buffers_unchanged": true,
+      "changed_parameter_tensors": 77,
+      "unchanged_parameters": [],
+      "changed_new_module_tensors": 4
+    },
+    "B3": {
+      "main_counts": {
+        "main_loops": 100,
+        "main_actual_updates": 100,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 0,
+        "recovery_extra_actual_updates": 0,
+        "recovery_extra_natural_skips": 0
+      },
+      "recovery_counts": {
+        "main_loops": 0,
+        "main_actual_updates": 0,
+        "main_natural_skips": 0,
+        "artificial_probe_actual_updates": 0,
+        "recovery_extra_loops": 2,
+        "recovery_extra_actual_updates": 2,
+        "recovery_extra_natural_skips": 0
+      },
+      "frozen_state_tensors": 264,
+      "environment": {
+        "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+        "torch": "2.11.0+cu128",
+        "cuda": "12.8",
+        "cudnn": 91900,
+        "device": "cuda:6",
+        "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "gpu_name": "NVIDIA GeForce RTX 5090",
+        "execution": {
+          "device": "cuda:6",
+          "physical_GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+          "interpreter": "zzvr:/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+          "expected_environment": "Python3.10.20/PyTorch2.11.0+cu128/RTX5090; verify and record actual environment before admitting run",
+          "dtype": "FP32",
+          "affine_solver_dtype": "float64",
+          "amp": false,
+          "tf32": false,
+          "CPU_threads": 2,
+          "cudnn_benchmark": false,
+          "cudnn_deterministic": true,
+          "deterministic_algorithms": false,
+          "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+          "method_order": [
+            "B0",
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "separate_processes": true,
+          "bitwise_cuda_resume_claim": false,
+          "determinism": "same device/UUID/config and exact restored RNG; compare floats only at preregistered tolerance; CUDA reductions can differ",
+          "resource_scope": "engineering counters only, shared-device wall time not a fair speed benchmark; never terminate other jobs"
+        },
+        "bitwise_CUDA_claim": false,
+        "executable": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python"
+      },
+      "recovery_comparison": {
+        "passed": true,
+        "comparisons": {
+          "model": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 5.960464477539063e-08,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "optimizer": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 2.0721927285194397e-08,
+            "bitwise": false,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          },
+          "scheduler": {
+            "passed": true,
+            "atol": 1e-06,
+            "rtol": 0.0001,
+            "max_absolute_difference": 0.0,
+            "bitwise": true,
+            "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+          }
+        },
+        "exact_identity_rng_schedule_counters": true,
+        "loss_comparison": true,
+        "counts": {
+          "main_loops": 0,
+          "main_actual_updates": 0,
+          "main_natural_skips": 0,
+          "artificial_probe_actual_updates": 0,
+          "recovery_extra_loops": 2,
+          "recovery_extra_actual_updates": 2,
+          "recovery_extra_natural_skips": 0
+        },
+        "main_endpoint_not_overwritten": true,
+        "attempts": 1
+      },
+      "parameter_tensors": 77,
+      "parameter_numel": 632011,
+      "first_upstream_nonzero_data_gradient": 2,
+      "first_upstream_parameter_change": 2,
+      "first_step_upstream_gradient": false,
+      "first_step_upstream_delta": true,
+      "all_frozen_exact": true,
+      "all_gradients_cleared": true,
+      "monitors": {
+        "0": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 2.89940856212809,
+            "P90": 6.501387059571136
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 2.992710443624532,
+            "P90": 6.4882921768746105
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.16509476389008998,
+            "P90": 0.3743423144688959
+          },
+          "final_valid": 8,
+          "final_rmse_median": 3.4629119075216135,
+          "final_success_descriptive_only": 3,
+          "failure_stages": {
+            "unknown_valid_output_error": 5,
+            "success": 3
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 84,
+            "active_correct_grid8_cells": 85
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 84,
+            "terminal_correct_grid8_cells_sum": 84
+          },
+          "review": {
+            "raw_correct_review_failed": 0,
+            "raw_correct_survives_eligibility": 84,
+            "raw_coverage_lost_at_eligibility": 0,
+            "raw_coverage_lost_after_review": 51,
+            "net_coverage_loss_with_failed_raw_correct": 0,
+            "coverage_loss_failed_only": 0,
+            "coverage_loss_valid_refinement_only": 51,
+            "coverage_loss_mixed_failure_and_movement": 0,
+            "newly_correct_refined_candidate": 66,
+            "newly_covered_after_review": 66,
+            "all_active_candidates_invalid": 0,
+            "fallback_coordinate_coverage_removed_by_eligibility": 0,
+            "raw_correct_unique_sources": 84,
+            "active_correct_unique_sources": 99
+          },
+          "terminal_correct_retention": {
+            "correct_unique_sources": 98,
+            "qualified_correct_unique_sources": 70,
+            "inlier_correct_unique_sources": 46
+          },
+          "mechanism_array_totals": {
+            "max_abs_delta": 0
+          },
+          "mechanism_batches": [
+            {
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            },
+            {
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            },
+            {
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            },
+            {
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "std": 0.0,
+                "sum": 0.0
+              }
+            }
+          ]
+        },
+        "100": {
+          "pairs": 8,
+          "hard_valid": 8,
+          "soft_valid": 8,
+          "hard": {
+            "valid_count": 8,
+            "median": 1.652499599978729,
+            "P90": 2.3407121588718653
+          },
+          "soft": {
+            "valid_count": 8,
+            "median": 1.6534297561662519,
+            "P90": 2.344981270363531
+          },
+          "soft_hard_gap": {
+            "valid_count": 8,
+            "median": 0.013104461757850367,
+            "P90": 0.03685198998742867
+          },
+          "final_valid": 8,
+          "final_rmse_median": 3.1771893438191645,
+          "final_success_descriptive_only": 4,
+          "failure_stages": {
+            "success": 4,
+            "unknown_valid_output_error": 4
+          },
+          "method_chain_totals": {
+            "correction_recovers": 0,
+            "correction_loses": 0,
+            "feedback_cancels_recovery": 0,
+            "feedback_keeps_recovery": 0,
+            "feedback_correct_grid8_cells": 85,
+            "active_correct_grid8_cells": 85
+          },
+          "correct_candidate_rank_changes": {
+            "correct_candidate_rank_improved": 0,
+            "correct_candidate_rank_worsened": 0,
+            "correct_candidate_rank_gain_cancelled_by_feedback": 0
+          },
+          "coverage": {
+            "feedback_correct_grid8_cells_sum": 85,
+            "terminal_correct_grid8_cells_sum": 85
+          },
+          "review": {
+            "raw_correct_review_failed": 0,
+            "raw_correct_survives_eligibility": 84,
+            "raw_coverage_lost_at_eligibility": 0,
+            "raw_coverage_lost_after_review": 51,
+            "net_coverage_loss_with_failed_raw_correct": 0,
+            "coverage_loss_failed_only": 0,
+            "coverage_loss_valid_refinement_only": 51,
+            "coverage_loss_mixed_failure_and_movement": 0,
+            "newly_correct_refined_candidate": 66,
+            "newly_covered_after_review": 66,
+            "all_active_candidates_invalid": 0,
+            "fallback_coordinate_coverage_removed_by_eligibility": 0,
+            "raw_correct_unique_sources": 84,
+            "active_correct_unique_sources": 99
+          },
+          "terminal_correct_retention": {
+            "correct_unique_sources": 99,
+            "qualified_correct_unique_sources": 71,
+            "inlier_correct_unique_sources": 51
+          },
+          "mechanism_array_totals": {
+            "max_abs_delta": 0.38632792234420776
+          },
+          "mechanism_batches": [
+            {
+              "delta": {
+                "mean": -0.051049768924713135,
+                "min": -0.16193945705890656,
+                "max": 0.38632792234420776,
+                "std": 0.16798734664916992,
+                "sum": -58.80933380126953
+              }
+            },
+            {
+              "delta": {
+                "mean": -0.03391531482338905,
+                "min": -0.17094437777996063,
+                "max": 0.38178250193595886,
+                "std": 0.18542474508285522,
+                "sum": -39.07044219970703
+              }
+            },
+            {
+              "delta": {
+                "mean": -0.060419466346502304,
+                "min": -0.1957906037569046,
+                "max": 0.3739957809448242,
+                "std": 0.15797482430934906,
+                "sum": -69.60322570800781
+              }
+            },
+            {
+              "delta": {
+                "mean": -0.0788537785410881,
+                "min": -0.20324258506298065,
+                "max": 0.358335018157959,
+                "std": 0.13046449422836304,
+                "sum": -90.83955383300781
+              }
+            }
+          ]
+        }
+      },
+      "nontrainable_generator_buffers_unchanged": true,
+      "changed_parameter_tensors": 77,
+      "unchanged_parameters": [],
+      "changed_new_module_tensors": 4
+    }
+  },
+  "checks": {
+    "eight_independent_sequential_processes": true,
+    "all_291_archived_evidence_hashes_verified": true,
+    "immutable_config_and_inventory_hashes_verified": true,
+    "no_live_smoke_processes": true,
+    "same_common_endpoint": true,
+    "same_frozen_modules": true,
+    "parameter_whitelists_exact": true,
+    "actual_main_updates_400": true,
+    "recovery_extra_updates_8": true,
+    "frozen_checks_every_main_and_recovery_step": true,
+    "source_candidate_schedule_shared": true,
+    "no_development_or_test_images": true,
+    "no_artificial_probe_updates": true,
+    "full_exports_zero_and100_only": true,
+    "all_recovery_checks_passed": true,
+    "stopped_no_formal_training": true
+  }
+}

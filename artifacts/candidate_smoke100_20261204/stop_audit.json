@@ -1,0 +1,17 @@
+{
+  "checked_unix": 1796392758.8892584,
+  "source_root": "/mnt/sda/zhushihao/candidate_smoke100_20261204_5218844",
+  "supervisor_and_eight_process_states": {
+    "2391346": "exited",
+    "2391616": "exited",
+    "2393731": "exited",
+    "2394286": "exited",
+    "2396313": "exited",
+    "2396967": "exited",
+    "2401756": "exited",
+    "2402441": "exited",
+    "2404768": "exited"
+  },
+  "no_live_smoke_processes": true,
+  "no_more_updates": true
+}
