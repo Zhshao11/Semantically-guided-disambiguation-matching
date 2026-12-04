@@ -282,3 +282,32 @@ def test_failed_raw_positive_does_not_override_active_ambiguity(monkeypatch):
     assert not d['labels']['supervised'].any() and not d['labels']['null_target'].any()
     assert d['auxiliary']==d['initial_selection']==d['final_selection']==0
     assert torch.isfinite(total)
+
+
+@pytest.mark.parametrize('all_invalid',[False,True])
+def test_preselection_diagnostic_choices_obey_same_active_eligibility(monkeypatch,all_invalid):
+    mask=torch.ones(1,16,4,dtype=torch.bool);mask[:,:,0]=False
+    if all_invalid:mask.zero_()
+    _,x,gt,raw,_,m,_,kwargs=make_case(monkeypatch,active=mask)
+    monkeypatch.setattr(m.score,'forward',lambda z:z.new_tensor([100.,4.,-4.,-4.]).expand(*z.shape[:-1]))
+    out,active,local=mechanism_forward(m,x,**kwargs)
+    baseline=CardinalityAffine(m.config)
+    baseline.load_state_dict({k:v for k,v in m.state_dict().items() if not k.startswith('correction.')})
+    controls=control_grid((256,256),x['source_xy']);valid=torch.ones(controls.shape[:2],dtype=torch.bool)
+    meta=dict(sample_ids=['synthetic'],source_ids=[list(range(16))],candidate_ids=[torch.arange(64).reshape(16,4).tolist()])
+    terminal=dict(localized=None,selected=None,final=None,inliers=None,backend_calls=0,failure_stage='not_requested')
+    row,arrays=pair_diagnostics(out,baseline(**raw),raw,active,local,terminal,meta,0,gt,controls,valid)
+    for stage in ['before_support','after_correction','after_feedback']:
+        choice=arrays[stage+'_choice'];chosen=choice<4
+        assert active['candidate_valid'][0,torch.arange(16)[chosen],choice[chosen]].all()
+        if all_invalid:assert choice.eq(4).all()
+
+
+def test_review_coverage_loss_cause_separates_failed_moved_and_mixed():
+    raw=torch.tensor([[1,0,0,0],[1,0,0,0],[1,1,0,0]],dtype=torch.bool)
+    active=torch.tensor([[0,1,1,1],[1,1,1,1],[0,1,1,1]],dtype=torch.bool)
+    current=torch.zeros_like(raw)
+    masks,counts=review_coverage_nodes(raw,current,active)
+    assert masks['coverage_loss_failed_only'].tolist()==[True,False,False]
+    assert masks['coverage_loss_valid_refinement_only'].tolist()==[False,True,False]
+    assert masks['coverage_loss_mixed_failure_and_movement'].tolist()==[False,False,True]

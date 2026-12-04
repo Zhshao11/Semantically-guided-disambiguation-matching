@@ -48,6 +48,7 @@ def review_coverage_nodes(correct_raw, correct_active, candidate_valid_active, *
     """
     failed_raw_correct = correct_raw & ~candidate_valid_active
     raw_surviving = correct_raw & candidate_valid_active
+    moved_raw_correct = raw_surviving & ~correct_active
     raw_coverage = correct_raw.any(-1)
     active_coverage = correct_active.any(-1)
     native = torch.ones_like(raw_coverage) if source_valid is None else source_valid
@@ -56,6 +57,9 @@ def review_coverage_nodes(correct_raw, correct_active, candidate_valid_active, *
         raw_coverage_lost_at_eligibility=raw_coverage & ~raw_surviving.any(-1),
         raw_coverage_lost_after_review=raw_coverage & ~active_coverage,
         net_coverage_loss_with_failed_raw_correct=raw_coverage & ~active_coverage & failed_raw_correct.any(-1),
+        coverage_loss_failed_only=raw_coverage & ~active_coverage & failed_raw_correct.any(-1) & ~moved_raw_correct.any(-1),
+        coverage_loss_valid_refinement_only=raw_coverage & ~active_coverage & ~failed_raw_correct.any(-1) & moved_raw_correct.any(-1),
+        coverage_loss_mixed_failure_and_movement=raw_coverage & ~active_coverage & failed_raw_correct.any(-1) & moved_raw_correct.any(-1),
         newly_correct_refined_candidate=correct_active & ~correct_raw,
         newly_covered_after_review=~raw_coverage & active_coverage,
         all_active_candidates_invalid=native & ~candidate_valid_active.any(-1))
@@ -84,7 +88,7 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
     initial=output['initial_logits'][i,0]
     final=output['final_logits'][i,0]
     before_scores=output['diagnostics']['scores_before_adjustment'][i,0]
-    before=torch.cat([before_scores,initial[:,-1:]],-1)
+    before=torch.cat([before_scores.masked_fill(~active_cv, -torch.inf),initial[:,-1:]],-1)
     base_ok,base_choice=chosen_correct(base_logits,correct_raw)
     stages={}
     arrays=dict(source_xy=raw['source_xy'][i],candidate_xy_raw=raw['candidate_xy'][i],
@@ -110,6 +114,11 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
         # A raw-correct chosen edge losing ALL available correct alternatives
         # is lost before scoring, not incorrectly attributed to score fusion.
         first_loss=torch.where(base_ok & ~correct_active.any(-1), 0, first_loss)
+        cause = torch.zeros_like(base_choice)
+        cause = torch.where(masks['coverage_loss_failed_only'], 1, cause)
+        cause = torch.where(masks['coverage_loss_valid_refinement_only'], 2, cause)
+        cause = torch.where(masks['coverage_loss_mixed_failure_and_movement'], 3, cause)
+        arrays['review_coverage_loss_cause'] = cause
     for step,(name,logits) in enumerate([('before_support',before),('after_correction',initial),('after_feedback',final)]):
         good,choice=chosen_correct(logits,correct_active)
         arrays.update({name+'_logits':logits,name+'_ranks':rank(logits[:,:4],active_cv).masked_fill(~active_cv,-1),name+'_choice':choice,
@@ -180,7 +189,8 @@ def pair_diagnostics(output, baseline, raw, active, local, terminal, meta, index
     projection=single_projection_diagnostics(output,i,gt,controls,control_valid)
     row=dict(pair_id=meta['sample_ids'][i],source_count=source_count,
         candidate_diagnostic_radius_px=radius_px,diagnostic_label_status='2px offline diagnostic; separate active8/12px training labels',
-        first_lost_stage_legend={'0':'review_eligibility','1':'before_support','2':'after_correction','3':'after_feedback','-1':'not_lost_at_recorded_nodes'},
+        first_lost_stage_legend={'0':'review_endpoints_and_eligibility','1':'before_support','2':'after_correction','3':'after_feedback','-1':'not_lost_at_recorded_nodes'},
+        review_coverage_loss_cause_legend={'0':'no_coverage_loss','1':'failed_review_only','2':'valid_refinement_moved_away_only','3':'mixed_failure_and_movement'},
         candidate_recovery_definition='selected identity was already raw-correct, baseline selected edge was not correct, active selected edge is correct',
         raw_correct_candidates=int(correct_raw.sum()),raw_correct_unique_sources=int(correct_raw.any(-1).sum()),
         active_correct_unique_sources=int(correct_active.any(-1).sum()),stages=stages,

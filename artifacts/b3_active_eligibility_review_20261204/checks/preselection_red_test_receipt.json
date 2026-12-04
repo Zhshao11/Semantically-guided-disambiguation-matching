@@ -1,0 +1,8 @@
+{
+  "command": ".venv/bin/python -m pytest -q tests/test_b3_active_eligibility.py -k preselection --tb=short",
+  "exit_code": 1,
+  "failures": 2,
+  "diagnosis": "before_support diagnostic choice incorrectly included inactive candidates, including all-active-invalid synthetic case",
+  "trigger": "new synthetic assertion; no real8 parameter tuning",
+  "raw_output": "captured in chat tool output; this file records command/exit and diagnosis"
+}

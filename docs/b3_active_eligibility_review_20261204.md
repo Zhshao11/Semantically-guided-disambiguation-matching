@@ -49,7 +49,7 @@ Distillation仍是teacher(optical x)与SAR adapter(GT(x))的原native支持监�
 5. newly_covered_after_review：原池不覆盖，复核后active池覆盖；不同于恢复原正确candidate_id。
 6. all_active_candidates_invalid：原生有效源点无任何活动候选。
 
-first_lost_stage_index在评分之前增加0=review_eligibility，随后1=before_support、2=after_correction、3=after_feedback，−1=记录节点未丢失。分清候选覆盖损失和最终选择正确率损失；保存source/candidate ID、raw/active mask、真实输入几何及节点数组，错误恢复不按“同源存在任意raw正确项”宽松计算。
+first_lost_stage_index在评分之前增加0=review_endpoints_and_eligibility，随后1=before_support、2=after_correction、3=after_feedback，−1=记录节点未丢失。review_coverage_loss_cause进一步区分复核失败、有效细化移离和两者混合，不把评分前的所有覆盖丢失误称为资格失败。before_support诊断logits也先屏蔽active无效项，其诊断选边与实际选择资格一致。分清候选覆盖损失和最终选择正确率损失；保存source/candidate ID、raw/active mask、真实输入几何及节点数组，错误恢复不按“同源存在任意raw正确项”宽松计算。
 
 ## 测试与真实样本边界
 
