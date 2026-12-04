@@ -1,0 +1,32 @@
+{
+  "schema": "candidate_mechanism_review_delivery.v1",
+  "start_commit": "00a3b28b3e38942d7d838478ae11d6c849da96bd",
+  "code_and_tested_content_commit": "7f255c1465efb832d4b6909f699e55c3da300ef5",
+  "execution_content_binding": "integrity_audit.json.review_code SHA256; tested working sources exactly match code commit",
+  "test_command": "PYTHONPATH=. .venv/bin/python scripts/check_candidate_mechanism_review.py",
+  "passed_tests": 111,
+  "packaging_commit": "the first commit introducing this delivery_version.json; full final SHA recorded in external outputs/delivery_receipt.json to avoid commit self-reference",
+  "packaging_commit_resolution": "git log -1 --format=%H -- artifacts/candidate_mechanism_review_20261205/delivery_version.json",
+  "packaging_change_scope": "this version-mapping file only; no source/test/config changes",
+  "branch": "codex/candidate-mechanism-checkpoints",
+  "permissions": {
+    "engineering_zero": false,
+    "training": false,
+    "fit_statistics": false,
+    "calibration": false,
+    "module_val": false,
+    "module_test": false,
+    "timing": false,
+    "optimizer": false,
+    "formal_training": false,
+    "real_image_loading": false,
+    "real_forward": false,
+    "real_backward": false,
+    "base_rebuild": false,
+    "seen_base_module_diagnostic": false,
+    "official_val": false,
+    "official_test": false
+  },
+  "strict_initialization_blocked": true,
+  "stop_after_delivery": true
+}
