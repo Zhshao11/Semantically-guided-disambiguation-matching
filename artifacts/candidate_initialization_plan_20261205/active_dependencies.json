@@ -1,0 +1,415 @@
+{
+  "preparation_base": "8fe0c2313ae6b9ee64c192cbcb4b5ffa62d7f1f1",
+  "scope": "current8fe0c23 branches, source-inspected not dynamically executed",
+  "components": [
+    {
+      "id": "encoder",
+      "component": "双模态输入adapter＋共享encoder＋结构描述子",
+      "classification": "active_learned",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "convolution and GroupNorm affine weights; no population running statistics",
+      "source_evidence": [
+        "sdgm/local_refinement.py:frozen_pyramid",
+        "sdgm/coarse.py:StructuralRetriever"
+      ],
+      "note": "Module phase frozen/eval. Stride8 feeds candidates/SAR semantics/K4H1; stride4/2 feeds locator. No separate learned structural descriptor checkpoint."
+    },
+    {
+      "id": "A",
+      "component": "A空间候选生成",
+      "classification": "active_deterministic_algorithm",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "no learned weights; fixedK4/NMS24; depends on learned encoder scores",
+      "source_evidence": [
+        "sdgm/matching_foundation.py:generate_candidates"
+      ],
+      "note": "Both A and R banks are computed before per-pair selection; A is not independent of encoder exposure."
+    },
+    {
+      "id": "R",
+      "component": "R区域候选路由器",
+      "classification": "active_learned_and_calibrated",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "region assignment/features/compatibility/raw_strength; alpha_max",
+      "source_evidence": [
+        "sdgm/matching_foundation.py:generate_candidates",
+        "sdgm/structure_region_routing.py:StructuralRegionRouter.__init__"
+      ],
+      "note": "All four methods execute R even for pairs whose selected bank is A; freeze does not erase fitted state."
+    },
+    {
+      "id": "teacher",
+      "component": "公开DINO教师",
+      "classification": "active_external_learned",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "publicbackbone weights and learned LayerNorm; fixed external preprocessing constants",
+      "source_evidence": [
+        "sdgm/four_branch_semantics.py:SemanticProvider.forward",
+        "sdgm/four_branch_semantics.py:FrozenDinoTeacher.forward"
+      ],
+      "note": "Active for BOTH forward semantic evidence and training distillation. Unknown provenance is retained separately, not automatically accepted or removed."
+    },
+    {
+      "id": "semantic_adapter",
+      "component": "SAR语义adapter",
+      "classification": "active_learned",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "1x1 conv128→128→384",
+      "source_evidence": [
+        "sdgm/four_branch_semantics.py:SemanticProvider.forward"
+      ],
+      "note": "Consumes detached SAR stride8 feature; jointly trained with commonK4H1 in module phase; inherits encoder and teacher/distillation provenance."
+    },
+    {
+      "id": "G",
+      "component": "公共K4/H1及其投影/关系/评分/拒绝/反馈头",
+      "classification": "active_learned",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "generator parameters plus fixed_preferences buffer",
+      "source_evidence": [
+        "sdgm/cardinality_ablation.py:CardinalityAffine.forward",
+        "sdgm/cardinality_ablation_loss.py:cardinality_loss"
+      ],
+      "note": "Common relation weights also supply B1support. Internal soft/hard affine feedback remains, not the common final RANSAC."
+    },
+    {
+      "id": "B1",
+      "component": "支持读出correction",
+      "classification": "active_method_specific_learned",
+      "module_training_by_method": {
+        "B0": "not_instantiated",
+        "B1": "executed",
+        "B2": "not_instantiated",
+        "B3": "not_instantiated"
+      },
+      "inference_by_method": {
+        "B0": "not_instantiated",
+        "B1": "executed",
+        "B2": "not_instantiated",
+        "B3": "not_instantiated"
+      },
+      "persistent_state": "new correction MLP; zero final layer, upstream seeded random",
+      "source_evidence": [
+        "sdgm/candidate_mechanisms.py:MechanismAffine._prefit_adjustment"
+      ],
+      "note": "No need to pretrain correction in common base. Fresh new head only cures its own provenance; never upstream exposure."
+    },
+    {
+      "id": "B2",
+      "component": "仿射因子读出correction",
+      "classification": "active_method_specific_learned",
+      "module_training_by_method": {
+        "B0": "not_instantiated",
+        "B1": "not_instantiated",
+        "B2": "executed",
+        "B3": "not_instantiated"
+      },
+      "inference_by_method": {
+        "B0": "not_instantiated",
+        "B1": "not_instantiated",
+        "B2": "executed",
+        "B3": "not_instantiated"
+      },
+      "persistent_state": "new correction MLP; zero final layer, upstream seeded random",
+      "source_evidence": [
+        "sdgm/candidate_mechanisms.py:MechanismAffine._prefit_adjustment"
+      ],
+      "note": "No need to pretrain correction in common base. Fresh new head only cures its own provenance; never upstream exposure."
+    },
+    {
+      "id": "B3",
+      "component": "复核证据读出correction",
+      "classification": "active_method_specific_learned",
+      "module_training_by_method": {
+        "B0": "not_instantiated",
+        "B1": "not_instantiated",
+        "B2": "not_instantiated",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "not_instantiated",
+        "B1": "not_instantiated",
+        "B2": "not_instantiated",
+        "B3": "executed"
+      },
+      "persistent_state": "new correction MLP; zero final layer, upstream seeded random",
+      "source_evidence": [
+        "sdgm/candidate_mechanisms.py:MechanismAffine._prefit_adjustment"
+      ],
+      "note": "No need to pretrain correction in common base. Fresh new head only cures its own provenance; never upstream exposure."
+    },
+    {
+      "id": "locator_projection",
+      "component": "成熟64→128定位器两模态stride4/2投影",
+      "classification": "active_learned",
+      "module_training_by_method": {
+        "B0": "executed_but_output_not_consumed_by_training_loss",
+        "B1": "executed_but_output_not_consumed_by_training_loss",
+        "B2": "executed_but_output_not_consumed_by_training_loss",
+        "B3": "executed_and_consumed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "four1x1conv heads",
+      "source_evidence": [
+        "sdgm/module_method_adapter.py:ModuleMethodAdapter._forward_tensors",
+        "sdgm/local_refinement.py:LocalEvidenceRefiner.project"
+      ],
+      "note": "Current adapter projects maps unconditionally. B0/B1/B2 module-training loss does not consume these maps; do not call this no execution."
+    },
+    {
+      "id": "locator_core",
+      "component": "成熟64→128定位器local_cost/residual/quality",
+      "classification": "active_learned",
+      "module_training_by_method": {
+        "B0": "not_called_by_training_loss",
+        "B1": "not_called_by_training_loss",
+        "B2": "not_called_by_training_loss",
+        "B3": "preselection_four_candidates"
+      },
+      "inference_by_method": {
+        "B0": "postselection_single_center_conditional_on_hard_valid",
+        "B1": "postselection_single_center_conditional_on_hard_valid",
+        "B2": "postselection_single_center_conditional_on_hard_valid",
+        "B3": "preselection_four_candidates_reused_at_terminal"
+      },
+      "persistent_state": "shared residual MLP and quality MLP",
+      "source_evidence": [
+        "sdgm/module_method_adapter.py:extract_for_common_fit",
+        "sdgm/candidate_mechanisms.py:review_candidates"
+      ],
+      "note": "One common locator for all four methods; frozen throughout module phase. B3 has no second locator pass."
+    },
+    {
+      "id": "scale",
+      "component": "路由结构分数RMS标定/alpha_max",
+      "classification": "active_data_fitted_statistics",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "reference_structural_std and alpha_max=0.1*std; raw_strength is learned separately",
+      "source_evidence": [
+        "sdgm/structure_region_routing.py:StructuralRegionRouter.__init__",
+        "sdgm/semantic_evaluation.py:calibrate_lambda"
+      ],
+      "note": "Historical1.434693... rejected by prior audit. Refit on module_train only after clean encoder frozen; do not replace silently with arbitrary1.0."
+    },
+    {
+      "id": "norm",
+      "component": "归一化状态",
+      "classification": "active_mixed",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "GroupNorm/LayerNorm affine parameters plus per-input computed statistics; no localBatchNorm running_mean/var found",
+      "source_evidence": [
+        "sdgm/coarse.py:StructuralRetriever",
+        "sdgm/cardinality_ablation.py:CardinalityAffine.__init__",
+        "sdgm/semantic_teacher.py:teacher_preprocess"
+      ],
+      "note": "Per-input L2/GN/LN moments are transient, not a fitted dataset cache. Affine parameters inherit learned origin. ImageNet mean/std are external fixed preprocessing, not claimed globally data-free."
+    },
+    {
+      "id": "context",
+      "component": "旧ContextDescriptorHead",
+      "classification": "inactive_runtime_checkpoint_state",
+      "module_training_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "inference_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "persistent_state": "old contexthead checkpoint",
+      "source_evidence": [
+        "sdgm/matching_foundation.py:generate_candidates"
+      ],
+      "note": "Only candidateB branch calls context; currentA/R does not. It may become a TRAINING-ONLY dependency if preserving locator historicalA/B training recipe."
+    },
+    {
+      "id": "old_locator",
+      "component": "旧128→256定位器持有器",
+      "classification": "inactive_runtime_checkpoint_state",
+      "module_training_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "inference_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "persistent_state": "wrapper.refiner/old locator projections and copied legacy state",
+      "source_evidence": [
+        "sdgm/module_method_adapter.py:ModuleMethodAdapter._forward_tensors"
+      ],
+      "note": "Current module adapter uses separately supplied mature_locator. Not a source blocker for a minimal active initialization; never load old weights merely to satisfy historical loader checks."
+    },
+    {
+      "id": "prototype",
+      "component": "历史语义原型库/SARPrototypeHead/教师cache",
+      "classification": "inactive_not_consumed",
+      "module_training_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "inference_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "persistent_state": "not read by SemanticProvider current path",
+      "source_evidence": [
+        "sdgm/four_branch_semantics.py:FrozenDinoTeacher.forward",
+        "sdgm/semantic_teacher.py:load_teacher"
+      ],
+      "note": "Loader metadata may hash prototype_math source; it does not fit or consume a prototype bank. Do not request oldprototype retraining or inherit it into new base."
+    },
+    {
+      "id": "QR",
+      "component": "结构context的seededQR投影",
+      "classification": "inactive_runtime_deterministic_state",
+      "module_training_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "inference_by_method": {
+        "B0": "no_data_forward; historical holder/mode/serialization only",
+        "B1": "no_data_forward; historical holder/mode/serialization only",
+        "B2": "no_data_forward; historical holder/mode/serialization only",
+        "B3": "no_data_forward; historical holder/mode/serialization only"
+      },
+      "persistent_state": "seed2026112709 and32x128 orthogonal matrix if instantiated",
+      "source_evidence": [
+        "sdgm/context_descriptor_data.py:group_maps",
+        "sdgm/matching_foundation.py:generate_candidates"
+      ],
+      "note": "A/R ignores projection. R1 locator-training-only context uses it; deterministic initialization is not dataset calibration."
+    },
+    {
+      "id": "geometry_constants",
+      "component": "网格/offset/fixed_preferences/B2源三角形/局部RNG规则",
+      "classification": "deterministic_no_dataset_fit",
+      "module_training_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "inference_by_method": {
+        "B0": "executed",
+        "B1": "executed",
+        "B2": "executed",
+        "B3": "executed"
+      },
+      "persistent_state": "code/config constants and per-input geometric computation",
+      "source_evidence": [
+        "sdgm/cardinality_ablation.py:CardinalityAffine.__init__",
+        "sdgm/local_refinement.py:LocalEvidenceRefiner"
+      ],
+      "note": "No separate learned initialization; preserve existing values. Source-only triangle construction depends on input coordinates but is not persistent fitting. This does not certify absence of historical method-design feedback."
+    }
+  ],
+  "obsolete_final_backend": "native robust_affine is not executed by common correspondence track; internal choose_after_refinement local fits are active"
+}

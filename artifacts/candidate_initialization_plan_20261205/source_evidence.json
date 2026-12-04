@@ -1,0 +1,254 @@
+{
+  "preparation_base": "8fe0c2313ae6b9ee64c192cbcb4b5ffa62d7f1f1",
+  "verification": "static source branch/call inspection; no runtime tracing",
+  "files": {
+    "sdgm/module_method_adapter.py": {
+      "sha256": "fdb16a6b40a8f153fa8e14d8bb94437647f9107518d11386fd1e05149dd35c9f",
+      "matches_preparation_base": true,
+      "symbols": {
+        "extract_for_common_fit": {
+          "line": 86,
+          "end_line": 123
+        },
+        "ModuleMethodAdapter._forward_tensors": {
+          "line": 134,
+          "end_line": 182
+        },
+        "ModuleMethodAdapter.training_loss": {
+          "line": 195,
+          "end_line": 215
+        }
+      }
+    },
+    "sdgm/matching_foundation.py": {
+      "sha256": "62400c2fc720726e56d6eb41093773c39017d318565727d1f11f976fb1b7e60b",
+      "matches_preparation_base": true,
+      "symbols": {
+        "generate_candidates": {
+          "line": 16,
+          "end_line": 38
+        }
+      }
+    },
+    "sdgm/relation_foundation.py": {
+      "sha256": "358a73e79d46774152e863e9a94e41265bb831c65b0b12e1a84f91dbc7d29d15",
+      "matches_preparation_base": true,
+      "symbols": {
+        "frozen_relation_inputs": {
+          "line": 24,
+          "end_line": 46
+        }
+      }
+    },
+    "sdgm/local_refinement.py": {
+      "sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "matches_preparation_base": true,
+      "symbols": {
+        "frozen_pyramid": {
+          "line": 11,
+          "end_line": 21
+        },
+        "LocalEvidenceRefiner.project": {
+          "line": 60,
+          "end_line": 62
+        },
+        "LocalEvidenceRefiner.forward": {
+          "line": 74,
+          "end_line": 87
+        },
+        "shared_refinement_loss": {
+          "line": 90,
+          "end_line": 117
+        }
+      }
+    },
+    "sdgm/four_branch_semantics.py": {
+      "sha256": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
+      "matches_preparation_base": true,
+      "symbols": {
+        "FrozenDinoTeacher.forward": {
+          "line": 80,
+          "end_line": 85
+        },
+        "SemanticProvider.forward": {
+          "line": 117,
+          "end_line": 143
+        }
+      }
+    },
+    "sdgm/semantic_teacher.py": {
+      "sha256": "b366e4d1a19875033a0e9db13cb05be08db1718d5c9355bad951c4716164b27b",
+      "matches_preparation_base": true,
+      "symbols": {
+        "load_teacher": {
+          "line": 57,
+          "end_line": 67
+        },
+        "teacher_preprocess": {
+          "line": 25,
+          "end_line": 32
+        }
+      }
+    },
+    "sdgm/cardinality_ablation.py": {
+      "sha256": "9b9e2f572610a5a97276d78f24806a91eeb3ffe33ed0c569ef0eef679d8628fe",
+      "matches_preparation_base": true,
+      "symbols": {
+        "CardinalityAffine.__init__": {
+          "line": 96,
+          "end_line": 136
+        },
+        "CardinalityAffine.forward": {
+          "line": 148,
+          "end_line": 263
+        }
+      }
+    },
+    "sdgm/cardinality_ablation_loss.py": {
+      "sha256": "295395e240962819de9ad6262cda7d297ac062d291829e9d7e4312baaaba2724",
+      "matches_preparation_base": true,
+      "symbols": {
+        "cardinality_loss": {
+          "line": 21,
+          "end_line": 91
+        }
+      }
+    },
+    "sdgm/candidate_mechanisms.py": {
+      "sha256": "48f173d0323225c8ddb8d8f7013301910ba8785fd45f09788a2099e7e0b8d8b5",
+      "matches_preparation_base": true,
+      "symbols": {
+        "MechanismAffine._prefit_adjustment": {
+          "line": 80,
+          "end_line": 104
+        },
+        "review_candidates": {
+          "line": 108,
+          "end_line": 197
+        },
+        "mechanism_forward": {
+          "line": 200,
+          "end_line": 216
+        }
+      }
+    },
+    "sdgm/structure_region_routing.py": {
+      "sha256": "c9ec4ab6329bbf6bd276592009c7b789242fde43dcc66c1986fca15dc7f2ef6d",
+      "matches_preparation_base": true,
+      "symbols": {
+        "StructuralRegionRouter.__init__": {
+          "line": 77,
+          "end_line": 93
+        },
+        "retrieval_mass_loss": {
+          "line": 210,
+          "end_line": 222
+        }
+      }
+    },
+    "sdgm/coarse.py": {
+      "sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "matches_preparation_base": true,
+      "symbols": {
+        "StructuralRetriever": {
+          "line": 31,
+          "end_line": 119
+        },
+        "neighborhood_mass_loss": {
+          "line": 199,
+          "end_line": 211
+        },
+        "spatial_candidates": {
+          "line": 215,
+          "end_line": 248
+        }
+      }
+    },
+    "sdgm/four_branch_entry.py": {
+      "sha256": "a6a170f9af3b6ce8a83288fc76d25bbc35997c2a541a59f9318b5ad7f62153fe",
+      "matches_preparation_base": true,
+      "symbols": {
+        "FrozenFourBranchMatching.__init__": {
+          "line": 20,
+          "end_line": 33
+        },
+        "FrozenFourBranchMatching._freeze_originals": {
+          "line": 35,
+          "end_line": 38
+        }
+      }
+    },
+    "sdgm/context_descriptor_data.py": {
+      "sha256": "168c2ace6f0d7a2643d9ac5851bd59ca32a3ea9b3b9c9016135e2dc23645a9d2",
+      "matches_preparation_base": true,
+      "symbols": {
+        "group_maps": {
+          "line": 61,
+          "end_line": 74
+        }
+      }
+    },
+    "sdgm/context_descriptors.py": {
+      "sha256": "e4b577f2c094537ff4d80a4ad0a4c9a313267c1056f2b126d0528619d0ee950d",
+      "matches_preparation_base": true,
+      "symbols": {
+        "orthogonal_projection": {
+          "line": 10,
+          "end_line": 18
+        },
+        "full_grid_pair_mass_loss": {
+          "line": 103,
+          "end_line": 131
+        }
+      }
+    },
+    "sdgm/semantic_evaluation.py": {
+      "sha256": "360a3ac410adea6130bfa6f7d9295036a6db67906f8f6c496e04b59303a22524",
+      "matches_preparation_base": true,
+      "symbols": {
+        "calibrate_lambda": {
+          "line": 208,
+          "end_line": 267
+        }
+      }
+    },
+    "scripts/run_matching_foundation.py": {
+      "sha256": "8c024a16ef21eb0074c5bb5c33dbebee544b0f83df4555694986a16af97240c1",
+      "matches_preparation_base": true,
+      "symbols": {
+        "training_inputs": {
+          "line": 53,
+          "end_line": 57
+        },
+        "batch_loss": {
+          "line": 65,
+          "end_line": 71
+        },
+        "train_shared": {
+          "line": 128,
+          "end_line": 171
+        }
+      }
+    },
+    "sdgm/k4h1_scratch.py": {
+      "sha256": "b40b94cb14d114d8978975d24992927ab4d1ab791ac7f332be1c3308f3ba8bc2",
+      "matches_preparation_base": true,
+      "symbols": {
+        "ScratchK4H1.loss": {
+          "line": 90,
+          "end_line": 129
+        },
+        "ScratchK4H1.inputs": {
+          "line": 71,
+          "end_line": 84
+        }
+      }
+    }
+  },
+  "previous_exposure_audit": {
+    "path": "artifacts/candidate_module_v3_20261204/initialization_exposure_audit.json",
+    "sha256": "26cbf987c0955ff092c6cc36004fb8db714f915688978b3bc80834b3ebdf7389",
+    "handling": "reuse established rejection/unknown verdicts; no repeated legacy data intersections or weight auditing"
+  },
+  "previous_binding_sha256": "22465a49ab12ebb26bff0e972a9f84b6f45691cc0ed72140f03b3a4daec7caf5"
+}

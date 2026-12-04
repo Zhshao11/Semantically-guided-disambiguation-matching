@@ -1,0 +1,29 @@
+{
+  "preparation_base": "8fe0c2313ae6b9ee64c192cbcb4b5ffa62d7f1f1",
+  "checks": [
+    "all new JSON and stdlib script syntax",
+    "R1/R2 stage/epoch/presentation arithmetic",
+    "same originalmodule3000presentationbudget",
+    "all stage and execution permissions closed",
+    "all originalmethod/config/test/frozenpreparationfiles byte-identical to8fe0c23",
+    "no model libraries imported or prohibited opens"
+  ],
+  "status": "passed_metadata_only",
+  "new_experiments_or_tests": 0,
+  "no_legacy_exposure_reaudit": true,
+  "review_files": {
+    "preparation.log": "6c95641d7aa79878aee7efb9e82fd7b9af72d36ac5559e2fbd32bba83d49f938",
+    "method_impacts_and_decisions.md": "45fb274787505a8633fdb46d5d5e2ad92a98c34a67927095500199088518ed2e",
+    "review_metadata_checks.json": "be3ac62ea3fb8642b84f7149e8fd4bc86601477bca3691f93ab8d658e5c1bee8",
+    "REPORT.md": "3139e44e4b4c74b8a25c144077fa0464b3b3c5ac5e1b76401a60ebb8fb09b825",
+    "active_dependencies.md": "ab7ca0fb3d51380c723d1cbec2b0a18c754482701b1237361d936c2eeb86b315",
+    "active_dependencies.json": "dcda276995ecfb90be42da7190892af9dcf11f671e3aaade815191f97626c9d1",
+    "source_evidence.json": "4a9f9a520fa721ee43fb5c221ecded6d8c3a5f05808b69b1333d6fb1eba87a07",
+    "initialization_source_plan.json": "2f219c1929dc0723dfcf709e1dac43069a4544c703e48147e38364af9299318f",
+    "initialization_source_plan.md": "d0eeba5a202829cf99fd9a0756927fc6358a7f23bf15e4d505d4052661f16d6c",
+    "shared_base_rebuild_proposal.json": "24cb97b7bd109bd4124519114d70fbfb8d7f05f1f1c261119209166c2dde5fb5",
+    "shared_base_rebuild_proposal.md": "c742044e990b1a2dad74630159a52febfde7458ca77b42989064dfaeca6fb464",
+    "active_dependencies.csv": "ca773e96f521a5d1519f6a4b8afc90ab4c96a15b4a9e44729671ae244adfcd0c"
+  },
+  "generation_script_sha256": "25156c48b7d988c5a4a848352f1e2318a0aa08bff71a1bebbe8fee57fca9ffba"
+}

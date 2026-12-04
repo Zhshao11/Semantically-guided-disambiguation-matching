@@ -1,0 +1,605 @@
+{
+  "schema": "shared_active_base_rebuild_proposal.v1",
+  "preparation_base": "8fe0c2313ae6b9ee64c192cbcb4b5ffa62d7f1f1",
+  "status": "proposal_not_locked_not_authorized",
+  "selected_variant": null,
+  "configuration_locked": false,
+  "strict_initialization_admitted": false,
+  "training_authorized": false,
+  "execution_permissions": {
+    "engineering_zero": false,
+    "training": false,
+    "fit_statistics": false,
+    "calibration": false,
+    "module_val": false,
+    "module_test": false,
+    "timing": false,
+    "optimizer": false,
+    "formal_training": false,
+    "real_image_loading": false,
+    "real_forward": false,
+    "real_backward": false,
+    "base_rebuild": false,
+    "seen_base_module_diagnostic": false,
+    "official_val": false,
+    "official_test": false,
+    "shared_base_training": false,
+    "shared_base_statistics": false,
+    "train_only_diagnostics": false
+  },
+  "strict_admission_blockers": [
+    "No qualifiedactiveprojectweights",
+    "PublicDINOunknownexposure",
+    "Baserecipe/optimizer/budgetnotlocked",
+    "No minimalcleanconstruction/trainerimplementedoraudited"
+  ],
+  "frozen_data": {
+    "module_train_records": 1500,
+    "module_train_parent_groups": 372,
+    "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+    "module_train_sha256": "4b4974f673bd2e3edbb96fca9ac353535fe73bdf5d948855293ee5b9a943b3da",
+    "parent_plan_sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+    "module_val_test": "noimage/noevaluation/nobasecheckpointselection",
+    "unused6052": "forbidden",
+    "official_val_test": "forbidden"
+  },
+  "teacher_resolution_required_before_any_automatic_stage": true,
+  "initialization": {
+    "project_components": "Freshnativearchitecturealllearnedweights; independentcomponentseed=int(SHA256(base_active_v1/20261204/component)[:8],little)%2**63",
+    "old_project_weights": false,
+    "old_optimizer_states": false,
+    "distillation_from_old_project_base": false,
+    "DINO": "samepinnedpublicweightsunchangedIFstrictprovenance/policydecisionapproved; currentlyNOTadmitted",
+    "deterministic": "samegeometry/NMS/preferences/offsets/QRcodevalues; alpha_maxmustbecleanrefitnotlegacybuffer",
+    "inactive": "notloadedinminimalbase; R1freshcontexttraining-only, noold128to256holderorprototypebank"
+  },
+  "data_stream": {
+    "base_seed": 20261204,
+    "parent_size": 8044,
+    "filter_size": 1500,
+    "permutation": "localtorch.randperm8044(seed+global_parent_epoch)thenfilter1500,thenmicrobatch; presentation_token=global_parent_epoch*8044+fullposition",
+    "online_affine": "exactparentdraw_training_affine localSHAseed/order; noevalmatrix regeneration",
+    "separate_rngs": [
+      "initializationeachcomponent",
+      "parentpermutation",
+      "perpresentationaugmentation",
+      "locatorqueryselection"
+    ],
+    "module_phase": "remainsv3epoch0,1 / seed20261204; donotshiftmoduleepochsto32/36,donotmixbasecountswithmodulecounts"
+  },
+  "calibration": {
+    "id": "C0_structural_RMS",
+    "after": "S_encoder",
+    "before": "R_router",
+    "image_pair_presentations": 1500,
+    "optimizer_updates": 0,
+    "data_role": "module_train_only",
+    "stream": "full8044parentpermutationepoch0_thenfiltertrain; exacttokenretained; onepass, recordedseparatelyfromtraining",
+    "input": "native grayunit255then2*x-1, exactparentonlineaffine andsupport",
+    "statistic": "For each supervised sourcequery, use validtargetslots tocompute populationwithinqueryvariance ofstructuralscores; s=sqrt(sum_queryvariance/numkeptqueries)",
+    "formula_reference": "sdgm.semantic_evaluation.calibrate_lambda structural s branch only; no teacher/prototype/head/bias/lambda fit",
+    "output": "reference_structural_std=s; alpha_max=0.1*s, max_residual_std_ratio=.1 andinitial_strength_fraction=.1 unchanged",
+    "zero_or_nonfinite": "stopunusable; no arbitrary1.0 fallback, no candidatebudget or thresholdchange"
+  },
+  "variants": {
+    "R1_preserve_locator_AB": {
+      "stages": [
+        {
+          "id": "S_encoder",
+          "enabled": false,
+          "epochs": 20,
+          "first_parent_epoch": 0,
+          "last_parent_epoch": 19,
+          "training_pair_presentations": 30000,
+          "conditional_updates_if_all_windows_supervised": 7500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "structure.optical_adapter",
+            "structure.sar_adapter",
+            "structure.encoder"
+          ],
+          "frozen_ancestors": [],
+          "loss": "sdgm.coarse.neighborhood_mass_loss; originalpositive8px; original source144,target1024,temperature0.1",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.0003
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endS; freezeallfourmodulemethods",
+          "gradient_entry": "StructuralRetriever.forward withgrad; never frozen_pyramid@no_grad for encodertraining",
+          "supervision_eligibility": "geometry.supervised.any(); zero-valued supervised loss still eligible"
+        },
+        {
+          "id": "C_context_training_only",
+          "enabled": false,
+          "epochs": 4,
+          "first_parent_epoch": 20,
+          "last_parent_epoch": 23,
+          "training_pair_presentations": 6000,
+          "conditional_updates_if_all_windows_supervised": 1500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "ContextDescriptorHead.optical_head",
+            "ContextDescriptorHead.sar_head"
+          ],
+          "frozen_ancestors": [
+            "S_encoder",
+            "deterministicQR"
+          ],
+          "loss": "structure_context group_maps+full_grid_pair_mass_loss temperature0.1 positive8px; no SARPrototypeHead,semanticQ or publicteacher required",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.001
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endC; only used togenerate locatortrainingcandidateB, notmoduleinference",
+          "supervision_eligibility": "full_grid_pair_mass_loss detail.valid_pair.any()"
+        },
+        {
+          "id": "R_router",
+          "enabled": false,
+          "epochs": 4,
+          "first_parent_epoch": 24,
+          "last_parent_epoch": 27,
+          "training_pair_presentations": 6000,
+          "conditional_updates_if_all_windows_supervised": 1500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "StructuralRegionRouter learnedassignment/phi/compatibility/raw_strength"
+          ],
+          "frozen_ancestors": [
+            "S_encoder",
+            "C0_structural_RMS"
+          ],
+          "loss": "retrieval_mass_loss, originaldenseGT8px positive mass, same sourcevalid reduction",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.001
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endR; frozenallmodulemethods",
+          "supervision_eligibility": "retrieval_mass_loss detail.skip_update is false"
+        },
+        {
+          "id": "L_shared_locator_AB",
+          "enabled": false,
+          "epochs": 4,
+          "first_parent_epoch": 28,
+          "last_parent_epoch": 31,
+          "training_pair_presentations": 6000,
+          "conditional_updates_if_all_windows_supervised": 1500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "LocalEvidenceRefiner.optical",
+            "LocalEvidenceRefiner.sar",
+            "LocalEvidenceRefiner.residual",
+            "LocalEvidenceRefiner.quality"
+          ],
+          "frozen_ancestors": [
+            "S_encoder",
+            "C_context_training_only"
+          ],
+          "loss": "shared_refinement_loss(A)+shared_refinement_loss(B), each1/2; originalcapture12px,heatmapsigma2/.75,coordinateweight.25,qualityweight.5 andcorrect_local3px",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.001
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endL; freezeALLmodulemethods includingB3",
+          "queries": {
+            "source_queries_per_pair": 24,
+            "source_query_policy": "torch.randperm144 withseparatequeryRNG, noGTselection",
+            "native_candidates_per_source_per_pool": 4,
+            "candidate_pools": [
+              "A",
+              "B_structure_context"
+            ],
+            "equal_pool_weight": true,
+            "candidate_query_slots_per_pair_max": 192,
+            "no_GT_injected_centers": true,
+            "query_rng_namespace": "base_locator_queries/20261204",
+            "query_schedule_saved": true
+          },
+          "gradient_entry": "frozenencoderpyramid, then LocalEvidenceRefiner.project+forward+shared_refinement_loss WITH headgrad; never review_candidates@no_grad or frozenmodulewrapper forLtraining",
+          "supervision_eligibility": "any pool has positive stage4/stage2/capture count OR positive+negative quality eligible count; zero loss is not no-supervision",
+          "usability_evidence_required": "record positive capture/stage reachability and quality-positive/negative coverage separately; negative-only quality updates do not prove a working locator"
+        },
+        {
+          "id": "G_common_K4H1_and_SARadapter",
+          "enabled": false,
+          "epochs": 4,
+          "first_parent_epoch": 32,
+          "last_parent_epoch": 35,
+          "training_pair_presentations": 6000,
+          "conditional_updates_if_all_windows_supervised": 1500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "CardinalityAffine completeH1generator",
+            "SemanticProvider.sar_adapter"
+          ],
+          "frozen_ancestors": [
+            "S_encoder",
+            "R_router",
+            "qualified_publicDINO"
+          ],
+          "loss": "unchangedcardinality_loss fiveexistingterms/allweights1; same8/12pxlabels and17x17TRAININGlosscontrols; no additionalstructure/router/locatorloss",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.001
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endGcloneonecommonendpoint; gen/SARadapter become trainableagain onlyinapprovedmodulebudget",
+          "base_method": "B0CardinalityAffine; noB1/B2/B3correction or B3preselectionlocator inbaseG stage",
+          "supervision_eligibility": "unchanged sdgm.four_branch_smoke_audit.has_supervision(detail,loss_config); empty candidate pool need not remove GT-location distillation"
+        }
+      ],
+      "budget": {
+        "training_epochs": 36,
+        "training_presentations": 54000,
+        "conditional_training_updates": 13500,
+        "calibration_presentations": 1500,
+        "calibration_updates": 0,
+        "additional_monitor_or_smoke_image_presentations": 0,
+        "maximum_training_presentations": 54000,
+        "hard_update_target": null
+      },
+      "recommendation": "conservativeproposalifpreservinghistoricalA/Blocatortrainingdistributionisrequired; extrafreshcontextisatraining-onlyancestor",
+      "method_changes": "No change to fourmodulemechanisms/locatorarchitecture/locatorloss; newcleanbase trainingdata, fixedbudget andparentaugmentationareexplicitexperimentalrecipe",
+      "training_scaffold": "newtrain-onlystructure_context pathmustavoidoldruntimewhichloadsSARPrototypeHead/teachercache unnecessarily"
+    },
+    "R2_active_only_locator_AR": {
+      "stages": [
+        {
+          "id": "S_encoder",
+          "enabled": false,
+          "epochs": 20,
+          "first_parent_epoch": 0,
+          "last_parent_epoch": 19,
+          "training_pair_presentations": 30000,
+          "conditional_updates_if_all_windows_supervised": 7500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "structure.optical_adapter",
+            "structure.sar_adapter",
+            "structure.encoder"
+          ],
+          "frozen_ancestors": [],
+          "loss": "sdgm.coarse.neighborhood_mass_loss; originalpositive8px; original source144,target1024,temperature0.1",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.0003
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endS; freezeallfourmodulemethods",
+          "gradient_entry": "StructuralRetriever.forward withgrad; never frozen_pyramid@no_grad for encodertraining",
+          "supervision_eligibility": "geometry.supervised.any(); zero-valued supervised loss still eligible"
+        },
+        {
+          "id": "R_router",
+          "enabled": false,
+          "epochs": 4,
+          "first_parent_epoch": 20,
+          "last_parent_epoch": 23,
+          "training_pair_presentations": 6000,
+          "conditional_updates_if_all_windows_supervised": 1500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "StructuralRegionRouter learnedassignment/phi/compatibility/raw_strength"
+          ],
+          "frozen_ancestors": [
+            "S_encoder",
+            "C0_structural_RMS"
+          ],
+          "loss": "retrieval_mass_loss, originaldenseGT8px positive mass, same sourcevalid reduction",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.001
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endR; frozenallmodulemethods",
+          "supervision_eligibility": "retrieval_mass_loss detail.skip_update is false"
+        },
+        {
+          "id": "L_shared_locator_AR",
+          "enabled": false,
+          "epochs": 4,
+          "first_parent_epoch": 24,
+          "last_parent_epoch": 27,
+          "training_pair_presentations": 6000,
+          "conditional_updates_if_all_windows_supervised": 1500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "LocalEvidenceRefiner.optical",
+            "LocalEvidenceRefiner.sar",
+            "LocalEvidenceRefiner.residual",
+            "LocalEvidenceRefiner.quality"
+          ],
+          "frozen_ancestors": [
+            "S_encoder",
+            "R_router"
+          ],
+          "loss": "shared_refinement_loss(A)+shared_refinement_loss(R), each1/2; originalcapture12px,heatmapsigma2/.75,coordinateweight.25,qualityweight.5 andcorrect_local3px",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.001
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endL; freezeALLmodulemethods includingB3",
+          "queries": {
+            "source_queries_per_pair": 24,
+            "source_query_policy": "torch.randperm144 withseparatequeryRNG, noGTselection",
+            "native_candidates_per_source_per_pool": 4,
+            "candidate_pools": [
+              "A",
+              "R_learned_region"
+            ],
+            "equal_pool_weight": true,
+            "candidate_query_slots_per_pair_max": 192,
+            "no_GT_injected_centers": true,
+            "query_rng_namespace": "base_locator_queries/20261204",
+            "query_schedule_saved": true
+          },
+          "gradient_entry": "frozenencoderpyramid, then LocalEvidenceRefiner.project+forward+shared_refinement_loss WITH headgrad; never review_candidates@no_grad or frozenmodulewrapper forLtraining",
+          "supervision_eligibility": "any pool has positive stage4/stage2/capture count OR positive+negative quality eligible count; zero loss is not no-supervision",
+          "usability_evidence_required": "record positive capture/stage reachability and quality-positive/negative coverage separately; negative-only quality updates do not prove a working locator",
+          "method_impact": "Same locatorarchitecture/loss, but trainingpoolB_context→R_router; a deliberate sharedbase trainingrecipe change awaitingdecision"
+        },
+        {
+          "id": "G_common_K4H1_and_SARadapter",
+          "enabled": false,
+          "epochs": 4,
+          "first_parent_epoch": 28,
+          "last_parent_epoch": 31,
+          "training_pair_presentations": 6000,
+          "conditional_updates_if_all_windows_supervised": 1500,
+          "hard_actual_update_target": null,
+          "trainable": [
+            "CardinalityAffine completeH1generator",
+            "SemanticProvider.sar_adapter"
+          ],
+          "frozen_ancestors": [
+            "S_encoder",
+            "R_router",
+            "qualified_publicDINO"
+          ],
+          "loss": "unchangedcardinality_loss fiveexistingterms/allweights1; same8/12pxlabels and17x17TRAININGlosscontrols; no additionalstructure/router/locatorloss",
+          "optimizer_proposal": {
+            "type": "AdamW",
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "eps": 1e-08,
+            "weight_decay": 0.0001,
+            "foreach": false,
+            "fused": false,
+            "gradient_clip_global_L2": 1.0,
+            "scheduler": "constant",
+            "warmup": 0,
+            "AMP": false,
+            "TF32": false,
+            "precision": "FP32; nativeaffinesolverfloat64",
+            "microbatch": 2,
+            "gradient_accumulation": 2,
+            "effective_batch": 4,
+            "accumulation": "native loss mean per microbatch weighted1/2, no-supervision microbatch0; entirely unsupervisedwindow skips; no compensationpresentations",
+            "lr_scaling": "none; these are review proposals, not accepted optimalvalues",
+            "learning_rate": 0.001
+          },
+          "initialization": "freshnativeparameters in isolatedcomponentRNG, not oldcheckpoint/moments",
+          "checkpoint_rule": "fixedfinalepochonly; periodicrecovery and epochstates are not competing endpoints; no besttrainloss or val selection",
+          "freeze_at": "endGcloneonecommonendpoint; gen/SARadapter become trainableagain onlyinapprovedmodulebudget",
+          "base_method": "B0CardinalityAffine; noB1/B2/B3correction or B3preselectionlocator inbaseG stage",
+          "supervision_eligibility": "unchanged sdgm.four_branch_smoke_audit.has_supervision(detail,loss_config); empty candidate pool need not remove GT-location distillation"
+        }
+      ],
+      "budget": {
+        "training_epochs": 32,
+        "training_presentations": 48000,
+        "conditional_training_updates": 12000,
+        "calibration_presentations": 1500,
+        "calibration_updates": 0,
+        "additional_monitor_or_smoke_image_presentations": 0,
+        "maximum_training_presentations": 48000,
+        "hard_update_target": null
+      },
+      "recommendation": "alternativeonly; notautoselected",
+      "method_changes": "LocatortrainingcandidatepoolA/B→A/R; samearchitectureandloss butcouldchangeB3reviewvsB0postselectioncomparisons; separatedecisionandversionrequired"
+    }
+  },
+  "shared_base_checkpoint": {
+    "selection": "solefixedstageendpoints, no module_val, noearliertrainbestloss selection",
+    "recovery": "savefullmodel/optimizer/scheduler/allRNG/parentcursor/presentationandaccumulation/actualupdates/gradients/frozenancestry; resumeonlyremainingpresentations; noprobereplayupdates",
+    "engineering_requirements": "finiteallstates/loss/grads,scopeclean,frozenancestorsunchanged, intendedheadsgetactualupdates,locatorsupervisionnonempty; nobudgetextensionsonfailure",
+    "usefulness": "Randomfrozenfront/locatornotdeclaredusable; trainedendpointalsohasnoaccuracyguarantee. No val-basedbasequalityselectionundercurrentterms.",
+    "payload": "activeencoder/router/calibration/locator/G/SARadapter/teacheridentity/deterministicstate; R1contextrecordedastrainingancestorbutnotrequiredatinference"
+  },
+  "module_handoff": {
+    "sharedbase_trained_once": true,
+    "four_independent_clones": true,
+    "base_optimizer_not_inherited": true,
+    "module_trainable": [
+      "generator",
+      "SARsemanticadapter",
+      "method-specificcorrection"
+    ],
+    "module_frozen": [
+      "encoder",
+      "router",
+      "locator",
+      "publicteacher",
+      "calibration"
+    ],
+    "B1_B2_B3_init": "existingisolatedseed2026120401zero-finallayer; noheadpretraininginbase",
+    "twoepoch_budget_per_method": 3000,
+    "conditional_updates_per_method": 750,
+    "total_four_method_presentations": 12000,
+    "no_update_topup": true,
+    "base_budget_excluded_from_module_twoepochs": true
+  },
+  "optimizer_status": "allnumericvaluesareexplicitproposals,notlocked,noconstructororcalls",
+  "runner_implemented": false,
+  "no_method_or_loss_change_this_round": true,
+  "no_protocol_revision_adopted": true,
+  "no_seen_base_fallback": true
+}

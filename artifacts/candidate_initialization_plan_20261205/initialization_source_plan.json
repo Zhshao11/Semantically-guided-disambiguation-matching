@@ -1,0 +1,241 @@
+{
+  "preparation_base": "8fe0c2313ae6b9ee64c192cbcb4b5ffa62d7f1f1",
+  "actual_active_dependencies_only": true,
+  "sources": [
+    {
+      "component": "encoder",
+      "currently_available_source": "Native architecture initializer available; no admitted trained checkpoint identified",
+      "proposed_source_not_selected": "Fresh same-architecture encoder, trained on module_train in separateS stage; or fully evidenced compatible external/module_traincheckpoint",
+      "training_history_or_proposal": "Random all conv/GN affine; module_train20 epochs proposed, fixed endpoint",
+      "inherited_origins": [],
+      "strict_admission_evidence_needed": "source revision+fresh init identity+train-only every-presentation manifest+no external inherited weights+fixed checkpoint rule",
+      "outstanding_information": [
+        "No new initialization created this round",
+        "Budget/optimizer/stage recipe not locked",
+        "Train-only usability not measured"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": {
+        "status": "already_rejected_do_not_reaudit",
+        "evidence": "artifacts/candidate_module_v3_20261204/initialization_exposure_audit.json",
+        "handling": "No rescanning old images, no recomputation of old overlap counts, no legacy-weight deserialization or hash rerun"
+      }
+    },
+    {
+      "component": "candidate_R",
+      "currently_available_source": "Native router initializer available; no admitted trained router/state",
+      "proposed_source_not_selected": "Fresh router on frozen clean encoder plus newly calibrated alpha_max; separateR stage",
+      "training_history_or_proposal": "module_train4 epochs proposed",
+      "inherited_origins": [
+        "clean_encoder",
+        "clean_structural_RMS"
+      ],
+      "strict_admission_evidence_needed": "per-component weights/schema+training stream/calibration manifest+same encoder hash at fit and deployment",
+      "outstanding_information": [
+        "Clean encoder unavailable",
+        "Calibration result does not yet exist"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": {
+        "status": "already_rejected_do_not_reaudit",
+        "evidence": "artifacts/candidate_module_v3_20261204/initialization_exposure_audit.json",
+        "handling": "No rescanning old images, no recomputation of old overlap counts, no legacy-weight deserialization or hash rerun"
+      }
+    },
+    {
+      "component": "semantic_adapter",
+      "currently_available_source": "Native adapter initializer available; prior trained adapter rejected",
+      "proposed_source_not_selected": "Fresh nativeSAR adapter trained jointly with B0commonK4H1 on module_train only",
+      "training_history_or_proposal": "separateG4-epoch base stage, then own module2epochs if later authorized",
+      "inherited_origins": [
+        "clean_encoder",
+        "qualified_DINO_teacher"
+      ],
+      "strict_admission_evidence_needed": "fresh initializer/no old moments+teacher admission+train-only distillation/selection lineage",
+      "outstanding_information": [
+        "Teacher strict provenance unresolved",
+        "G stage not implemented or authorized"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": {
+        "status": "already_rejected_do_not_reaudit",
+        "evidence": "artifacts/candidate_module_v3_20261204/initialization_exposure_audit.json",
+        "handling": "No rescanning old images, no recomputation of old overlap counts, no legacy-weight deserialization or hash rerun"
+      }
+    },
+    {
+      "component": "K4H1_common",
+      "currently_available_source": "Native CardinalityAffine initializer available; no admitted trained common endpoint",
+      "proposed_source_not_selected": "Fresh B0/H1 base generator; one separately trained endpoint cloned into allfour methods",
+      "training_history_or_proposal": "separateG4 epochs proposed, existing five losses and8/12px labels unchanged",
+      "inherited_origins": [
+        "clean_encoder",
+        "clean_router",
+        "clean_SARadapter",
+        "qualified_DINO_teacher"
+      ],
+      "strict_admission_evidence_needed": "one exact common model digest+all inherited sources qualified+fixed train-only endpoint; no val selection",
+      "outstanding_information": [
+        "No clean shared endpoint",
+        "Cannot transplant old relation/scoring heads or distill old contaminated generator"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": {
+        "status": "already_rejected_do_not_reaudit",
+        "evidence": "artifacts/candidate_module_v3_20261204/initialization_exposure_audit.json",
+        "handling": "No rescanning old images, no recomputation of old overlap counts, no legacy-weight deserialization or hash rerun"
+      }
+    },
+    {
+      "component": "B1",
+      "currently_available_source": "Existing data-free constructor and zero-final-layer initialization scheme available",
+      "proposed_source_not_selected": "fresh correction only AFTER one qualified shared base is frozen; existingseed2026120401 in independentfork_rng",
+      "training_history_or_proposal": "no common-base pretraining; learn only in separately approvedmodule2epochs",
+      "inherited_origins": [
+        "same cleancommonK4H1",
+        "same cleanfront/teacher; plus locator forB3"
+      ],
+      "strict_admission_evidence_needed": "source/config digest+isolatedRNG+zero-final state metadata+clean upstream manifest",
+      "outstanding_information": [
+        "No instantiated initialization this round",
+        "New head alone never removes upstream exposure"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": null
+    },
+    {
+      "component": "B2",
+      "currently_available_source": "Existing data-free constructor and zero-final-layer initialization scheme available",
+      "proposed_source_not_selected": "fresh correction only AFTER one qualified shared base is frozen; existingseed2026120401 in independentfork_rng",
+      "training_history_or_proposal": "no common-base pretraining; learn only in separately approvedmodule2epochs",
+      "inherited_origins": [
+        "same cleancommonK4H1",
+        "same cleanfront/teacher; plus locator forB3"
+      ],
+      "strict_admission_evidence_needed": "source/config digest+isolatedRNG+zero-final state metadata+clean upstream manifest",
+      "outstanding_information": [
+        "No instantiated initialization this round",
+        "New head alone never removes upstream exposure"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": null
+    },
+    {
+      "component": "B3",
+      "currently_available_source": "Existing data-free constructor and zero-final-layer initialization scheme available",
+      "proposed_source_not_selected": "fresh correction only AFTER one qualified shared base is frozen; existingseed2026120401 in independentfork_rng",
+      "training_history_or_proposal": "no common-base pretraining; learn only in separately approvedmodule2epochs",
+      "inherited_origins": [
+        "same cleancommonK4H1",
+        "same cleanfront/teacher; plus locator forB3"
+      ],
+      "strict_admission_evidence_needed": "source/config digest+isolatedRNG+zero-final state metadata+clean upstream manifest",
+      "outstanding_information": [
+        "No instantiated initialization this round",
+        "New head alone never removes upstream exposure"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": null
+    },
+    {
+      "component": "locator",
+      "currently_available_source": "Native LocalEvidenceRefiner architecture/initializer available; historicaltrainedhead rejected",
+      "proposed_source_not_selected": "Same architecture, retrained once on module_train; R1 preservesA/B training recipe, R2A/R alternative unselected",
+      "training_history_or_proposal": "separateL4epochs proposed; one shared endpoint, frozen for allfourmodule runs",
+      "inherited_origins": [
+        "clean_encoder",
+        "R1:cleantraining-onlycontext; R2:cleanrouter"
+      ],
+      "strict_admission_evidence_needed": "complete training candidate/sourcequery schedule+loss/quality-head metadata+fixedendpoint+matching encoder hash",
+      "outstanding_information": [
+        "R1 vs R2 candidate-pool decision pending",
+        "Random frozen locator is not a usable trained base",
+        "GTcapture/quality/residual usability unmeasured"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": {
+        "status": "already_rejected_do_not_reaudit",
+        "evidence": "artifacts/candidate_module_v3_20261204/initialization_exposure_audit.json",
+        "handling": "No rescanning old images, no recomputation of old overlap counts, no legacy-weight deserialization or hash rerun"
+      }
+    },
+    {
+      "component": "calibration_and_normalization",
+      "currently_available_source": "Code formula/constants available; historical empiricalrouterstd rejected",
+      "proposed_source_not_selected": "Fit onlystructuralRMS on module_train once after encoderfreeze; GN/LN learnables come with cleanparent weights",
+      "training_history_or_proposal": "one1500pair statistics pass, nooptimizer; no prototypefit orBNrefit added",
+      "inherited_origins": [
+        "clean_encoder"
+      ],
+      "strict_admission_evidence_needed": "per-presentation IDs/tokens/support+RMS accumulator+encoderhash+fitmanifest+alpha_maxbufferhash",
+      "outstanding_information": [
+        "No cleanRMS fitted",
+        "Externalteacherlearnednormalization provenance remains unknown"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": {
+        "status": "already_rejected_do_not_reaudit",
+        "evidence": "artifacts/candidate_module_v3_20261204/initialization_exposure_audit.json",
+        "handling": "No rescanning old images, no recomputation of old overlap counts, no legacy-weight deserialization or hash rerun"
+      }
+    },
+    {
+      "component": "teacher",
+      "currently_available_source": {
+        "registered_public_artifact": {
+          "architecture": "dinov2_vits14",
+          "source_directory": "external/semantic_teacher_v1/dinov2",
+          "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+          "weights_path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+          "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+          "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+          "input_hw": [
+            252,
+            252
+          ],
+          "patch_size": 14
+        },
+        "weights_loaded_this_round": false,
+        "status": "exists_by_previous_audit_identity_but_not_strict_admitted"
+      },
+      "proposed_source_not_selected": "Keep samepublicteacher pending provenance proof or explicit separately reviewedprotocol policy; no automatic exception",
+      "training_history_or_proposal": "Externalpretraining; sample-level training/curation/selection overlapunknown",
+      "inherited_origins": [],
+      "strict_admission_evidence_needed": "evidence that module_val/module_test were excluded from pretraining and inheritedselection; alternatively explicit approvedprotocolrevision with changedclaim",
+      "outstanding_information": [
+        "Public release/hash does not prove no overlap",
+        "Not deleted, replaced, or accepted thisround",
+        "Allcompletebase options remain conditional on resolution"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": null
+    },
+    {
+      "component": "deterministic",
+      "currently_available_source": "Nativegrid/offset/preferences and seedrules available without learnedweights",
+      "proposed_source_not_selected": "Recreate exactly from pinned code/config; no datasetfit",
+      "training_history_or_proposal": "none",
+      "inherited_origins": [],
+      "strict_admission_evidence_needed": "code/config/version/seed and future state equality; externalImageNetconstants stay separately underteacherpreprocess provenance",
+      "outstanding_information": [
+        "No fullbase instantiated; byte/numerical equivalence of a minimalcontainer needs future review"
+      ],
+      "current_strict_admission": false,
+      "legacy_verdict_reference": null
+    }
+  ],
+  "nonactive_state_policy": "Do not train/admit/load oldcontext, old128to256 or oldprototype just because historicalcheckpoint stored them. IfR1 trainscontext, recordit as base-training-only ancestor of locator.",
+  "teacher_policy": {
+    "accepted": false,
+    "removed": false,
+    "loss_changed": false,
+    "automatic_random_teacher": false
+  },
+  "feasibility": {
+    "current_strict_initialization": false,
+    "architecture_preserving_rebuild": "conditional feasible; not yet usable or authorized",
+    "source_only_random_frozen_front": "not accepted as automatically usable",
+    "new_compatible_external_checkpoint": "not yet identified",
+    "seen_base_fallback": false
+  }
+}

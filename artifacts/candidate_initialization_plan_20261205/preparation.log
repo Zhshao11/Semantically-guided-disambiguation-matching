@@ -1,0 +1,27 @@
+{
+  "preparation_base": "8fe0c2313ae6b9ee64c192cbcb4b5ffa62d7f1f1",
+  "active_dependency_records": 18,
+  "source_plans": 11,
+  "R1": {
+    "training_epochs": 36,
+    "training_presentations": 54000,
+    "conditional_training_updates": 13500,
+    "calibration_presentations": 1500,
+    "calibration_updates": 0,
+    "additional_monitor_or_smoke_image_presentations": 0,
+    "maximum_training_presentations": 54000,
+    "hard_update_target": null
+  },
+  "R2": {
+    "training_epochs": 32,
+    "training_presentations": 48000,
+    "conditional_training_updates": 12000,
+    "calibration_presentations": 1500,
+    "calibration_updates": 0,
+    "additional_monitor_or_smoke_image_presentations": 0,
+    "maximum_training_presentations": 48000,
+    "hard_update_target": null
+  },
+  "all_permissions_closed": true,
+  "real_experiments": 0
+}
