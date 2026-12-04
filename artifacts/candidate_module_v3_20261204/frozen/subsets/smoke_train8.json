@@ -1,0 +1,66 @@
+[
+  {
+    "pair_id": "osdataset/256/train/1405",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt1405.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar1405.png",
+    "optical_sha256": "4d2b4f9b6ce6092c043d35592125d8156f45501d81da40eb29438b5f392b40ac",
+    "sar_sha256": "3e31b334cf0204c1446486b1888f38cdad0eac91553b4ee056c630ac75220b85"
+  },
+  {
+    "pair_id": "osdataset/256/train/1449",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt1449.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar1449.png",
+    "optical_sha256": "067eef4387f0461b4e8e1bf6f16aaed9d8ad9005fbe43dc3c83d1d25f254b672",
+    "sar_sha256": "bdb41bb899ccad35f23eb74c2889498dcabdccd8baf5b76117b1cfbbd047535c"
+  },
+  {
+    "pair_id": "osdataset/256/train/1789",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt1789.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar1789.png",
+    "optical_sha256": "134486ed90d3adf41442634e9400b84edeeaf6275d972c4476c7fd56aa5c3134",
+    "sar_sha256": "27218dcc07c98aa2c2532fe5a9460528c66a82240db004e45b42eb1c0d0b4e74"
+  },
+  {
+    "pair_id": "osdataset/256/train/3921",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt3921.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar3921.png",
+    "optical_sha256": "f684a60d86f4a0b4b130200f53719f017e1ba7029e42c1a7fc726ff701a7f45b",
+    "sar_sha256": "c7a8b1847450a78e30aac209bec3a2c13498adec90824e137b1639eecf4d83f8"
+  },
+  {
+    "pair_id": "osdataset/256/train/3933",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt3933.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar3933.png",
+    "optical_sha256": "beb14389c9928ff2a74315e85676bac5f6a69101f878a68d5951f097c9158101",
+    "sar_sha256": "04d24ef0929bfaec8e63bcd5722a9a900eb87bce7127f9c1967d981a877b6647"
+  },
+  {
+    "pair_id": "osdataset/256/train/5045",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt5045.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar5045.png",
+    "optical_sha256": "cf4e734c2872316f178384d1a0159960051a6a1c40e46d82442e97bc9c9175d8",
+    "sar_sha256": "11cb9503893bbdee9d5deac3fc807666ad26a2b8fb7b48f2c60e9859ea024e74"
+  },
+  {
+    "pair_id": "osdataset/256/train/7381",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt7381.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar7381.png",
+    "optical_sha256": "80045927e68da59b55a46676b65bccda4060e9ab4932b9b8cd81ae8e34f36c85",
+    "sar_sha256": "a5a7d35a7b17308dd100fa4eb543c543f2beb64be059b24af2ab33d032c57f63"
+  },
+  {
+    "pair_id": "osdataset/256/train/7937",
+    "split": "train",
+    "optical_path": "Patch-level Subset/OSdataset/256/train/opt7937.png",
+    "sar_path": "Patch-level Subset/OSdataset/256/train/sar7937.png",
+    "optical_sha256": "7514a3b1064ebb067e02141c7db0533704a6df004bf887454d7cc90422b2c2f2",
+    "sar_sha256": "f7af56d76012dc31d728716054bca06ab2dd3115eddf67cfe404aebdd5f2db6d"
+  }
+]

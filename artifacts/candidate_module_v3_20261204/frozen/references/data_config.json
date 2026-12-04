@@ -1,0 +1,51 @@
+{
+  "seed": 20261204,
+  "input_size": 256,
+  "augmentation": {
+    "rotation_deg": [
+      -10,
+      10
+    ],
+    "uniform_scale": [
+      0.9,
+      1.1
+    ],
+    "translation_px_each_axis": [
+      -16,
+      16
+    ],
+    "shear_deg_each_axis": [
+      -5,
+      5
+    ],
+    "shear_coefficients": "tan(degrees*pi/180)",
+    "matrix_order_rightmost_first": "T_translation @ T_center @ R_rotation @ H_shear_xy @ S_uniform @ T_minus_center",
+    "H_shear_xy": "[[1,tan(shear_x)],[tan(shear_y),1]]",
+    "center_xy": [
+      127.5,
+      127.5
+    ],
+    "forward_direction": "SAR_original_to_SAR_augmented",
+    "image_sampling": "I_aug(y)=I_original(inverse(A_forward)*y); OpenCV forward-matrix API",
+    "valid_mask_min_weight": 0.999,
+    "normalization": "raw_uint8_divide_255_no_log_transform"
+  },
+  "evaluation": {
+    "probe_grid": [
+      16,
+      16
+    ],
+    "probe_rule": "fixed cell centers independent of fitted correspondences",
+    "success_thresholds_px": [
+      1,
+      3,
+      5
+    ],
+    "ransac_threshold_px": 3,
+    "ransac_min_inliers": 6,
+    "ransac_max_iterations": 5000,
+    "ransac_confidence": 0.999,
+    "minimum_match_score": 0.0
+  },
+  "training_deduplication": false
+}

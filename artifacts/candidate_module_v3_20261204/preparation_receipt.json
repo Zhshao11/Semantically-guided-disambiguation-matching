@@ -1,0 +1,19 @@
+{
+  "status": "metadata_binding_complete_strict_execution_blocked",
+  "image_open_attempts": [],
+  "images_loaded": 0,
+  "images_decoded": 0,
+  "optimizers_constructed": 0,
+  "real_forwards": 0,
+  "backwards": 0,
+  "updates": 0,
+  "evaluations": 0,
+  "timings": 0,
+  "weight_deserializations": 0,
+  "learned_weight_files_byte_hash_only": true,
+  "copied_frozen_files": 26,
+  "strict_initialization_admitted": false,
+  "no_legacy_authorization_inherited": true,
+  "no_base_rebuild": true,
+  "no_diagnostic_fallback": true
+}

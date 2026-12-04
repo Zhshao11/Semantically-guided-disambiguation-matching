@@ -1,0 +1,71 @@
+{
+  "schema": "osdataset_module_subset_freeze.v3",
+  "subset_seed": 2026120401,
+  "selection": "train fixed1500; val=round_to4(1500*952/8044)=176; test=round_to4(1500*1696/8044)=316; preserve existing SHA256(OS8044-module-train-only-ratio-v2/{seed}/{group_id}) ranking; whole-parent ranked first-fit by role; records filter parent order",
+  "parent_ratio": {
+    "train": 8044,
+    "val": 952,
+    "test": 1696
+  },
+  "target_pairs": {
+    "module_train": 1500,
+    "module_val": 176,
+    "module_test": 316
+  },
+  "all_original_train_records_partitioned": false,
+  "unused_original_train_pairs": 6052,
+  "unused_original_train_groups": 1484,
+  "original_train_group_count": 1978,
+  "original_train_group_size_histogram": {
+    "4": 1945,
+    "8": 33
+  },
+  "selected": {
+    "module_train": {
+      "pairs": 1500,
+      "parent_groups": 372,
+      "parent_split": "train",
+      "record_canonical_sha256": "18681f0279f6f7d5135b44cb5632e59f2edb85df1f826bda0f648364d773c11e"
+    },
+    "module_val": {
+      "pairs": 176,
+      "parent_groups": 44,
+      "parent_split": "train",
+      "record_canonical_sha256": "687206b98e930bf76c364c2b7fba084a393dc418f03404caa7f936cc5de227ba"
+    },
+    "module_test": {
+      "pairs": 316,
+      "parent_groups": 78,
+      "parent_split": "train",
+      "record_canonical_sha256": "8287a8af72929bbee86782a75c9e846e165a3054ebfbca709c13de2a150990a1"
+    }
+  },
+  "smoke_pairs": 8,
+  "parent_group_disjoint": true,
+  "selected_pair_ids_disjoint": true,
+  "selected_source_file_hashes_disjoint": true,
+  "selected_target_file_hashes_disjoint": true,
+  "all_selected_records_from_original_train": true,
+  "all_selected_parent_records_retained": true,
+  "original_val_image_accessed": false,
+  "original_test_image_accessed": false,
+  "any_image_decoded": false,
+  "original_val_selected": 0,
+  "original_test_selected": 0,
+  "limitations": [
+    "file SHA overlap is checked; no new decoded pixel/near-duplicate/geographic audit was performed",
+    "group IDs are the supplied512-parent grouping, not verified original geographic scenes",
+    "initial checkpoint training exposure must be audited separately; new split does not erase prior training"
+  ],
+  "files": {
+    "subsets/subset_plan.json": "bf4e348286402c65069c89b878c81aec7e9d6342304b2013589cbf12c2ac8b16",
+    "subsets/membership.json": "14c5ce1fd51af383f3fdd6f98959306d8e28556b580408108e3dce19d186a73a",
+    "subsets/module_val.jsonl": "c2fa184d36a369611766af72ea162bff762a4c4152bbb7fb1878e9c279f68bf4",
+    "subsets/unused_original_train.json": "6869bcf0b79b79022f6949b00e048e22f09b1a56a5cf82a1ba3e85f4e0685556",
+    "subsets/evaluation_instances.json": "e3c5236773bd00295e3bddbe70d5ec71dbd853859f688bfeea5a6296557a791b",
+    "subsets/groups.json": "eede721cb2846ee9ac06f51573ecd5ba4e3314f6d2e33a5797b103cefd566407",
+    "subsets/module_train.jsonl": "4b4974f673bd2e3edbb96fca9ac353535fe73bdf5d948855293ee5b9a943b3da",
+    "subsets/smoke_train8.json": "d39e02e14ac8edb998a40ab6959fdf4ecdd892c06988dab3a595b3165bddd278",
+    "subsets/module_test.jsonl": "002f4275766bd805da7a29c4474cae628b939ccbb92888e3ed565e6261c9eb2f"
+  }
+}

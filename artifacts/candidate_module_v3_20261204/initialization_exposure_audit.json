@@ -1,0 +1,1204 @@
+{
+  "default_track": "strict_module_holdout",
+  "strict_experiment_executable": false,
+  "methods": {
+    "B0": {
+      "admitted": false,
+      "reason": "Exposed/unknown shared dependencies; no approved clean shared initialization",
+      "automatic_seen_base_fallback": false
+    },
+    "B1": {
+      "admitted": false,
+      "reason": "Exposed/unknown shared dependencies; no approved clean shared initialization",
+      "automatic_seen_base_fallback": false
+    },
+    "B2": {
+      "admitted": false,
+      "reason": "Exposed/unknown shared dependencies; no approved clean shared initialization",
+      "automatic_seen_base_fallback": false
+    },
+    "B3": {
+      "admitted": false,
+      "reason": "Exposed/unknown shared dependencies; no approved clean shared initialization",
+      "automatic_seen_base_fallback": false
+    }
+  },
+  "old7912_manifest": {
+    "path": "artifacts/os_family_baseline_20261126/native256_train.jsonl",
+    "sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+    "records": 7912,
+    "intersections": {
+      "module_train": {
+        "pair_ids": 1488,
+        "optical_file_SHA": 1488,
+        "SAR_file_SHA": 1488,
+        "parent_groups_at_risk": 372
+      },
+      "module_val": {
+        "pair_ids": 176,
+        "optical_file_SHA": 176,
+        "SAR_file_SHA": 176,
+        "parent_groups_at_risk": 44
+      },
+      "module_test": {
+        "pair_ids": 312,
+        "optical_file_SHA": 312,
+        "SAR_file_SHA": 312,
+        "parent_groups_at_risk": 78
+      }
+    }
+  },
+  "full8044_parent_plan": {
+    "sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+    "records": 8044,
+    "never_substitute_legacy": true
+  },
+  "components": [
+    {
+      "component": "encoder_and_optical_SAR_input_adapters",
+      "weights": [
+        {
+          "path": "reports/os_continuation_diagnostic_20261126/run/last.pt",
+          "registered_file_sha256": "40aefd473566fa5c14557b9d9198bf26e8b2b753b35cb435bda589b28b6f19bc",
+          "local_file_sha256": null,
+          "local_bytes_verified": false,
+          "component_section": null,
+          "deserialized": false
+        }
+      ],
+      "direct_origin": "historical project trained checkpoint",
+      "inherited_components": [],
+      "training_data": "old7912 train manifest; component training contracts use that pool; encoder completed full epochs. Some per-component actual-presentation logs not fully reconstructed.",
+      "statistics_fit_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "calibration_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "checkpoint_selection_history": "Historical module design used original952 development feedback; fixed endpoints are not module_val-isolation evidence. Exact design/selection lineage not fully enumerated.",
+      "intersection_by_role": {
+        "training_pool_or_inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/os_family_baseline_20261126/native256_train.jsonl",
+        "configs/cardinality_4x1_formal_20261204.json"
+      ],
+      "unknowns": [
+        "Exact per-component consumed-record subset may be narrower than training pool; unknown does not establish no overlap.",
+        "Complete early pretraining/design feedback lineage not proven clean."
+      ],
+      "strict_admission": "blocked_known_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "context_descriptors",
+      "weights": [
+        {
+          "path": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+          "registered_file_sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+          "local_file_sha256": null,
+          "local_bytes_verified": false,
+          "component_section": null,
+          "deserialized": false
+        }
+      ],
+      "direct_origin": "historical project trained checkpoint",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "old7912 train manifest; component training contracts use that pool; encoder completed full epochs. Some per-component actual-presentation logs not fully reconstructed.",
+      "statistics_fit_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "calibration_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "checkpoint_selection_history": "Historical module design used original952 development feedback; fixed endpoints are not module_val-isolation evidence. Exact design/selection lineage not fully enumerated.",
+      "intersection_by_role": {
+        "training_pool_or_inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/os_family_baseline_20261126/native256_train.jsonl",
+        "configs/cardinality_4x1_formal_20261204.json"
+      ],
+      "unknowns": [
+        "Exact per-component consumed-record subset may be narrower than training pool; unknown does not establish no overlap.",
+        "Complete early pretraining/design feedback lineage not proven clean."
+      ],
+      "strict_admission": "blocked_known_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "region_candidate_generator_R",
+      "weights": [
+        {
+          "path": "reports/structure_region_training_20261129/training/region_learned_step05000.pt",
+          "registered_file_sha256": "02c4969d0219b4cc8fb169f68d515fc0c4bd1e4c41f14fdf69f15f4f2cf34ee3",
+          "local_file_sha256": null,
+          "local_bytes_verified": false,
+          "component_section": null,
+          "deserialized": false
+        }
+      ],
+      "direct_origin": "historical project trained checkpoint",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters",
+        "router_score_calibration"
+      ],
+      "training_data": "old7912 train manifest; component training contracts use that pool; encoder completed full epochs. Some per-component actual-presentation logs not fully reconstructed.",
+      "statistics_fit_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "calibration_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "checkpoint_selection_history": "Historical module design used original952 development feedback; fixed endpoints are not module_val-isolation evidence. Exact design/selection lineage not fully enumerated.",
+      "intersection_by_role": {
+        "training_pool_or_inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/os_family_baseline_20261126/native256_train.jsonl",
+        "configs/cardinality_4x1_formal_20261204.json"
+      ],
+      "unknowns": [
+        "Exact per-component consumed-record subset may be narrower than training pool; unknown does not establish no overlap.",
+        "Complete early pretraining/design feedback lineage not proven clean."
+      ],
+      "strict_admission": "blocked_known_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "mature64to128_locator_including_B3_frozen",
+      "weights": [
+        {
+          "path": "reports/matching_foundation_20261129/training/shared_refiner.pt",
+          "registered_file_sha256": "67c97608d8251a22435ebfd1c83ae0f2fa566a0ae38f6e9658cfc1657ffd3b68",
+          "local_file_sha256": null,
+          "local_bytes_verified": false,
+          "component_section": null,
+          "deserialized": false
+        }
+      ],
+      "direct_origin": "historical project trained checkpoint",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters",
+        "context_descriptors"
+      ],
+      "training_data": "old7912 train manifest; component training contracts use that pool; encoder completed full epochs. Some per-component actual-presentation logs not fully reconstructed.",
+      "statistics_fit_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "calibration_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "checkpoint_selection_history": "Historical module design used original952 development feedback; fixed endpoints are not module_val-isolation evidence. Exact design/selection lineage not fully enumerated.",
+      "intersection_by_role": {
+        "training_pool_or_inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/os_family_baseline_20261126/native256_train.jsonl",
+        "configs/cardinality_4x1_formal_20261204.json"
+      ],
+      "unknowns": [
+        "Exact per-component consumed-record subset may be narrower than training pool; unknown does not establish no overlap.",
+        "Complete early pretraining/design feedback lineage not proven clean."
+      ],
+      "strict_admission": "blocked_known_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "old128to256_holder_not_executed",
+      "weights": [
+        {
+          "path": "reports/shared_locator_formal_20261201/seed2026120101/last.pt",
+          "registered_file_sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf",
+          "local_file_sha256": "732ee43d1b69b4e3a78700ca4bf7ad3ee35f661a29c36a5281d475e5a385eabf",
+          "local_bytes_verified": true,
+          "component_section": null,
+          "deserialized": false
+        }
+      ],
+      "direct_origin": "historical project trained checkpoint",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters",
+        "mature64to128_locator_including_B3_frozen"
+      ],
+      "training_data": "old7912 train manifest; component training contracts use that pool; encoder completed full epochs. Some per-component actual-presentation logs not fully reconstructed.",
+      "statistics_fit_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "calibration_data": "No extra statistics fit proven clean; upstream inherited exposure applies.",
+      "checkpoint_selection_history": "Historical module design used original952 development feedback; fixed endpoints are not module_val-isolation evidence. Exact design/selection lineage not fully enumerated.",
+      "intersection_by_role": {
+        "training_pool_or_inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/os_family_baseline_20261126/native256_train.jsonl",
+        "configs/cardinality_4x1_formal_20261204.json"
+      ],
+      "unknowns": [
+        "Exact per-component consumed-record subset may be narrower than training pool; unknown does not establish no overlap.",
+        "Complete early pretraining/design feedback lineage not proven clean."
+      ],
+      "strict_admission": "blocked_known_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "K4H1_common_trainable_generator",
+      "weights": [
+        {
+          "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+          "registered_file_sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b",
+          "local_file_sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b",
+          "local_bytes_verified": true,
+          "component_section": "generator",
+          "deserialized": false
+        }
+      ],
+      "direct_origin": "historical4x1 formal5000 endpoint",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters",
+        "region_candidate_generator_R",
+        "public_DINO_teacher"
+      ],
+      "training_data": "old7912 shuffled training stream,5000 actual updates; exact seen subset requires training schedule, and inherited encoder already exposed.",
+      "statistics_fit_data": "No separately clean prototype/statistics stage documented.",
+      "calibration_data": "No separately clean prototype/statistics stage documented.",
+      "checkpoint_selection_history": "fixed5000 endpoint, original952 evaluation and prior method feedback; NOT v3 epoch-end module_val selection",
+      "intersection_by_role": {
+        "training_pool_or_inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/cardinality_4x1_formal_20261204/protocol.json",
+        "artifacts/os_family_baseline_20261126/native256_train.jsonl"
+      ],
+      "unknowns": [
+        "Do not equate training pool intersection to exact generator presentation count; inherited exposure is sufficient to block."
+      ],
+      "strict_admission": "blocked_known_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "DINO_SAR_teacher_adapter",
+      "weights": [
+        {
+          "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+          "registered_file_sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b",
+          "local_file_sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b",
+          "local_bytes_verified": true,
+          "component_section": "sar_adapter",
+          "deserialized": false
+        }
+      ],
+      "direct_origin": "historical4x1 formal5000 endpoint",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters",
+        "region_candidate_generator_R",
+        "public_DINO_teacher"
+      ],
+      "training_data": "old7912 shuffled training stream,5000 actual updates; exact seen subset requires training schedule, and inherited encoder already exposed.",
+      "statistics_fit_data": "No separately clean prototype/statistics stage documented.",
+      "calibration_data": "No separately clean prototype/statistics stage documented.",
+      "checkpoint_selection_history": "fixed5000 endpoint, original952 evaluation and prior method feedback; NOT v3 epoch-end module_val selection",
+      "intersection_by_role": {
+        "training_pool_or_inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/cardinality_4x1_formal_20261204/protocol.json",
+        "artifacts/os_family_baseline_20261126/native256_train.jsonl"
+      ],
+      "unknowns": [
+        "Do not equate training pool intersection to exact generator presentation count; inherited exposure is sufficient to block."
+      ],
+      "strict_admission": "blocked_known_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "B1_new_correction_current_checkpoint",
+      "weights": [
+        {
+          "path": "zzvr:.../candidate_smoke100_20261204_5218844/run/B1/main/update_100.pt",
+          "registered_file_sha256": "92f065ba26aa8fa00e5fb36c6c08ceb176fee2838bfed07df6c173b174279051",
+          "component_section": "generator.correction.*",
+          "local_bytes_verified": false,
+          "initialization_digest": "9148463289344b71d85ee1f693d53ccac413c87d6588779c838d19cb04f6e102"
+        }
+      ],
+      "direct_origin": "isolated seed2026120401, zero-final layer, then100 actual train8 updates",
+      "inherited_components": [
+        "K4H1_common_trainable_generator",
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "historical fixed8 direct update data",
+      "statistics_fit_data": "none separately fitted",
+      "calibration_data": "none separately fitted",
+      "checkpoint_selection_history": "fixed100 engineering endpoint; no v3 selection",
+      "intersection_by_role": {
+        "direct_train8": {
+          "module_train": {
+            "pair_ids": 2,
+            "optical_file_SHA": 2,
+            "SAR_file_SHA": 2,
+            "parent_groups_at_risk": 2
+          },
+          "module_val": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          },
+          "module_test": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          }
+        },
+        "inherited_pool": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+        "artifacts/candidate_smoke100_20261204/evidence_index.json"
+      ],
+      "unknowns": [
+        "Resetting only correction would remove its direct updates, not exposed upstream features and generator."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "B2_new_correction_current_checkpoint",
+      "weights": [
+        {
+          "path": "zzvr:.../candidate_smoke100_20261204_5218844/run/B2/main/update_100.pt",
+          "registered_file_sha256": "f5788766249aa97afd7b63a0b3ff2f451776d76bb465b2926323621e57cea48f",
+          "component_section": "generator.correction.*",
+          "local_bytes_verified": false,
+          "initialization_digest": "aa7dea18be8a1a3cce1c617e9d67469ba7de4faced4bd5043e6036eaf5e42144"
+        }
+      ],
+      "direct_origin": "isolated seed2026120401, zero-final layer, then100 actual train8 updates",
+      "inherited_components": [
+        "K4H1_common_trainable_generator",
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "historical fixed8 direct update data",
+      "statistics_fit_data": "none separately fitted",
+      "calibration_data": "none separately fitted",
+      "checkpoint_selection_history": "fixed100 engineering endpoint; no v3 selection",
+      "intersection_by_role": {
+        "direct_train8": {
+          "module_train": {
+            "pair_ids": 2,
+            "optical_file_SHA": 2,
+            "SAR_file_SHA": 2,
+            "parent_groups_at_risk": 2
+          },
+          "module_val": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          },
+          "module_test": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          }
+        },
+        "inherited_pool": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+        "artifacts/candidate_smoke100_20261204/evidence_index.json"
+      ],
+      "unknowns": [
+        "Resetting only correction would remove its direct updates, not exposed upstream features and generator."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "B3_new_correction_current_checkpoint",
+      "weights": [
+        {
+          "path": "zzvr:.../candidate_smoke100_20261204_5218844/run/B3/main/update_100.pt",
+          "registered_file_sha256": "83bf99c50e5da2265dabeadd6791e15f8a1b69206ab68d21f1e4010be67cd20a",
+          "component_section": "generator.correction.*",
+          "local_bytes_verified": false,
+          "initialization_digest": "dcc3a4ce370a11f339f3d7c6f8a679547cb4681a2d3b4aaee149a31a5a981c38"
+        }
+      ],
+      "direct_origin": "isolated seed2026120401, zero-final layer, then100 actual train8 updates",
+      "inherited_components": [
+        "K4H1_common_trainable_generator",
+        "encoder_and_optical_SAR_input_adapters",
+        "mature64to128_locator_including_B3_frozen"
+      ],
+      "training_data": "historical fixed8 direct update data",
+      "statistics_fit_data": "none separately fitted",
+      "calibration_data": "none separately fitted",
+      "checkpoint_selection_history": "fixed100 engineering endpoint; no v3 selection",
+      "intersection_by_role": {
+        "direct_train8": {
+          "module_train": {
+            "pair_ids": 2,
+            "optical_file_SHA": 2,
+            "SAR_file_SHA": 2,
+            "parent_groups_at_risk": 2
+          },
+          "module_val": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          },
+          "module_test": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          }
+        },
+        "inherited_pool": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+        "artifacts/candidate_smoke100_20261204/evidence_index.json"
+      ],
+      "unknowns": [
+        "Resetting only correction would remove its direct updates, not exposed upstream features and generator."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "current_B0_common_generator_and_SAR_adapter",
+      "weights": [
+        {
+          "path": "zzvr:.../candidate_smoke100_20261204_5218844/run/B0/main/update_100.pt",
+          "registered_file_sha256": "dccc17e9170e97a9e70f80debbecf74fe38b60860455dc8a952d26ca27890e29",
+          "component_section": [
+            "generator_except_correction",
+            "sar_adapter"
+          ],
+          "local_bytes_verified": false
+        }
+      ],
+      "direct_origin": "independent old4x1 endpoint then100 historical train8 actual updates, plus isolated2-update recovery not used as endpoint",
+      "inherited_components": [
+        "K4H1_common_trainable_generator",
+        "DINO_SAR_teacher_adapter",
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "historical fixed8 direct updates; old7912 inherited state",
+      "statistics_fit_data": "no new separate statistics/calibration",
+      "calibration_data": "no new separate statistics/calibration",
+      "checkpoint_selection_history": "fixed100 engineering endpoint; monitored fixed8 only, not v3 module_val selection; no checkpoint efficacy tuning",
+      "intersection_by_role": {
+        "direct_train8": {
+          "module_train": {
+            "pair_ids": 2,
+            "optical_file_SHA": 2,
+            "SAR_file_SHA": 2,
+            "parent_groups_at_risk": 2
+          },
+          "module_val": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          },
+          "module_test": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          }
+        },
+        "inherited_old7912": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+        "artifacts/candidate_smoke100_20261204/evidence_index.json"
+      ],
+      "unknowns": [
+        "Current per-method common weights are no longer identical after smoke; none is a permitted strict shared initialization."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "current_B1_common_generator_and_SAR_adapter",
+      "weights": [
+        {
+          "path": "zzvr:.../candidate_smoke100_20261204_5218844/run/B1/main/update_100.pt",
+          "registered_file_sha256": "92f065ba26aa8fa00e5fb36c6c08ceb176fee2838bfed07df6c173b174279051",
+          "component_section": [
+            "generator_except_correction",
+            "sar_adapter"
+          ],
+          "local_bytes_verified": false
+        }
+      ],
+      "direct_origin": "independent old4x1 endpoint then100 historical train8 actual updates, plus isolated2-update recovery not used as endpoint",
+      "inherited_components": [
+        "K4H1_common_trainable_generator",
+        "DINO_SAR_teacher_adapter",
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "historical fixed8 direct updates; old7912 inherited state",
+      "statistics_fit_data": "no new separate statistics/calibration",
+      "calibration_data": "no new separate statistics/calibration",
+      "checkpoint_selection_history": "fixed100 engineering endpoint; monitored fixed8 only, not v3 module_val selection; no checkpoint efficacy tuning",
+      "intersection_by_role": {
+        "direct_train8": {
+          "module_train": {
+            "pair_ids": 2,
+            "optical_file_SHA": 2,
+            "SAR_file_SHA": 2,
+            "parent_groups_at_risk": 2
+          },
+          "module_val": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          },
+          "module_test": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          }
+        },
+        "inherited_old7912": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+        "artifacts/candidate_smoke100_20261204/evidence_index.json"
+      ],
+      "unknowns": [
+        "Current per-method common weights are no longer identical after smoke; none is a permitted strict shared initialization."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "current_B2_common_generator_and_SAR_adapter",
+      "weights": [
+        {
+          "path": "zzvr:.../candidate_smoke100_20261204_5218844/run/B2/main/update_100.pt",
+          "registered_file_sha256": "f5788766249aa97afd7b63a0b3ff2f451776d76bb465b2926323621e57cea48f",
+          "component_section": [
+            "generator_except_correction",
+            "sar_adapter"
+          ],
+          "local_bytes_verified": false
+        }
+      ],
+      "direct_origin": "independent old4x1 endpoint then100 historical train8 actual updates, plus isolated2-update recovery not used as endpoint",
+      "inherited_components": [
+        "K4H1_common_trainable_generator",
+        "DINO_SAR_teacher_adapter",
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "historical fixed8 direct updates; old7912 inherited state",
+      "statistics_fit_data": "no new separate statistics/calibration",
+      "calibration_data": "no new separate statistics/calibration",
+      "checkpoint_selection_history": "fixed100 engineering endpoint; monitored fixed8 only, not v3 module_val selection; no checkpoint efficacy tuning",
+      "intersection_by_role": {
+        "direct_train8": {
+          "module_train": {
+            "pair_ids": 2,
+            "optical_file_SHA": 2,
+            "SAR_file_SHA": 2,
+            "parent_groups_at_risk": 2
+          },
+          "module_val": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          },
+          "module_test": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          }
+        },
+        "inherited_old7912": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+        "artifacts/candidate_smoke100_20261204/evidence_index.json"
+      ],
+      "unknowns": [
+        "Current per-method common weights are no longer identical after smoke; none is a permitted strict shared initialization."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "current_B3_common_generator_and_SAR_adapter",
+      "weights": [
+        {
+          "path": "zzvr:.../candidate_smoke100_20261204_5218844/run/B3/main/update_100.pt",
+          "registered_file_sha256": "83bf99c50e5da2265dabeadd6791e15f8a1b69206ab68d21f1e4010be67cd20a",
+          "component_section": [
+            "generator_except_correction",
+            "sar_adapter"
+          ],
+          "local_bytes_verified": false
+        }
+      ],
+      "direct_origin": "independent old4x1 endpoint then100 historical train8 actual updates, plus isolated2-update recovery not used as endpoint",
+      "inherited_components": [
+        "K4H1_common_trainable_generator",
+        "DINO_SAR_teacher_adapter",
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "historical fixed8 direct updates; old7912 inherited state",
+      "statistics_fit_data": "no new separate statistics/calibration",
+      "calibration_data": "no new separate statistics/calibration",
+      "checkpoint_selection_history": "fixed100 engineering endpoint; monitored fixed8 only, not v3 module_val selection; no checkpoint efficacy tuning",
+      "intersection_by_role": {
+        "direct_train8": {
+          "module_train": {
+            "pair_ids": 2,
+            "optical_file_SHA": 2,
+            "SAR_file_SHA": 2,
+            "parent_groups_at_risk": 2
+          },
+          "module_val": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          },
+          "module_test": {
+            "pair_ids": 0,
+            "optical_file_SHA": 0,
+            "SAR_file_SHA": 0,
+            "parent_groups_at_risk": 0
+          }
+        },
+        "inherited_old7912": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+        "artifacts/candidate_smoke100_20261204/evidence_index.json"
+      ],
+      "unknowns": [
+        "Current per-method common weights are no longer identical after smoke; none is a permitted strict shared initialization."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "public_DINO_teacher",
+      "weights": [
+        {
+          "path": "external/semantic_teacher_v1/dinov2_vits14_pretrain.pth",
+          "registered_file_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+          "local_file_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+          "local_bytes_verified": true,
+          "component_section": null,
+          "deserialized": false
+        }
+      ],
+      "direct_origin": {
+        "kind": "public_external_pretraining",
+        "revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+        "architecture": "dinov2_vits14",
+        "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth"
+      },
+      "inherited_components": [],
+      "training_data": "Public DINOv2 pretraining corpus; sample-level corpus/OSdataset correspondence unavailable in supplied evidence.",
+      "statistics_fit_data": "Teacher preprocessing fixed; external learned normalization/teacher weights inherit public pretraining exposure.",
+      "calibration_data": "Teacher preprocessing fixed; external learned normalization/teacher weights inherit public pretraining exposure.",
+      "checkpoint_selection_history": "Public release selection, no project teacher fine-tuning documented.",
+      "intersection_by_role": {
+        "module_train": "unknown_external_pretraining_overlap",
+        "module_val": "unknown_external_pretraining_overlap",
+        "module_test": "unknown_external_pretraining_overlap"
+      },
+      "evidence": [
+        "configs/cardinality_4x1_generator.json",
+        "sdgm/four_branch_semantics.py"
+      ],
+      "unknowns": [
+        "Cannot prove module_val/module_test absent from external pretraining corpus; public/frozen does not imply zero overlap.",
+        "Retaining public DINO as a future exception requires explicit documented policy review."
+      ],
+      "strict_admission": "blocked_unknown_provenance",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "router_score_calibration",
+      "weights": [
+        {
+          "path": "artifacts/os_semantic_routing_20261126/routing_calibration.json",
+          "registered_file_sha256": "e98deaf16dc3c6cf57b670626fa56ea024f7e75fffdea04636b370949148015b",
+          "field": "structural_within_query_rms_std",
+          "value": 1.4346930859021165
+        }
+      ],
+      "direct_origin": "historical train monitor empirical scale",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters"
+      ],
+      "training_data": "fixed train monitor116953 queries; exact record membership not reconstructed",
+      "statistics_fit_data": "reference_structural_std=1.4346930859021165 enters router alpha_max buffer",
+      "calibration_data": "reference_structural_std=1.4346930859021165 enters router alpha_max buffer",
+      "checkpoint_selection_history": "train-only does not mean module_train-only",
+      "intersection_by_role": {
+        "inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        },
+        "direct_monitor": "unknown"
+      },
+      "evidence": [
+        "artifacts/os_semantic_routing_20261126/routing_calibration.json",
+        "configs/structure_region_routing.json"
+      ],
+      "unknowns": [
+        "No module_train-only calibration provenance."
+      ],
+      "strict_admission": "blocked_inherited_exposed_and_unknown_direct",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "normalization_and_prototypes",
+      "weights": [],
+      "direct_origin": "source review: GroupNorm/LayerNorm and L2 per sample; no explicit active prototype bank",
+      "inherited_components": [
+        "encoder_and_optical_SAR_input_adapters",
+        "public_DINO_teacher"
+      ],
+      "training_data": "Learned normalization affine parameters inherit component training; no separate active BatchNorm running fit found in local project source.",
+      "statistics_fit_data": "Source/candidate grid and local offsets deterministic; fixed_preferences deterministic. No local prototype bank identified; cannot certify unspecified external states.",
+      "calibration_data": "Source/candidate grid and local offsets deterministic; fixed_preferences deterministic. No local prototype bank identified; cannot certify unspecified external states.",
+      "checkpoint_selection_history": "same inherited checkpoint/design selection",
+      "intersection_by_role": {
+        "inherited": {
+          "module_train": {
+            "pair_ids": 1488,
+            "optical_file_SHA": 1488,
+            "SAR_file_SHA": 1488,
+            "parent_groups_at_risk": 372
+          },
+          "module_val": {
+            "pair_ids": 176,
+            "optical_file_SHA": 176,
+            "SAR_file_SHA": 176,
+            "parent_groups_at_risk": 44
+          },
+          "module_test": {
+            "pair_ids": 312,
+            "optical_file_SHA": 312,
+            "SAR_file_SHA": 312,
+            "parent_groups_at_risk": 78
+          }
+        }
+      },
+      "evidence": [
+        "sdgm/coarse.py",
+        "sdgm/local_refinement.py",
+        "sdgm/four_branch_semantics.py"
+      ],
+      "unknowns": [
+        "No state-dict tensor loading this round; external teacher empirical preprocessing/corpus not exhaustively audited."
+      ],
+      "strict_admission": "blocked_inherited_exposed",
+      "frozen_does_not_erase_exposure": true
+    },
+    {
+      "component": "deterministic_context_projection_and_grid_buffers",
+      "weights": [],
+      "direct_origin": "seeded Gaussian QR projection; pixel centers and offsets from code",
+      "inherited_components": [],
+      "training_data": "none; no statistical fit for these deterministic buffers",
+      "statistics_fit_data": "none",
+      "calibration_data": "none",
+      "checkpoint_selection_history": "engineering constants from existing code",
+      "intersection_by_role": {
+        "module_train": {
+          "pair_ids": 0,
+          "data_fitted": false
+        },
+        "module_val": {
+          "pair_ids": 0,
+          "data_fitted": false
+        },
+        "module_test": {
+          "pair_ids": 0,
+          "data_fitted": false
+        }
+      },
+      "evidence": [
+        "configs/os_context_descriptor.json",
+        "sdgm/coarse.py",
+        "sdgm/local_refinement.py"
+      ],
+      "unknowns": [],
+      "strict_admission": "component_only_no_data_fit",
+      "frozen_does_not_erase_exposure": true
+    }
+  ],
+  "evidence": {
+    "artifacts/os_family_baseline_20261126/native256_train.jsonl": {
+      "sha256": "b1dd4512056469e776718aada0702bd1c52a0f64a549bc09060088b820135cbe",
+      "metadata_read": true
+    },
+    "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json": {
+      "sha256": "2580006f784029124f8ed2b127d96960ed79fc3ce95640300a6d6f1ed2b1710c",
+      "metadata_read": true
+    },
+    "configs/cardinality_4x1_formal_20261204.json": {
+      "sha256": "20d5043c3529d659f36ad4811284e8730e70e566e0bda9705682107c88f213c1",
+      "metadata_read": true
+    },
+    "configs/os_family_baseline.json": {
+      "sha256": "69b92e50178af821415162262a1206f12f28c5292515d86c8dfd585ca01cebe3",
+      "metadata_read": true
+    },
+    "configs/os_context_descriptor.json": {
+      "sha256": "5c60a6adcf8e1df0917889723a27564e843c8e756124e79254034e015cc4d730",
+      "metadata_read": true
+    },
+    "configs/structure_region_routing.json": {
+      "sha256": "e3bd9f694ef94b704b4df3da1c7a9093eeae638eefa97364f7dbacdb79094e6d",
+      "metadata_read": true
+    },
+    "configs/matching_foundation.json": {
+      "sha256": "f641e878610c619e191ba2174a988456575c40cd0045916fe7a2d5f0bc696866",
+      "metadata_read": true
+    },
+    "artifacts/os_continuation_diagnostic_20261126/run/completion.json": {
+      "sha256": "ebde8f099a05106ad3564218baf1b4a19ce176e62a8e0631cfa3ef36ffe965e4",
+      "metadata_read": true
+    },
+    "artifacts/os_context_formal_20261127/locked_protocol.json": {
+      "sha256": "84e43970b10f4c04978f00438fe84020c23430bf303070c20b9f207365a7acc6",
+      "metadata_read": true
+    },
+    "artifacts/matching_foundation_20261129/locked_protocol.json": {
+      "sha256": "800d6344460c3dba89e7e91bbd12fec39f396db3b0247f2123b9b1027a8a9c20",
+      "metadata_read": true
+    },
+    "reports/shared_locator_formal_20261201/seed2026120101/start_receipt.json": {
+      "sha256": "9d810c1ef25a532ec474df5ff8f65e45af49e983e3e19617bd0904d7631d7c08",
+      "metadata_read": true
+    },
+    "reports/shared_locator_formal_20261201/seed2026120101/completion.json": {
+      "sha256": "8126c97f6a7ac71c531b4a7dd139b481aa758735f57cb57d52fbd9a8113f0110",
+      "metadata_read": true
+    },
+    "artifacts/os_semantic_routing_20261126/routing_calibration.json": {
+      "sha256": "e98deaf16dc3c6cf57b670626fa56ea024f7e75fffdea04636b370949148015b",
+      "metadata_read": true
+    },
+    "artifacts/candidate_smoke100_20261204/evidence_index.json": {
+      "sha256": "f6fa517b7ecf13a818c6b93f871e75c8c62aa222157a261f91201ab48a2dfb6e",
+      "metadata_read": true
+    },
+    "sdgm/coarse.py": {
+      "sha256": "9932f18f8c7ab9f79fa194b43a88a75df01b05c4743ff334ba6791eac03b9825",
+      "metadata_read": true
+    },
+    "sdgm/four_branch_semantics.py": {
+      "sha256": "f1a9c76599098b3195fb386673870df87ec3eac475610f96735de96d1c1d064a",
+      "metadata_read": true
+    },
+    "sdgm/candidate_mechanisms.py": {
+      "sha256": "48f173d0323225c8ddb8d8f7013301910ba8785fd45f09788a2099e7e0b8d8b5",
+      "metadata_read": true
+    },
+    "sdgm/structure_region_routing.py": {
+      "sha256": "c9ec4ab6329bbf6bd276592009c7b789242fde43dcc66c1986fca15dc7f2ef6d",
+      "metadata_read": true
+    },
+    "sdgm/local_refinement.py": {
+      "sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "metadata_read": true
+    }
+  },
+  "proposal": {
+    "selected_initialization": null,
+    "random_new_modules": "data-free reset possible, not sufficient to clear upstream exposure",
+    "all_project_random": "architecturally complete candidate/locator chain can instantiate but untrained frozen front/locator is not an audited usable shared base; teacher overlap still unknown",
+    "external_or_module_train_checkpoint": "requires exact manifests, inherited lineage/calibration/selection and byte hashes; none admitted here",
+    "rebuild_shared_base": "separate training scope, budget and authorization required; no training requested/started, not inside two epochs",
+    "seen_base_module_diagnostic": "requires separate explicit request; not selected",
+    "existing_scratch_configs": "Different all-component-training objective; prior permissions not inherited, no auto rebuild or reuse"
+  },
+  "exact_intersection_lists": "exposure_intersections.json"
+}

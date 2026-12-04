@@ -1,0 +1,17 @@
+{
+  "exit_code": 0,
+  "counts": {
+    "dataset_image_open_attempts": 0,
+    "decoder_attempts": 0,
+    "optimizer_construction_attempts": 0,
+    "weight_load_attempts": 0,
+    "synthetic_backward_calls": 15
+  },
+  "scope": "Only in-memory synthetic arrays/tensors; no dataset images, learned weights, optimizer or updates",
+  "real_forwards": 0,
+  "real_backwards": 0,
+  "parameter_updates": 0,
+  "training": false,
+  "evaluation": false,
+  "timing": false
+}

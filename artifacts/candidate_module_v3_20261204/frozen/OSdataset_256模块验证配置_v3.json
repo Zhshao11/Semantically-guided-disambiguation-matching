@@ -1,0 +1,612 @@
+{
+  "schema": "optical_sar_registration_module_experiment.v3",
+  "configuration_id": "OSdataset256_train1500_val176_test316_v3",
+  "date": "2026-12-04",
+  "evaluation_protocol_file": "OSdataset_256模块评价协议_v3.md",
+  "purpose": "模块开发的低成本受控验证；module_train/val/test全部取自官方train，官方val/test均不用于模块实验；不是完整方法成绩。",
+  "comparison": {
+    "primary_track": "predicted_correspondences_then_common_full_affine",
+    "outputs": "source_xy[N,2], target_xy[N,2], optional_scores[N]",
+    "native_system_track": "直接输出变换/稠密场或保留原生完整后处理时另标路线；在相同参考点评价，不虚构匹配点。",
+    "accuracy_latency_memory_same_pipeline": true,
+    "method_specific_hyperparameters_shared": false
+  },
+  "portable_paths": {
+    "dataset_root_variable": "DATASET_ROOT",
+    "reference_directory_variable": "FULL_REFERENCE_DIR",
+    "current_zzvr_dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+    "current_zzvr_reference_directory": "/mnt/sda/zhushihao/registration_benchmark_os8044_v1/data/os8044_v1",
+    "migration": "复制同一份plan.json、groups.json、data_config.json和freeze.json，或从新位置只读挂载。只替换机器根路径，不修改相对影像路径、pair_id、保存矩阵或记录顺序。仅有本文中的范围与种子不足以重新生成相同验证/测试实例，迁移必须携带这些引用数据文件。",
+    "module_reference_directory_variable": "MODULE_REFERENCE_DIR",
+    "module_reference_directory": "subsets"
+  },
+  "dataset": {
+    "name": "原版OSdataset，256×256 patch子集",
+    "official_source": "https://github.com/xym2009/OSdataset",
+    "container_note": "原版文件位于扩展数据包的Patch-level Subset/OSdataset下；不混入扩展区域或大场景子集。",
+    "split_origin": "作者当前公开分发包内置划分",
+    "raw_split_counts": {
+      "train": 8044,
+      "val": 952,
+      "test": 1696
+    },
+    "training_deduplication": false,
+    "validation_deduplication": false,
+    "test_deduplication": false,
+    "training_duplicate_policy": "保留全部8044条记录，包括联合内容重复；不得切换为7912条去重视图。",
+    "relative_image_directory": "Patch-level Subset/OSdataset/256/{split}",
+    "file_patterns": {
+      "source_optical": "opt{integer_id}.png",
+      "original_sar": "sar{integer_id}.png"
+    },
+    "pair_id_pattern": "osdataset/256/{split}/{integer_id}",
+    "decode": {
+      "height": 256,
+      "width": 256,
+      "optical_channels": 1,
+      "sar_channels": 1,
+      "dtype": "uint8",
+      "range": [
+        0,
+        255
+      ]
+    },
+    "nominal_resolution_m": 1,
+    "nominal_resolution_note": "误差主报告使用原256目标像素，不据标称1m宣称逐patch地理或亚像素精度。",
+    "lineage": {
+      "validation_distributed512_parents": 238,
+      "test_distributed512_parents": 424,
+      "children_per_test_parent": 4,
+      "original_satellite_scene_independence": "无法从现有索引证明；父图分组不等于原始scene隔离。"
+    },
+    "roles": {
+      "train": "本模块仅从其中再划分1500/176/316三角色，原split字段仍为train。",
+      "val": "仅完整方法开发和选模",
+      "test": "仅完整方法冻结后的最终评价"
+    }
+  },
+  "frozen_references": {
+    "files": {
+      "plan.json": {
+        "sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+        "top_level_keys": [
+          "protocol",
+          "train",
+          "val",
+          "test"
+        ],
+        "train_count": 8044,
+        "val_count": 952,
+        "test_count": 1696
+      },
+      "groups.json": {
+        "sha256": "dda1fa5451f8d86b815769da8c9b7bc86c34b6aa692718a18370766da37cae80",
+        "mapping": "pair_id -> 已分发512父图ID"
+      },
+      "data_config.json": {
+        "sha256": "a52d8c6fa66b19c26c916f7669fb60e7f76614859e5c0bf38acda735c5c569ad",
+        "note": "含旧评价阈值1/3/5；本共同主表采用3/5，1px只可作为另行标注的辅助结果。"
+      },
+      "freeze.json": {
+        "role": "来源、数量及哈希核查记录；非官方真值认证"
+      }
+    },
+    "original_inventory_sha256": "ab3a20528d916de501c5826191b87910c2501fe75d679bc72f224fff43f9046c",
+    "val_records_canonical_sha256": "4779548f31c4263ea2afb60007a9c0909baad77d5ee7a20284f35b160ade2e9e",
+    "test_records_canonical_sha256": "3fd9bbb2218d818e8bb6748918a89821579a3b56b8764be425e419311371e2bf",
+    "canonical_hash_algorithm": "SHA256(json.dumps(records, sort_keys=True, separators=(',', ':'), ensure_ascii=True).encode('utf-8'))；列表顺序保留。",
+    "record_fields": {
+      "all": [
+        "pair_id",
+        "split",
+        "optical_path",
+        "sar_path",
+        "optical_sha256",
+        "sar_sha256"
+      ],
+      "val_test_additional": [
+        "A_forward",
+        "parameters"
+      ]
+    },
+    "reference_type": "预配准原图上附加已知合成仿射的名义几何参考",
+    "official_per_pair_ground_truth": false,
+    "limitation": "A_forward描述新增扰动，原始光学/SAR残余错位仍存在；不能声称人工检查点支持的真实绝对配准精度。",
+    "validation_test_policy": "按保存矩阵生成实际SAR输入，不重新抽样，不给已变换输入二次加扰动；不把A_forward传给模型推理。",
+    "instances_per_original_evaluation_pair": 1,
+    "module_evaluation": {
+      "file": "subsets/evaluation_instances.json",
+      "sha256": "e3c5236773bd00295e3bddbe70d5ec71dbd853859f688bfeea5a6296557a791b",
+      "source": "原官方train记录无固定验证变换；本模块新建一次冻结合成实例，分布与父协议相同，矩阵与实例属于本模块协议版本。",
+      "one_instance_per_evaluation_pair": true,
+      "seed": 2026120402,
+      "seed_token": "2026120402/{pair_id}/{module_role}/OS8044-module-fixed-v2",
+      "local_seed": "int.from_bytes(SHA256(seed_token.encode()).digest()[:8],little)",
+      "sampling": "numpy.random.default_rng(local_seed)，完全沿父配置角度/scale/translation/shear抽取顺序与组合。",
+      "consume_saved_matrices": true,
+      "resample_at_evaluation": false,
+      "double_warp_forbidden": true
+    }
+  },
+  "coordinates": {
+    "source": "未扰动光学patch",
+    "target": "根据保存A_forward生成的SAR_aug",
+    "predicted_direction": "optical -> SAR_aug",
+    "A_forward_direction": "SAR_original -> SAR_aug；在原始对名义已对齐假设下同时作为optical -> SAR_aug参考。",
+    "order": "xy",
+    "origin": "top_left_zero_based",
+    "pixel_centers": "integer_centers",
+    "valid_center_bounds": {
+      "x": [
+        0,
+        255
+      ],
+      "y": [
+        0,
+        255
+      ]
+    },
+    "error_frame": "原256×256的SAR_aug目标像素",
+    "method_native_coordinate_rule": "粗/细特征中心遵循被接入实现的真实约定；不得默认给所有网络加同一半像素。原生缩放/裁剪/填充变换必须显式恢复。",
+    "matrix_restore": "T_original = inverse(P_target) @ T_input @ P_source",
+    "dense_restore": "同时恢复采样位置及位移单位；不能只缩放flow数值或对数组套矩阵共轭公式。"
+  },
+  "image_generation": {
+    "input_shape": [
+      256,
+      256
+    ],
+    "output_shape": [
+      256,
+      256
+    ],
+    "forward_affine_shape": [
+      2,
+      3
+    ],
+    "sampling": "I_aug(y)=I_original(inverse(A_forward) @ homogeneous(y))",
+    "implementation": "cv2.warpAffine(original_sar, A_forward, (256,256), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0)，不设置WARP_INVERSE_MAP。",
+    "valid0": "256×256全true",
+    "valid1": "对256×256 float32全1图使用同一A_forward、INTER_LINEAR、常数0填充；warp结果严格>0.999为有效。",
+    "normalization": "基础灰度uint8除255，不额外做对数或按图min-max；需要其他原生预处理时单独登记并计入在线成本。",
+    "channel_adapter": "需要三通道时复制灰度，不视为真实彩色输入。"
+  },
+  "training_data_stream": {
+    "base_seed": 20261204,
+    "augmentation": "fresh_online_per_presentation",
+    "epoch_index_origin": 0,
+    "record_order": "训练plan按整数文件ID升序；不排序或去重验证/测试列表。",
+    "epoch_permutation": "torch.randperm(8044, generator=torch.Generator().manual_seed(base_seed + epoch))",
+    "presentation_token": "epoch * 8044 + position_in_epoch，position从0起，先按整轮置乱序列编号，再分microbatch。",
+    "local_seed": "int.from_bytes(SHA256(f\"{base_seed}/{pair_id}/{presentation_token}/OS8044-online-v1\".encode()).digest()[:8], \"little\")",
+    "rng": "numpy.random.default_rng(local_seed)",
+    "sampling_sequence": [
+      "angle = rng.uniform(-10,10)",
+      "scale = rng.uniform(0.9,1.1)，两轴共用该值",
+      "translation_xy = rng.uniform(-16,16,size=2)",
+      "shear_xy_deg = rng.uniform(-5,5,size=2)，再逐轴取tan(deg*pi/180)"
+    ],
+    "positive_rotation": "图像坐标+x转向+y，视觉顺时针",
+    "center_xy": [
+      127.5,
+      127.5
+    ],
+    "linear_part": "R(angle) @ [[1,tan(shear_x)],[tan(shear_y),1]] @ diag(scale,scale)",
+    "translation_column": "center + translation_xy - linear_part @ center",
+    "homogeneous_composition_rightmost_first": "T_translation @ T_center @ R_rotation @ H_shear_xy @ S_uniform @ T_minus_center",
+    "geometric_supervision": "利用相同前向映射生成该实现所需的对应/无匹配及有效域监督，不伪造深度或相机参数；自监督机制按原生方法登记。",
+    "subset_execution": {
+      "module_train_pairs": 1500,
+      "original_train_records": 8044,
+      "parent_epoch_permutation": "torch.randperm(8044, generator=torch.Generator().manual_seed(20261204+epoch))",
+      "filter": "先给完整8044置乱序列编号，再保留module_train成员；不重新置乱1500条或重排原plan。",
+      "augmentation_token": "epoch*8044+原完整置乱序列position；不得用过滤后的rank替代。",
+      "batching": "过滤之后组成microbatch；position仍指完整父序列；不读被过滤影像。",
+      "resume": "保存epoch、完整父置乱游标、过滤后呈现计数、累积状态、模型/优化器/调度器和各RNG。"
+    }
+  },
+  "training_comparison": {
+    "initialization_default": "严格模块留出：随机初始化，或可证实没有见过module_val/module_test的外部/模块训练权重。",
+    "other_initializations": "使用公开预训练、微调或冻结权重时另标训练来源，不混称同初始化架构对照。",
+    "training_seeds": [
+      20261204
+    ],
+    "single_seed_limit": "当前首轮单种子；多种子结论另做并报告均值/标准差。",
+    "observation_budget_epochs": 2,
+    "convergence_claim": false,
+    "effective_batch_size_reference": 4,
+    "samples_per_epoch": 1500,
+    "optimizer_updates_per_epoch_if_effective_batch4": 375,
+    "microbatch": "按显存选择，记录梯度累积，不丢弃尾部原始样本。",
+    "optimizer_learning_rate_loss_precision": "由实现单独配置并冻结，本文不强制统一具体数值；记录学习率缩放、warmup、调度、损失、数值精度和训练阶段。",
+    "validation_every_epochs": 1,
+    "validation_pairs_per_pass": 176,
+    "selection_metric": "SR@5px",
+    "selection_direction": "maximize",
+    "tie_rule": "keep_earlier_checkpoint",
+    "checkpointing": "定期保存模型、优化器、调度器/随机状态及数据呈现位置，轮末及验证选模后保存；记录源码、配置、计划和权重哈希。",
+    "nonfinite_policy": "loss/梯度非有限时停止并记录，不静默跳过更新或改变训练精度；修订方案另建版本。",
+    "test_policy": "仅在2轮预算完成并按module_val的SR@5选择最早并列最优checkpoint、冻结方案后，对316对module_test评价一次；不可用官方test。",
+    "total_updates_if_2epochs_effective_batch4": 750,
+    "budget_status": "建议模块v3预算，未执行；非充分收敛声明；正式运行前锁定可训练范围/loss/optimizer/LR/precision。"
+  },
+  "common_geometry": {
+    "model": "full_affine_6DoF_2D",
+    "input_stage": "各实现原生阈值/匹配流程后的预测对应；恢复原256坐标后进行公共过滤。",
+    "filter": [
+      "两端坐标与公共分数有限",
+      "两端均在[0,255]×[0,255]",
+      "两端有效掩码经OpenCV线性采样严格>0.999",
+      "公共分数>=0.0"
+    ],
+    "scores": "RANSAC为不加权拟合，公共分数只做有效性门限；缺少分数时可登记使用常数1，原生负分数需登记无GT的接口转换，不能默默过滤。",
+    "match_budget": "不新增统一topK，不按GT挑点；保留并登记原生内部预算。",
+    "duplicates": "公共过滤不额外去重预测对应，数量与原生重复处理必须记录。",
+    "solver": "cv2.estimateAffine2D",
+    "method": "cv2.RANSAC",
+    "ransac_reprojection_threshold_px": 3,
+    "max_iterations": 5000,
+    "confidence": 0.999,
+    "refine_iterations": 10,
+    "minimum_correspondences_to_attempt": 3,
+    "minimum_final_inliers": 6,
+    "rng_seed": 20261125,
+    "rng_reset": "每对拟合前cv2.setRNGSeed(20261125 % (2**31-1))，各对相同；多线程不得共享未隔离的全局RNG。",
+    "degeneracy": "拟合前源坐标中心化矩阵rank<2失败；拟合后矩阵元素非有限或2×2线性部分rank<2失败；rank判定沿冻结NumPy实现，记录版本。",
+    "numerical_input": "公共对应保存float64；调用OpenCV估计时源/目标转float32。",
+    "GT_in_estimation": false,
+    "native_internal_geometry": "原生内部必要几何步骤可以保留并计时，公共末端估计不据此省略；完整原生系统另标路线。"
+  },
+  "evaluation_points": {
+    "grid_shape": [
+      16,
+      16
+    ],
+    "candidate_count": 256,
+    "source_formula": "x=(col+0.5)*256/16-0.5，y=(row+0.5)*256/16-0.5；col,row=0..15。",
+    "source_axis_values": "7.5,23.5,...,247.5",
+    "target_formula": "target_ref = A_forward(source)",
+    "validity": "参考目标在[0,255]²，源/目标有效掩码使用OpenCV INTER_LINEAR采样且严格>0.999；只据参考与输入支持定义。",
+    "independence": "评价点不取自匹配点、RANSAC内点或模型置信度；各实现使用同一组有效探针。",
+    "prediction_outside_image": "保留几何误差，不据预测越界删评价点。",
+    "missing_or_zero_points": "记录失败；共同参考本身异常应先诊断并标记不完整，不选择性删样本。"
+  },
+  "metrics": {
+    "pair_error": "sqrt(mean(sum((T_pred(source_probe)-target_ref)**2,axis=-1)))",
+    "primary": "SR@5px",
+    "secondary": "SR@3px",
+    "threshold_boundary": "strict_less_than",
+    "denominators": {
+      "module_val": 176,
+      "module_test": 316,
+      "failures_included": true
+    },
+    "RMSE_summary": "全部有限可评价预测的中位数/P90，含超过阈值的有解对；同时报告有效数/完整数；quantile method=linear，不封顶。",
+    "failure_error_storage": null,
+    "AUC_RMSE_at_10": {
+      "upper_px": 10,
+      "formula": "mean(max(0,1-E_i/10))，只在此统计中无解E_i=+inf；全分母。",
+      "report": "[0,1]或乘100为百分数，标注尺度。",
+      "enabled": false,
+      "note": "低成本模块主表不必报告；若开启必须完全沿父公式/上限/失败处理，不改原RMSE。"
+    },
+    "SR5_CI95": {
+      "bootstrap_repeats": 2000,
+      "seed": 20261204,
+      "rng": "numpy.random.default_rng",
+      "group_file": "subsets/groups.json",
+      "group_order": "组ID字典序",
+      "sampling": "每次从G组有放回取G组，保留组内全部实例与抽中重数；重新计算成功数/实例数。",
+      "interval": "percentile [0.025,0.975], quantile method=linear",
+      "paired_differences": "比较两个结果时复用完全相同的组抽样，形成SR差值区间。",
+      "scope": "模块val/test分别44/78个已知父组的条件样本区间，不是官方完整test或跨训练种子/地理泛化。"
+    },
+    "failure_counts": [
+      "inference_failure",
+      "geometry_estimation_failure",
+      "missing_or_invalid_evaluation_output"
+    ],
+    "optional_auxiliary": [
+      "NCM@3px",
+      "Precision@3px",
+      "match_count",
+      "spatial_coverage"
+    ],
+    "optional_auxiliary_policy": "默认关闭；若启用须先登记对应阶段、严格阈值、宏/微平均、重复/空输出规则；候选2px/训练8-12px标签不等于最终配准SR。",
+    "enabled": [
+      "SR@5px",
+      "SR@3px",
+      "SR5_CI95",
+      "RMSE_median",
+      "RMSE_P90",
+      "valid_pairs/total_pairs",
+      "failure_counts"
+    ],
+    "optional_auxiliary_enabled": false,
+    "candidate_label_policy": "模块内部损失阈值由实现审查锁定；原B3标签仍待审查，本协议不自动批准其active坐标8/12px标签。"
+  },
+  "resource_measurement": {
+    "host_reference": "zzvr",
+    "GPU_reference": "NVIDIA GeForce RTX5090约32GB",
+    "physical_GPU_rule": "同一比较表在同一物理GPU测量；当前已完成的资源基准使用GPU6，迁移时记录GPU UUID而非只记编号。",
+    "exclusive_GPU": true,
+    "CPU_exclusive": false,
+    "process": "每个实现独立新进程；无训练优化器、其他模型或旧计算图残留。",
+    "CPU_threads": {
+      "torch": 4,
+      "OpenCV_main": 1,
+      "OMP_NUM_THREADS": 4,
+      "OPENBLAS_NUM_THREADS": 4,
+      "MKL_NUM_THREADS": 4
+    },
+    "batch_size": 1,
+    "inputs": "module_val内固定8对（均来自官方train），用subsets/evaluation_instances.json保存矩阵；CPU uint8预载。",
+    "pair_ids": [
+      "osdataset/256/train/6857",
+      "osdataset/256/train/5581",
+      "osdataset/256/train/3201",
+      "osdataset/256/train/5941",
+      "osdataset/256/train/4833",
+      "osdataset/256/train/2909",
+      "osdataset/256/train/1109",
+      "osdataset/256/train/857"
+    ],
+    "rounds": 1,
+    "warmup_per_pair_per_round": 1,
+    "repeats_per_pair_per_round": 3,
+    "measured_E2E_runs": 24,
+    "measured_network_runs": 24,
+    "order": "按固定8个pair_id顺序；每对预热1次，之后交替E2E和驻留输入network各3次；方法顺序预登记，不挑最好结果。",
+    "E2E": {
+      "start": "CPU内存中uint8源图/目标图和可用有效支持",
+      "end": "最终原256配准映射及失败状态可供CPU使用",
+      "include": [
+        "缩放/通道/归一化等必要预处理",
+        "H2D",
+        "特征/网络/匹配/精化",
+        "D2H及坐标恢复",
+        "有效过滤",
+        "公共几何估计"
+      ],
+      "exclude": [
+        "磁盘读取",
+        "模型/权重加载",
+        "合成变换生成",
+        "GT误差计算",
+        "可视化"
+      ],
+      "timer": "起点前和终点前CUDA同步；time.perf_counter墙钟"
+    },
+    "network_forward": {
+      "start": "预处理完并驻留GPU的两个输入tensor",
+      "end": "完整原生前向输出生成",
+      "timer": "同一流CUDA事件，等待结束事件完成再读取；有CPU/混合执行时注明事件口径的局限。",
+      "exclude": [
+        "外部CPU预处理",
+        "H2D",
+        "外部几何估计",
+        "GT评价"
+      ]
+    },
+    "latency_summary": [
+      "median_ms",
+      "P90_ms",
+      "mean_ms",
+      "pair_id/round/repeat逐次记录"
+    ],
+    "GPU_memory": {
+      "allocated": "torch.cuda.max_memory_allocated()/2**20",
+      "reserved": "torch.cuda.max_memory_reserved()/2**20",
+      "warmup_reset": "每对每轮预热完成、释放上次输出、同步并reset_peak_memory_stats；保留常驻模型，取所有规定测量中的最大峰值。",
+      "include": [
+        "全部常驻权重",
+        "必需输入",
+        "实际激活和工作区"
+      ],
+      "do_not_subtract_weights": true,
+      "not_total_driver_usage": true
+    },
+    "CPU_memory": "Linux resource.getrusage(RUSAGE_SELF).ru_maxrss/1024，MiB，进程生命周期峰值含初始化；不要冒充只计在线阶段的增量RSS。",
+    "deployment": "冻结输入尺寸、精度、内部autocast、融合/编译和缓存状态；每一配置的精度、延迟、内存必须共同实测。",
+    "no_profiler_hooks_in_main_timing": true,
+    "missing_device_or_other_processes": "等待可比较设备；独占条件中途改变时标记该轮无效/不完整并记录，不能作为正式公平测速。",
+    "per_pair_timeout_seconds": null,
+    "timeout_note": "现有配置没有额外逐对墙钟超时上限，仅几何求解迭代上限；新增超时预算须单独登记为新实验设置。",
+    "enabled": false,
+    "profile_id": "module_train_partition_quick8_v3",
+    "purpose": "低成本工程资源代理，不等同完整方法24对3轮正式测速。",
+    "pair_ids_override_reason": "用户要求模块所有角色仅用官方train，因此不使用父配置的24个官方val测速输入；这是一条单独命名的工程资源proxy。"
+  },
+  "implementation_registration_required_before_run": {
+    "implementation_id": null,
+    "code_repository": null,
+    "code_commit": null,
+    "adapter_version_hash": null,
+    "weights_or_initialization": null,
+    "external_pretraining_sources": null,
+    "optimizer_schedule_and_loss": null,
+    "microbatch_and_accumulation": null,
+    "training_and_inference_precision": null,
+    "native_input_preprocessing": null,
+    "native_thresholds_and_budgets": null,
+    "deployment_state": null,
+    "software_versions": null,
+    "GPU_UUID": null,
+    "note": "这些null是迁移时必须登记的实现参数，不是需要所有方法取相同数值的公共参数。",
+    "module_trainable_and_frozen_scope": null,
+    "initialization_exposure_audit": null,
+    "loss_coordinate_and_label_protocol": null,
+    "module_test_freeze_receipt": null,
+    "comparison_reference_and_controlled_difference": null
+  },
+  "acceptance_checks": [
+    "父引用SHA及8044/952/1696数量正确；实际模块数量1500/176/316；原始train内重复仍保留，不切换7912视图。",
+    "val/test记录列表、矩阵及排序保持不变，逐图文件哈希一致。",
+    "已知平移/旋转/剪切的方向与坐标往返正确，参考映射的独立探针误差接近数值零。",
+    "空匹配不触发空数组remap异常，匹配不足/退化/非有限输出被记录为失败且保留全分母。",
+    "预测接口不能读取A_forward、GT误差或评价探针来筛点/拟合；掩码仅代表输入支持。",
+    "独立重算SR/AUC/分位数和父图bootstrap，严格阈值边界测试通过。",
+    "初始化与训练预算、验证选模及部署形态冻结，最终精度/延迟/内存同权重同链路。",
+    "数据损坏/参考缺失/基础设施中断单列，正式结果不得选择性省略未完成样本。",
+    "所有模块记录原split=train，按父组与单边文件SHA核验三角色互斥；组内全部原记录保留，父plan顺序不改。",
+    "module_val/test保存矩阵固定，不重新抽样或二次warp；参考与探针不得进入推理/筛点/拟合。",
+    "初值、教师、基座、归一化统计/原型/校准训练来源交集已登记；历史全train基座不可宣称本次train内留出未见。",
+    "train流先8044置乱再过滤，继承原presentation token；同一模块比较完全相同日程、初值、更新预算和选模规则。",
+    "官方val/test均未被模块训练、验证、测试、测速或选参使用；模块test也不得用于checkpoint选择。"
+  ],
+  "output_records": {
+    "per_pair": [
+      "experiment_id",
+      "implementation_id",
+      "pair_id",
+      "parent_group",
+      "code_hash",
+      "checkpoint_hash",
+      "input_hash",
+      "reference_hash",
+      "inference_success",
+      "estimation_success",
+      "evaluation_success",
+      "failure_stage",
+      "failure_reason",
+      "num_evaluation_points",
+      "registration_rmse_px",
+      "success_at_3",
+      "success_at_5",
+      "predicted_transform",
+      "optional_match_count",
+      "optional_inlier_count",
+      "module_role",
+      "parent_original_split",
+      "module_subset_hash",
+      "initialization_exposure_track"
+    ],
+    "per_timing": [
+      "implementation_id",
+      "pair_id",
+      "round",
+      "repeat",
+      "E2E_ms",
+      "network_forward_ms",
+      "peak_allocated_MiB",
+      "peak_reserved_MiB"
+    ],
+    "summary": "模块val或module_test的SR5及CI、SR3、RMSE中位/P90(有效/全数)、分阶段失败；AUC/匹配/资源如未启用填not_measured，不能填0。"
+  },
+  "status": "draft_materialized_metadata_not_executed",
+  "training_authorized": false,
+  "development_evaluation_authorized": false,
+  "module_test_authorized": false,
+  "parent_protocol": {
+    "experiment_file": "references/OSdataset_256实验配置_v1.json",
+    "experiment_sha256": "226cd6b47315549caaf78e6326b74eec3f28d566ead5ee86506cb61930eacfa7",
+    "evaluation_file": "references/光学SAR配准评价协议_v1.1.md",
+    "evaluation_sha256": "5ec68f145dae7dd164a81e3502cc6bce896a5410d9a99049d94260f63acd719e",
+    "precedence": "完整方法按父配置/通用协议；本文件只为模块划定数据、预算和指标子集；不能回写或取代完整方法协议。",
+    "portable_package": "携带本目录全部references/subsets和freeze记录；相同ID和保存矩阵，不以种子重新生成评价实例。"
+  },
+  "official_split_access_policy": {
+    "full_train": "仅为模块抽样来源，官方8044条记录的原始身份、重复与父组保留；模块角色在独立sidecar登记。",
+    "full_val": "模块不使用；留给完整方法开发/选模。",
+    "full_test": "1696对全部封存；只在完整方法预算完成、官方val选模和部署形态冻结后一次性最终评价。",
+    "module_test": "来自官方train的内部留出，只评冻结的模块方案；不是官方test成绩。",
+    "any_image_read_this_delivery": false,
+    "metadata_access_note": "本次只读取冻结计划/分组/配置并生成新清单与矩阵，没有解码任何影像或运行实验。"
+  },
+  "module_subsets": {
+    "active": {
+      "module_train": {
+        "pairs": 1500,
+        "parent_groups": 372,
+        "parent_split": "train",
+        "record_canonical_sha256": "18681f0279f6f7d5135b44cb5632e59f2edb85df1f826bda0f648364d773c11e"
+      },
+      "module_val": {
+        "pairs": 176,
+        "parent_groups": 44,
+        "parent_split": "train",
+        "record_canonical_sha256": "687206b98e930bf76c364c2b7fba084a393dc418f03404caa7f936cc5de227ba"
+      },
+      "module_test": {
+        "pairs": 316,
+        "parent_groups": 78,
+        "parent_split": "train",
+        "record_canonical_sha256": "8287a8af72929bbee86782a75c9e846e165a3054ebfbca709c13de2a150990a1"
+      }
+    },
+    "parent_source_split": "train",
+    "seed": 2026120401,
+    "parent_ratio": {
+      "train": 8044,
+      "val": 952,
+      "test": 1696
+    },
+    "all8044_train_records_used": false,
+    "training_target_pairs": 1500,
+    "total_selected_pairs": 1992,
+    "unused_original_train_pairs": 6052,
+    "rounding": "训练1500对；验证1500*952/8044约177.524，测试1500*1696/8044约316.261；按最近4条取整为176/316，再整父组分配；不拆父组。",
+    "selection_rule": "train fixed1500; val=round_to4(1500*952/8044)=176; test=round_to4(1500*1696/8044)=316; preserve existing SHA256(OS8044-module-train-only-ratio-v2/{seed}/{group_id}) ranking; whole-parent ranked first-fit by role; records filter parent order",
+    "whole_parent_groups": true,
+    "retain_all_raw_records_within_selected_parent": true,
+    "never_use_legacy_dedup7912_view": true,
+    "subset_plan": "subsets/subset_plan.json",
+    "membership": "subsets/membership.json",
+    "groups": "subsets/groups.json",
+    "freeze": "subsets/freeze.json",
+    "evaluation_instances": "subsets/evaluation_instances.json",
+    "official_val_selected": 0,
+    "official_test_selected": 0,
+    "unused_manifest": "subsets/unused_original_train.json",
+    "reuse_policy": "所有模块与基座对照复用同一套冻结划分；禁止按表现换组或调抽样种子。"
+  },
+  "initialization_exposure_policy": {
+    "default_track": "strict_module_holdout",
+    "strict_module_holdout": "任何学习权重、教师适配、归一化统计拟合、原型、阈值/校准均不能用module_val/module_test；模块训练只用module_train。",
+    "pretrained_checkpoint_required_metadata": [
+      "weights_sha256",
+      "training_pair_or_parent_manifest",
+      "teacher_or_distillation_data",
+      "calibration_data",
+      "selection_data",
+      "exposure_intersection_by_role"
+    ],
+    "known_legacy": "现有K4/H1终点在旧7912训练记录上学习且看过旧952开发评价；本次train内留出不能使其成为未见数据。",
+    "allow_legacy_seen_base_as_strict": false,
+    "alternative_track": "seen_base_module_diagnostic：可另外登记复用旧基座，但不得标严格未见模块测试，不与strict主表混排；完整方法最终test仍封存。",
+    "unknown_provenance": "标未知并禁止未见泛化声明；不能把未提供清单当无重叠证明。"
+  },
+  "module_stage_plan": {
+    "engineering_zero": {
+      "enabled": false,
+      "records": "subsets/smoke_train8.json",
+      "pairs": 8,
+      "split": "module_train",
+      "optimizer_objects": 0,
+      "parameter_updates": 0,
+      "purpose": "接口/坐标/数值/梯度入口检查，不能作效果结论。"
+    },
+    "training": {
+      "enabled": false,
+      "epochs": 2,
+      "presentations": 3000,
+      "effective_batch": 4,
+      "reference_updates": 750
+    },
+    "validation": {
+      "role": "module_val",
+      "pairs": 176,
+      "every_epochs": 1,
+      "selection_metric": "SR@5px",
+      "tie_rule": "keep_earlier_checkpoint"
+    },
+    "testing": {
+      "role": "module_test",
+      "pairs": 316,
+      "enabled": false,
+      "when": "完成预定预算且方法/权重/阈值/部署链冻结后一次",
+      "post_feedback": "若反馈用于后续设计，此子集降为开发审计，披露使用历史，不再声称独立留出。"
+    }
+  },
+  "full_method_migration_note": "旧7912/952实验的17x17、RMSE<=3和原robust_affine后端不自动符合本16x16、严格<阈值与公共cv2几何链。重评价须新配置/adapter并登记，旧结果保留历史口径。"
+}

@@ -1,0 +1,58 @@
+{
+  "status": "passed_metadata_and_config_audit_only",
+  "ratios_parent": [
+    8044,
+    952,
+    1696
+  ],
+  "active_pairs": {
+    "module_train": 1500,
+    "module_val": 176,
+    "module_test": 316
+  },
+  "groups": {
+    "module_train": 372,
+    "module_val": 44,
+    "module_test": 78
+  },
+  "all_selected_records_partitioned_once": true,
+  "total_selected_pairs": 1992,
+  "unused_original_train_pairs": 6052,
+  "duplicate_records_retained": true,
+  "parent_groups_and_pair_ids_disjoint": true,
+  "single_side_file_hashes_disjoint": true,
+  "inherited_scientific_sections_exact": [
+    "coordinates",
+    "image_generation",
+    "common_geometry",
+    "evaluation_points",
+    "comparison"
+  ],
+  "fixed_module_evaluation_instances": 492,
+  "saved_matrix_parameter_checks": true,
+  "official_val_selected": 0,
+  "official_test_selected": 0,
+  "any_images_decoded": false,
+  "training_run": false,
+  "validation_run": false,
+  "module_test_run": false,
+  "official_test_run": false,
+  "resource_measurement_run": false,
+  "parent_reference_metadata_read": true,
+  "decoded_pixel_or_geographic_near_duplicate_audit_performed": false,
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.5.5"
+  },
+  "config_sha256": "dca2457eb0fc0324eb6fc729dd6eb3286a59cf51523cc6c874c9dcd05131a259",
+  "protocol_sha256": "203012bc4402e20c597943e04412a8b27cd61cdb0043fd8676d700b591c545df",
+  "not_executed": [
+    "method adapters",
+    "model inference",
+    "image coordinate/warp checks",
+    "metric implementation correctness",
+    "initial weight exposure audit",
+    "training",
+    "any evaluation or timing"
+  ]
+}

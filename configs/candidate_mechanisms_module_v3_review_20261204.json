@@ -1,0 +1,194 @@
+{
+  "schema": "candidate_module_v3_preparation.v1",
+  "status": "proposal_not_locked_strict_initialization_blocked",
+  "track": "strict_module_holdout",
+  "configuration_locked": false,
+  "strict_initialization_admitted": false,
+  "permissions": {
+    "engineering_zero": false,
+    "training": false,
+    "fit_statistics": false,
+    "calibration": false,
+    "module_val": false,
+    "module_test": false,
+    "timing": false,
+    "optimizer": false,
+    "formal_training": false,
+    "real_image_loading": false,
+    "real_forward": false,
+    "real_backward": false,
+    "base_rebuild": false,
+    "seen_base_module_diagnostic": false,
+    "official_val": false,
+    "official_test": false
+  },
+  "protocol_binding": "artifacts/candidate_module_v3_20261204/protocol_binding.json",
+  "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+  "initialization": null,
+  "training": {
+    "seed": 20261204,
+    "epochs": 2,
+    "presentations_per_epoch": 1500,
+    "total_presentations": 3000,
+    "parent_plan_size": 8044,
+    "permutation": "torch.randperm8044(seed+epoch), full parent position then filter role then microbatch",
+    "microbatch_proposal": 2,
+    "gradient_accumulation_proposal": 2,
+    "effective_batch_reference": 4,
+    "conditional_reference_updates": 750,
+    "hard_update_target": null,
+    "max_presentations": 3000,
+    "stages": "unchanged frozen original front/teacher/locator; train generator+SAR semantic adapter+correction only",
+    "accumulation": "native microbatch reduced loss /2; ineligible microbatch zero; one step/window with any supervised microbatch; entirely unsupervised windows naturally skip; no added presentations; flush actual-size epoch tail",
+    "optimizer_proposal": {
+      "type": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "foreach": false,
+      "fused": false,
+      "amsgrad": false,
+      "gradient_clip_global_L2": 1.0,
+      "scheduler": "constant",
+      "warmup": 0,
+      "weight_decay_scope": "all whitelist tensors including bias/norm"
+    },
+    "optimizer_status": "pending new initialization and explicit user lock; smoke authorization not inherited",
+    "precision_proposal": {
+      "parameters": "FP32",
+      "affine": "float64",
+      "AMP": false,
+      "TF32": false
+    },
+    "finite_policy": "stop and record nonfinite loss/gradient; no silent skip or precision change",
+    "candidate_policy": {
+      "A_probability": 0.5,
+      "choice_seed": 2026113002,
+      "context": {
+        "phase": "zero_update_integration",
+        "epoch": 1,
+        "optimizer_updates_before": 0
+      },
+      "basis": "existing shared A/R training input policy; generator unchanged"
+    },
+    "loss_config": {
+      "selection_epsilon": 0.1,
+      "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
+      "positive_radius_px": 8.0,
+      "negative_radius_px": 12.0,
+      "negative_radius_status": "proposed engineering ambiguity band; not validated",
+      "distillation_weight": 1.0,
+      "auxiliary_weight": 1.0,
+      "initial_selection_weight": 1.0,
+      "final_selection_weight": 1.0,
+      "geometry_weight": 1.0,
+      "geometry_scale_px": 3.0,
+      "all_invalid_recovery": "single hypothesis receives existing averaged supervision; geometry skipped if invalid"
+    },
+    "random_streams": "new correction fork_rng separate from local data/augmentation and public model streams",
+    "learning_rate_scaling_proposal": "none; fixed1e-3 pending new initialization review, no automatic scaling from old smoke batch2"
+  },
+  "selection": {
+    "each_epoch_module_val": 176,
+    "epochs": [
+      1,
+      2
+    ],
+    "metric": "SR5_strict",
+    "direction": "maximize",
+    "tie": "keep_earlier_checkpoint",
+    "no_early_stop_no_extension": true
+  },
+  "testing": {
+    "pairs": 316,
+    "maximum_passes": 1,
+    "enabled": false,
+    "gate": "two epochs completed, val selection, method/threshold/budget/checkpoint/deployment frozen AND separate explicit authorization"
+  },
+  "retired_legacy_rules": [
+    "5000actual_update_target/max_loops",
+    "fixed_endpoint_instead_of_val_selection",
+    "official_val952_module_evaluation",
+    "default_old4x1_endpoint_initialization",
+    "17x17_grid_and_<=3_native_results_in_main_table"
+  ],
+  "evaluation": {
+    "track": "predicted_correspondences_then_common_full_affine",
+    "geometry": {
+      "model": "full_affine_6DoF_2D",
+      "input_stage": "各实现原生阈值/匹配流程后的预测对应；恢复原256坐标后进行公共过滤。",
+      "filter": [
+        "两端坐标与公共分数有限",
+        "两端均在[0,255]×[0,255]",
+        "两端有效掩码经OpenCV线性采样严格>0.999",
+        "公共分数>=0.0"
+      ],
+      "scores": "RANSAC为不加权拟合，公共分数只做有效性门限；缺少分数时可登记使用常数1，原生负分数需登记无GT的接口转换，不能默默过滤。",
+      "match_budget": "不新增统一topK，不按GT挑点；保留并登记原生内部预算。",
+      "duplicates": "公共过滤不额外去重预测对应，数量与原生重复处理必须记录。",
+      "solver": "cv2.estimateAffine2D",
+      "method": "cv2.RANSAC",
+      "ransac_reprojection_threshold_px": 3,
+      "max_iterations": 5000,
+      "confidence": 0.999,
+      "refine_iterations": 10,
+      "minimum_correspondences_to_attempt": 3,
+      "minimum_final_inliers": 6,
+      "rng_seed": 20261125,
+      "rng_reset": "每对拟合前cv2.setRNGSeed(20261125 % (2**31-1))，各对相同；多线程不得共享未隔离的全局RNG。",
+      "degeneracy": "拟合前源坐标中心化矩阵rank<2失败；拟合后矩阵元素非有限或2×2线性部分rank<2失败；rank判定沿冻结NumPy实现，记录版本。",
+      "numerical_input": "公共对应保存float64；调用OpenCV估计时源/目标转float32。",
+      "GT_in_estimation": false,
+      "native_internal_geometry": "原生内部必要几何步骤可以保留并计时，公共末端估计不据此省略；完整原生系统另标路线。"
+    },
+    "probes": {
+      "grid_shape": [
+        16,
+        16
+      ],
+      "candidate_count": 256,
+      "source_formula": "x=(col+0.5)*256/16-0.5，y=(row+0.5)*256/16-0.5；col,row=0..15。",
+      "source_axis_values": "7.5,23.5,...,247.5",
+      "target_formula": "target_ref = A_forward(source)",
+      "validity": "参考目标在[0,255]²，源/目标有效掩码使用OpenCV INTER_LINEAR采样且严格>0.999；只据参考与输入支持定义。",
+      "independence": "评价点不取自匹配点、RANSAC内点或模型置信度；各实现使用同一组有效探针。",
+      "prediction_outside_image": "保留几何误差，不据预测越界删评价点。",
+      "missing_or_zero_points": "记录失败；共同参考本身异常应先诊断并标记不完整，不选择性删样本。"
+    },
+    "metrics": [
+      "SR5_strict",
+      "SR3_strict",
+      "SR5_parent_CI95",
+      "finite_RMSE_median_P90_valid_N",
+      "failure_integrity",
+      "paired_B0_changes_CI"
+    ],
+    "bootstrap": {
+      "bootstrap_repeats": 2000,
+      "seed": 20261204,
+      "rng": "numpy.random.default_rng",
+      "group_file": "subsets/groups.json",
+      "group_order": "组ID字典序",
+      "sampling": "每次从G组有放回取G组，保留组内全部实例与抽中重数；重新计算成功数/实例数。",
+      "interval": "percentile [0.025,0.975], quantile method=linear",
+      "paired_differences": "比较两个结果时复用完全相同的组抽样，形成SR差值区间。",
+      "scope": "模块val/test分别44/78个已知父组的条件样本区间，不是官方完整test或跨训练种子/地理泛化。"
+    },
+    "reference_instances": "frozen/subsets/evaluation_instances.json",
+    "inference_GT": false,
+    "diagnostics_separate": true,
+    "candidate_correct_px": 2.0,
+    "label_positive_negative_px": [
+      8.0,
+      12.0
+    ],
+    "resources": "not_measured"
+  },
+  "resume_required": "sdgm.module_lifecycle.REQUIRED_RESUME; includes accumulated gradients and all RNG, parent cursor, filtered count, accumulation, actual updates, identity/selection/frozen modes",
+  "no_runtime_runner": true,
+  "stop": "review only; no permission to read images, optimize, evaluate or time"
+}

@@ -1,0 +1,22 @@
+{
+  "raw_split_counts": {
+    "train": 8044,
+    "val": 952,
+    "test": 1696
+  },
+  "deduplication": false,
+  "original_manifest_sha256": "ab3a20528d916de501c5826191b87910c2501fe75d679bc72f224fff43f9046c",
+  "legacy_plan_path": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/reports/soma_os_v1/data_plan.json",
+  "legacy_plan_sha256": "536571476e16992a009aa787d61520799ee07afe811630156d88f5ad2596f804",
+  "val_records_exactly_preserved": true,
+  "test_records_exactly_preserved": true,
+  "val_canonical_hash": "4779548f31c4263ea2afb60007a9c0909baad77d5ee7a20284f35b160ade2e9e",
+  "test_canonical_hash": "3fd9bbb2218d818e8bb6748918a89821579a3b56b8764be425e419311371e2bf",
+  "output_hashes": {
+    "groups.json": "dda1fa5451f8d86b815769da8c9b7bc86c34b6aa692718a18370766da37cae80",
+    "data_config.json": "a52d8c6fa66b19c26c916f7669fb60e7f76614859e5c0bf38acda735c5c569ad",
+    "plan.json": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf"
+  },
+  "pixel_accessed": false,
+  "reference_provenance": "project synthetic transforms; official raw image splits"
+}
