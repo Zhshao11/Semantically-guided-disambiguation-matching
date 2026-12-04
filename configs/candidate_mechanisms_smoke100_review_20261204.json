@@ -1,0 +1,501 @@
+{
+  "schema": "candidate_mechanisms_smoke100_optimizer_review.v1",
+  "status": "proposal_not_locked",
+  "review_base_commit": "2fad43040379b10c7a00617e5122a19505248264",
+  "scope": "configuration review only; no optimizer construction, no smoke or formal training",
+  "authorization": {
+    "configuration_preparation": true,
+    "optimizer_settings_locked": false,
+    "smoke_execution_authorized": false,
+    "formal_training_authorized": false,
+    "optimizer_construction_authorized": false,
+    "source": "user: 先提交统一优化器配置；尚未锁定则停在配置审查，不自行猜测开跑。"
+  },
+  "shared_optimizer_proposal": {
+    "type": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "gradient_clip": {
+      "kind": "global_L2",
+      "max_norm": 1.0,
+      "error_if_nonfinite": true,
+      "when": "after backward before step"
+    },
+    "foreach": false,
+    "fused": false,
+    "amsgrad": false,
+    "maximize": false,
+    "parameter_groups": "one ordered group: generator.named_parameters then SAR adapter.named_parameters; includes new correction if present",
+    "decay_policy": "all trainable tensors including bias and normalization; matches audited historical optimizer, no implicit no-decay groups",
+    "scheduler": {
+      "type": "constant",
+      "multiplier": 1.0,
+      "warmup_updates": 0,
+      "clock": "actual_optimizer_updates_only"
+    },
+    "batch_size": 2,
+    "gradient_accumulation": 1,
+    "basis": {
+      "kind": "proposal copied from audited historical K4H1 configuration; NOT approval for these four methods",
+      "file": "configs/cardinality_4x1_formal_20261204.json",
+      "field": "training.optimizer",
+      "requires_user_lock": true
+    }
+  },
+  "update_budget": {
+    "per_method_target_actual_updates": 100,
+    "per_method_max_main_loops": 150,
+    "main_loop_clock": "advance after every presented batch, even a natural skip; do not replace/resample skipped batch",
+    "natural_skip_rule": "reuse sdgm.four_branch_smoke_audit.has_supervision with unchanged loss flags/weights",
+    "all_invalid_active_pool": "not an automatic skip: native GT-location distillation can still be supervised",
+    "nonfinite": "stop and preserve failure; not a natural skip; never adapt precision/rules/budget",
+    "artificial_probe_updates": 0,
+    "artificial_supervision_changes": 0,
+    "on_cap": "save incomplete and stop below100; no relaxation/extra main updates"
+  },
+  "initialization": {
+    "endpoint": {
+      "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+      "sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b"
+    },
+    "independent_model_and_empty_optimizer_per_method": true,
+    "historical_optimizer_scheduler_sampler_not_loaded": true,
+    "common_generator_and_sar_state_identical": true,
+    "new_module_initialization": "exactly reviewed per-method initialization; zero final layer only; digest must match inventory",
+    "new_module_cpu_rng": "MechanismAffine independent fork_rng/default_generator seed2026120401; no common RNG advancement",
+    "common_rng": "restore only saved endpoint RNG as common starting stream, separately per run; no optimizer/sampler inheritance",
+    "inventory_file": "artifacts/candidate_smoke100_config_review_20261204/trainable_parameters.json",
+    "inventory_sha256": "e8de178621fc315f4048a98d3f14abe01fc05180dcdae5e6f8a4c5ca4f4168c3"
+  },
+  "data": {
+    "reference_eight": "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+    "reference_eight_sha256": "2580006f784029124f8ed2b127d96960ed79fc3ce95640300a6d6f1ed2b1710c",
+    "family_root": "reports/os_family_baseline_20261126",
+    "sample_policy": {
+      "split": "train",
+      "families": 8,
+      "pairs_per_family": 1,
+      "selection_seed": 2026120303,
+      "epoch": 1,
+      "batch_size": 2,
+      "expected_train_pairs": 7912,
+      "expected_train_families": 1976
+    },
+    "pairs": 8,
+    "images": 16,
+    "split": "historical_fixed_train8",
+    "batch_indices": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "batch_selection": "index=(main_loops_before_presenting_batch)%4",
+    "augmentation": "exact saved epoch1 transforms, never redraw",
+    "candidates": "same frozen A/R generator and unchanged context from reference config, fixed per-pair choice",
+    "candidate_config": "configs/cardinality_4x1_formal_20261204.json:candidate_policy",
+    "paired_schedule": "all methods same source IDs, raw candidates and fingerprints at same LOOP index; no forced alignment after differing natural skips",
+    "no_development_or_test_images": true,
+    "no_new_sampling": true,
+    "limitation": "historical train8 engineering smoke with trained base; not new module1500 held-out or full-method evaluation"
+  },
+  "frozen": {
+    "modules": [
+      "structure",
+      "context",
+      "region_generator",
+      "teacher",
+      "locator128_256",
+      "mature_legacy_eval"
+    ],
+    "B3_locator_always_frozen": true,
+    "expected_tensor_audit_entries": 264,
+    "parameters_and_buffers": "exact hashes and values before/after; check each actual update",
+    "mode": "all frozen submodules remain eval even when trainable wrapper.train()",
+    "gradients": "requires_grad=False and grad=None throughout; no optimizer references to frozen parameters",
+    "scope_exclusion": "do not use ScratchK4H1 or full/module from-scratch optimizer for this smoke"
+  },
+  "parameter_audit": {
+    "all_tensors": "record gradient presence/norm/finite and actual delta by parameter/module",
+    "fixed_update_checks": [
+      1,
+      2,
+      5,
+      10,
+      25,
+      50,
+      75,
+      100
+    ],
+    "correction_first_update": "zero last layer may give only final-layer data gradients; report this explicitly",
+    "correction_later": "check upstream gradients after step1 and actual learned parameter changes at scheduled checks and endpoint; absence => engineering finding, do not tune",
+    "weight_decay_caveat": "zero-gradient upstream tensors may still change via AdamW weight decay at first step; change alone is not evidence of data-gradient learning"
+  },
+  "restore_check_proposal": {
+    "enabled_after_lock": true,
+    "checks_per_method": 1,
+    "checkpoint_at_main_actual_update": 50,
+    "main_reference_after_actual_update": 52,
+    "run_after_main100": true,
+    "extra_actual_updates_target": 2,
+    "max_extra_loops": 8,
+    "max_restore_attempts": 1,
+    "procedure": "save main100 endpoint; fresh isolated replay process restores50 and executes original continuation to52; compare with saved main52; never overwrite main100 or use replay as endpoint",
+    "restore": [
+      "model",
+      "optimizer_moments_and_steps",
+      "scheduler",
+      "Python_NumPy_CPU_CUDA_RNG",
+      "next_batch_loop_position",
+      "main_counters",
+      "coverage",
+      "train_eval_modes",
+      "frozen_identity"
+    ],
+    "comparison": {
+      "model_optimizer_scheduler_atol": 1e-06,
+      "model_optimizer_scheduler_rtol": 0.0001,
+      "loss_atol": 1e-05,
+      "loss_rtol": 0.0001,
+      "inputs_ids_candidates_rng_counters": "exact; cannot be hidden by numeric tolerance"
+    },
+    "counter_ledger": [
+      "main_loops",
+      "main_actual_updates",
+      "main_natural_skips",
+      "artificial_probe_actual_updates",
+      "recovery_extra_loops",
+      "recovery_extra_actual_updates",
+      "recovery_extra_natural_skips",
+      "failures"
+    ],
+    "maximum_actual_updates_per_method": 102,
+    "maximum_actual_updates_all_methods": 408,
+    "on_failure_or_cap": "preserve evidence; mark restore check incomplete/failed; no repeated attempt or increased tolerances"
+  },
+  "checkpoints": {
+    "full_state_at_actual_updates": [
+      0,
+      25,
+      50,
+      52,
+      75,
+      100
+    ],
+    "last_every_main_loops": 10,
+    "all_saves_roundtrip_digest_verified": true,
+    "full_node_exports_actual_updates": [
+      0,
+      100
+    ],
+    "compact_monitors_actual_updates": [
+      25,
+      50,
+      75
+    ],
+    "monitors": "eval/no_grad; same8 only; restore prior mode/RNG/data cursor; no best checkpoint selection",
+    "compact": "aggregates only: all five losses, gradient/update counters, soft/hard validity and RMSE/gap, candidate correctness counts/support deltas/conflicts/coverage; no full candidate arrays or terminal backend at intermediate checks",
+    "initial_final": "export all reviewed per-method nodes and fixed8 arrays; terminal at most once per pair"
+  },
+  "diagnostics": {
+    "candidate_radius_px": 2.0,
+    "candidate_threshold_boundary": "<= historical engineering diagnostic",
+    "training_positive_px": 8.0,
+    "training_negative_px": 12.0,
+    "weights": "unchanged generator.loss",
+    "controls": "same historical17x17 common support controls; retain labels and semantics from reviewed train8 audit",
+    "final_diagnostic_rmse_px": 3.0,
+    "final_diagnostic_boundary": "<= historical engineering diagnostic; NOT official16x16 strict SR5 table",
+    "B0": [
+      "raw bank",
+      "first choice/null and affine",
+      "geometry feedback",
+      "mature64to128",
+      "terminal"
+    ],
+    "B1": [
+      "per-neighbor support spread",
+      "score delta and rank recovery/loss",
+      "feedback cancellation",
+      "unique source/grid8 coverage",
+      "terminal retention"
+    ],
+    "B2": [
+      "triangle eligibility and normalized residuals",
+      "factor max/mean support",
+      "score delta",
+      "shared-anchor candidate conflicts",
+      "grid8 coverage",
+      "terminal retention"
+    ],
+    "B3": [
+      "refined new-correct/moved/failed-eligibility/mixed loss",
+      "active set and rescore",
+      "feedback retention",
+      "terminal qualification/inlier retention"
+    ],
+    "all": [
+      "soft_hard_validity",
+      "soft_GT_projection_RMSE",
+      "hard_GT_projection_RMSE",
+      "soft_hard_projection_gap",
+      "final_RMSE",
+      "known_failure_stage_or_unknown"
+    ],
+    "no_success_rate_acceptance_target": true,
+    "no_tuning_or_method_switching": true
+  },
+  "execution": {
+    "device": "cuda:6",
+    "physical_GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "interpreter": "zzvr:/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+    "expected_environment": "Python3.10.20/PyTorch2.11.0+cu128/RTX5090; verify and record actual environment before admitting run",
+    "dtype": "FP32",
+    "affine_solver_dtype": "float64",
+    "amp": false,
+    "tf32": false,
+    "CPU_threads": 2,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "method_order": [
+      "B0",
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "separate_processes": true,
+    "bitwise_cuda_resume_claim": false,
+    "determinism": "same device/UUID/config and exact restored RNG; compare floats only at preregistered tolerance; CUDA reductions can differ",
+    "resource_scope": "engineering counters only, shared-device wall time not a fair speed benchmark; never terminate other jobs"
+  },
+  "reviewed_source_hashes": {
+    "sdgm/candidate_mechanisms.py": "48f173d0323225c8ddb8d8f7013301910ba8785fd45f09788a2099e7e0b8d8b5",
+    "sdgm/candidate_support.py": "5a16257e0e8ce2a3ac7cdfbd639f1ed3259d99cdad5b84e7bd251a1dcf2a401d",
+    "sdgm/candidate_mechanism_diagnostics.py": "9621f99499fc9d7992523814fb77ad535c926cdde0e35ffe529dc3f5f253573d",
+    "sdgm/cardinality_ablation.py": "9b9e2f572610a5a97276d78f24806a91eeb3ffe33ed0c569ef0eef679d8628fe",
+    "sdgm/cardinality_ablation_loss.py": "295395e240962819de9ad6262cda7d297ac062d291829e9d7e4312baaaba2724",
+    "sdgm/four_branch_loss.py": "d49525b3e4d3fd6157d89034d5cbfed3442a419de7f4a196c8c10c90c79f94cf",
+    "sdgm/local_refinement.py": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+    "sdgm/four_branch_localization.py": "13827709364aaba470417064568be1d06db6cea6f067179eea328987abe0b969",
+    "configs/cardinality_4x1_generator.json": "62ecc2e3baac1d75771be4c6c7bfc2fab74a31d12337f512bddea1d3431a4d80",
+    "configs/candidate_mechanism_baseline_continue_20261204.json": "8717b04484d971a613ec96eb60899422359b7b2aa3defa2a9d90db62667fd0f3",
+    "configs/candidate_mechanism_candidate_joint_support_20261204.json": "7a2de4161433c912ac6fd0fddedfda38465950151da14306de01d2bed0a2e46f",
+    "configs/candidate_mechanism_affine_higher_order_support_20261204.json": "90319267bc4dbf123913994c0f6613fdeeb409ee57e5186758c0ad14baf5e329",
+    "configs/candidate_mechanism_refine_before_select_20261204.json": "d9726a083c5252500b3b83f03497b1d3f70df6958f4973e19a7f94af6201f8ea"
+  },
+  "methods": [
+    {
+      "id": "B0",
+      "method": "baseline_continue",
+      "reviewed_config": "configs/candidate_mechanism_baseline_continue_20261204.json",
+      "reviewed_config_sha256": "8717b04484d971a613ec96eb60899422359b7b2aa3defa2a9d90db62667fd0f3",
+      "initial_endpoint": {
+        "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+        "sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b"
+      },
+      "independent_run": true,
+      "inherit_previous_method_state": false,
+      "trainable_parameters": 73,
+      "trainable_numel": 627434,
+      "label_policy": {
+        "status": "pending_user_code_review",
+        "original_positive_px": 8.0,
+        "original_negative_px": 12.0,
+        "requested_offline_radius_px": 2.0,
+        "final_rmse_px": 3.0,
+        "b3_loss": null
+      },
+      "mechanism": {
+        "method": "baseline_continue",
+        "bypass": false,
+        "initialization_seed": 2026120401,
+        "hidden_dim": 32,
+        "residual_bound": 1.0,
+        "neighbors": 8,
+        "support_mode": "cross_source",
+        "readout_mode": "relational",
+        "query_allocation": "four_candidates",
+        "affine": {
+          "max_triangles": 4,
+          "anchor_pool": 10,
+          "min_area_px2": 64.0,
+          "max_condition": 100.0,
+          "max_abs_barycentric": 4.0,
+          "sigma_px": 8.0,
+          "factor_mode": "valid_geometry"
+        },
+        "initialization_status": "engineering initial values; final residual layer zero; no extra zero gate",
+        "numeric_basis": "sigma8 inherited coarse tolerance, min area64 one stride8 cell, coefficient and condition conservative engineering bounds, no development tuning"
+      },
+      "output": "runs/B0",
+      "target_actual_updates": 100,
+      "formal_training_authorized": false
+    },
+    {
+      "id": "B1",
+      "method": "candidate_joint_support",
+      "reviewed_config": "configs/candidate_mechanism_candidate_joint_support_20261204.json",
+      "reviewed_config_sha256": "7a2de4161433c912ac6fd0fddedfda38465950151da14306de01d2bed0a2e46f",
+      "initial_endpoint": {
+        "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+        "sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b"
+      },
+      "independent_run": true,
+      "inherit_previous_method_state": false,
+      "trainable_parameters": 77,
+      "trainable_numel": 631627,
+      "label_policy": {
+        "status": "pending_user_code_review",
+        "original_positive_px": 8.0,
+        "original_negative_px": 12.0,
+        "requested_offline_radius_px": 2.0,
+        "final_rmse_px": 3.0,
+        "b3_loss": null
+      },
+      "mechanism": {
+        "method": "candidate_joint_support",
+        "bypass": false,
+        "initialization_seed": 2026120401,
+        "hidden_dim": 32,
+        "residual_bound": 1.0,
+        "neighbors": 8,
+        "support_mode": "cross_source",
+        "readout_mode": "relational",
+        "query_allocation": "four_candidates",
+        "affine": {
+          "max_triangles": 4,
+          "anchor_pool": 10,
+          "min_area_px2": 64.0,
+          "max_condition": 100.0,
+          "max_abs_barycentric": 4.0,
+          "sigma_px": 8.0,
+          "factor_mode": "valid_geometry"
+        },
+        "initialization_status": "engineering initial values; final residual layer zero; no extra zero gate",
+        "numeric_basis": "sigma8 inherited coarse tolerance, min area64 one stride8 cell, coefficient and condition conservative engineering bounds, no development tuning"
+      },
+      "output": "runs/B1",
+      "target_actual_updates": 100,
+      "formal_training_authorized": false
+    },
+    {
+      "id": "B2",
+      "method": "affine_higher_order_support",
+      "reviewed_config": "configs/candidate_mechanism_affine_higher_order_support_20261204.json",
+      "reviewed_config_sha256": "90319267bc4dbf123913994c0f6613fdeeb409ee57e5186758c0ad14baf5e329",
+      "initial_endpoint": {
+        "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+        "sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b"
+      },
+      "independent_run": true,
+      "inherit_previous_method_state": false,
+      "trainable_parameters": 77,
+      "trainable_numel": 631691,
+      "label_policy": {
+        "status": "pending_user_code_review",
+        "original_positive_px": 8.0,
+        "original_negative_px": 12.0,
+        "requested_offline_radius_px": 2.0,
+        "final_rmse_px": 3.0,
+        "b3_loss": null
+      },
+      "mechanism": {
+        "method": "affine_higher_order_support",
+        "bypass": false,
+        "initialization_seed": 2026120401,
+        "hidden_dim": 32,
+        "residual_bound": 1.0,
+        "neighbors": 8,
+        "support_mode": "cross_source",
+        "readout_mode": "relational",
+        "query_allocation": "four_candidates",
+        "affine": {
+          "max_triangles": 4,
+          "anchor_pool": 10,
+          "min_area_px2": 64.0,
+          "max_condition": 100.0,
+          "max_abs_barycentric": 4.0,
+          "sigma_px": 8.0,
+          "factor_mode": "valid_geometry"
+        },
+        "initialization_status": "engineering initial values; final residual layer zero; no extra zero gate",
+        "numeric_basis": "sigma8 inherited coarse tolerance, min area64 one stride8 cell, coefficient and condition conservative engineering bounds, no development tuning"
+      },
+      "output": "runs/B2",
+      "target_actual_updates": 100,
+      "formal_training_authorized": false
+    },
+    {
+      "id": "B3",
+      "method": "refine_before_select",
+      "reviewed_config": "configs/candidate_mechanism_refine_before_select_20261204.json",
+      "reviewed_config_sha256": "d9726a083c5252500b3b83f03497b1d3f70df6958f4973e19a7f94af6201f8ea",
+      "initial_endpoint": {
+        "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+        "sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b"
+      },
+      "independent_run": true,
+      "inherit_previous_method_state": false,
+      "trainable_parameters": 77,
+      "trainable_numel": 632011,
+      "label_policy": {
+        "status": "implemented_for_zero_update_review_training_locked",
+        "original_positive_px": 8.0,
+        "original_negative_px": 12.0,
+        "requested_offline_radius_px": 2.0,
+        "final_rmse_px": 3.0,
+        "b3_loss": "b3_active_candidates_8_12_v1",
+        "positive": "eligible active endpoint distance<=8px",
+        "negative": "eligible active endpoint distance>12px",
+        "ambiguous": "eligible active endpoint8<distance<=12px; no positive with any ambiguous=>ignore selection label",
+        "null": "on otherwise supervised query: no eligible positive and no eligible ambiguous; reject CURRENT active pool, not raw-bank absence",
+        "losses": "same active labels for aux/initial/final; same active soft geometry; original GT-location semantic distillation and reductions"
+      },
+      "mechanism": {
+        "method": "refine_before_select",
+        "bypass": false,
+        "initialization_seed": 2026120401,
+        "hidden_dim": 32,
+        "residual_bound": 1.0,
+        "neighbors": 8,
+        "support_mode": "cross_source",
+        "readout_mode": "relational",
+        "query_allocation": "four_candidates",
+        "affine": {
+          "max_triangles": 4,
+          "anchor_pool": 10,
+          "min_area_px2": 64.0,
+          "max_condition": 100.0,
+          "max_abs_barycentric": 4.0,
+          "sigma_px": 8.0,
+          "factor_mode": "valid_geometry"
+        },
+        "initialization_status": "engineering initial values; final residual layer zero; no extra zero gate",
+        "numeric_basis": "sigma8 inherited coarse tolerance, min area64 one stride8 cell, coefficient and condition conservative engineering bounds, no development tuning"
+      },
+      "output": "runs/B3",
+      "target_actual_updates": 100,
+      "formal_training_authorized": false
+    }
+  ],
+  "stop": "await explicit optimizer/config lock; no runtime is implemented by this preparation command, and no phase may create an optimizer here"
+}

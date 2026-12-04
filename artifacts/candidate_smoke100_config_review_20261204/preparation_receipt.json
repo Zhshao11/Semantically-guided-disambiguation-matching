@@ -1,0 +1,27 @@
+{
+  "status": "configuration_review_only",
+  "review_base": "2fad43040379b10c7a00617e5122a19505248264",
+  "optimizer_constructions": 0,
+  "optimizer_updates": 0,
+  "forwards": 0,
+  "backwards": 0,
+  "images_opened": 0,
+  "remote_executions": 0,
+  "parameter_inventory_totals": {
+    "B0": 627434,
+    "B1": 631627,
+    "B2": 631691,
+    "B3": 632011
+  },
+  "initial_models_match_audited_states": true,
+  "common_rng_unchanged": true,
+  "proposal_sha256": "9788ab5333081cc8a041817220659957976e03b3306f3c751f12a2d149f2d98f",
+  "inventory_sha256": "e8de178621fc315f4048a98d3f14abe01fc05180dcdae5e6f8a4c5ca4f4168c3",
+  "not_locked_fields": [
+    "shared_optimizer_proposal",
+    "update_budget",
+    "restore_check_proposal",
+    "parameter_scope_and_execution_plan"
+  ],
+  "runtime_remains_unimplemented_and_blocked": true
+}

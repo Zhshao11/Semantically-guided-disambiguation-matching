@@ -1,0 +1,61 @@
+{
+  "status": "pass",
+  "checks": {
+    "base_is_head": true,
+    "all_execution_locks_closed": true,
+    "main_budget": true,
+    "recovery_budget": true,
+    "full_nodes_0_100_only": true,
+    "inventory_digest": true,
+    "proposal_digest": true,
+    "B0_inventory": true,
+    "B1_inventory": true,
+    "B2_inventory": true,
+    "B3_inventory": true,
+    "reviewed_source_bytes": true,
+    "run_fails_closed": true,
+    "run_guard_before_preparation": true,
+    "receipt_zero_activity": true
+  },
+  "blocked_run_returncode": 1,
+  "blocked_run_error": "PermissionError: Optimizer proposal is not locked. This review tool has no training execution path.",
+  "scope": "CPU metadata/model inventory only; no optimizer, forward, backward, image access or remote run",
+  "counts": {
+    "B0": {
+      "tensors": 73,
+      "numel": 627434,
+      "groups": {
+        "common_generator": 561386,
+        "common_sar_adapter": 66048,
+        "new_correction": 0
+      }
+    },
+    "B1": {
+      "tensors": 77,
+      "numel": 631627,
+      "groups": {
+        "common_generator": 561386,
+        "common_sar_adapter": 66048,
+        "new_correction": 4193
+      }
+    },
+    "B2": {
+      "tensors": 77,
+      "numel": 631691,
+      "groups": {
+        "common_generator": 561386,
+        "common_sar_adapter": 66048,
+        "new_correction": 4257
+      }
+    },
+    "B3": {
+      "tensors": 77,
+      "numel": 632011,
+      "groups": {
+        "common_generator": 561386,
+        "common_sar_adapter": 66048,
+        "new_correction": 4577
+      }
+    }
+  }
+}

@@ -1,0 +1,4204 @@
+{
+  "B0": {
+    "method": "baseline_continue",
+    "parameters": [
+      {
+        "name": "generator.queries",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.weight",
+        "shape": [
+          32,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 12288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.weight",
+        "shape": [
+          128,
+          721
+        ],
+        "dtype": "torch.float32",
+        "numel": 92288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.key.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.value.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.weight",
+        "shape": [
+          128,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.weight",
+        "shape": [
+          384,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.bias",
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      }
+    ],
+    "parameter_tensors": 73,
+    "trainable_numel": 627434,
+    "by_group": {
+      "common_generator": 561386,
+      "common_sar_adapter": 66048,
+      "new_correction": 0
+    },
+    "optimizer_group_order": [
+      "generator.queries",
+      "generator.source_projection.weight",
+      "generator.source_projection.bias",
+      "generator.target_projection.weight",
+      "generator.target_projection.bias",
+      "generator.semantic_projection.weight",
+      "generator.semantic_projection.bias",
+      "generator.encoder.0.weight",
+      "generator.encoder.0.bias",
+      "generator.encoder.2.weight",
+      "generator.encoder.2.bias",
+      "generator.encoder.3.weight",
+      "generator.encoder.3.bias",
+      "generator.relations.0.left.weight",
+      "generator.relations.0.left.bias",
+      "generator.relations.0.right.weight",
+      "generator.relations.0.relative.weight",
+      "generator.relations.0.support_score.weight",
+      "generator.relations.0.support_score.bias",
+      "generator.relations.0.no_support.weight",
+      "generator.relations.0.no_support.bias",
+      "generator.relations.0.message.weight",
+      "generator.relations.0.message.bias",
+      "generator.relations.0.update.0.weight",
+      "generator.relations.0.update.0.bias",
+      "generator.relations.0.update.2.weight",
+      "generator.relations.0.update.2.bias",
+      "generator.relations.0.norm.weight",
+      "generator.relations.0.norm.bias",
+      "generator.relations.1.left.weight",
+      "generator.relations.1.left.bias",
+      "generator.relations.1.right.weight",
+      "generator.relations.1.relative.weight",
+      "generator.relations.1.support_score.weight",
+      "generator.relations.1.support_score.bias",
+      "generator.relations.1.no_support.weight",
+      "generator.relations.1.no_support.bias",
+      "generator.relations.1.message.weight",
+      "generator.relations.1.message.bias",
+      "generator.relations.1.update.0.weight",
+      "generator.relations.1.update.0.bias",
+      "generator.relations.1.update.2.weight",
+      "generator.relations.1.update.2.bias",
+      "generator.relations.1.norm.weight",
+      "generator.relations.1.norm.bias",
+      "generator.key.weight",
+      "generator.value.weight",
+      "generator.branch_state.0.weight",
+      "generator.branch_state.0.bias",
+      "generator.score.0.weight",
+      "generator.score.0.bias",
+      "generator.score.2.weight",
+      "generator.score.2.bias",
+      "generator.reject.0.weight",
+      "generator.reject.0.bias",
+      "generator.reject.2.weight",
+      "generator.reject.2.bias",
+      "generator.feedback.0.weight",
+      "generator.feedback.0.bias",
+      "generator.feedback.2.weight",
+      "generator.feedback.2.bias",
+      "generator.feedback_reject.0.weight",
+      "generator.feedback_reject.0.bias",
+      "generator.feedback_reject.2.weight",
+      "generator.feedback_reject.2.bias",
+      "generator.auxiliary.weight",
+      "generator.auxiliary.bias",
+      "generator.auxiliary_reject.weight",
+      "generator.auxiliary_reject.bias",
+      "sar_adapter.0.weight",
+      "sar_adapter.0.bias",
+      "sar_adapter.2.weight",
+      "sar_adapter.2.bias"
+    ],
+    "initial_trainable_state_digest": "445ddd43209c4e4752b35ada87c3acbe230d95418837a681d2cba1094e249a6f",
+    "common_generator_digest": "fe7b31dd4115259766dc7a4b3598bbe2fd41f6bb97af9f0fbaf446638089fa04",
+    "sar_adapter_digest": "260ab2f6b9afe6c1b504b5683695f68261faceb4dfb57f1af72ab05450ba553c",
+    "audited_initial_model": "artifacts/candidate_mechanisms_review_20261204/evidence/checks_v2/B0/review_initial.pt",
+    "audited_initial_sha256": "f5818e672d62f983ccfb88497edc99f0e52d21eaabfbdb538c0c29e37806b15e",
+    "matches_audited_initial": true
+  },
+  "B1": {
+    "method": "candidate_joint_support",
+    "parameters": [
+      {
+        "name": "generator.queries",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.weight",
+        "shape": [
+          32,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 12288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.weight",
+        "shape": [
+          128,
+          721
+        ],
+        "dtype": "torch.float32",
+        "numel": 92288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.key.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.value.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.0.weight",
+        "shape": [
+          32,
+          129
+        ],
+        "dtype": "torch.float32",
+        "numel": 4128,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.0.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.2.weight",
+        "shape": [
+          1,
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.weight",
+        "shape": [
+          128,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.weight",
+        "shape": [
+          384,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.bias",
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      }
+    ],
+    "parameter_tensors": 77,
+    "trainable_numel": 631627,
+    "by_group": {
+      "common_generator": 561386,
+      "common_sar_adapter": 66048,
+      "new_correction": 4193
+    },
+    "optimizer_group_order": [
+      "generator.queries",
+      "generator.source_projection.weight",
+      "generator.source_projection.bias",
+      "generator.target_projection.weight",
+      "generator.target_projection.bias",
+      "generator.semantic_projection.weight",
+      "generator.semantic_projection.bias",
+      "generator.encoder.0.weight",
+      "generator.encoder.0.bias",
+      "generator.encoder.2.weight",
+      "generator.encoder.2.bias",
+      "generator.encoder.3.weight",
+      "generator.encoder.3.bias",
+      "generator.relations.0.left.weight",
+      "generator.relations.0.left.bias",
+      "generator.relations.0.right.weight",
+      "generator.relations.0.relative.weight",
+      "generator.relations.0.support_score.weight",
+      "generator.relations.0.support_score.bias",
+      "generator.relations.0.no_support.weight",
+      "generator.relations.0.no_support.bias",
+      "generator.relations.0.message.weight",
+      "generator.relations.0.message.bias",
+      "generator.relations.0.update.0.weight",
+      "generator.relations.0.update.0.bias",
+      "generator.relations.0.update.2.weight",
+      "generator.relations.0.update.2.bias",
+      "generator.relations.0.norm.weight",
+      "generator.relations.0.norm.bias",
+      "generator.relations.1.left.weight",
+      "generator.relations.1.left.bias",
+      "generator.relations.1.right.weight",
+      "generator.relations.1.relative.weight",
+      "generator.relations.1.support_score.weight",
+      "generator.relations.1.support_score.bias",
+      "generator.relations.1.no_support.weight",
+      "generator.relations.1.no_support.bias",
+      "generator.relations.1.message.weight",
+      "generator.relations.1.message.bias",
+      "generator.relations.1.update.0.weight",
+      "generator.relations.1.update.0.bias",
+      "generator.relations.1.update.2.weight",
+      "generator.relations.1.update.2.bias",
+      "generator.relations.1.norm.weight",
+      "generator.relations.1.norm.bias",
+      "generator.key.weight",
+      "generator.value.weight",
+      "generator.branch_state.0.weight",
+      "generator.branch_state.0.bias",
+      "generator.score.0.weight",
+      "generator.score.0.bias",
+      "generator.score.2.weight",
+      "generator.score.2.bias",
+      "generator.reject.0.weight",
+      "generator.reject.0.bias",
+      "generator.reject.2.weight",
+      "generator.reject.2.bias",
+      "generator.feedback.0.weight",
+      "generator.feedback.0.bias",
+      "generator.feedback.2.weight",
+      "generator.feedback.2.bias",
+      "generator.feedback_reject.0.weight",
+      "generator.feedback_reject.0.bias",
+      "generator.feedback_reject.2.weight",
+      "generator.feedback_reject.2.bias",
+      "generator.auxiliary.weight",
+      "generator.auxiliary.bias",
+      "generator.auxiliary_reject.weight",
+      "generator.auxiliary_reject.bias",
+      "generator.correction.network.0.weight",
+      "generator.correction.network.0.bias",
+      "generator.correction.network.2.weight",
+      "generator.correction.network.2.bias",
+      "sar_adapter.0.weight",
+      "sar_adapter.0.bias",
+      "sar_adapter.2.weight",
+      "sar_adapter.2.bias"
+    ],
+    "initial_trainable_state_digest": "9148463289344b71d85ee1f693d53ccac413c87d6588779c838d19cb04f6e102",
+    "common_generator_digest": "fe7b31dd4115259766dc7a4b3598bbe2fd41f6bb97af9f0fbaf446638089fa04",
+    "sar_adapter_digest": "260ab2f6b9afe6c1b504b5683695f68261faceb4dfb57f1af72ab05450ba553c",
+    "audited_initial_model": "artifacts/candidate_mechanisms_review_20261204/evidence/checks_v2/B1/review_initial.pt",
+    "audited_initial_sha256": "cc86be214c6351b3477100f1005484b09d932a9864d7afb25ca0f0344a19c116",
+    "matches_audited_initial": true
+  },
+  "B2": {
+    "method": "affine_higher_order_support",
+    "parameters": [
+      {
+        "name": "generator.queries",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.weight",
+        "shape": [
+          32,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 12288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.weight",
+        "shape": [
+          128,
+          721
+        ],
+        "dtype": "torch.float32",
+        "numel": 92288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.key.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.value.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.0.weight",
+        "shape": [
+          32,
+          131
+        ],
+        "dtype": "torch.float32",
+        "numel": 4192,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.0.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.2.weight",
+        "shape": [
+          1,
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.weight",
+        "shape": [
+          128,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.weight",
+        "shape": [
+          384,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.bias",
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      }
+    ],
+    "parameter_tensors": 77,
+    "trainable_numel": 631691,
+    "by_group": {
+      "common_generator": 561386,
+      "common_sar_adapter": 66048,
+      "new_correction": 4257
+    },
+    "optimizer_group_order": [
+      "generator.queries",
+      "generator.source_projection.weight",
+      "generator.source_projection.bias",
+      "generator.target_projection.weight",
+      "generator.target_projection.bias",
+      "generator.semantic_projection.weight",
+      "generator.semantic_projection.bias",
+      "generator.encoder.0.weight",
+      "generator.encoder.0.bias",
+      "generator.encoder.2.weight",
+      "generator.encoder.2.bias",
+      "generator.encoder.3.weight",
+      "generator.encoder.3.bias",
+      "generator.relations.0.left.weight",
+      "generator.relations.0.left.bias",
+      "generator.relations.0.right.weight",
+      "generator.relations.0.relative.weight",
+      "generator.relations.0.support_score.weight",
+      "generator.relations.0.support_score.bias",
+      "generator.relations.0.no_support.weight",
+      "generator.relations.0.no_support.bias",
+      "generator.relations.0.message.weight",
+      "generator.relations.0.message.bias",
+      "generator.relations.0.update.0.weight",
+      "generator.relations.0.update.0.bias",
+      "generator.relations.0.update.2.weight",
+      "generator.relations.0.update.2.bias",
+      "generator.relations.0.norm.weight",
+      "generator.relations.0.norm.bias",
+      "generator.relations.1.left.weight",
+      "generator.relations.1.left.bias",
+      "generator.relations.1.right.weight",
+      "generator.relations.1.relative.weight",
+      "generator.relations.1.support_score.weight",
+      "generator.relations.1.support_score.bias",
+      "generator.relations.1.no_support.weight",
+      "generator.relations.1.no_support.bias",
+      "generator.relations.1.message.weight",
+      "generator.relations.1.message.bias",
+      "generator.relations.1.update.0.weight",
+      "generator.relations.1.update.0.bias",
+      "generator.relations.1.update.2.weight",
+      "generator.relations.1.update.2.bias",
+      "generator.relations.1.norm.weight",
+      "generator.relations.1.norm.bias",
+      "generator.key.weight",
+      "generator.value.weight",
+      "generator.branch_state.0.weight",
+      "generator.branch_state.0.bias",
+      "generator.score.0.weight",
+      "generator.score.0.bias",
+      "generator.score.2.weight",
+      "generator.score.2.bias",
+      "generator.reject.0.weight",
+      "generator.reject.0.bias",
+      "generator.reject.2.weight",
+      "generator.reject.2.bias",
+      "generator.feedback.0.weight",
+      "generator.feedback.0.bias",
+      "generator.feedback.2.weight",
+      "generator.feedback.2.bias",
+      "generator.feedback_reject.0.weight",
+      "generator.feedback_reject.0.bias",
+      "generator.feedback_reject.2.weight",
+      "generator.feedback_reject.2.bias",
+      "generator.auxiliary.weight",
+      "generator.auxiliary.bias",
+      "generator.auxiliary_reject.weight",
+      "generator.auxiliary_reject.bias",
+      "generator.correction.network.0.weight",
+      "generator.correction.network.0.bias",
+      "generator.correction.network.2.weight",
+      "generator.correction.network.2.bias",
+      "sar_adapter.0.weight",
+      "sar_adapter.0.bias",
+      "sar_adapter.2.weight",
+      "sar_adapter.2.bias"
+    ],
+    "initial_trainable_state_digest": "aa7dea18be8a1a3cce1c617e9d67469ba7de4faced4bd5043e6036eaf5e42144",
+    "common_generator_digest": "fe7b31dd4115259766dc7a4b3598bbe2fd41f6bb97af9f0fbaf446638089fa04",
+    "sar_adapter_digest": "260ab2f6b9afe6c1b504b5683695f68261faceb4dfb57f1af72ab05450ba553c",
+    "audited_initial_model": "artifacts/candidate_mechanisms_review_20261204/evidence/checks_v2/B2/review_initial.pt",
+    "audited_initial_sha256": "ecb4c68f1889315df1fedf0b4536efcc04462a1b675b1c5665a326ed7fe26699",
+    "matches_audited_initial": true
+  },
+  "B3": {
+    "method": "refine_before_select",
+    "parameters": [
+      {
+        "name": "generator.queries",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.source_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.weight",
+        "shape": [
+          32,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 4096,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.target_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.weight",
+        "shape": [
+          32,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 12288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.semantic_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.weight",
+        "shape": [
+          128,
+          721
+        ],
+        "dtype": "torch.float32",
+        "numel": 92288,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.encoder.3.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.0.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.left.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.right.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.relative.weight",
+        "shape": [
+          128,
+          4
+        ],
+        "dtype": "torch.float32",
+        "numel": 512,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.support_score.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.no_support.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.message.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.weight",
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.update.2.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.weight",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.relations.1.norm.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.key.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.value.weight",
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.branch_state.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.score.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.weight",
+        "shape": [
+          128,
+          256
+        ],
+        "dtype": "torch.float32",
+        "numel": 32768,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.weight",
+        "shape": [
+          128,
+          260
+        ],
+        "dtype": "torch.float32",
+        "numel": 33280,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.feedback_reject.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.weight",
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.auxiliary_reject.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "common_generator",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.0.weight",
+        "shape": [
+          32,
+          141
+        ],
+        "dtype": "torch.float32",
+        "numel": 4512,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.0.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.2.weight",
+        "shape": [
+          1,
+          32
+        ],
+        "dtype": "torch.float32",
+        "numel": 32,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "generator.correction.network.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 1,
+        "group": "new_correction",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.weight",
+        "shape": [
+          128,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 16384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.0.bias",
+        "shape": [
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 128,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.weight",
+        "shape": [
+          384,
+          128,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "numel": 49152,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      },
+      {
+        "name": "sar_adapter.2.bias",
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32",
+        "numel": 384,
+        "group": "common_sar_adapter",
+        "requires_grad": true,
+        "weight_decay": 0.0001,
+        "learning_rate": 0.001
+      }
+    ],
+    "parameter_tensors": 77,
+    "trainable_numel": 632011,
+    "by_group": {
+      "common_generator": 561386,
+      "common_sar_adapter": 66048,
+      "new_correction": 4577
+    },
+    "optimizer_group_order": [
+      "generator.queries",
+      "generator.source_projection.weight",
+      "generator.source_projection.bias",
+      "generator.target_projection.weight",
+      "generator.target_projection.bias",
+      "generator.semantic_projection.weight",
+      "generator.semantic_projection.bias",
+      "generator.encoder.0.weight",
+      "generator.encoder.0.bias",
+      "generator.encoder.2.weight",
+      "generator.encoder.2.bias",
+      "generator.encoder.3.weight",
+      "generator.encoder.3.bias",
+      "generator.relations.0.left.weight",
+      "generator.relations.0.left.bias",
+      "generator.relations.0.right.weight",
+      "generator.relations.0.relative.weight",
+      "generator.relations.0.support_score.weight",
+      "generator.relations.0.support_score.bias",
+      "generator.relations.0.no_support.weight",
+      "generator.relations.0.no_support.bias",
+      "generator.relations.0.message.weight",
+      "generator.relations.0.message.bias",
+      "generator.relations.0.update.0.weight",
+      "generator.relations.0.update.0.bias",
+      "generator.relations.0.update.2.weight",
+      "generator.relations.0.update.2.bias",
+      "generator.relations.0.norm.weight",
+      "generator.relations.0.norm.bias",
+      "generator.relations.1.left.weight",
+      "generator.relations.1.left.bias",
+      "generator.relations.1.right.weight",
+      "generator.relations.1.relative.weight",
+      "generator.relations.1.support_score.weight",
+      "generator.relations.1.support_score.bias",
+      "generator.relations.1.no_support.weight",
+      "generator.relations.1.no_support.bias",
+      "generator.relations.1.message.weight",
+      "generator.relations.1.message.bias",
+      "generator.relations.1.update.0.weight",
+      "generator.relations.1.update.0.bias",
+      "generator.relations.1.update.2.weight",
+      "generator.relations.1.update.2.bias",
+      "generator.relations.1.norm.weight",
+      "generator.relations.1.norm.bias",
+      "generator.key.weight",
+      "generator.value.weight",
+      "generator.branch_state.0.weight",
+      "generator.branch_state.0.bias",
+      "generator.score.0.weight",
+      "generator.score.0.bias",
+      "generator.score.2.weight",
+      "generator.score.2.bias",
+      "generator.reject.0.weight",
+      "generator.reject.0.bias",
+      "generator.reject.2.weight",
+      "generator.reject.2.bias",
+      "generator.feedback.0.weight",
+      "generator.feedback.0.bias",
+      "generator.feedback.2.weight",
+      "generator.feedback.2.bias",
+      "generator.feedback_reject.0.weight",
+      "generator.feedback_reject.0.bias",
+      "generator.feedback_reject.2.weight",
+      "generator.feedback_reject.2.bias",
+      "generator.auxiliary.weight",
+      "generator.auxiliary.bias",
+      "generator.auxiliary_reject.weight",
+      "generator.auxiliary_reject.bias",
+      "generator.correction.network.0.weight",
+      "generator.correction.network.0.bias",
+      "generator.correction.network.2.weight",
+      "generator.correction.network.2.bias",
+      "sar_adapter.0.weight",
+      "sar_adapter.0.bias",
+      "sar_adapter.2.weight",
+      "sar_adapter.2.bias"
+    ],
+    "initial_trainable_state_digest": "dcc3a4ce370a11f339f3d7c6f8a679547cb4681a2d3b4aaee149a31a5a981c38",
+    "common_generator_digest": "fe7b31dd4115259766dc7a4b3598bbe2fd41f6bb97af9f0fbaf446638089fa04",
+    "sar_adapter_digest": "260ab2f6b9afe6c1b504b5683695f68261faceb4dfb57f1af72ab05450ba553c",
+    "audited_initial_model": "artifacts/b3_active_eligibility_review_20261204/evidence/check_B3/review_initial.pt",
+    "audited_initial_sha256": "18530251075ccbe826850fdb79065d4d9a272f0797799151de12328bdb577778",
+    "matches_audited_initial": true
+  }
+}
