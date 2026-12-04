@@ -1,0 +1,19 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/mnt/sda/zhushihao/candidate_mechanisms_review_20261204/scripts/check_candidate_mechanisms.py:235: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  max_abs_score_change=float(delta.abs().max()))
+{"method": "candidate_joint_support", "batch": 0, "pairs": 2, "optimizer_updates": 0}
+{"method": "candidate_joint_support", "batch": 1, "pairs": 4, "optimizer_updates": 0}
+{"method": "candidate_joint_support", "batch": 2, "pairs": 6, "optimizer_updates": 0}
+{"method": "candidate_joint_support", "batch": 3, "pairs": 8, "optimizer_updates": 0}

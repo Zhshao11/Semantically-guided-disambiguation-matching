@@ -1,0 +1,749 @@
+{
+  "status": "readonly_cache_audit_passed",
+  "common_endpoint_digests": {
+    "generator": "fe7b31dd4115259766dc7a4b3598bbe2fd41f6bb97af9f0fbaf446638089fa04",
+    "sar_adapter": "260ab2f6b9afe6c1b504b5683695f68261faceb4dfb57f1af72ab05450ba553c"
+  },
+  "same_inputs_all_four": true,
+  "rows": [
+    {
+      "method": "B0",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 627434,
+      "forward_ms_per_pair": 171.7980053726933,
+      "terminal_ms_per_pair": 19.119750988465967,
+      "peak_allocated_MiB": 475.50048828125,
+      "actual_valid_candidate_queries": 820,
+      "dense_candidate_slots": 820,
+      "factors": 0,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    },
+    {
+      "method": "B1",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 631627,
+      "forward_ms_per_pair": 165.85455175300012,
+      "terminal_ms_per_pair": 18.962049871333875,
+      "peak_allocated_MiB": 520.92529296875,
+      "actual_valid_candidate_queries": 820,
+      "dense_candidate_slots": 820,
+      "factors": 0,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    },
+    {
+      "method": "B2",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 631691,
+      "forward_ms_per_pair": 519.5330120004655,
+      "terminal_ms_per_pair": 19.46483050051029,
+      "peak_allocated_MiB": 482.62744140625,
+      "actual_valid_candidate_queries": 820,
+      "dense_candidate_slots": 820,
+      "factors": 4608,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    },
+    {
+      "method": "B3",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 632011,
+      "forward_ms_per_pair": 267.5074303733709,
+      "terminal_ms_per_pair": 13.443555748381186,
+      "peak_allocated_MiB": 490.19775390625,
+      "actual_valid_candidate_queries": 4608,
+      "dense_candidate_slots": 4608,
+      "factors": 0,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    }
+  ],
+  "derived_recovery": [
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/4969",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/7914",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/7653",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/4097",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/7435",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/3002",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 1
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 1
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/519",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 2
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 2
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B0",
+      "pair_id": "OSdataset/256/train/113",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/4969",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/7914",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/7653",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/4097",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/7435",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/3002",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 1
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 1
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/519",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 2
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 2
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B1",
+      "pair_id": "OSdataset/256/train/113",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/4969",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/7914",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/7653",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/4097",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/7435",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/3002",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 1
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 1
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/519",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 2
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 2
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "pair_id": "OSdataset/256/train/113",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 0,
+          "lost_baseline_correct": 0
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/4969",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 9,
+          "lost_baseline_correct": 9
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 9,
+          "lost_baseline_correct": 9
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 9,
+          "lost_baseline_correct": 9
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/7914",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 8,
+          "lost_baseline_correct": 6
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 8,
+          "lost_baseline_correct": 6
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 9,
+          "lost_baseline_correct": 6
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/7653",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 12,
+          "lost_baseline_correct": 9
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 12,
+          "lost_baseline_correct": 9
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 12,
+          "lost_baseline_correct": 9
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/4097",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 10,
+          "lost_baseline_correct": 11
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 10,
+          "lost_baseline_correct": 11
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 11,
+          "lost_baseline_correct": 11
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/7435",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 13,
+          "lost_baseline_correct": 8
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 13,
+          "lost_baseline_correct": 8
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 13,
+          "lost_baseline_correct": 8
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/3002",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 5,
+          "lost_baseline_correct": 4
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 5,
+          "lost_baseline_correct": 4
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 5,
+          "lost_baseline_correct": 4
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/519",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 3,
+          "lost_baseline_correct": 2
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 3,
+          "lost_baseline_correct": 2
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 3,
+          "lost_baseline_correct": 1
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "pair_id": "OSdataset/256/train/113",
+      "stages": {
+        "before_support": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 4,
+          "lost_baseline_correct": 3
+        },
+        "after_correction": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 4,
+          "lost_baseline_correct": 3
+        },
+        "after_feedback": {
+          "recovered_existing_nonwinner": 0,
+          "active_correct_but_selected_identity_not_raw_correct": 4,
+          "lost_baseline_correct": 4
+        }
+      }
+    }
+  ],
+  "correction_note": "Original v2 per_pair recovered_baseline_nonwinner required raw coverage at source level. This report tightens recovery to the selected candidate identity already being raw-correct. Raw evidence is preserved. Final diagnostics code uses this identity-specific definition."
+}

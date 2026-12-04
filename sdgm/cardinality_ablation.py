@@ -135,8 +135,15 @@ class CardinalityAffine(nn.Module):
         else:
             self.register_buffer('fixed_preferences', preferences)
 
+    def _prefit_adjustment(self, inputs, nodes, relation_input, neighbors, neighbor_valid, scores, mechanism_context):
+        """Identity extension point; no parameters, sampling, or arithmetic on B0."""
+        if mechanism_context is not None:
+            raise ValueError('Baseline does not consume mechanism evidence')
+        return scores, {}
+
     def forward(self, source_xy, candidate_xy, candidate_logits, source_features, candidate_features,
-                source_valid, candidate_valid, source_image_hw, target_image_hw, *, semantic_fields=None):
+                source_valid, candidate_valid, source_image_hw, target_image_hw, *, semantic_fields=None,
+                mechanism_context=None):
         c = self.config['module']
         x = prepare_inputs(source_xy, candidate_xy, candidate_logits, source_features, candidate_features,
                            source_valid, candidate_valid, source_image_hw, target_image_hw, c)
@@ -181,6 +188,7 @@ class CardinalityAffine(nn.Module):
         neighbors, neighbor_valid = geometry_knn(x['source_xy'], sv, c['neighbors'], c['source_chunk'], x)
         support, support_available = torch.zeros_like(score), torch.zeros_like(cv)
         for layer in self.relations:
+            relation_input = nodes
             nodes, support, support_available = layer(nodes, sx, ty, cv, neighbors, neighbor_valid)
         evidence = torch.stack([structure, semantic, support], -1)*cv[..., None]
         available = torch.stack([cv, semantic_available, support_available], -1)
@@ -199,6 +207,9 @@ class CardinalityAffine(nn.Module):
         null_input = torch.cat([context[:, None].expand(-1, h, -1, -1), state[:, :, None].expand(-1, -1, n, -1)], -1)
         initial_scores = self.score(torch.cat([branch_nodes, z], -1)).squeeze(-1)
         initial_scores = initial_scores+c['preference_strength']*(effective*evidence[:, None]).sum(-1)
+        scores_before_adjustment = initial_scores
+        initial_scores, mechanism_log = self._prefit_adjustment(
+            x, nodes, relation_input, neighbors, neighbor_valid, initial_scores, mechanism_context)
         initial = torch.cat([initial_scores.masked_fill(~cv[:, None], -torch.inf), self.reject(null_input)], -1)
         fit_args = (x['source_xy'], x['candidate_xy'])
         first, first_valid, first_log = weighted_affine(*fit_args, initial.softmax(-1)[..., :k],
@@ -232,6 +243,8 @@ class CardinalityAffine(nn.Module):
                     selected_weight=selected_weight, affine_soft=soft, affine_hard=hard,
                     soft_valid=soft_valid, hard_valid=hard_valid,
                     diagnostics=dict(initial_affine_soft=first, initial_soft_valid=first_valid,
+                        scores_before_adjustment=scores_before_adjustment,
+                        mechanism=mechanism_log,
                         initial_fit=first_log, soft_fit=soft_log, hard_fit=hard_log,
                         source_valid=sv, candidate_valid=cv, branch_state=state,
                         preference_weights=preferences.detach(), effective_preference_weights=effective.detach(),

@@ -1,0 +1,30 @@
+{
+  "git_base": "be31918c214f8ed1ffa0af7c8158eb4f7db26e09",
+  "all_inference_core_matches_executed_snapshot": true,
+  "changed_after_zero_check": [
+    {
+      "path": "scripts/check_candidate_mechanisms.py",
+      "executed_sha256": "1a4d4cf05b844027817d547f0e8a4ba65c70eb2c61462e55ac114cf5f06f989d",
+      "final_sha256": "088b45638d7cee3adc821e04f4c78df679f9e7b7dc93866b9c1873a22eebca1c"
+    },
+    {
+      "path": "sdgm/candidate_mechanism_diagnostics.py",
+      "executed_sha256": "a6a46764acb2f754b778f28852d2b7a41033c2e272a71e906884675f3bde753f",
+      "final_sha256": "1224d6fc426b29601afcb7ab85b490666d5e87df728765ebbe7f02225c5c5f55"
+    },
+    {
+      "path": "tests/test_candidate_mechanisms.py",
+      "executed_sha256": "186235ded65b5566679d2822c0e808b8e8756e6d0b2c761f5c1bd075063bd7a7",
+      "final_sha256": "3a97b6488da5ebccd51bc25fd4331b6302b317d7ccaa94bf793e0d91b0a884d7"
+    }
+  ],
+  "notes": [
+    "diagnostics recovery tightened from source-level raw coverage to same selected raw-correct identity; cached arrays recomputed without inference",
+    "runner scalar logging explicitly detaches; no model/data/loss/fit change",
+    "test added to distinguish recovered existing identity from newly corrected identity",
+    "new report_candidate_mechanisms script performs cache-only verification",
+    "offline diagnostics gained enabled=False no-op; same default diagnostic output except identity-specific recovery; no inference change"
+  ],
+  "evidence_archive_sha256": "c369fe66fae42bd73dc5fab83783a8629db8a45a2ff655903f76c82bbfe08386",
+  "remote_root": "/mnt/sda/zhushihao/candidate_mechanisms_review_20261204"
+}

@@ -1,0 +1,50 @@
+{
+  "batches": [
+    {
+      "batch": 0,
+      "forward_seconds": 1.79926003201399,
+      "terminal_seconds": 0.03998459898866713,
+      "max_cuda_allocated_bytes": 465093120,
+      "requested_candidate_queries": null,
+      "actual_candidate_queries": 195,
+      "dense_candidate_slots_evaluated": 195,
+      "triangles": 1152,
+      "backend_calls": 2
+    },
+    {
+      "batch": 1,
+      "forward_seconds": 0.7879619860032108,
+      "terminal_seconds": 0.04856603001826443,
+      "max_cuda_allocated_bytes": 503860736,
+      "requested_candidate_queries": null,
+      "actual_candidate_queries": 238,
+      "dense_candidate_slots_evaluated": 238,
+      "triangles": 1152,
+      "backend_calls": 2
+    },
+    {
+      "batch": 2,
+      "forward_seconds": 0.7849918449937832,
+      "terminal_seconds": 0.034983295015990734,
+      "max_cuda_allocated_bytes": 506071552,
+      "requested_candidate_queries": null,
+      "actual_candidate_queries": 200,
+      "dense_candidate_slots_evaluated": 200,
+      "triangles": 1152,
+      "backend_calls": 2
+    },
+    {
+      "batch": 3,
+      "forward_seconds": 0.7840502329927403,
+      "terminal_seconds": 0.032184719981160015,
+      "max_cuda_allocated_bytes": 505778176,
+      "requested_candidate_queries": null,
+      "actual_candidate_queries": 187,
+      "dense_candidate_slots_evaluated": 187,
+      "triangles": 1152,
+      "backend_calls": 2
+    }
+  ],
+  "trainable_parameters": 631691,
+  "condition": "single shared GPU6, no warmup, eight training pairs, forward excludes GT/disk/decode; diagnostic/probe calls excluded from forward/terminal timing; not comparable efficacy or strict speed benchmark"
+}

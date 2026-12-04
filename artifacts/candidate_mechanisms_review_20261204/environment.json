@@ -1,0 +1,11 @@
+{
+  "python": "3.10.20",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+  "device": "cuda:6",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "amp": false,
+  "tf32": false
+}

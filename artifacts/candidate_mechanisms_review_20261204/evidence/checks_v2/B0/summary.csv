@@ -1,0 +1,9 @@
+pair_id,raw_correct_unique_sources,active_correct_unique_sources,accepted_sources,terminal_inliers,coarse_success,final_success,failure_stage
+OSdataset/256/train/4969,14,14,84,59,True,True,
+OSdataset/256/train/7914,12,12,44,31,True,True,
+OSdataset/256/train/7653,14,14,84,58,True,True,
+OSdataset/256/train/4097,17,17,88,65,True,True,
+OSdataset/256/train/7435,11,11,63,46,True,True,
+OSdataset/256/train/3002,6,6,37,25,False,False,unknown_valid_output_error
+OSdataset/256/train/519,4,4,28,17,False,False,unknown_valid_output_error
+OSdataset/256/train/113,6,6,46,37,False,False,unknown_valid_output_error

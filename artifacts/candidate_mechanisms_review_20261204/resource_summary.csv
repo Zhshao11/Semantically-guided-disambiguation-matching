@@ -1,0 +1,5 @@
+method,pairs,updates,trainable_parameters,forward_ms_per_pair,terminal_ms_per_pair,peak_allocated_MiB,actual_valid_candidate_queries,dense_candidate_slots,factors,backend_calls,coarse_valid,final_valid,correctness_claim
+B0,8,0,627434,171.7980053726933,19.119750988465967,475.50048828125,820,820,0,8,8,8,none; locked8 zero-update engineering only
+B1,8,0,631627,165.85455175300012,18.962049871333875,520.92529296875,820,820,0,8,8,8,none; locked8 zero-update engineering only
+B2,8,0,631691,519.5330120004655,19.46483050051029,482.62744140625,820,820,4608,8,8,8,none; locked8 zero-update engineering only
+B3,8,0,632011,267.5074303733709,13.443555748381186,490.19775390625,4608,4608,0,8,8,8,none; locked8 zero-update engineering only

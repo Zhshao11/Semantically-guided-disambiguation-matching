@@ -1,0 +1,49 @@
+{
+  "local": [
+    {
+      "command": ".venv/bin/python -m pytest -q tests/test_candidate_mechanisms.py tests/test_cardinality_ablation.py tests/test_cardinality_4x1.py tests/test_four_branch_localization.py --tb=short",
+      "exit_code": 0,
+      "log": "checks/synthetic_tests_final.log"
+    },
+    {
+      "command": ".venv/bin/python -m scripts.report_candidate_mechanisms",
+      "exit_code": 0,
+      "log": "checks/cache_audit.log"
+    }
+  ],
+  "remote": [
+    {
+      "command": "PYTHONPATH=. /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -u -m scripts.check_candidate_mechanisms --config configs/candidate_mechanism_baseline_continue_20261204.json --output checks_v2/B0 --source-manifest execution_source.json",
+      "exit_code": 0,
+      "log": "evidence/B0_v2.log"
+    },
+    {
+      "command": "PYTHONPATH=. /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -u -m scripts.check_candidate_mechanisms --config configs/candidate_mechanism_candidate_joint_support_20261204.json --output checks_v2/B1 --source-manifest execution_source.json",
+      "exit_code": 0,
+      "log": "evidence/B1_v2.log"
+    },
+    {
+      "command": "PYTHONPATH=. /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -u -m scripts.check_candidate_mechanisms --config configs/candidate_mechanism_affine_higher_order_support_20261204.json --output checks_v2/B2 --source-manifest execution_source.json",
+      "exit_code": 0,
+      "log": "evidence/B2_v2.log"
+    },
+    {
+      "command": "PYTHONPATH=. /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -u -m scripts.check_candidate_mechanisms --config configs/candidate_mechanism_refine_before_select_20261204.json --output checks_v2/B3 --source-manifest execution_source.json",
+      "exit_code": 0,
+      "log": "evidence/B3_v2.log"
+    },
+    {
+      "command": "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -m pytest -q tests/test_candidate_mechanisms.py --tb=short",
+      "exit_code": 0,
+      "log": "checks/remote_synthetic_tests_final.log"
+    }
+  ],
+  "preliminary": {
+    "method": "B0",
+    "reason": "initial instrumentation pass before adding terminal-localization export and explicit total query counters; same locked train8, no updates; final v2 rechecks full instrumentation",
+    "exit_code": 0,
+    "log": "evidence/preliminary_B0/console.log"
+  },
+  "development_evaluation": false,
+  "optimizer_updates": 0
+}

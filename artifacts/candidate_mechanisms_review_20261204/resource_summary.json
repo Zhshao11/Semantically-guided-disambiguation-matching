@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "method": "B0",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 627434,
+      "forward_ms_per_pair": 171.7980053726933,
+      "terminal_ms_per_pair": 19.119750988465967,
+      "peak_allocated_MiB": 475.50048828125,
+      "actual_valid_candidate_queries": 820,
+      "dense_candidate_slots": 820,
+      "factors": 0,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    },
+    {
+      "method": "B1",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 631627,
+      "forward_ms_per_pair": 165.85455175300012,
+      "terminal_ms_per_pair": 18.962049871333875,
+      "peak_allocated_MiB": 520.92529296875,
+      "actual_valid_candidate_queries": 820,
+      "dense_candidate_slots": 820,
+      "factors": 0,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    },
+    {
+      "method": "B2",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 631691,
+      "forward_ms_per_pair": 519.5330120004655,
+      "terminal_ms_per_pair": 19.46483050051029,
+      "peak_allocated_MiB": 482.62744140625,
+      "actual_valid_candidate_queries": 820,
+      "dense_candidate_slots": 820,
+      "factors": 4608,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    },
+    {
+      "method": "B3",
+      "pairs": 8,
+      "updates": 0,
+      "trainable_parameters": 632011,
+      "forward_ms_per_pair": 267.5074303733709,
+      "terminal_ms_per_pair": 13.443555748381186,
+      "peak_allocated_MiB": 490.19775390625,
+      "actual_valid_candidate_queries": 4608,
+      "dense_candidate_slots": 4608,
+      "factors": 0,
+      "backend_calls": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "correctness_claim": "none; locked8 zero-update engineering only"
+    }
+  ],
+  "condition": "GPU6 shared periods, no warmup, batch2, forward and terminal synchronized; peak includes entire engineering audit with baseline/reference model and backward/probe; no optimizer state resident; no formal speed or efficacy comparison"
+}

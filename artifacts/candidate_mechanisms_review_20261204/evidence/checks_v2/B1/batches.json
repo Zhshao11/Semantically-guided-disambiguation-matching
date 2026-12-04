@@ -1,0 +1,1614 @@
+[
+  {
+    "batch": 0,
+    "loss_or_probe": 1.1626551151275635,
+    "backward_kind": "unchanged_original_loss_raw_coordinates",
+    "gradients": {
+      "queries": {
+        "present": true,
+        "finite": true,
+        "norm": 0.062230102717876434
+      },
+      "source_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.19389675557613373
+      },
+      "source_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1422223597764969
+      },
+      "target_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1961214691400528
+      },
+      "target_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1776501089334488
+      },
+      "semantic_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5081978440284729
+      },
+      "semantic_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5036764144897461
+      },
+      "encoder.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.2834120988845825
+      },
+      "encoder.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2054269164800644
+      },
+      "encoder.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3634299039840698
+      },
+      "encoder.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.26760879158973694
+      },
+      "encoder.3.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.10163352638483047
+      },
+      "encoder.3.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.07236949354410172
+      },
+      "relations.0.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.4579627513885498
+      },
+      "relations.0.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.04748919978737831
+      },
+      "relations.0.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.473847895860672
+      },
+      "relations.0.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.01563548482954502
+      },
+      "relations.0.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5127488970756531
+      },
+      "relations.0.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.005862582940608263
+      },
+      "relations.0.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1306886225938797
+      },
+      "relations.0.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0058625806123018265
+      },
+      "relations.0.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1962260901927948
+      },
+      "relations.0.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03257382661104202
+      },
+      "relations.0.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3680863380432129
+      },
+      "relations.0.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.033256758004426956
+      },
+      "relations.0.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.29336434602737427
+      },
+      "relations.0.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03388604894280434
+      },
+      "relations.0.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.07011818140745163
+      },
+      "relations.0.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.032157398760318756
+      },
+      "relations.1.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3052915632724762
+      },
+      "relations.1.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.026113692671060562
+      },
+      "relations.1.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.27583047747612
+      },
+      "relations.1.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0073410095646977425
+      },
+      "relations.1.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.18661145865917206
+      },
+      "relations.1.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0032969126477837563
+      },
+      "relations.1.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05342596769332886
+      },
+      "relations.1.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0032969133462756872
+      },
+      "relations.1.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08895742893218994
+      },
+      "relations.1.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.016677934676408768
+      },
+      "relations.1.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.16231460869312286
+      },
+      "relations.1.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.008464970625936985
+      },
+      "relations.1.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.25188732147216797
+      },
+      "relations.1.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.005490406416356564
+      },
+      "relations.1.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0754331424832344
+      },
+      "relations.1.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.04814981296658516
+      },
+      "key.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.013149994425475597
+      },
+      "value.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08465126156806946
+      },
+      "branch_state.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.018080171197652817
+      },
+      "branch_state.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.014058244414627552
+      },
+      "score.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1452980488538742
+      },
+      "score.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.015730494633316994
+      },
+      "score.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.232184499502182
+      },
+      "score.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.028666840866208076
+      },
+      "reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.04096635431051254
+      },
+      "reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.004725954029709101
+      },
+      "reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08038869500160217
+      },
+      "reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.028666775673627853
+      },
+      "feedback.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.28422442078590393
+      },
+      "feedback.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.02279394492506981
+      },
+      "feedback.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08464609086513519
+      },
+      "feedback.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.00812637247145176
+      },
+      "feedback_reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.006001213099807501
+      },
+      "feedback_reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0006503036711364985
+      },
+      "feedback_reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.010893058963119984
+      },
+      "feedback_reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.008126325905323029
+      },
+      "auxiliary.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.29311877489089966
+      },
+      "auxiliary.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.031806834042072296
+      },
+      "auxiliary_reject.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.26714012026786804
+      },
+      "auxiliary_reject.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.031806834042072296
+      },
+      "correction.network.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.04407639056444168
+      },
+      "correction.network.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.028666840866208076
+      }
+    },
+    "activation_probe": {
+      "state": "temporary_final_layer_fill_0.02_not_checkpoint",
+      "gradients": {
+        "network.0.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 0.4337957203388214
+        },
+        "network.0.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.05381110683083534
+        },
+        "network.2.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 1.181464672088623
+        },
+        "network.2.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.7948029041290283
+        }
+      },
+      "max_abs_score_change": 0.10704724490642548
+    },
+    "common_input_fingerprint": "b8f711eec8d2935741cabce6e900a8c0261350ce73e6d3d21a390abfbfc065dd",
+    "bypass_exact": true,
+    "parameters_buffers_unchanged": true,
+    "rng_unchanged": true,
+    "gradients_cleared": true
+  },
+  {
+    "batch": 1,
+    "loss_or_probe": 0.6896649599075317,
+    "backward_kind": "unchanged_original_loss_raw_coordinates",
+    "gradients": {
+      "queries": {
+        "present": true,
+        "finite": true,
+        "norm": 0.04673607274889946
+      },
+      "source_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1652657389640808
+      },
+      "source_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.16855040192604065
+      },
+      "target_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.10435299575328827
+      },
+      "target_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1426205188035965
+      },
+      "semantic_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.4861575663089752
+      },
+      "semantic_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.49711889028549194
+      },
+      "encoder.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.981462836265564
+      },
+      "encoder.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3198051154613495
+      },
+      "encoder.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.42731747031211853
+      },
+      "encoder.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.29018595814704895
+      },
+      "encoder.3.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1285368651151657
+      },
+      "encoder.3.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08955586701631546
+      },
+      "relations.0.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.6745961904525757
+      },
+      "relations.0.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08254221081733704
+      },
+      "relations.0.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.6792764663696289
+      },
+      "relations.0.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.01872258260846138
+      },
+      "relations.0.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.32301846146583557
+      },
+      "relations.0.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.007176229264587164
+      },
+      "relations.0.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08621369302272797
+      },
+      "relations.0.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.007176228798925877
+      },
+      "relations.0.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2495555728673935
+      },
+      "relations.0.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03790143504738808
+      },
+      "relations.0.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.27702903747558594
+      },
+      "relations.0.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.027103763073682785
+      },
+      "relations.0.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.26164332032203674
+      },
+      "relations.0.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03513738885521889
+      },
+      "relations.0.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05936051160097122
+      },
+      "relations.0.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.032129883766174316
+      },
+      "relations.1.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.31882402300834656
+      },
+      "relations.1.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03159870207309723
+      },
+      "relations.1.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3031047284603119
+      },
+      "relations.1.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.006121017970144749
+      },
+      "relations.1.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.07669801265001297
+      },
+      "relations.1.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0011236421996727586
+      },
+      "relations.1.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.02163284830749035
+      },
+      "relations.1.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0011236434802412987
+      },
+      "relations.1.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08435950428247452
+      },
+      "relations.1.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.011478079482913017
+      },
+      "relations.1.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.14258809387683868
+      },
+      "relations.1.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.008268393576145172
+      },
+      "relations.1.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.28271952271461487
+      },
+      "relations.1.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.009324634447693825
+      },
+      "relations.1.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.13709376752376556
+      },
+      "relations.1.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.07476817816495895
+      },
+      "key.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.01015631202608347
+      },
+      "value.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.07325144857168198
+      },
+      "branch_state.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.023672277107834816
+      },
+      "branch_state.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.015927884727716446
+      },
+      "score.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.21597032248973846
+      },
+      "score.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.023884091526269913
+      },
+      "score.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.19068796932697296
+      },
+      "score.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05354686826467514
+      },
+      "reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.06712868809700012
+      },
+      "reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.00858998205512762
+      },
+      "reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1590031087398529
+      },
+      "reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05354689061641693
+      },
+      "feedback.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3554421067237854
+      },
+      "feedback.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03650333359837532
+      },
+      "feedback.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.10908234864473343
+      },
+      "feedback.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.014702441170811653
+      },
+      "feedback_reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.007419842295348644
+      },
+      "feedback_reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0009671906009316444
+      },
+      "feedback_reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.012465721927583218
+      },
+      "feedback_reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.014702459797263145
+      },
+      "auxiliary.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.29743099212646484
+      },
+      "auxiliary.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.032971855252981186
+      },
+      "auxiliary_reject.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2597258687019348
+      },
+      "auxiliary_reject.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.032971858978271484
+      },
+      "correction.network.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.07444107532501221
+      },
+      "correction.network.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05354686826467514
+      }
+    },
+    "activation_probe": {
+      "state": "temporary_final_layer_fill_0.02_not_checkpoint",
+      "gradients": {
+        "network.0.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 0.4343004524707794
+        },
+        "network.0.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.05367400124669075
+        },
+        "network.2.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 1.160021424293518
+        },
+        "network.2.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.794863224029541
+        }
+      },
+      "max_abs_score_change": 0.1138496920466423
+    },
+    "common_input_fingerprint": "b8503e02078d1489c48fbe9adb7724847c901dc5db0791543c215018d88e5b95",
+    "bypass_exact": true,
+    "parameters_buffers_unchanged": true,
+    "rng_unchanged": true,
+    "gradients_cleared": true
+  },
+  {
+    "batch": 2,
+    "loss_or_probe": 2.079176902770996,
+    "backward_kind": "unchanged_original_loss_raw_coordinates",
+    "gradients": {
+      "queries": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1245516836643219
+      },
+      "source_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.20305053889751434
+      },
+      "source_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2989727258682251
+      },
+      "target_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.17504717409610748
+      },
+      "target_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2208564728498459
+      },
+      "semantic_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.9131453037261963
+      },
+      "semantic_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.766973614692688
+      },
+      "encoder.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 3.1552367210388184
+      },
+      "encoder.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.8516055345535278
+      },
+      "encoder.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.9077810049057007
+      },
+      "encoder.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.611897349357605
+      },
+      "encoder.3.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.19208447635173798
+      },
+      "encoder.3.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1723976582288742
+      },
+      "relations.0.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.1984652280807495
+      },
+      "relations.0.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.12736111879348755
+      },
+      "relations.0.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.4553836584091187
+      },
+      "relations.0.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.049204401671886444
+      },
+      "relations.0.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 2.596881628036499
+      },
+      "relations.0.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03464028984308243
+      },
+      "relations.0.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.47255802154541016
+      },
+      "relations.0.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03464028984308243
+      },
+      "relations.0.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.31815510988235474
+      },
+      "relations.0.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.019439488649368286
+      },
+      "relations.0.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5164705514907837
+      },
+      "relations.0.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03603232279419899
+      },
+      "relations.0.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5147937536239624
+      },
+      "relations.0.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03977551683783531
+      },
+      "relations.0.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08167190104722977
+      },
+      "relations.0.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.051094625145196915
+      },
+      "relations.1.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5690903067588806
+      },
+      "relations.1.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05450376495718956
+      },
+      "relations.1.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5606356263160706
+      },
+      "relations.1.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.01774713024497032
+      },
+      "relations.1.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.5893105268478394
+      },
+      "relations.1.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.004796110093593597
+      },
+      "relations.1.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.12086889892816544
+      },
+      "relations.1.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.004796110559254885
+      },
+      "relations.1.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.12863042950630188
+      },
+      "relations.1.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.014460725709795952
+      },
+      "relations.1.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.32694658637046814
+      },
+      "relations.1.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.016505852341651917
+      },
+      "relations.1.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.46606284379959106
+      },
+      "relations.1.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.007425809279084206
+      },
+      "relations.1.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.14079353213310242
+      },
+      "relations.1.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05213188752532005
+      },
+      "key.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.024129709228873253
+      },
+      "value.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1523933708667755
+      },
+      "branch_state.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.034219786524772644
+      },
+      "branch_state.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.027707863599061966
+      },
+      "score.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3373572826385498
+      },
+      "score.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03627641499042511
+      },
+      "score.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.533444344997406
+      },
+      "score.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.016042284667491913
+      },
+      "reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.043636005371809006
+      },
+      "reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.003925728145986795
+      },
+      "reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.06584519147872925
+      },
+      "reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.016042323783040047
+      },
+      "feedback.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.7119088768959045
+      },
+      "feedback.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.02908257208764553
+      },
+      "feedback.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.16725614666938782
+      },
+      "feedback.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0166923850774765
+      },
+      "feedback_reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.010756045579910278
+      },
+      "feedback_reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0013561948435381055
+      },
+      "feedback_reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.021961292251944542
+      },
+      "feedback_reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.016692355275154114
+      },
+      "auxiliary.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2731176018714905
+      },
+      "auxiliary.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.023859435692429543
+      },
+      "auxiliary_reject.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2318728119134903
+      },
+      "auxiliary_reject.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.023859433829784393
+      },
+      "correction.network.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.061310067772865295
+      },
+      "correction.network.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.016042284667491913
+      }
+    },
+    "activation_probe": {
+      "state": "temporary_final_layer_fill_0.02_not_checkpoint",
+      "gradients": {
+        "network.0.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 0.43912163376808167
+        },
+        "network.0.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.05403873696923256
+        },
+        "network.2.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 1.1989634037017822
+        },
+        "network.2.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.7946722507476807
+        }
+      },
+      "max_abs_score_change": 0.11318550258874893
+    },
+    "common_input_fingerprint": "b09679e70b8dbcf49b7baad3529be03dd34e67f1f4197a0cfdd9115ac0f2131a",
+    "bypass_exact": true,
+    "parameters_buffers_unchanged": true,
+    "rng_unchanged": true,
+    "gradients_cleared": true
+  },
+  {
+    "batch": 3,
+    "loss_or_probe": 4.5884294509887695,
+    "backward_kind": "unchanged_original_loss_raw_coordinates",
+    "gradients": {
+      "queries": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2756347954273224
+      },
+      "source_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.45823797583580017
+      },
+      "source_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.48923346400260925
+      },
+      "target_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.4896273910999298
+      },
+      "target_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.4735199511051178
+      },
+      "semantic_projection.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.3867368698120117
+      },
+      "semantic_projection.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 1.1830048561096191
+      },
+      "encoder.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 4.453880786895752
+      },
+      "encoder.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 1.162803292274475
+      },
+      "encoder.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.1027138233184814
+      },
+      "encoder.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.882949709892273
+      },
+      "encoder.3.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.40072888135910034
+      },
+      "encoder.3.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.19784176349639893
+      },
+      "relations.0.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.6075501441955566
+      },
+      "relations.0.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.17966200411319733
+      },
+      "relations.0.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.6565312147140503
+      },
+      "relations.0.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.041627705097198486
+      },
+      "relations.0.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.6138384342193604
+      },
+      "relations.0.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03692919388413429
+      },
+      "relations.0.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.49582573771476746
+      },
+      "relations.0.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.036929208785295486
+      },
+      "relations.0.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.10657799243927
+      },
+      "relations.0.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1699087768793106
+      },
+      "relations.0.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.1093484163284302
+      },
+      "relations.0.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.10418009012937546
+      },
+      "relations.0.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.7124703526496887
+      },
+      "relations.0.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.10143432766199112
+      },
+      "relations.0.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.14658601582050323
+      },
+      "relations.0.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.08825130015611649
+      },
+      "relations.1.left.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.7375949621200562
+      },
+      "relations.1.left.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.07212090492248535
+      },
+      "relations.1.right.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.7285916209220886
+      },
+      "relations.1.relative.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.018622903153300285
+      },
+      "relations.1.support_score.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.3199816048145294
+      },
+      "relations.1.support_score.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.009703036397695541
+      },
+      "relations.1.no_support.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.10202005505561829
+      },
+      "relations.1.no_support.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.009703031741082668
+      },
+      "relations.1.message.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.35134807229042053
+      },
+      "relations.1.message.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.06684952229261398
+      },
+      "relations.1.update.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.6316195130348206
+      },
+      "relations.1.update.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.035080403089523315
+      },
+      "relations.1.update.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.105494499206543
+      },
+      "relations.1.update.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.02378270775079727
+      },
+      "relations.1.norm.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.6578486561775208
+      },
+      "relations.1.norm.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.32898497581481934
+      },
+      "key.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.054962046444416046
+      },
+      "value.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.306962788105011
+      },
+      "branch_state.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05707235634326935
+      },
+      "branch_state.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.05143263563513756
+      },
+      "score.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.9220897555351257
+      },
+      "score.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.09977471828460693
+      },
+      "score.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.4440186023712158
+      },
+      "score.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1638808250427246
+      },
+      "reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.19570280611515045
+      },
+      "reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.02745935320854187
+      },
+      "reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.7089948058128357
+      },
+      "reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.16388078033924103
+      },
+      "feedback.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.5951282978057861
+      },
+      "feedback.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.11526813358068466
+      },
+      "feedback.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.2993423640727997
+      },
+      "feedback.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.06524660438299179
+      },
+      "feedback_reject.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.03693821281194687
+      },
+      "feedback_reject.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.005085817538201809
+      },
+      "feedback_reject.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.06807933747768402
+      },
+      "feedback_reject.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0652465894818306
+      },
+      "auxiliary.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 1.0621674060821533
+      },
+      "auxiliary.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.11129232496023178
+      },
+      "auxiliary_reject.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.802368700504303
+      },
+      "auxiliary_reject.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.11129231005907059
+      },
+      "correction.network.0.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.0.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.0
+      },
+      "correction.network.2.weight": {
+        "present": true,
+        "finite": true,
+        "norm": 0.24239185452461243
+      },
+      "correction.network.2.bias": {
+        "present": true,
+        "finite": true,
+        "norm": 0.1638808250427246
+      }
+    },
+    "activation_probe": {
+      "state": "temporary_final_layer_fill_0.02_not_checkpoint",
+      "gradients": {
+        "network.0.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 0.43108808994293213
+        },
+        "network.0.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.05387936905026436
+        },
+        "network.2.weight": {
+          "present": true,
+          "finite": true,
+          "norm": 1.170886516571045
+        },
+        "network.2.bias": {
+          "present": true,
+          "finite": true,
+          "norm": 0.794681191444397
+        }
+      },
+      "max_abs_score_change": 0.11355216801166534
+    },
+    "common_input_fingerprint": "8fcb605c7e8b411e53e6bdc3e94fe9ce5219e2ff943509cfe4e445a056e3c0ba",
+    "bypass_exact": true,
+    "parameters_buffers_unchanged": true,
+    "rng_unchanged": true,
+    "gradients_cleared": true
+  }
+]
