@@ -1,0 +1,30 @@
+{
+  "status": "passed_readonly_cache_audit",
+  "execution_commit": "3424f2ca46205466983d902cc1c0b9e17bbfe909",
+  "executed_file_count": 321,
+  "all_execution_sources_match_git_and_delivery_worktree": true,
+  "hashed_evidence_files": 33,
+  "pairs": 8,
+  "batches": 4,
+  "active_candidate_labels_checked": 4608,
+  "frozen_tensor_audit_entries_checked": 264,
+  "coverage_node_totals": {
+    "raw_correct_review_failed": 0,
+    "raw_correct_survives_eligibility": 84,
+    "raw_coverage_lost_at_eligibility": 0,
+    "raw_coverage_lost_after_review": 51,
+    "net_coverage_loss_with_failed_raw_correct": 0,
+    "coverage_loss_failed_only": 0,
+    "coverage_loss_valid_refinement_only": 51,
+    "coverage_loss_mixed_failure_and_movement": 0,
+    "newly_correct_refined_candidate": 66,
+    "newly_covered_after_review": 66,
+    "all_active_candidates_invalid": 0,
+    "fallback_coordinate_coverage_removed_by_eligibility": 0,
+    "raw_correct_unique_sources": 84,
+    "active_correct_unique_sources": 99
+  },
+  "note": "Fixed8 has no failed review candidates; failure branches validated by synthetic cases. No efficacy inference or tuning.",
+  "no_model_image_optimizer_or_forward_access": true,
+  "all_four_mechanism_training_flags_false": true
+}

@@ -1,0 +1,27 @@
+{
+  "preliminary_commit": "d5c4d07191df5d1a95a9dfae6dfe87eea051313d",
+  "final_execution_commit": "3424f2ca46205466983d902cc1c0b9e17bbfe909",
+  "reason": "Synthetic tests exposed ineligible before_support diagnostic choices; mask diagnostic choices and distinguish loss causes.",
+  "changed_files": [
+    {
+      "path": "docs/b3_active_eligibility_review_20261204.md",
+      "preliminary_sha256": "c0648f21d4fd7ff69e7e3005cf708814a0d65b4c0c1200d88fb49d2f4ca8f4f6",
+      "final_sha256": "09050111b41460879aae07f35f95704399f0f73d23d172c0ba38d08b145adf2f"
+    },
+    {
+      "path": "sdgm/candidate_mechanism_diagnostics.py",
+      "preliminary_sha256": "0be5ff6f5a0321b9ceaf9657dfb9d90430835f5d929cd2aa8bbb21da69e81ef1",
+      "final_sha256": "9621f99499fc9d7992523814fb77ad535c926cdde0e35ffe529dc3f5f253573d"
+    },
+    {
+      "path": "tests/test_b3_active_eligibility.py",
+      "preliminary_sha256": "25f1c33ba0a85b1cbc7f08ec237aa5b6c147729d9c57b2c3fda28dbed426de63",
+      "final_sha256": "797e1e1029e8fb39ef3fbbc49dfd8350b4f8a0f717b386bb859c17d0978449f0"
+    }
+  ],
+  "inference_loss_weights_labels_parameters_and_thresholds_unchanged": true,
+  "preliminary_real8_exit_code": 0,
+  "final_real8_repeated_for_exact_delivery_version": true,
+  "B0_B1_B2_real8_repeated": false,
+  "optimizer_updates_all_runs": 0
+}

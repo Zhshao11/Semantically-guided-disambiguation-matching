@@ -1,0 +1,140 @@
+{
+  "inference_array_exact_comparison": [
+    {
+      "pair": 0,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    },
+    {
+      "pair": 1,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    },
+    {
+      "pair": 2,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    },
+    {
+      "pair": 3,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    },
+    {
+      "pair": 4,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    },
+    {
+      "pair": 5,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    },
+    {
+      "pair": 6,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    },
+    {
+      "pair": 7,
+      "exact": {
+        "candidate_xy_raw": true,
+        "candidate_xy_active": true,
+        "candidate_valid_active": true,
+        "soft_affine": true,
+        "hard_affine": true,
+        "first_affine": true,
+        "after_correction_logits": true,
+        "after_feedback_logits": true,
+        "final_transform": true,
+        "fit_eligible_mask": true,
+        "terminal_inlier_mask": true
+      }
+    }
+  ],
+  "loss_components_exact": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "no_parameters_or_thresholds_changed": true,
+  "scope": "cached outputs only; timings/source metadata/new diagnostic cause arrays excluded"
+}

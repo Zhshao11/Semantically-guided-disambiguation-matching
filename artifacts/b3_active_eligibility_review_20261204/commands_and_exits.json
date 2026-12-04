@@ -1,0 +1,42 @@
+{
+  "local": [
+    {
+      "command": ".venv/bin/python -m pytest -q tests/test_b3_active_eligibility.py tests/test_candidate_mechanisms.py tests/test_cardinality_ablation.py tests/test_cardinality_4x1.py tests/test_four_branch_localization.py tests/test_k4h1_scratch.py --tb=short",
+      "exit_code": 0,
+      "passed": 91,
+      "log": "checks/local_tests_final.log"
+    }
+  ],
+  "remote": [
+    {
+      "command": "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -m pytest -q tests/test_candidate_mechanisms.py tests/test_b3_active_eligibility.py -k \"not common_hook\" --tb=short",
+      "exit_code": 0,
+      "passed": 42,
+      "deselected": 3,
+      "reason": "three historical git-source comparisons already passed locally; remote isolated package has no Git history",
+      "log": "evidence/remote_tests.log"
+    },
+    {
+      "command": "PYTHONPATH=. /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python -u -m scripts.check_candidate_mechanisms --config configs/candidate_mechanism_refine_before_select_20261204.json --output check_B3 --source-manifest execution_source.json",
+      "exit_code": 0,
+      "log": "evidence/real_train8.log"
+    }
+  ],
+  "readonly": {
+    "command": ".venv/bin/python artifacts/b3_active_eligibility_review_20261204/audit_cached_evidence.py",
+    "exit_code": 0,
+    "log": "checks/cache_audit.log"
+  },
+  "preliminary_execution": {
+    "commit": "d5c4d07191df5d1a95a9dfae6dfe87eea051313d",
+    "exit_code": 0,
+    "log": "preliminary_d5c4d07/real_train8.log",
+    "reason": "B3 diagnostic-only follow-up fixed before final execution; original evidence retained"
+  },
+  "synthetic_red_regression": {
+    "exit_code": 1,
+    "failed": 2,
+    "record": "checks/preselection_red_test_receipt.json",
+    "reason": "inactive candidates incorrectly chosen by before_support diagnostic; fixed and final regression passed"
+  }
+}

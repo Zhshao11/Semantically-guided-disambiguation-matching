@@ -1,0 +1,141 @@
+{
+  "stage": "code_review_only_no_optimizer",
+  "training_authorized": false,
+  "development_evaluation_authorized": false,
+  "optimizer_updates": 0,
+  "source_delivery_commit": "be31918c214f8ed1ffa0af7c8158eb4f7db26e09",
+  "execution_training_commit": "822a791985982a5485a7bc85ee64724c58a346f6",
+  "reference_config": "configs/cardinality_4x1_formal_20261204.json",
+  "endpoint": {
+    "path": "artifacts/cardinality_4x1_formal_20261204/run/endpoint_5000.pt",
+    "sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b"
+  },
+  "zero_check": "configs/cardinality_4x1_zero_update_20261204.json",
+  "label_policy": {
+    "status": "implemented_for_zero_update_review_training_locked",
+    "original_positive_px": 8.0,
+    "original_negative_px": 12.0,
+    "requested_offline_radius_px": 2.0,
+    "final_rmse_px": 3.0,
+    "b3_loss": "b3_active_candidates_8_12_v1",
+    "positive": "eligible active endpoint distance<=8px",
+    "negative": "eligible active endpoint distance>12px",
+    "ambiguous": "eligible active endpoint8<distance<=12px; no positive with any ambiguous=>ignore selection label",
+    "null": "on otherwise supervised query: no eligible positive and no eligible ambiguous; reject CURRENT active pool, not raw-bank absence",
+    "losses": "same active labels for aux/initial/final; same active soft geometry; original GT-location semantic distillation and reductions"
+  },
+  "diagnostics": {
+    "enabled": true,
+    "grid": [
+      8,
+      8
+    ],
+    "export_full_arrays": "only_locked_train8_this_round",
+    "future_full_export": "fixed_monitor8_only; aggregate all pairs; explicit opt-in for more arrays"
+  },
+  "future_training": {
+    "status": "draft_not_executable",
+    "seed": 2026120304,
+    "sampler_seed": 2026113003,
+    "target_actual_updates": 5000,
+    "max_loops": 7500,
+    "batch_size": 2,
+    "fresh_optimizer": true,
+    "inherit_optimizer": false,
+    "optimizer": "AdamW",
+    "learning_rate": null,
+    "weight_decay": null,
+    "proposed_historical_reference": {
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "clip": 1.0
+    },
+    "gradient_accumulation": 1,
+    "amp": false,
+    "checkpoints": [
+      0,
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      5000
+    ],
+    "monitor_updates": [
+      0,
+      1000,
+      2500,
+      5000
+    ],
+    "selection": "fixed_endpoint_no_validation_selection"
+  },
+  "future_evaluation": {
+    "status": "draft_not_executable",
+    "comparisons": [
+      "B1_vs_B0",
+      "B2_vs_B0",
+      "B3_vs_B0"
+    ],
+    "pairs": 952,
+    "families": 238,
+    "bootstrap": {
+      "unit": "source_group",
+      "replicates": 2000,
+      "seed": 2026112904,
+      "interval": [
+        2.5,
+        97.5
+      ]
+    },
+    "timing_order": [
+      "B0",
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "interleave": "same_pair_batches_and_physical_device",
+    "warmup": "fixed_train8_excluded_from_timing",
+    "cuda_synchronize": true,
+    "peak_memory_reset_per_method": true,
+    "include": "encoding_candidates_semantics_mechanism_locator_backend",
+    "exclude": "image_decode_GT_diagnostics_disk",
+    "tail_percentiles": [
+      50,
+      90,
+      95
+    ],
+    "failure_denominator": "all952"
+  },
+  "mechanism": {
+    "method": "refine_before_select",
+    "bypass": false,
+    "initialization_seed": 2026120401,
+    "hidden_dim": 32,
+    "residual_bound": 1.0,
+    "neighbors": 8,
+    "support_mode": "cross_source",
+    "readout_mode": "relational",
+    "query_allocation": "four_candidates",
+    "affine": {
+      "max_triangles": 4,
+      "anchor_pool": 10,
+      "min_area_px2": 64.0,
+      "max_condition": 100.0,
+      "max_abs_barycentric": 4.0,
+      "sigma_px": 8.0,
+      "factor_mode": "valid_geometry"
+    },
+    "initialization_status": "engineering initial values; final residual layer zero; no extra zero gate",
+    "numeric_basis": "sigma8 inherited coarse tolerance, min area64 one stride8 cell, coefficient and condition conservative engineering bounds, no development tuning"
+  },
+  "review_revision": "B3 active eligibility/real loss revision20261204; training and optimizers remain prohibited"
+}

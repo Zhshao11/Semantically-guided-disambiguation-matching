@@ -1,0 +1,81 @@
+{
+  "status": "passed_and_stopped",
+  "method": "refine_before_select",
+  "pairs": 8,
+  "optimizer_objects": 0,
+  "calls": {
+    "optimizer_construction_attempts": 0,
+    "optimizer_step_attempts": 0,
+    "optimizer_updates": 0,
+    "terminal_backend_calls": 8,
+    "mature_locator_calls": 12,
+    "mature_valid_candidate_queries": 4608,
+    "mature_dense_candidate_slots": 4608,
+    "forbidden256_calls": 0,
+    "teacher_calls": 4
+  },
+  "frozen_before": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8"
+  },
+  "frozen_after": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8"
+  },
+  "model_before": "dcc3a4ce370a11f339f3d7c6f8a679547cb4681a2d3b4aaee149a31a5a981c38",
+  "model_after": "dcc3a4ce370a11f339f3d7c6f8a679547cb4681a2d3b4aaee149a31a5a981c38",
+  "common_endpoint_digests": {
+    "generator": "fe7b31dd4115259766dc7a4b3598bbe2fd41f6bb97af9f0fbaf446638089fa04",
+    "sar_adapter": "260ab2f6b9afe6c1b504b5683695f68261faceb4dfb57f1af72ab05450ba553c"
+  },
+  "endpoint_sha256": "1ddeb5b8f88f5978edef98d53a04c6bb6d858a4fc1c1db4dc619e9c32cd7ae6b",
+  "review_initial_sha256": "18530251075ccbe826850fdb79065d4d9a272f0797799151de12328bdb577778",
+  "all_frozen_modules_eval_no_grad": true,
+  "supervised_loss_kind": "full_real_training_loss",
+  "source_files_unchanged": true,
+  "opened_training_images": [
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7914.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7914.png"
+  ],
+  "denied_reads": [],
+  "development_images_read": 0,
+  "sealed_test_images_read": 0,
+  "all_gradients_cleared": true,
+  "label_policy": {
+    "status": "implemented_for_zero_update_review_training_locked",
+    "original_positive_px": 8.0,
+    "original_negative_px": 12.0,
+    "requested_offline_radius_px": 2.0,
+    "final_rmse_px": 3.0,
+    "b3_loss": "b3_active_candidates_8_12_v1",
+    "positive": "eligible active endpoint distance<=8px",
+    "negative": "eligible active endpoint distance>12px",
+    "ambiguous": "eligible active endpoint8<distance<=12px; no positive with any ambiguous=>ignore selection label",
+    "null": "on otherwise supervised query: no eligible positive and no eligible ambiguous; reject CURRENT active pool, not raw-bank absence",
+    "losses": "same active labels for aux/initial/final; same active soft geometry; original GT-location semantic distillation and reductions"
+  },
+  "training_authorized": false,
+  "seconds": 41.93794950499432
+}

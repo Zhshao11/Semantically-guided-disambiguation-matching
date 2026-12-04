@@ -1,0 +1,18 @@
+{
+  "execution_commit": "3424f2ca46205466983d902cc1c0b9e17bbfe909",
+  "review_base_commit": "194789dee434b72b655c960d9a24e77a015b0d79",
+  "execution_manifest": "evidence/execution_source.json",
+  "execution_manifest_sha256": "3caba308e76ce3aadb7e498a3a9b46ec67b638d79d27729cecfd8d0bc520dd9e",
+  "runtime_source_files": 321,
+  "runtime_files_unchanged_after_execution": true,
+  "delivery_commit_resolution": "git log -1 --format=%H -- artifacts/b3_active_eligibility_review_20261204/version_mapping.json",
+  "delivery_scope": "only appended raw evidence, report, cache-only audit tool and indexes; no application/config/test differences from execution commit",
+  "executable_tree_comparison_command": "git diff --exit-code 3424f2ca46205466983d902cc1c0b9e17bbfe909 HEAD -- sdgm scripts configs tests AGENTS.md docs/b3_active_eligibility_review_20261204.md",
+  "remote_root": "/mnt/sda/zhushihao/b3_active_eligibility_review_20261204_3424f2c",
+  "archive_sha256": "686aa984656eadc2b5a626e000e200aa1e320cb7b04f60d5db5fd02c6e438e2a",
+  "source_archive_sha256": "193fca6affed150d45ef96f4918fbccb20539b4ba23652343ce20dd1fa68fdee",
+  "unrelated_scratch_snapshot_unchanged": "0424ec8eed3d9f2ee610ed1f270327c25538bf5d37c68cf051bae80f940d4d95",
+  "preliminary_execution_commit": "d5c4d07191df5d1a95a9dfae6dfe87eea051313d",
+  "preliminary_to_final": "preliminary_to_final_execution_mapping.json",
+  "preliminary_final_comparison": "preliminary_final_cached_comparison.json"
+}
