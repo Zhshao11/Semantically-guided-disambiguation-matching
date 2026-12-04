@@ -94,6 +94,7 @@ class Runtime:
     def __init__(self, args, output, auth, cfg, manifest, access):
         self.args, self.output, self.auth, self.cfg = args, output, auth, cfg
         self.manifest, self.access = manifest, access
+        self.optimizer = None
         self.entry = next(m for m in cfg['methods'] if m['id'] == args.method)
         self.method = self.entry['method']
         self.method_cfg = read(self.entry['reviewed_config'])
@@ -221,7 +222,6 @@ class Runtime:
         self.coverage = {str(s): 0 for b in self.batches for s in b['id']}
         self.upstream_gradient_seen = False
         self.upstream_update_seen = False
-        self.optimizer = None
         restore_rng(endpoint['rng'], self.device)
         write(output/'admission.json', dict(configuration_locked=True, smoke_execution_authorized=True,
             formal_training_authorized=False, configuration_base_commit=auth['configuration_base_commit'],
