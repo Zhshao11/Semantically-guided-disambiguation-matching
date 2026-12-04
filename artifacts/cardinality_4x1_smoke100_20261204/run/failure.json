@@ -1,0 +1,49 @@
+{
+  "status": "failed_and_stopped",
+  "error": "AssertionError('sar_adapter')",
+  "phase": "main",
+  "progress": {
+    "loops": 100,
+    "actual_updates": 100,
+    "natural_skips": 0
+  },
+  "counts": {
+    "main_step_hooks": 100,
+    "replay_step_hooks": 0,
+    "replay_loops": 0,
+    "replay_actual_updates": 0,
+    "replay_skips": 0,
+    "manual_probe_loops": 1,
+    "manual_probe_updates": 0,
+    "manual_probe_skips": 1,
+    "amp_overflow_skips": 0,
+    "other_failures": 1
+  },
+  "calls": {
+    "teacher_forward": 109,
+    "legacy_locator_chunk_forward": 45,
+    "legacy_projection_batches": 8,
+    "legacy_backend_calls": 16,
+    "stage256_calls": 0
+  },
+  "opened_training_images": [
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7914.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7914.png"
+  ],
+  "denied_reads": [],
+  "no_implicit_restart": true
+}

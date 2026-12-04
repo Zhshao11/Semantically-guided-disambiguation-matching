@@ -1,0 +1,14 @@
+{
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6",
+  "opencv": "5.0.0",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "gpu_uuid": "c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+  "cuda_device": 6,
+  "cuda_runtime": "12.8",
+  "scope": "read-only postrun environment inventory; no model/optimizer/image read",
+  "main_execution_commit": "7347927898355fa93111c886f11c64beb463091d",
+  "continuation_execution_commit": "9d3475959c0bb7a0d1175153656c919e607788a0"
+}

@@ -1,0 +1,50 @@
+{
+  "stage": "bounded_real_K4_H1_100_update_smoke",
+  "training_authorized": true,
+  "optimizer_updates": 100,
+  "training_config": "configs/cardinality_4x1_20261203.json",
+  "family_root": "reports/os_family_baseline_20261126",
+  "reference_eight": "artifacts/four_branch_selection_patch_20261203/run/samples_and_transforms.json",
+  "reference_eight_sha256": "2580006f784029124f8ed2b127d96960ed79fc3ce95640300a6d6f1ed2b1710c",
+  "prepared_initialization_sha256": "a48bd245059163e0a46c6e4a0bdf06ba047a48032921cea5ace7671ed6610133",
+  "output": "run",
+  "sample_policy": {
+    "split": "train",
+    "families": 8,
+    "pairs_per_family": 1,
+    "selection_seed": 2026120303,
+    "epoch": 1,
+    "batch_size": 2,
+    "expected_train_pairs": 7912,
+    "expected_train_families": 1976
+  },
+  "scope": "100 main updates maximum, separate2 replay updates and one zero-update unsupervised probe; train8 only; stop for review",
+  "primary_counts": "data batches4, real pairs8, actual optimizer updates0; no development/test images or update smoke",
+  "source_environment": "zzvr: /mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python; original CUDA6 UUID and numeric configuration",
+  "numerical_protocol": "existing FP32 forward / float64 affine solves, no AMP or TF32; existing losses, candidate policy and fit thresholds unchanged",
+  "smoke": {
+    "target_actual_updates": 100,
+    "max_main_loops": 150,
+    "save_at_update": 50,
+    "restore_replay_updates": 2,
+    "checkpoint_updates": [
+      25,
+      50,
+      52,
+      75,
+      100
+    ],
+    "monitor_updates": [
+      0,
+      100
+    ],
+    "replay_comparison": {
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "loss_atol": 1e-05,
+      "loss_rtol": 0.0001
+    }
+  },
+  "optimizer_basis": "exact configs/cardinality_1x1_20261203.json:training.optimizer; constant scheduler; actual-update clock",
+  "data_schedule": "cycle same four2-pair epoch1 batches; no resampling/augmentation/candidate context change"
+}

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "separate_probe_progress": {
+    "loops": 1,
+    "actual_updates": 0,
+    "natural_skips": 1
+  },
+  "main_progress_unchanged": {
+    "loops": 50,
+    "actual_updates": 50,
+    "natural_skips": 0
+  },
+  "model_before": "49392a5d7c9bc24d2579876ff71937ff169d704b7c126a738463b130aa747f08",
+  "model_after": "49392a5d7c9bc24d2579876ff71937ff169d704b7c126a738463b130aa747f08",
+  "optimizer_before": "6c862f89f5508f5a50be5380e19c7ece14b31b79f4b7c166aee732b96bfd4429",
+  "optimizer_after": "6c862f89f5508f5a50be5380e19c7ece14b31b79f4b7c166aee732b96bfd4429",
+  "scheduler_unchanged": true,
+  "optimizer_has_warmed_momentum": true,
+  "weight_decay": 0.0001,
+  "optimizer_step_hook_delta": 0,
+  "loss": 0.0,
+  "all_components_zero": true
+}

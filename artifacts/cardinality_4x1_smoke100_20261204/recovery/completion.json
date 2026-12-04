@@ -1,0 +1,89 @@
+{
+  "status": "complete_and_stopped_for_review",
+  "main_execution_commit": "7347927898355fa93111c886f11c64beb463091d",
+  "continuation_execution_commit": "9d3475959c0bb7a0d1175153656c919e607788a0",
+  "main_progress": {
+    "loops": 100,
+    "actual_updates": 100,
+    "natural_skips": 0
+  },
+  "counts": {
+    "main_step_hooks": 100,
+    "replay_step_hooks": 2,
+    "replay_loops": 2,
+    "replay_actual_updates": 2,
+    "replay_skips": 0,
+    "manual_probe_loops": 1,
+    "manual_probe_updates": 0,
+    "manual_probe_skips": 1,
+    "amp_overflow_skips": 0,
+    "other_failures": 1
+  },
+  "total_real_optimizer_updates": 102,
+  "additional_main_updates": 0,
+  "repeated_monitor_evaluations": 0,
+  "frozen_before": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9"
+  },
+  "frozen_after": {
+    "structure": "9167a94daa4b795e28cd577c3d96464e709c4b481635fc12a9d9a773f26c4848",
+    "context": "45b0392be58935d59cd4b39dd2fd152253cc35ad9eb65e172b514fce8f661265",
+    "locator128_256": "0a39caddbf8bac211315693aa4071e5b3504013dff01fb6783b43505818be103",
+    "region_generator": "625d3c3cfdec721ec305f5aa64ffd75d10ac707d914f81f97c2ce2d7351db243",
+    "teacher": "4d9335742ef2bdb57039e87ca011c0b8621b7b50ab83ed0e2f87e88bfbe388e8",
+    "mature_legacy_eval": "8dc40f805f37d16bfbe58aa98ba5844b22722c120952c4acb75ead254d341dd9"
+  },
+  "frozen_eval_no_grad": true,
+  "all_gradients_cleared": true,
+  "original_projection_unchanged": true,
+  "source_files_unchanged": true,
+  "original_result_files_unchanged": true,
+  "calls": {
+    "teacher_forward": 111,
+    "legacy_locator_chunk_forward": 45,
+    "legacy_projection_batches": 8,
+    "legacy_backend_calls": 16,
+    "stage256_calls": 0
+  },
+  "continuation_calls": {
+    "teacher_forward": 2,
+    "legacy_locator_chunk_forward": 0,
+    "legacy_projection_batches": 0,
+    "legacy_backend_calls": 0,
+    "stage256_calls": 0
+  },
+  "opened_training_images": [
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7914.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar113.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar3002.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4097.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4969.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar519.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7435.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7653.png",
+    "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7914.png"
+  ],
+  "denied_reads": [],
+  "development_or_sealed_images_read": 0,
+  "query_parameter_delta_l2": [
+    0.08156027592951923
+  ],
+  "main_endpoint_restored_after_separate_replay": true,
+  "post100_audit_exception_preserved": true,
+  "post100_audit_fix": "remove extra dot from sar_adapter group prefix; actual per-parameter deltas already nonzero",
+  "formal_training_started": false,
+  "seconds_continuation": 4.917987081018509,
+  "formal_initialization_requirement": "fresh locked zero, new optimizer and formal schedule; never resume smoke"
+}

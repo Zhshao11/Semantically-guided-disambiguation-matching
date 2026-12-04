@@ -1,0 +1,17 @@
+{
+  "update": 0,
+  "evaluation_mode": true,
+  "inference_mode": true,
+  "pairs": 8,
+  "fixed_public_domain_hashes": [
+    "0fedb855a43cf04602c9bc5bb8f9bf54d192ef81676ccd4383231efe8ed65f50",
+    "e68af30f07931a9fddb7bb509d66e697846acec991d22573b2d61d0ef2325846",
+    "754ef74bc6a5bed825de520e58f57ed62a8d1b7ee8d8f509fea0abb74961ae8c",
+    "ae80edeeb81c07e63f0cf16847fc2ed3179604a13fc4c90a7bdb906eeeafb7e6"
+  ],
+  "coarse_valid": 8,
+  "final_valid": 8,
+  "coarse_success": 0,
+  "final_success": 0,
+  "success_definition": "GT projection RMSE<=3 original pixels; denominator8; invalid fails"
+}

@@ -1,0 +1,31 @@
+{
+  "main_sample_visits": {
+    "OSdataset/256/train/4969": 25,
+    "OSdataset/256/train/7914": 25,
+    "OSdataset/256/train/7653": 25,
+    "OSdataset/256/train/4097": 25,
+    "OSdataset/256/train/7435": 25,
+    "OSdataset/256/train/3002": 25,
+    "OSdataset/256/train/519": 25,
+    "OSdataset/256/train/113": 25
+  },
+  "main_source_group_visits": {
+    "OSF-3fc8b29a7b21b530": 25,
+    "OSF-ce277f568a70bcb7": 25,
+    "OSF-05936b2f443d0236": 25,
+    "OSF-88bbb67501fb8a56": 25,
+    "OSF-f3cae43b77726fb6": 25,
+    "OSF-e8138b6f4049a55c": 25,
+    "OSF-f7271c1b11691da0": 25,
+    "OSF-f5ee7891aace95bd": 25
+  },
+  "main_pair_presentations": 200,
+  "monitor_pair_presentations": 16,
+  "artificial_probe_pair_presentations": 2,
+  "replay_pair_presentations": 4,
+  "total_pair_forwards": 222,
+  "independent_sample_count": 8,
+  "independent_source_group_count": 8,
+  "all_counts_scope": "main-chain coverage excludes monitor and probes; unique image files16",
+  "development_or_sealed_pairs": 0
+}

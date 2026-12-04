@@ -1,0 +1,720 @@
+{
+  "original_indices": [
+    4342,
+    7592,
+    7305,
+    3374,
+    7075,
+    2159,
+    4588,
+    146
+  ],
+  "records": [
+    {
+      "sample_id": "OSdataset/256/train/4969",
+      "family_id": "OSF-3fc8b29a7b21b530",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4969.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4969.png",
+      "optical_sha256": "7f3f8066439bf123af6db325c59286accbc3cfb53066713c16608556702bc54f",
+      "sar_sha256": "10efc10a251dab1e7918fb66b65ea4c6db626e2d3e2a743f666e14ad7b2b940d",
+      "joint_pixel_sha256": "60ef6b1f4dbb4b6875939e540c5bb922161f7e8d295fb1731ad2119f8bde775d"
+    },
+    {
+      "sample_id": "OSdataset/256/train/7914",
+      "family_id": "OSF-ce277f568a70bcb7",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7914.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7914.png",
+      "optical_sha256": "701ec79cf2b69404ce952fa68441e2078f254d97582b7e66bee50cb1c91688cd",
+      "sar_sha256": "de5140e8a54b768e699af073b035278dd81c79e135df2c14746085dedd17fe8e",
+      "joint_pixel_sha256": "327ee007ad7509f6417be79fe80d9ac10ef9a181b2c8746203d93cabdd6b9828"
+    },
+    {
+      "sample_id": "OSdataset/256/train/7653",
+      "family_id": "OSF-05936b2f443d0236",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7653.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7653.png",
+      "optical_sha256": "c3e09ba0399457569b8a166b833f3ebac626f79f0afd3bea01a4d5d2100101a9",
+      "sar_sha256": "88e4b259aeba718665950dc3bd921a433c2c0fd3f6f224c7e64ddd79030d476f",
+      "joint_pixel_sha256": "d2d4d639638cce28b86f6ab235c6461b23b5ded568d4317dd63163201d8bd6f9"
+    },
+    {
+      "sample_id": "OSdataset/256/train/4097",
+      "family_id": "OSF-88bbb67501fb8a56",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt4097.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar4097.png",
+      "optical_sha256": "5863c665d18380b8b62cc16bf2797bbe727762b350f7435f02e0a211eab51c1e",
+      "sar_sha256": "73dc50e0ac4bd2fb2583a22f81d43017894043fcfd8244452c693d5ec28e77ec",
+      "joint_pixel_sha256": "17ceabd096e4a6d3f52446f1487cb88442aa6814542105fd30713149b1bb424e"
+    },
+    {
+      "sample_id": "OSdataset/256/train/7435",
+      "family_id": "OSF-f3cae43b77726fb6",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt7435.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar7435.png",
+      "optical_sha256": "ac4a260e306fe867e1a784950e48da609845b4883fa7915987032c1b988b043a",
+      "sar_sha256": "13175500436acbb33d433d967e91c94a0c0a36a7aa33cb417b7e988f75034f1c",
+      "joint_pixel_sha256": "4dcd5495241bf7d632378764f991e4c29ac78a274530d3690ecc6e25e3586077"
+    },
+    {
+      "sample_id": "OSdataset/256/train/3002",
+      "family_id": "OSF-e8138b6f4049a55c",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt3002.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar3002.png",
+      "optical_sha256": "bcc06d8070d2daf0c84fa7b875e88cedc2fd5647252ffbc2cc39de95971274bf",
+      "sar_sha256": "8db54b0e2197e431dad320af7bf18ad07994a4e5db828265594b5b6613b858fe",
+      "joint_pixel_sha256": "cd41e64ef15f6fc74cf67d59c36a6d697806928fa3f2e1ae080ae69c9f2f98ff"
+    },
+    {
+      "sample_id": "OSdataset/256/train/519",
+      "family_id": "OSF-f7271c1b11691da0",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt519.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar519.png",
+      "optical_sha256": "7586a578253ec8973e8fd644130cf26cb9ea25555135eacb89808a09e3f67414",
+      "sar_sha256": "c80bac0db563dd1e5307f4b010226cc437452655ee17505e9b0742fc6d948241",
+      "joint_pixel_sha256": "acb25b476bd11e7391e42613874a60c271954f51210dea58ab71a05869825061"
+    },
+    {
+      "sample_id": "OSdataset/256/train/113",
+      "family_id": "OSF-f5ee7891aace95bd",
+      "split": "train",
+      "native_size": 256,
+      "optical_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/opt113.png",
+      "sar_path": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0/Patch-level Subset/OSdataset/256/train/sar113.png",
+      "optical_sha256": "25d288379b44322560f75178b7f62922d61240ec74eb1af774719c1a9ce8ace9",
+      "sar_sha256": "c8a786d3ea57bf1ccba3af14fb5866bda2fcf3f831a463a3ff89cbb02bbed504",
+      "joint_pixel_sha256": "98ebe4ec07ba241e5ac6006b44b5dada170df5c3caa500e5ea6059b789150faa"
+    }
+  ],
+  "plans": [
+    {
+      "sample_id": "OSdataset/256/train/4969",
+      "family_id": "OSF-3fc8b29a7b21b530",
+      "split": "train",
+      "transform_seed": 18062108657295011598,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": -12.686590247890738,
+        "scale": 0.9214243133157769,
+        "translation_xy": [
+          1.5049415456867798,
+          -9.746412740725468
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          0.8989286333942942,
+          -0.2023612542788703,
+          40.19260070847024
+        ],
+        [
+          0.2023612542788703,
+          0.8989286333942942,
+          -22.660873419053942
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          0.8989286333942942,
+          -0.2023612542788703,
+          40.19260070847024
+        ],
+        [
+          0.2023612542788703,
+          0.8989286333942942,
+          -22.660873419053942
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    },
+    {
+      "sample_id": "OSdataset/256/train/7914",
+      "family_id": "OSF-ce277f568a70bcb7",
+      "split": "train",
+      "transform_seed": 13932329567748471509,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": -2.2169152412695468,
+        "scale": 0.9030749797492226,
+        "translation_xy": [
+          -5.717126367398507,
+          6.610245396737955
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          0.9023990640323205,
+          -0.03493348368901626,
+          11.181012138830202
+        ],
+        [
+          0.03493348368901626,
+          0.9023990640323205,
+          14.600345562267517
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          0.9023990640323205,
+          -0.03493348368901626,
+          11.181012138830202
+        ],
+        [
+          0.03493348368901626,
+          0.9023990640323205,
+          14.600345562267517
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    },
+    {
+      "sample_id": "OSdataset/256/train/7653",
+      "family_id": "OSF-05936b2f443d0236",
+      "split": "train",
+      "transform_seed": 11943889864491389776,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": -12.456603447802914,
+        "scale": 0.9320616930968956,
+        "translation_xy": [
+          -0.2299747079335397,
+          -10.849392451429324
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          0.9101206450431577,
+          -0.2010457938005119,
+          36.86298175862912
+        ],
+        [
+          0.2010457938005119,
+          0.9101206450431577,
+          -25.0231134039972
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          0.9101206450431577,
+          -0.2010457938005119,
+          36.86298175862912
+        ],
+        [
+          0.2010457938005119,
+          0.9101206450431577,
+          -25.0231134039972
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    },
+    {
+      "sample_id": "OSdataset/256/train/4097",
+      "family_id": "OSF-88bbb67501fb8a56",
+      "split": "train",
+      "transform_seed": 6366547397820345827,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": -16.918735138265042,
+        "scale": 0.9131615024095113,
+        "translation_xy": [
+          9.728720027494496,
+          6.3234236333650315
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          0.8736384811468619,
+          -0.265743736976434,
+          59.72214014576493
+        ],
+        [
+          0.265743736976434,
+          0.8736384811468619,
+          -11.4478091773552
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          0.8736384811468619,
+          -0.265743736976434,
+          59.72214014576493
+        ],
+        [
+          0.265743736976434,
+          0.8736384811468619,
+          -11.4478091773552
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    },
+    {
+      "sample_id": "OSdataset/256/train/7435",
+      "family_id": "OSF-f3cae43b77726fb6",
+      "split": "train",
+      "transform_seed": 7469890032813212167,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": 6.011521371502045,
+        "scale": 0.9476249979230047,
+        "translation_xy": [
+          1.4830226093258503,
+          9.511958870384653
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          0.9424138716627746,
+          0.09924329290261426,
+          -3.828265872761226
+        ],
+        [
+          -0.09924329290261426,
+          0.9424138716627746,
+          29.507710078464214
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          0.9424138716627746,
+          0.09924329290261426,
+          -3.828265872761226
+        ],
+        [
+          -0.09924329290261426,
+          0.9424138716627746,
+          29.507710078464214
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    },
+    {
+      "sample_id": "OSdataset/256/train/3002",
+      "family_id": "OSF-e8138b6f4049a55c",
+      "split": "train",
+      "transform_seed": 5581465587568054765,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": -13.899963498030514,
+        "scale": 1.061822539293449,
+        "translation_xy": [
+          -12.814072814588705,
+          9.685260300495496
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          1.0307288019091132,
+          -0.25507889341651213,
+          15.79056385260466
+        ],
+        [
+          0.25507889341651213,
+          1.0307288019091132,
+          -26.755220853521738
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          1.0307288019091132,
+          -0.25507889341651213,
+          15.79056385260466
+        ],
+        [
+          0.25507889341651213,
+          1.0307288019091132,
+          -26.755220853521738
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    },
+    {
+      "sample_id": "OSdataset/256/train/519",
+      "family_id": "OSF-f7271c1b11691da0",
+      "split": "train",
+      "transform_seed": 18222141060986560911,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": 0.9544860295764082,
+        "scale": 1.0972642573383764,
+        "translation_xy": [
+          4.753578121447596,
+          -5.8866351248203586
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          1.0971120046111538,
+          0.018278396276327363,
+          -9.958697991706247
+        ],
+        [
+          -0.018278396276327363,
+          1.0971120046111538,
+          -15.937920187510725
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          1.0971120046111538,
+          0.018278396276327363,
+          -9.958697991706247
+        ],
+        [
+          -0.018278396276327363,
+          1.0971120046111538,
+          -15.937920187510725
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    },
+    {
+      "sample_id": "OSdataset/256/train/113",
+      "family_id": "OSF-f5ee7891aace95bd",
+      "split": "train",
+      "transform_seed": 13943833743808249147,
+      "epoch": 1,
+      "parameters": {
+        "rotation_degrees": 2.5399724250054554,
+        "scale": 1.0596502248767306,
+        "translation_xy": [
+          -11.16907579105877,
+          15.976194137648957
+        ]
+      },
+      "optical_original_to_input": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sar_original_to_input": [
+        [
+          1.0586091687303494,
+          0.04695984413671429,
+          -24.62912493160939
+        ],
+        [
+          -0.04695984413671429,
+          1.0586091687303494,
+          14.490905251960484
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "optical_input_to_sar_input": [
+        [
+          1.0586091687303494,
+          0.04695984413671429,
+          -24.62912493160939
+        ],
+        [
+          -0.04695984413671429,
+          1.0586091687303494,
+          14.490905251960484
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "base_relation": "publisher-claimed co-registration; nominal identity; residual unknown",
+      "composition": "A_s @ B_nominal @ inverse(A_o), B_nominal=I, A_o=I",
+      "interpolation": "OpenCV INTER_LINEAR",
+      "fill_value": 0,
+      "original_size": [
+        256,
+        256
+      ],
+      "resize": false,
+      "normalization": "uint8/127.5-1",
+      "fine_precision_certified": false
+    }
+  ]
+}

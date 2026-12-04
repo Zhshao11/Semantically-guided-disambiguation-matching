@@ -1,0 +1,32 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{"phase": "main", "loops": 10, "actual_updates": 10, "natural_skips": 0, "loss": 9.83788013458252, "query_grad": 0.05966118539354295}
+{"phase": "main", "loops": 20, "actual_updates": 20, "natural_skips": 0, "loss": 6.491029739379883, "query_grad": 0.045013760808039406}
+{"phase": "main", "loops": 30, "actual_updates": 30, "natural_skips": 0, "loss": 2.0695972442626953, "query_grad": 0.011995904620735728}
+{"phase": "main", "loops": 40, "actual_updates": 40, "natural_skips": 0, "loss": 4.537174701690674, "query_grad": 0.007341612496174772}
+{"phase": "main", "loops": 50, "actual_updates": 50, "natural_skips": 0, "loss": 1.2149850130081177, "query_grad": 0.014233793336911833}
+{"phase": "main", "loops": 60, "actual_updates": 60, "natural_skips": 0, "loss": 3.1779825687408447, "query_grad": 0.01746400381893751}
+{"phase": "main", "loops": 70, "actual_updates": 70, "natural_skips": 0, "loss": 0.6592159867286682, "query_grad": 0.003928974860468028}
+{"phase": "main", "loops": 80, "actual_updates": 80, "natural_skips": 0, "loss": 2.7991602420806885, "query_grad": 0.02158288204635792}
+{"phase": "main", "loops": 90, "actual_updates": 90, "natural_skips": 0, "loss": 0.6061851978302002, "query_grad": 0.010753457971571985}
+{"phase": "main", "loops": 100, "actual_updates": 100, "natural_skips": 0, "loss": 2.158148765563965, "query_grad": 0.01941105155273217}
+Traceback (most recent call last):
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/zhushihao/cardinality_4x1_smoke100_20261204_7347927/scripts/smoke_cardinality_4x1_100.py", line 410, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/zhushihao/cardinality_4x1_smoke100_20261204_7347927/scripts/smoke_cardinality_4x1_100.py", line 353, in main
+    assert delta>0,name
+AssertionError: sar_adapter

@@ -1,0 +1,130 @@
+{
+  "source_projection": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.48873769028740804,
+    "max_norm": 16.38827556121143,
+    "actual_parameter_delta_l2": 1.0469076488567977
+  },
+  "target_projection": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.3679729439091514,
+    "max_norm": 13.422910614232846,
+    "actual_parameter_delta_l2": 0.7556840684764624
+  },
+  "semantic_projection": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.3154233737905293,
+    "max_norm": 26.046106089718382,
+    "actual_parameter_delta_l2": 1.0695420838945005
+  },
+  "encoder": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 1.6735444278134182,
+    "max_norm": 80.21188726395724,
+    "actual_parameter_delta_l2": 3.123248234798009
+  },
+  "relations": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.24678194822280278,
+    "max_norm": 14.514998903349928,
+    "actual_parameter_delta_l2": 5.647714918738015
+  },
+  "key": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 9.927527628264974e-05,
+    "max_norm": 0.048684782078931454,
+    "actual_parameter_delta_l2": 1.0120826917485106
+  },
+  "value": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.01693727145412471,
+    "max_norm": 1.0736146471328614,
+    "actual_parameter_delta_l2": 0.9126255993194125
+  },
+  "branch_state": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.01326190709433901,
+    "max_norm": 1.3462638721901543,
+    "actual_parameter_delta_l2": 1.3906697904123464
+  },
+  "score": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.14911447590738194,
+    "max_norm": 5.652549245311378,
+    "actual_parameter_delta_l2": 1.9224554586991618
+  },
+  "reject": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.024269002007645656,
+    "max_norm": 4.689358829354077,
+    "actual_parameter_delta_l2": 1.1084708906048317
+  },
+  "feedback": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.04576789320966583,
+    "max_norm": 5.102523677158934,
+    "actual_parameter_delta_l2": 1.8537748735805035
+  },
+  "feedback_reject": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.012421562139664215,
+    "max_norm": 3.2346342252974867,
+    "actual_parameter_delta_l2": 1.3407853822433147
+  },
+  "auxiliary": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.08524596595629144,
+    "max_norm": 4.068372470779729,
+    "actual_parameter_delta_l2": 0.19203780356254563
+  },
+  "auxiliary_reject": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.03432018033483481,
+    "max_norm": 3.3646621095240836,
+    "actual_parameter_delta_l2": 0.06340998029610415
+  },
+  "queries": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.0022886771956615163,
+    "max_norm": 0.10102742595413913,
+    "actual_parameter_delta_l2": 0.08156027592951923
+  },
+  "sar_adapter": {
+    "gradient_record_batches": 100,
+    "finite_batches": 100,
+    "nonzero_batches": 100,
+    "min_norm": 0.26737549557422835,
+    "max_norm": 9.272730847504354,
+    "actual_parameter_delta_l2": 4.389294025958894
+  }
+}

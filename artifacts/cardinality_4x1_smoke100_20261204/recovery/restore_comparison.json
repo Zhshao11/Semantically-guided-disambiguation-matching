@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "comparisons": {
+    "model": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 7.450580596923828e-09,
+      "bitwise": false,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    },
+    "optimizer": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 3.026798367500305e-09,
+      "bitwise": false,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    },
+    "scheduler": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 0.0,
+      "bitwise": true,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    }
+  },
+  "tolerance": {
+    "atol": 1e-06,
+    "rtol": 0.0001,
+    "loss_atol": 1e-05,
+    "loss_rtol": 0.0001
+  },
+  "bitwise_claim": false,
+  "checkpoint": "run/main_050.pt",
+  "continuous": "run/main_052.pt",
+  "replay": "recovery/replay_052.pt",
+  "same_subsequent_batches": true,
+  "rng_equal": true,
+  "main_actual_updates": 100,
+  "replay_actual_updates": 2,
+  "note": "CUDA reductions not guaranteed bitwise deterministic"
+}

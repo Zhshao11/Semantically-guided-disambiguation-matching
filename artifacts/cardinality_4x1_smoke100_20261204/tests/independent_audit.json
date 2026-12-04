@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "main_updates": 100,
+  "replay_updates": 2,
+  "manual_probe_updates": 0,
+  "unit_test_updates": 0,
+  "source_images_read": 0,
+  "additional_forward_or_fit_or_update": 0,
+  "frozen_exact_states": 264,
+  "gradient_module_groups": 16,
+  "module_parameter_changes": {
+    "source_projection": 1.0469076488567977,
+    "target_projection": 0.7556840684764624,
+    "semantic_projection": 1.0695420838945005,
+    "encoder": 3.123248234798009,
+    "relations": 5.647714918738015,
+    "key": 1.0120826917485106,
+    "value": 0.9126255993194125,
+    "branch_state": 1.3906697904123464,
+    "score": 1.9224554586991618,
+    "reject": 1.1084708906048317,
+    "feedback": 1.8537748735805035,
+    "feedback_reject": 1.3407853822433147,
+    "auxiliary": 0.19203780356254563,
+    "auxiliary_reject": 0.06340998029610415,
+    "queries": 0.08156027592951923,
+    "sar_adapter": 4.389294025958894
+  },
+  "query_delta_l2": [
+    0.08156027592951923
+  ],
+  "resume": {
+    "model": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 7.450580596923828e-09,
+      "bitwise": false,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    },
+    "optimizer": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 3.026798367500305e-09,
+      "bitwise": false,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    },
+    "scheduler": {
+      "passed": true,
+      "atol": 1e-06,
+      "rtol": 0.0001,
+      "max_absolute_difference": 0.0,
+      "bitwise": true,
+      "claim": "tolerance comparison; CUDA backward/resume bitwise agreement is not guaranteed"
+    }
+  },
+  "main_endpoint_exactly_restored_after_probe": true,
+  "monitor": [
+    {
+      "update": 0,
+      "pairs": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "coarse_success": 0,
+      "final_success": 0
+    },
+    {
+      "update": 100,
+      "pairs": 8,
+      "coarse_valid": 8,
+      "final_valid": 8,
+      "coarse_success": 5,
+      "final_success": 5
+    }
+  ]
+}
