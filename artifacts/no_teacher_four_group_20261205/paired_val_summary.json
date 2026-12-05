@@ -1,0 +1,53 @@
+{
+  "scope": "descriptive same validation set used for checkpoint selection; not a held-out/test guarantee or training-seed stability",
+  "methods": {
+    "B0": {
+      "N": 176,
+      "gained_SR5": 0,
+      "lost_SR5": 0,
+      "delta_SR5": 0.0,
+      "delta_SR3": 0.0,
+      "delta_SR5_CI95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_reuses_identical_group_samples": true
+    },
+    "B1": {
+      "N": 176,
+      "gained_SR5": 11,
+      "lost_SR5": 16,
+      "delta_SR5": -0.02840909090909094,
+      "delta_SR3": 0.0,
+      "delta_SR5_CI95": [
+        -0.08522727272727271,
+        0.028409090909090884
+      ],
+      "bootstrap_reuses_identical_group_samples": true
+    },
+    "B2": {
+      "N": 176,
+      "gained_SR5": 16,
+      "lost_SR5": 11,
+      "delta_SR5": 0.028409090909090884,
+      "delta_SR3": 0.0625,
+      "delta_SR5_CI95": [
+        -0.022727272727272763,
+        0.07954545454545459
+      ],
+      "bootstrap_reuses_identical_group_samples": true
+    },
+    "B3": {
+      "N": 176,
+      "gained_SR5": 15,
+      "lost_SR5": 25,
+      "delta_SR5": -0.05681818181818182,
+      "delta_SR3": -0.011363636363636381,
+      "delta_SR5_CI95": [
+        -0.13068181818181818,
+        0.005681818181818177
+      ],
+      "bootstrap_reuses_identical_group_samples": true
+    }
+  }
+}

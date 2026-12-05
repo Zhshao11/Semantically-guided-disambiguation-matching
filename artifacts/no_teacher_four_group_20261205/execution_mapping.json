@@ -1,0 +1,11 @@
+{
+  "executed_code_commit": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+  "requested_method_base": "1f8aa53ad584a435633764ce5708e1570dd865ac",
+  "package_manifest": "execution_manifest.json",
+  "packaging_correction": "four Unicode-named frozen metadata files restored byte-for-byte before model/optimizer/image access; no method changes",
+  "remote_root": "/mnt/sda/zhushihao/b0_b3_no_teacher_module_v3_20261205",
+  "all_four_engineering_gates_passed": true,
+  "module_test": false,
+  "running_code_mutated": false,
+  "post_run_audit_script": "scripts/audit_no_teacher_four_group_results.py, does not alter runtime"
+}

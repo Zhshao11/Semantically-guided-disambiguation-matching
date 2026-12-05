@@ -1,0 +1,2330 @@
+[
+  {
+    "method": "B0",
+    "selection": {
+      "completed_epochs": 2,
+      "observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "9a8ed5ff8b29d6684044a0d4665460d3a56e5f392517bf7858e6738f32699905",
+          "SR5": 0.3068181818181818
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "ecab77ece63885ebfebc433d6f1c83bb518468673c448ef3b14e8a487063b756",
+          "SR5": 0.3465909090909091
+        }
+      ],
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "ecab77ece63885ebfebc433d6f1c83bb518468673c448ef3b14e8a487063b756",
+        "SR5": 0.3465909090909091
+      },
+      "frozen": null,
+      "test_consumed": false,
+      "checkpoint_digest_scope": "model_state_digest",
+      "selected_file": "epoch02.pt",
+      "selected_file_sha256": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda"
+    },
+    "completion": {
+      "status": "complete",
+      "epochs": 2,
+      "presentations": 3000,
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "windows": 750,
+      "coverage_min": 2,
+      "coverage_max": 2,
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "ecab77ece63885ebfebc433d6f1c83bb518468673c448ef3b14e8a487063b756",
+        "SR5": 0.3465909090909091
+      },
+      "endpoint_sha256": "71f261a4b87df97f92119b8d29e20657903149be6399e200607950299f9e51dc",
+      "best_sha256": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda",
+      "changed_state_tensors": {
+        "structure": 33,
+        "router": 11,
+        "locator": 16,
+        "generator": 67
+      },
+      "epoch_losses": {
+        "1": {
+          "samples": 1500,
+          "loss_sum": 36528.66132736206,
+          "terms": {
+            "structure": 5348.439239501953,
+            "router": 5340.549733161926,
+            "locator": 15689.462532997131,
+            "method": 10150.209729671478
+          }
+        },
+        "2": {
+          "samples": 1500,
+          "loss_sum": 30335.701583862305,
+          "terms": {
+            "structure": 4320.3785972595215,
+            "router": 4306.302312612534,
+            "locator": 15663.063064575195,
+            "method": 6045.9575736522675
+          }
+        }
+      },
+      "training_seconds": 202.24296497303294,
+      "peak_allocated_MiB": 537.33251953125,
+      "peak_reserved_MiB": 624.0,
+      "teacher": false,
+      "module_test_run": false,
+      "formal_speed_measurement": false,
+      "AMP_overflows": 0,
+      "resume": "CPU checkpoint roundtrip and complete saved state; no extra optimizer updates, no GPU bitwise-resume claim"
+    },
+    "files": {
+      "initial.pt": {
+        "bytes": 4167409,
+        "sha256": "8c082810cae0b9a51a16dcacba2646cff4e959e579f94f590a5b701dee79eb34"
+      },
+      "epoch01.pt": {
+        "bytes": 12520375,
+        "sha256": "a6f3518997d7ae821b18d35815f5029a7a9b727b4982d933154e3ad125ffc2bc"
+      },
+      "epoch02.pt": {
+        "bytes": 12520567,
+        "sha256": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda"
+      },
+      "best.pt": {
+        "bytes": 12520567,
+        "sha256": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda"
+      },
+      "endpoint.pt": {
+        "bytes": 12497497,
+        "sha256": "71f261a4b87df97f92119b8d29e20657903149be6399e200607950299f9e51dc"
+      },
+      "last.pt": {
+        "bytes": 12497497,
+        "sha256": "71f261a4b87df97f92119b8d29e20657903149be6399e200607950299f9e51dc"
+      }
+    },
+    "initial_audit": {
+      "passed": true,
+      "checks": [
+        {
+          "loss": 60.30949401855469,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 33.824283163356654
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.03031085367629037
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 11.975842577832474
+            },
+            "generator": {
+              "tensors": 67,
+              "L2": 23.995876517335763
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.581523418426514,
+              "router": 5.581422328948975,
+              "locator": 7.85590934753418,
+              "method": 41.2906379699707
+            },
+            "method_components": {
+              "auxiliary": 1.5274477005004883,
+              "initial_selection": 2.107595443725586,
+              "final_selection": 2.1567542552948,
+              "geometry": 35.49884033203125,
+              "distillation": 0.0
+            },
+            "supervised_queries": 261,
+            "region_supervised": 261,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 352,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 254,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "3e4358c0a367f4f5b62f2fe5ab6b12b9ee219fecddbe58e411d5132962b2817c",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 62.67549514770508,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 28.682623165054405
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.02865917541319138
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 16.83611951853777
+            },
+            "generator": {
+              "tensors": 67,
+              "L2": 23.743922155322586
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.172183036804199,
+              "router": 6.172031402587891,
+              "locator": 8.151727676391602,
+              "method": 42.1795539855957
+            },
+            "method_components": {
+              "auxiliary": 1.5592762231826782,
+              "initial_selection": 2.1204090118408203,
+              "final_selection": 2.1677141189575195,
+              "geometry": 36.3321533203125,
+              "distillation": 0.0
+            },
+            "supervised_queries": 241,
+            "region_supervised": 241,
+            "localization": {
+              "A": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716716289520264,
+                "local_error_mean": 12.08747673034668
+              },
+              "R": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716309785842896,
+                "local_error_mean": 12.08747673034668
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 328,
+              "reachable_capture": 4,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 232,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "ab9608e376e0258c21b0ebcbf9fca699f48ec2b12bbb5f22743e3e5f3510f0b5",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 67.26909637451172,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.13847417840888
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.01566200148211516
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 17.4990256329611
+            },
+            "generator": {
+              "tensors": 67,
+              "L2": 23.453508475960597
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.153679847717285,
+              "router": 6.153125762939453,
+              "locator": 10.782191276550293,
+              "method": 44.18009948730469
+            },
+            "method_components": {
+              "auxiliary": 1.5368949174880981,
+              "initial_selection": 2.133505344390869,
+              "final_selection": 2.196154832839966,
+              "geometry": 38.31354522705078,
+              "distillation": 0.0
+            },
+            "supervised_queries": 246,
+            "region_supervised": 246,
+            "localization": {
+              "A": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "R": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 336,
+              "reachable_capture": 6,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 241,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "8c4fe39eb730cfe1bc5ca57350afc30bbb7d4b63bfbc796ee1a77814c61222af",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 66.36869049072266,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.179683611944963
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.024007484320221668
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 10.773834639437862
+            },
+            "generator": {
+              "tensors": 67,
+              "L2": 22.723293716474394
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.830197334289551,
+              "router": 5.829738616943359,
+              "locator": 11.4996919631958,
+              "method": 43.20906066894531
+            },
+            "method_components": {
+              "auxiliary": 1.5239927768707275,
+              "initial_selection": 2.1086573600769043,
+              "final_selection": 2.172861099243164,
+              "geometry": 37.40354919433594,
+              "distillation": 0.0
+            },
+            "supervised_queries": 249,
+            "region_supervised": 249,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 312,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 236,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "793d01746c431c79458fefd23acce81fdc8c96a9894143db88d96bd758521665",
+            "review_valid_queries": 0
+          }
+        }
+      ],
+      "optimizer_constructed": false,
+      "actual_updates": 0,
+      "zero_parameters_buffers_gradients_RNG_restored": true,
+      "used_pair_ids": [
+        "osdataset/256/train/1405",
+        "osdataset/256/train/1449",
+        "osdataset/256/train/1789",
+        "osdataset/256/train/3921",
+        "osdataset/256/train/3933",
+        "osdataset/256/train/5045",
+        "osdataset/256/train/7381",
+        "osdataset/256/train/7937"
+      ]
+    }
+  },
+  {
+    "method": "B1",
+    "selection": {
+      "completed_epochs": 2,
+      "observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "47282811740b8bcccdf8112849c429ba27c87c2776ff559d87ac2f84c23e85ea",
+          "SR5": 0.25
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "7e18a0d022c2be58acd06e342423cb1dfb6dd6aa8f950ed6f26cd0e37d426922",
+          "SR5": 0.3181818181818182
+        }
+      ],
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "7e18a0d022c2be58acd06e342423cb1dfb6dd6aa8f950ed6f26cd0e37d426922",
+        "SR5": 0.3181818181818182
+      },
+      "frozen": null,
+      "test_consumed": false,
+      "checkpoint_digest_scope": "model_state_digest",
+      "selected_file": "epoch02.pt",
+      "selected_file_sha256": "0c93c2f70f772867bda5fc05b7a45fab18745bb9299a718a840a2153d336372f"
+    },
+    "completion": {
+      "status": "complete",
+      "epochs": 2,
+      "presentations": 3000,
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "windows": 750,
+      "coverage_min": 2,
+      "coverage_max": 2,
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "7e18a0d022c2be58acd06e342423cb1dfb6dd6aa8f950ed6f26cd0e37d426922",
+        "SR5": 0.3181818181818182
+      },
+      "endpoint_sha256": "ada851ba24ef2bb6906bdfff4628fce3c26598a3181559f44dca3432e6a4fcf3",
+      "best_sha256": "0c93c2f70f772867bda5fc05b7a45fab18745bb9299a718a840a2153d336372f",
+      "changed_state_tensors": {
+        "structure": 33,
+        "router": 11,
+        "locator": 16,
+        "generator": 71
+      },
+      "epoch_losses": {
+        "1": {
+          "samples": 1500,
+          "loss_sum": 36439.54794692993,
+          "terms": {
+            "structure": 5344.9885149002075,
+            "router": 5337.058648586273,
+            "locator": 15651.414158821106,
+            "method": 10106.086621284485
+          }
+        },
+        "2": {
+          "samples": 1500,
+          "loss_sum": 30257.915857315063,
+          "terms": {
+            "structure": 4273.53097653389,
+            "router": 4259.494708776474,
+            "locator": 15657.777681350708,
+            "method": 6067.112516880035
+          }
+        }
+      },
+      "training_seconds": 237.9017007049988,
+      "peak_allocated_MiB": 581.2470703125,
+      "peak_reserved_MiB": 672.0,
+      "teacher": false,
+      "module_test_run": false,
+      "formal_speed_measurement": false,
+      "AMP_overflows": 0,
+      "resume": "CPU checkpoint roundtrip and complete saved state; no extra optimizer updates, no GPU bitwise-resume claim"
+    },
+    "files": {
+      "initial.pt": {
+        "bytes": 4185385,
+        "sha256": "64db168055031a52958aa3fe4b7be2c3b0a0abe3c54a532e367beb9aaf061d37"
+      },
+      "epoch01.pt": {
+        "bytes": 12575447,
+        "sha256": "b7358449bf870f88533d2f2735c7b347cddafab12c8f770547858797dca9e028"
+      },
+      "epoch02.pt": {
+        "bytes": 12575639,
+        "sha256": "0c93c2f70f772867bda5fc05b7a45fab18745bb9299a718a840a2153d336372f"
+      },
+      "best.pt": {
+        "bytes": 12575639,
+        "sha256": "0c93c2f70f772867bda5fc05b7a45fab18745bb9299a718a840a2153d336372f"
+      },
+      "endpoint.pt": {
+        "bytes": 12551945,
+        "sha256": "ada851ba24ef2bb6906bdfff4628fce3c26598a3181559f44dca3432e6a4fcf3"
+      },
+      "last.pt": {
+        "bytes": 12551945,
+        "sha256": "ada851ba24ef2bb6906bdfff4628fce3c26598a3181559f44dca3432e6a4fcf3"
+      }
+    },
+    "initial_audit": {
+      "passed": true,
+      "checks": [
+        {
+          "loss": 60.30949401855469,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 33.824283163356654
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.03031085367629037
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 11.975842522226339
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 24.413502219094063
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 4.15034818649292,
+              "network.2.bias": 1.7296273708343506
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.581523418426514,
+              "router": 5.581422328948975,
+              "locator": 7.85590934753418,
+              "method": 41.2906379699707
+            },
+            "method_components": {
+              "auxiliary": 1.5274477005004883,
+              "initial_selection": 2.107595443725586,
+              "final_selection": 2.1567542552948,
+              "geometry": 35.49884033203125,
+              "distillation": 0.0
+            },
+            "supervised_queries": 261,
+            "region_supervised": 261,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 352,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 254,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "3e4358c0a367f4f5b62f2fe5ab6b12b9ee219fecddbe58e411d5132962b2817c",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 62.67549514770508,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 28.682623165054405
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.02865917541319138
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 16.836119383501785
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 24.164006222292482
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 4.1598920822143555,
+              "network.2.bias": 1.6794811487197876
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.172183036804199,
+              "router": 6.172031402587891,
+              "locator": 8.151727676391602,
+              "method": 42.1795539855957
+            },
+            "method_components": {
+              "auxiliary": 1.5592762231826782,
+              "initial_selection": 2.1204090118408203,
+              "final_selection": 2.1677141189575195,
+              "geometry": 36.3321533203125,
+              "distillation": 0.0
+            },
+            "supervised_queries": 241,
+            "region_supervised": 241,
+            "localization": {
+              "A": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716716289520264,
+                "local_error_mean": 12.08747673034668
+              },
+              "R": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716309785842896,
+                "local_error_mean": 12.08747673034668
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 328,
+              "reachable_capture": 4,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 232,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "ab9608e376e0258c21b0ebcbf9fca699f48ec2b12bbb5f22743e3e5f3510f0b5",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 67.26909637451172,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.13847417840888
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.01566200148211516
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 17.49902564881707
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 23.87759625875117
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 4.124032020568848,
+              "network.2.bias": 1.750686526298523
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.153679847717285,
+              "router": 6.153125762939453,
+              "locator": 10.782191276550293,
+              "method": 44.18009948730469
+            },
+            "method_components": {
+              "auxiliary": 1.5368949174880981,
+              "initial_selection": 2.133505344390869,
+              "final_selection": 2.196154832839966,
+              "geometry": 38.31354522705078,
+              "distillation": 0.0
+            },
+            "supervised_queries": 246,
+            "region_supervised": 246,
+            "localization": {
+              "A": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "R": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 336,
+              "reachable_capture": 6,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 241,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "8c4fe39eb730cfe1bc5ca57350afc30bbb7d4b63bfbc796ee1a77814c61222af",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 66.36869049072266,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.179683611944963
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.024007484320221668
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 10.773834598228612
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 23.14082049529826
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 4.0402069091796875,
+              "network.2.bias": 1.6811375617980957
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.830197334289551,
+              "router": 5.829738616943359,
+              "locator": 11.4996919631958,
+              "method": 43.20906066894531
+            },
+            "method_components": {
+              "auxiliary": 1.5239927768707275,
+              "initial_selection": 2.1086573600769043,
+              "final_selection": 2.172861099243164,
+              "geometry": 37.40354919433594,
+              "distillation": 0.0
+            },
+            "supervised_queries": 249,
+            "region_supervised": 249,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 312,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 236,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "793d01746c431c79458fefd23acce81fdc8c96a9894143db88d96bd758521665",
+            "review_valid_queries": 0
+          }
+        }
+      ],
+      "optimizer_constructed": false,
+      "actual_updates": 0,
+      "zero_parameters_buffers_gradients_RNG_restored": true,
+      "used_pair_ids": [
+        "osdataset/256/train/1405",
+        "osdataset/256/train/1449",
+        "osdataset/256/train/1789",
+        "osdataset/256/train/3921",
+        "osdataset/256/train/3933",
+        "osdataset/256/train/5045",
+        "osdataset/256/train/7381",
+        "osdataset/256/train/7937"
+      ]
+    }
+  },
+  {
+    "method": "B2",
+    "selection": {
+      "completed_epochs": 2,
+      "observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "ba25af010046fa1ea45bab24f637708baaf3077233021c91168d058fba5fb3a3",
+          "SR5": 0.23295454545454544
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "ee0fa797a359631b62246f9d2da10a7d47b853f4cabdb3b1e4f12f0208215eb6",
+          "SR5": 0.375
+        }
+      ],
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "ee0fa797a359631b62246f9d2da10a7d47b853f4cabdb3b1e4f12f0208215eb6",
+        "SR5": 0.375
+      },
+      "frozen": null,
+      "test_consumed": false,
+      "checkpoint_digest_scope": "model_state_digest",
+      "selected_file": "epoch02.pt",
+      "selected_file_sha256": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5"
+    },
+    "completion": {
+      "status": "complete",
+      "epochs": 2,
+      "presentations": 3000,
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "windows": 750,
+      "coverage_min": 2,
+      "coverage_max": 2,
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "ee0fa797a359631b62246f9d2da10a7d47b853f4cabdb3b1e4f12f0208215eb6",
+        "SR5": 0.375
+      },
+      "endpoint_sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c",
+      "best_sha256": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5",
+      "changed_state_tensors": {
+        "structure": 33,
+        "router": 11,
+        "locator": 16,
+        "generator": 71
+      },
+      "epoch_losses": {
+        "1": {
+          "samples": 1500,
+          "loss_sum": 36523.70294570923,
+          "terms": {
+            "structure": 5345.877990245819,
+            "router": 5337.859473228455,
+            "locator": 15627.989488601685,
+            "method": 10211.976049423218
+          }
+        },
+        "2": {
+          "samples": 1500,
+          "loss_sum": 29969.607383728027,
+          "terms": {
+            "structure": 4221.345602273941,
+            "router": 4206.837862253189,
+            "locator": 15653.546941757202,
+            "method": 5887.876877307892
+          }
+        }
+      },
+      "training_seconds": 1507.9501596170012,
+      "peak_allocated_MiB": 543.37255859375,
+      "peak_reserved_MiB": 626.0,
+      "teacher": false,
+      "module_test_run": false,
+      "formal_speed_measurement": false,
+      "AMP_overflows": 0,
+      "resume": "CPU checkpoint roundtrip and complete saved state; no extra optimizer updates, no GPU bitwise-resume claim"
+    },
+    "files": {
+      "initial.pt": {
+        "bytes": 4185641,
+        "sha256": "428b328cb1fca6a8ed3bcc384f1b5d92d894c7f5160e216a1bb8a5924b3bb5e9"
+      },
+      "epoch01.pt": {
+        "bytes": 12576215,
+        "sha256": "97d7b9e18d5e35c43e67acb30e2ab4bf71ee38c937be403f16956f654ef30e9b"
+      },
+      "epoch02.pt": {
+        "bytes": 12576407,
+        "sha256": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5"
+      },
+      "best.pt": {
+        "bytes": 12576407,
+        "sha256": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5"
+      },
+      "endpoint.pt": {
+        "bytes": 12552713,
+        "sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c"
+      },
+      "last.pt": {
+        "bytes": 12552713,
+        "sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c"
+      }
+    },
+    "initial_audit": {
+      "passed": true,
+      "checks": [
+        {
+          "loss": 60.30949401855469,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 33.824283163356654
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.03031085367629037
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 11.975842452860363
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 24.70844658566913
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 5.631485939025879,
+              "network.2.bias": 1.7296273708343506
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.581523418426514,
+              "router": 5.581422328948975,
+              "locator": 7.85590934753418,
+              "method": 41.2906379699707
+            },
+            "method_components": {
+              "auxiliary": 1.5274477005004883,
+              "initial_selection": 2.107595443725586,
+              "final_selection": 2.1567542552948,
+              "geometry": 35.49884033203125,
+              "distillation": 0.0
+            },
+            "supervised_queries": 261,
+            "region_supervised": 261,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 352,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 254,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "3e4358c0a367f4f5b62f2fe5ab6b12b9ee219fecddbe58e411d5132962b2817c",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 62.67549514770508,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 28.682623165054405
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.02865917541319138
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 16.836119578794204
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 24.483971641416428
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 5.733268737792969,
+              "network.2.bias": 1.6794811487197876
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.172183036804199,
+              "router": 6.172031402587891,
+              "locator": 8.151727676391602,
+              "method": 42.1795539855957
+            },
+            "method_components": {
+              "auxiliary": 1.5592762231826782,
+              "initial_selection": 2.1204090118408203,
+              "final_selection": 2.1677141189575195,
+              "geometry": 36.3321533203125,
+              "distillation": 0.0
+            },
+            "supervised_queries": 241,
+            "region_supervised": 241,
+            "localization": {
+              "A": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716716289520264,
+                "local_error_mean": 12.08747673034668
+              },
+              "R": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716309785842896,
+                "local_error_mean": 12.08747673034668
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 328,
+              "reachable_capture": 4,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 232,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "ab9608e376e0258c21b0ebcbf9fca699f48ec2b12bbb5f22743e3e5f3510f0b5",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 67.26909637451172,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.13847417840888
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.01566200148211516
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 17.49902559554421
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 24.0710456922505
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 5.1267218589782715,
+              "network.2.bias": 1.750686526298523
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.153679847717285,
+              "router": 6.153125762939453,
+              "locator": 10.782191276550293,
+              "method": 44.18009948730469
+            },
+            "method_components": {
+              "auxiliary": 1.5368949174880981,
+              "initial_selection": 2.133505344390869,
+              "final_selection": 2.196154832839966,
+              "geometry": 38.31354522705078,
+              "distillation": 0.0
+            },
+            "supervised_queries": 246,
+            "region_supervised": 246,
+            "localization": {
+              "A": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "R": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 336,
+              "reachable_capture": 6,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 241,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "8c4fe39eb730cfe1bc5ca57350afc30bbb7d4b63bfbc796ee1a77814c61222af",
+            "review_valid_queries": 0
+          }
+        },
+        {
+          "loss": 66.36869049072266,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.179683611944963
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.024007484320221668
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 10.773834614687523
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 23.29912914472618
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 4.865708351135254,
+              "network.2.bias": 1.6811375617980957
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.830197334289551,
+              "router": 5.829738616943359,
+              "locator": 11.4996919631958,
+              "method": 43.20906066894531
+            },
+            "method_components": {
+              "auxiliary": 1.5239927768707275,
+              "initial_selection": 2.1086573600769043,
+              "final_selection": 2.172861099243164,
+              "geometry": 37.40354919433594,
+              "distillation": 0.0
+            },
+            "supervised_queries": 249,
+            "region_supervised": 249,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 312,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 236,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "793d01746c431c79458fefd23acce81fdc8c96a9894143db88d96bd758521665",
+            "review_valid_queries": 0
+          }
+        }
+      ],
+      "optimizer_constructed": false,
+      "actual_updates": 0,
+      "zero_parameters_buffers_gradients_RNG_restored": true,
+      "used_pair_ids": [
+        "osdataset/256/train/1405",
+        "osdataset/256/train/1449",
+        "osdataset/256/train/1789",
+        "osdataset/256/train/3921",
+        "osdataset/256/train/3933",
+        "osdataset/256/train/5045",
+        "osdataset/256/train/7381",
+        "osdataset/256/train/7937"
+      ]
+    }
+  },
+  {
+    "method": "B3",
+    "selection": {
+      "completed_epochs": 2,
+      "observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "1e6a2307b4d066fe5e4a97d7ce3065f8f5d4b61528d281c9be81b78765e225dd",
+          "SR5": 0.17613636363636365
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "414b95c3fad81faaea809e4a867c8844120f170a3ba9a925c708e2662f5676b0",
+          "SR5": 0.2897727272727273
+        }
+      ],
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "414b95c3fad81faaea809e4a867c8844120f170a3ba9a925c708e2662f5676b0",
+        "SR5": 0.2897727272727273
+      },
+      "frozen": null,
+      "test_consumed": false,
+      "checkpoint_digest_scope": "model_state_digest",
+      "selected_file": "epoch02.pt",
+      "selected_file_sha256": "b4838ff6e7aae4e2ddfd8c9f8f0e7a4fa0a4a766a7af73e2d246db3189119475"
+    },
+    "completion": {
+      "status": "complete",
+      "epochs": 2,
+      "presentations": 3000,
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "windows": 750,
+      "coverage_min": 2,
+      "coverage_max": 2,
+      "best": {
+        "epoch": 2,
+        "checkpoint_sha": "414b95c3fad81faaea809e4a867c8844120f170a3ba9a925c708e2662f5676b0",
+        "SR5": 0.2897727272727273
+      },
+      "endpoint_sha256": "bb74445dc2f420f0052afe255cd6972031f199f085c844e564ade0e7e03eb53a",
+      "best_sha256": "b4838ff6e7aae4e2ddfd8c9f8f0e7a4fa0a4a766a7af73e2d246db3189119475",
+      "changed_state_tensors": {
+        "structure": 33,
+        "router": 11,
+        "locator": 16,
+        "generator": 71
+      },
+      "epoch_losses": {
+        "1": {
+          "samples": 1500,
+          "loss_sum": 36461.44260406494,
+          "terms": {
+            "structure": 5347.665535449982,
+            "router": 5339.5554456710815,
+            "locator": 15732.950510978699,
+            "method": 10041.271132707596
+          }
+        },
+        "2": {
+          "samples": 1500,
+          "loss_sum": 30514.51198577881,
+          "terms": {
+            "structure": 4326.352814912796,
+            "router": 4311.67026758194,
+            "locator": 15659.649293899536,
+            "method": 6216.839555740356
+          }
+        }
+      },
+      "training_seconds": 230.431695212028,
+      "peak_allocated_MiB": 546.48095703125,
+      "peak_reserved_MiB": 636.0,
+      "teacher": false,
+      "module_test_run": false,
+      "formal_speed_measurement": false,
+      "AMP_overflows": 0,
+      "resume": "CPU checkpoint roundtrip and complete saved state; no extra optimizer updates, no GPU bitwise-resume claim"
+    },
+    "files": {
+      "initial.pt": {
+        "bytes": 4186921,
+        "sha256": "70db33bf8bbbb7ef64e5062752107e3d5d80fce5eaf515307f769a7d75128402"
+      },
+      "epoch01.pt": {
+        "bytes": 12580055,
+        "sha256": "69a4823b4f6a13c6d6488622f4102b9e0559c375b540d0a7db5327981f7da65c"
+      },
+      "epoch02.pt": {
+        "bytes": 12580247,
+        "sha256": "b4838ff6e7aae4e2ddfd8c9f8f0e7a4fa0a4a766a7af73e2d246db3189119475"
+      },
+      "best.pt": {
+        "bytes": 12580247,
+        "sha256": "b4838ff6e7aae4e2ddfd8c9f8f0e7a4fa0a4a766a7af73e2d246db3189119475"
+      },
+      "endpoint.pt": {
+        "bytes": 12556553,
+        "sha256": "bb74445dc2f420f0052afe255cd6972031f199f085c844e564ade0e7e03eb53a"
+      },
+      "last.pt": {
+        "bytes": 12556553,
+        "sha256": "bb74445dc2f420f0052afe255cd6972031f199f085c844e564ade0e7e03eb53a"
+      }
+    },
+    "initial_audit": {
+      "passed": true,
+      "checks": [
+        {
+          "loss": 60.40293884277344,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 33.824283163356654
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.03031085367629037
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 11.97584259899075
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 24.655916872073497
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 3.3770225048065186,
+              "network.2.bias": 1.7568082809448242
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.581523418426514,
+              "router": 5.581422328948975,
+              "locator": 7.85590934753418,
+              "method": 41.38408279418945
+            },
+            "method_components": {
+              "auxiliary": 1.5252783298492432,
+              "initial_selection": 2.10890793800354,
+              "final_selection": 2.152583122253418,
+              "geometry": 35.597312927246094,
+              "distillation": 0.0
+            },
+            "supervised_queries": 261,
+            "region_supervised": 261,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 0,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 176,
+                "coordinate": 11.512739181518555,
+                "quality": 0.6704794764518738,
+                "local_error_mean": 9.614442825317383
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 352,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 249,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "3e4358c0a367f4f5b62f2fe5ab6b12b9ee219fecddbe58e411d5132962b2817c",
+            "review_valid_queries": 1152
+          }
+        },
+        {
+          "loss": 63.194976806640625,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 28.682623165054405
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.02865917541319138
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 16.83611945586094
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 24.106955772090195
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 3.0304131507873535,
+              "network.2.bias": 1.685859203338623
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.172183036804199,
+              "router": 6.172031402587891,
+              "locator": 8.151727676391602,
+              "method": 42.69903564453125
+            },
+            "method_components": {
+              "auxiliary": 1.5504021644592285,
+              "initial_selection": 2.1216373443603516,
+              "final_selection": 2.165048122406006,
+              "geometry": 36.86194610595703,
+              "distillation": 0.0
+            },
+            "supervised_queries": 241,
+            "region_supervised": 241,
+            "localization": {
+              "A": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716716289520264,
+                "local_error_mean": 12.08747673034668
+              },
+              "R": {
+                "stage4_positive": 2,
+                "stage2_positive": 0,
+                "capture": 2,
+                "quality_positives": 0,
+                "quality_negatives": 164,
+                "coordinate": 13.57414436340332,
+                "quality": 0.6716309785842896,
+                "local_error_mean": 12.08747673034668
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 328,
+              "reachable_capture": 4,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 232,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "ab9608e376e0258c21b0ebcbf9fca699f48ec2b12bbb5f22743e3e5f3510f0b5",
+            "review_valid_queries": 1152
+          }
+        },
+        {
+          "loss": 67.67713928222656,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.13847417840888
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.01566200148211516
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 17.49902567497818
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 23.714127013223216
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 3.3210835456848145,
+              "network.2.bias": 1.7424719333648682
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 6.153679847717285,
+              "router": 6.153125762939453,
+              "locator": 10.782191276550293,
+              "method": 44.588138580322266
+            },
+            "method_components": {
+              "auxiliary": 1.5293385982513428,
+              "initial_selection": 2.1301655769348145,
+              "final_selection": 2.188913583755493,
+              "geometry": 38.73971939086914,
+              "distillation": 0.0
+            },
+            "supervised_queries": 246,
+            "region_supervised": 246,
+            "localization": {
+              "A": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "R": {
+                "stage4_positive": 3,
+                "stage2_positive": 1,
+                "capture": 3,
+                "quality_positives": 0,
+                "quality_negatives": 168,
+                "coordinate": 7.492312908172607,
+                "quality": 0.6691309809684753,
+                "local_error_mean": 7.765122890472412
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 336,
+              "reachable_capture": 6,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 239,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "8c4fe39eb730cfe1bc5ca57350afc30bbb7d4b63bfbc796ee1a77814c61222af",
+            "review_valid_queries": 1152
+          }
+        },
+        {
+          "loss": 66.90003204345703,
+          "gradients": {
+            "structure": {
+              "tensors": 33,
+              "L2": 24.179683611944963
+            },
+            "router": {
+              "tensors": 11,
+              "L2": 0.024007484320221668
+            },
+            "locator": {
+              "tensors": 16,
+              "L2": 10.77383465514309
+            },
+            "generator": {
+              "tensors": 71,
+              "L2": 23.442266126919716
+            },
+            "correction": {
+              "network.0.weight": 0.0,
+              "network.0.bias": 0.0,
+              "network.2.weight": 2.9214625358581543,
+              "network.2.bias": 1.7009057998657227
+            }
+          },
+          "supervision": {
+            "terms": {
+              "structure": 5.830197334289551,
+              "router": 5.829738616943359,
+              "locator": 11.4996919631958,
+              "method": 43.74040222167969
+            },
+            "method_components": {
+              "auxiliary": 1.5255793333053589,
+              "initial_selection": 2.1119518280029297,
+              "final_selection": 2.1743197441101074,
+              "geometry": 37.928550720214844,
+              "distillation": 0.0
+            },
+            "supervised_queries": 249,
+            "region_supervised": 249,
+            "localization": {
+              "A": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "R": {
+                "stage4_positive": 4,
+                "stage2_positive": 1,
+                "capture": 4,
+                "quality_positives": 0,
+                "quality_negatives": 156,
+                "coordinate": 9.192293167114258,
+                "quality": 0.6686990261077881,
+                "local_error_mean": 7.801534175872803
+              },
+              "query_source_ids": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60,
+                65,
+                70,
+                75,
+                80,
+                85,
+                90,
+                95,
+                100,
+                105,
+                110,
+                115
+              ],
+              "query_budget_per_pair": 24,
+              "candidate_slots_per_query": 8,
+              "pre_review_candidate_valid": 384,
+              "quality_supervised": 312,
+              "reachable_capture": 8,
+              "policy": "pre-review A4/R4; equal weighting; independent of method selection/review eligibility"
+            },
+            "has_supervision": true,
+            "teacher": false,
+            "method_supervised_queries": 238,
+            "hard_valid": 2,
+            "soft_valid": 2
+          },
+          "candidates": {
+            "raw_candidate_valid": 1152,
+            "candidate_slots": 1152,
+            "active_candidate_valid": 1152,
+            "hard_affines_valid": 2,
+            "source_queries": 288,
+            "selected_sources": 288,
+            "reject_sources": 0,
+            "raw_candidate_hash": "793d01746c431c79458fefd23acce81fdc8c96a9894143db88d96bd758521665",
+            "review_valid_queries": 1152
+          }
+        }
+      ],
+      "optimizer_constructed": false,
+      "actual_updates": 0,
+      "zero_parameters_buffers_gradients_RNG_restored": true,
+      "used_pair_ids": [
+        "osdataset/256/train/1405",
+        "osdataset/256/train/1449",
+        "osdataset/256/train/1789",
+        "osdataset/256/train/3921",
+        "osdataset/256/train/3933",
+        "osdataset/256/train/5045",
+        "osdataset/256/train/7381",
+        "osdataset/256/train/7937"
+      ]
+    }
+  }
+]

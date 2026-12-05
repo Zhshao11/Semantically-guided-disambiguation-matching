@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/sda/zhushihao/b0_b3_no_teacher_module_v3_20261205/scripts/run_no_teacher_four_group.py", line 333, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/zhushihao/b0_b3_no_teacher_module_v3_20261205/scripts/run_no_teacher_four_group.py", line 293, in main
+    bundle=ProtocolBundle('artifacts/candidate_module_v3_20261204/frozen');root=Path(a.root)
+  File "/mnt/sda/zhushihao/b0_b3_no_teacher_module_v3_20261205/sdgm/module_protocol.py", line 93, in __init__
+    verify_files(self.root, index)
+  File "/mnt/sda/zhushihao/b0_b3_no_teacher_module_v3_20261205/sdgm/module_protocol.py", line 49, in verify_files
+    raise ValueError('Missing or changed frozen reference: '+relative)
+ValueError: Missing or changed frozen reference: OSdataset_256模块评价协议_v3.md

@@ -1,0 +1,35 @@
+{
+  "full_logs_and_diagnostics": {
+    "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/raw_logs_and_diagnostics.tar.gz",
+    "bytes": 160603818,
+    "sha256": "6f63d49956cdcd314fb9a98bc110f778eea60a50b7ecc02d0df34c67716f8d78"
+  },
+  "checkpoints_and_arrays_root": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs",
+  "checkpoint_archives": [
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/B0_completed_snapshot.tar.gz",
+      "bytes": 80199077,
+      "sha256": "955c71092e808156ad3c455d0fd2d27bed6c2a29b0437b06216dc36446af863c"
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/B1_completed_snapshot.tar.gz",
+      "bytes": 105635858,
+      "sha256": "a2d2f9dcc2f8011cddc9886a64df2c23523798bb8f21c38348da614a18769dc5"
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/B2_completed_snapshot.tar.gz",
+      "bytes": 108650745,
+      "sha256": "6ca3f43870c8310d2c92e9cc7ea0ab2eedb7ee3987be91eed2af6e14155dec20"
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/B3_completed_snapshot.tar.gz",
+      "bytes": 111367543,
+      "sha256": "51cb2cd299372b94771f667ecd65ab8297ab14563f7a641eed6c6b28619ddb33"
+    }
+  ],
+  "raw_training_and_validation_log_archive": {
+    "path": "raw_training_validation_logs.tar.gz",
+    "sha256": "9d79c85ddba1b21b07ce224c7a6401ac0acc8e2f9f14ef0d0ed391098b9ec5b6"
+  },
+  "note": "Complete checkpoints/diagnostic traces delivered as local outputs; repository contains source, audit summaries, indexed file hashes and compact raw logs. No old or external weights included."
+}
