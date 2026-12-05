@@ -1,0 +1,13 @@
+{
+  "requested_method_base": "1f8aa53ad584a435633764ce5708e1570dd865ac",
+  "actual_start_commit": "9cb9717948bbbfedf804be7d22f9619cff9025d7",
+  "starting_worktree_clean": true,
+  "branch": "codex/no-teacher-four-group-scratch",
+  "authorization": "latest explicit user-approved no-teacher scratch coupling; run after targeted and engineering gates",
+  "old_weights": false,
+  "external_pretraining": false,
+  "teacher": false,
+  "module_test": false,
+  "synthetic_test_count": 58,
+  "permissions_scope": "frozen module_train/module_val/engineering only; no extensions"
+}

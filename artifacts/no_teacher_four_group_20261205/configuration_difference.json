@@ -1,0 +1,34 @@
+[
+  {
+    "method": "B0",
+    "mechanism": "baseline_continue",
+    "configuration_sha256": "aed958a2a1e62ee6f1eba8ab5e8c89e8cab5961e28664a79811805d03e3bbe8b",
+    "exclusive_head_input": 0,
+    "extra_candidate_queries": "none before model selection",
+    "direct_locator_supervision": "same A4/R4,24source, equal existing losses"
+  },
+  {
+    "method": "B1",
+    "mechanism": "candidate_joint_support",
+    "configuration_sha256": "074d9efa454590fee3b654d38f0c90d7654d4d2df02c51f85c63d2dfd08ad5cf",
+    "exclusive_head_input": 129,
+    "extra_candidate_queries": "none before model selection",
+    "direct_locator_supervision": "same A4/R4,24source, equal existing losses"
+  },
+  {
+    "method": "B2",
+    "mechanism": "affine_higher_order_support",
+    "configuration_sha256": "124361235e10807bc37b38242ac5f61c9150ad99429ca7a3420d430e36273aa9",
+    "exclusive_head_input": 131,
+    "extra_candidate_queries": "none before model selection",
+    "direct_locator_supervision": "same A4/R4,24source, equal existing losses"
+  },
+  {
+    "method": "B3",
+    "mechanism": "refine_before_select",
+    "configuration_sha256": "a99915fe6cb51070dad3c19d63ac1788edc7f58c60308e902bb07964dffe95ea",
+    "exclusive_head_input": 141,
+    "extra_candidate_queries": "all raw validK4 review",
+    "direct_locator_supervision": "same A4/R4,24source, equal existing losses"
+  }
+]

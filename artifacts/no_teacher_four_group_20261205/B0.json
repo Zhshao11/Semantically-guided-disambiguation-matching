@@ -1,0 +1,285 @@
+{
+  "seed": 20261204,
+  "generator": {
+    "stage": "prepared_cardinality_K4_H1",
+    "training_authorized": true,
+    "module": {
+      "source_dim": 128,
+      "candidate_dim": 128,
+      "projection_dim": 32,
+      "hidden_dim": 128,
+      "neighbors": 8,
+      "layers": 2,
+      "source_chunk": 32,
+      "max_sources": 256,
+      "max_batch": 16,
+      "logit_scale": 10.0,
+      "preference_strength": 1.0,
+      "learnable_preferences": false,
+      "preferences": [
+        [
+          0.6,
+          0.1,
+          0.3
+        ]
+      ],
+      "residual_scale_px": 8.0,
+      "feedback_detach_affine": true,
+      "control_grid": [
+        17,
+        17
+      ],
+      "candidate_count": 4,
+      "hypothesis_count": 1
+    },
+    "semantics": {
+      "enabled": false,
+      "dimension": 384,
+      "sar_structure_dim": 128,
+      "optical_input_range": "zero_to_255",
+      "adapter_hidden": 128,
+      "context_radii_px": [
+        8.0,
+        16.0
+      ]
+    },
+    "fit": {
+      "min_unique_sources": 4,
+      "min_source_weight": 0.01,
+      "min_total_weight": 1.0,
+      "min_effective_sources": 4.0,
+      "rank_relative_tolerance": 1e-08,
+      "max_design_condition": 10000.0,
+      "min_source_coverage": 0.01,
+      "min_target_coverage": 0.01,
+      "min_linear_singular": 1e-06,
+      "max_linear_condition": 1000000.0
+    },
+    "loss": {
+      "selection_epsilon": 0.1,
+      "selection_epsilon_status": "fixed engineering starting point; weak all-branch selection supervision, not a diversity guarantee",
+      "positive_radius_px": 8.0,
+      "negative_radius_px": 12.0,
+      "negative_radius_status": "proposed engineering ambiguity band; not validated",
+      "distillation_weight": 1.0,
+      "auxiliary_weight": 1.0,
+      "initial_selection_weight": 1.0,
+      "final_selection_weight": 1.0,
+      "geometry_weight": 1.0,
+      "geometry_scale_px": 3.0,
+      "all_invalid_recovery": "single hypothesis receives existing averaged supervision; geometry skipped if invalid"
+    },
+    "evaluation": {
+      "success_rmse_px": 3.0,
+      "matching_radius_px": 8.0,
+      "matching_min_sources": 4,
+      "matching_success_definition": "separate coarse diagnostic: valid hard affine AND >=4 accepted GT-correct source edges at <=8px; not final refined matching performance",
+      "repeat_rmse_px": 2.0,
+      "stage": "hypothesis_output_before_any_refinement",
+      "controls": "caller-supplied existing source/GT-target effective-domain probes and mask",
+      "denominator": "same image pairs for every branch; invalid equals failure"
+    }
+  },
+  "router": {
+    "channels": 128,
+    "region_dim": 64,
+    "compatibility_dim": 64,
+    "anchor_hw": [
+      8,
+      8
+    ],
+    "neighbor_radius": 1,
+    "distance_weight": 1.0,
+    "mass_epsilon": 1e-06,
+    "image_hw": [
+      256,
+      256
+    ],
+    "reference_structural_std": 1.0,
+    "max_residual_std_ratio": 0.1,
+    "initial_strength_fraction": 0.1,
+    "route_temperature": 0.1,
+    "nms_radius_px": 24.0
+  },
+  "foundation": {
+    "geometry": {
+      "model": "affine development only",
+      "proposal_trials": 4096,
+      "coarse_threshold_px": 12.0,
+      "hypotheses": 8,
+      "diversity_px": 4.0,
+      "minimum_source_triangle_area": 32.0,
+      "minimum_linear_singular": 0.1,
+      "maximum_linear_singular": 10.0,
+      "fine_geometry_sigma_px": 4.0,
+      "selection_gate_px": 8.0,
+      "hypothesis_relative_margin": 0.01,
+      "final_trials": 2048,
+      "final_threshold_px": 3.0,
+      "minimum_inliers": 6,
+      "minimum_source_bbox_area_fraction": 0.05,
+      "irls_iterations": 3,
+      "seed": 2026112901
+    },
+    "refiner": {
+      "feature_scales": [
+        4,
+        2
+      ],
+      "channels": [
+        64,
+        32
+      ],
+      "projection_dim": 32,
+      "stage1_radius_px": 16,
+      "stage1_spacing_px": 4,
+      "stage2_radius_px": 4,
+      "stage2_spacing_px": 1,
+      "temperature": 0.1,
+      "continuous_residual_bound_px": 0.5,
+      "confidence_threshold": 0.5,
+      "chunk_queries": 48,
+      "interpretation": "local evidence from actual stride4/stride2 feature maps, learned soft coordinates plus bounded fine residual; no claim of native base-label precision"
+    }
+  },
+  "locator_training": {
+    "capture_radius_px": 12.0,
+    "heatmap_sigma_px": [
+      2.0,
+      0.75
+    ],
+    "coordinate_weight": 0.25,
+    "confidence_weight": 0.5,
+    "correct_local_px": 3.0
+  },
+  "data": {
+    "seed": 20261204,
+    "augmentation": {
+      "rotation_deg": [
+        -10,
+        10
+      ],
+      "uniform_scale": [
+        0.9,
+        1.1
+      ],
+      "translation_px_each_axis": [
+        -16,
+        16
+      ],
+      "shear_deg_each_axis": [
+        -5,
+        5
+      ],
+      "valid_mask_min_weight": 0.999
+    }
+  },
+  "training_contract": {
+    "active_modules": [
+      "structure",
+      "router",
+      "locator",
+      "generator"
+    ],
+    "teacher_frozen": false,
+    "initialization": "all active project components fresh random; no external or old weights",
+    "optimizer": "AdamW",
+    "lr_structure": 0.0003,
+    "lr_others": 0.001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "clip": 1.0,
+    "microbatch": 2,
+    "gradient_accumulation": 2,
+    "effective_batch": 4,
+    "scheduler": "constant",
+    "amp": false,
+    "tf32": false,
+    "losses": "sum(original structure neighborhood mass + router mass + equally weighted A/R shared local loss + original cardinality loss)",
+    "labels": {
+      "retrieval_positive_px": 8.0,
+      "cardinality_positive_px": 8.0,
+      "cardinality_negative_px": 12.0
+    },
+    "locator_queries_per_pair": 24,
+    "loss_interfaces_detached": true,
+    "observational_budget_not_convergence": true,
+    "input": "gray uint8/255, no semantic input",
+    "AR_policy": "SHA256(K4H1-AR-v1/pair_id) < 2^63 selectsA elseR, independent of GT/augmentation/epoch",
+    "region_strength": "max0.1 initial0.01; fixed engineering1.0 reference_std, no old train calibration",
+    "inactive_not_instantiated": [
+      "context_B",
+      "old128_256_locator"
+    ],
+    "val": "each epoch SR5 strict; tie earlier",
+    "test": "forbidden this run",
+    "teacher_present": false
+  },
+  "schema": "no_teacher_four_group_scratch.v1",
+  "method_id": "B0",
+  "teacher_enabled": false,
+  "epochs": 2,
+  "train_pairs": 1500,
+  "val_pairs": 176,
+  "total_presentations": 3000,
+  "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+  "dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+  "mechanism": {
+    "method": "baseline_continue",
+    "bypass": false,
+    "initialization_seed": 2026120401,
+    "hidden_dim": 32,
+    "residual_bound": 1.0,
+    "neighbors": 8,
+    "support_mode": "cross_source",
+    "readout_mode": "relational",
+    "query_allocation": "four_candidates",
+    "affine": {
+      "max_triangles": 4,
+      "anchor_pool": 10,
+      "min_area_px2": 64.0,
+      "max_condition": 100.0,
+      "max_abs_barycentric": 4.0,
+      "sigma_px": 8.0,
+      "factor_mode": "valid_geometry"
+    },
+    "initialization_status": "engineering initial values; final residual layer zero; no extra zero gate",
+    "numeric_basis": "sigma8 inherited coarse tolerance, min area64 one stride8 cell, coefficient and condition conservative engineering bounds, no development tuning"
+  },
+  "paired_seed": 20261204,
+  "permissions": {
+    "training": true,
+    "engineering_zero": true,
+    "module_val": true,
+    "optimizer": true,
+    "module_test": false,
+    "official_val": false,
+    "official_test": false,
+    "timing": false,
+    "external_weights": false
+  },
+  "loss_weights": {
+    "structure": 1.0,
+    "router": 1.0,
+    "locator": 1.0,
+    "method": 1.0
+  },
+  "source_values": "configs/k4h1_scratch_module_20261204.json training_contract / locator_training; existing four-objective equal sum",
+  "locator_review_mode": "scratch_current_locator",
+  "locator_supervision": "all groups same pre-review A4/R4 and24 source query rule, original shared_refinement_loss(A)/2+(R)/2",
+  "counters": "3000 presentations fixed; actual updates, natural skips and windows separate; no top-up",
+  "validation": "exactly epoch1/2 full176; common affine SR5 strict max; ties earlier; test forbidden",
+  "checkpoints": "new initial, every200 actual updates, everyepoch, best, endpoint; emergency on failure; full RNG/stream/ledger/grad state",
+  "diagnostics": "all epoch-val pairs original candidate-ID traces saved compressed; training per-microbatch numeric coverage and query counts; no fixed-pool efficacy claim",
+  "resource": "training wall time, memory and query counts only; inference FLOPs/Speed not_measured",
+  "recovery": "same-run state only; no extra updates/probes; CPU serialization roundtrip verified, no GPU bitwise-resume claim",
+  "parameter_groups": "structure lr3e-4; router+locator+generator incl correction lr1e-3; all weights bias norm decay1e-4",
+  "freeze_scope": "no learned project parameter frozen between calls; deterministic buffers only; B3 temporary stopgrad view",
+  "no_teacher": true,
+  "effective_distillation": "disabled by existing semantics.enabled=False; no target/cache/adapter instantiated; old mathematical zero term preserved",
+  "configuration_locked": true
+}

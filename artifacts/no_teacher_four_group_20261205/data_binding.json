@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "module_train": {
+      "pairs": 1500,
+      "parent_groups": 372
+    },
+    "module_val": {
+      "pairs": 176,
+      "parent_groups": 44
+    },
+    "module_test": {
+      "pairs": 316,
+      "parent_groups": 78
+    }
+  },
+  "hashes": {
+    "OSdataset_256模块评价协议_v3.md": "203012bc4402e20c597943e04412a8b27cd61cdb0043fd8676d700b591c545df",
+    "OSdataset_256模块验证配置_v3.json": "dca2457eb0fc0324eb6fc729dd6eb3286a59cf51523cc6c874c9dcd05131a259",
+    "README.md": "3eb2c5dd40bce669e4ba3f8838610066ccd47d13c18027f01e266b5b938a3fab",
+    "config_build.log": "9fb78e3db2efa7fdbbda067e8b03da8977dee17e698d0a6620d3a909a2827f18",
+    "generation_audit.json": "f0c0829bef979b9f39a682bdb7fe742082141670f2549bb8e23da99312e017d5",
+    "generation_audit.log": "f0c0829bef979b9f39a682bdb7fe742082141670f2549bb8e23da99312e017d5",
+    "references/OSdataset_256实验配置_v1.json": "226cd6b47315549caaf78e6326b74eec3f28d566ead5ee86506cb61930eacfa7",
+    "references/data_config.json": "a52d8c6fa66b19c26c916f7669fb60e7f76614859e5c0bf38acda735c5c569ad",
+    "references/freeze.json": "d47152957e35fe91f8f315a94e3c4acfcde38399908a4fdb46b7cd7a9c2f6631",
+    "references/groups.json": "dda1fa5451f8d86b815769da8c9b7bc86c34b6aa692718a18370766da37cae80",
+    "references/plan.json": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+    "references/光学SAR配准评价协议_v1.1.md": "5ec68f145dae7dd164a81e3502cc6bce896a5410d9a99049d94260f63acd719e",
+    "subsets/evaluation_instances.json": "e3c5236773bd00295e3bddbe70d5ec71dbd853859f688bfeea5a6296557a791b",
+    "subsets/freeze.json": "ffdf961886b06ba422396b83d08ed4379a489e8b4439173a12124758f8214a7f",
+    "subsets/groups.json": "eede721cb2846ee9ac06f51573ecd5ba4e3314f6d2e33a5797b103cefd566407",
+    "subsets/membership.json": "14c5ce1fd51af383f3fdd6f98959306d8e28556b580408108e3dce19d186a73a",
+    "subsets/module_test.jsonl": "002f4275766bd805da7a29c4474cae628b939ccbb92888e3ed565e6261c9eb2f",
+    "subsets/module_train.jsonl": "4b4974f673bd2e3edbb96fca9ac353535fe73bdf5d948855293ee5b9a943b3da",
+    "subsets/module_val.jsonl": "c2fa184d36a369611766af72ea162bff762a4c4152bbb7fb1878e9c279f68bf4",
+    "subsets/smoke_train8.json": "d39e02e14ac8edb998a40ab6959fdf4ecdd892c06988dab3a595b3165bddd278",
+    "subsets/subset_plan.json": "bf4e348286402c65069c89b878c81aec7e9d6342304b2013589cbf12c2ac8b16",
+    "subsets/unused_original_train.json": "6869bcf0b79b79022f6949b00e048e22f09b1a56a5cf82a1ba3e85f4e0685556",
+    "tools/audit_generated_protocol.py": "dacb9c2fd79da11599679651d43b96fa9a3762501204db0368905f9d8ea40a1b",
+    "tools/build_module_subsets.py": "a24614f05d466aae6da98f843c1b12320f4e79d52556f51c09f2258a0a3c26e5",
+    "tools/write_module_config.py": "f942b40025a8b03ceab391a69bf5d6501dad2ce0ed3cd605fddbce707a6b1d36"
+  },
+  "engineering_zero": [
+    "osdataset/256/train/1405",
+    "osdataset/256/train/1449",
+    "osdataset/256/train/1789",
+    "osdataset/256/train/3921",
+    "osdataset/256/train/3933",
+    "osdataset/256/train/5045",
+    "osdataset/256/train/7381",
+    "osdataset/256/train/7937"
+  ],
+  "no_reselection": true
+}

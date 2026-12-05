@@ -197,16 +197,46 @@ def review_candidates(refiner, maps, inputs, source_support, target_support, chu
                                 'stage4_displacement_div8','stage2_displacement_div8','residual_div2','quality','refine_valid'])
 
 
+def review_candidates_scratch(refiner, maps, inputs, source_support, target_support, chunk):
+    """Explicit scratch-only read of current locator; restore modes/flags/RNG.
+
+    Direct shared_refinement_loss trains this SAME locator outside this call.
+    The mature frozen entry and its assertions remain unchanged.
+    """
+    modes = [(m, m.training) for m in refiner.modules()]
+    flags = [(p, p.requires_grad) for p in refiner.parameters()]
+    buffers = {n: b.detach().clone() for n, b in refiner.named_buffers()}
+    devices = sorted({p.device.index for p in refiner.parameters() if p.is_cuda})
+    with torch.random.fork_rng(devices=devices):
+        try:
+            refiner.eval().requires_grad_(False)
+            detached = {k: v.detach() if isinstance(v, torch.Tensor) else v for k, v in inputs.items()}
+            result = review_candidates(refiner, {k: v.detach() for k, v in maps.items()}, detached,
+                                       source_support.detach(), target_support.detach(), chunk)
+            if any(not torch.equal(b, buffers[n]) for n, b in refiner.named_buffers()):
+                raise RuntimeError('Scratch review changed locator buffers')
+            return result
+        finally:
+            for p, flag in flags:
+                p.requires_grad_(flag)
+            for module, mode in modes:
+                module.training = mode
+
+
 def mechanism_forward(generator, inputs, *, semantic_fields=None, refiner=None, maps=None,
-                      pyramid=None, source_support=None, target_support=None, chunk=32):
+                      pyramid=None, source_support=None, target_support=None, chunk=32,
+                      review_mode='frozen'):
     """GT-free common entry; returns output, active inputs, immutable raw bank, evidence."""
+    if review_mode not in ['frozen', 'scratch_current_locator']:
+        raise ValueError('Explicit locator review mode required')
     cfg = generator.mechanism_config
     active = dict(inputs)
     local = None
     if cfg['method'] == 'refine_before_select' and not cfg['bypass']:
         # Same input validation as B0; no bogus center allowed to enter sampler.
         clean = prepare_inputs(**inputs, module_config=generator.config['module'])
-        local = review_candidates(refiner,maps,clean,source_support,target_support,chunk)
+        review = review_candidates if review_mode == 'frozen' else review_candidates_scratch
+        local = review(refiner,maps,clean,source_support,target_support,chunk)
         active['candidate_xy'] = local['candidate_xy_active']
         active['candidate_valid'] = local['candidate_valid_active']
         # Original frozen retrieval logits remain raw provenance. Resample the
