@@ -1,0 +1,12 @@
+{
+  "start_commit": "63d45b002b37d61ca935f4315829eded2625f93a",
+  "analysis_execution_commit": "230215048e02f7aa52a59d85bf6f9199856eac11",
+  "training_execution_commit": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+  "analysis_script_sha256": "d15b6f83f218d8c5a3ff044b635192b5bdac85da770c9b714a22da06d78d0a21",
+  "model_code_changed": false,
+  "old_inputs_changed": false,
+  "real_run_permissions": false,
+  "command": "PYTHONPATH=. .venv/bin/python scripts/analyze_module_val_mechanism_offline.py --runs ../outputs/no_teacher_four_group_20261205/audit_work/runs --frozen artifacts/candidate_module_v3_20261204/frozen --output ../outputs/module_val_mechanism_offline_20261205",
+  "test_command": "PYTHONPATH=. .venv/bin/python -m pytest tests/test_module_val_mechanism_offline.py -q",
+  "tests_passed": 9
+}

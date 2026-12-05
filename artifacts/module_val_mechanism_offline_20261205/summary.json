@@ -1,0 +1,285 @@
+{
+  "scope": "selected epoch02 existing module_val only; no new real inference/evaluation",
+  "methods": {
+    "B0": {
+      "N": 176,
+      "SR5_successes": 61,
+      "valid": 164
+    },
+    "B1": {
+      "N": 176,
+      "SR5_successes": 56,
+      "valid": 167
+    },
+    "B2": {
+      "N": 176,
+      "SR5_successes": 66,
+      "valid": 170
+    },
+    "B3": {
+      "N": 176,
+      "SR5_successes": 51,
+      "valid": 135
+    }
+  },
+  "B2": {
+    "gained": 16,
+    "lost": 11,
+    "causal_status": "unknown for all27",
+    "event_summary": {
+      "gained": {
+        "pairs": 16,
+        "promotion_events": 78,
+        "correct_promotion_events": 4,
+        "correct_promotion_terminal_inliers": 0
+      },
+      "lost": {
+        "pairs": 11,
+        "promotion_events": 76,
+        "correct_promotion_events": 4,
+        "correct_promotion_terminal_inliers": 0
+      }
+    }
+  },
+  "B1": {
+    "source_queries": 25344,
+    "all_nonwinner_candidates": 86465,
+    "correct_nonwinner_candidates": 248,
+    "correct_nonwinner_sources": 248,
+    "promotions": 0,
+    "categories": {
+      "no_positive_relative_score_gain": 239,
+      "positive_gain_insufficient_for_top_option": 9
+    },
+    "correct_nonwinner_gap_before": {
+      "N": 248,
+      "min": 0.005197018384933472,
+      "median": 1.0263566449284554,
+      "mean": 1.4713794112190484,
+      "P90": 3.3742261946201326,
+      "max": 7.729646444320679
+    },
+    "correct_nonwinner_relative_score_gain": {
+      "N": 248,
+      "min": -0.3328724801540375,
+      "median": -0.020814118906855583,
+      "mean": -0.03785320867797465,
+      "P90": -0.0063290301244705895,
+      "max": 0.004762115917401388
+    },
+    "correct_nonwinner_relative_support": {
+      "N": 33,
+      "min": -0.2726326584815979,
+      "median": -0.06347644329071045,
+      "mean": -0.08882646669041026,
+      "P90": 0.024774682521820076,
+      "max": 0.06390923261642456
+    },
+    "correct_nonwinner_support_strictly_greater": 5,
+    "correct_nonwinner_support_not_greater": 28,
+    "correct_nonwinner_support_null_comparator": 215,
+    "correct_nonwinner_candidate_support_comparison": {
+      "positive": 149,
+      "nonpositive": 99
+    },
+    "correct_nonwinner_relative_gain_vs_best_other_candidate": {
+      "N": 248,
+      "min": -0.32157187443226576,
+      "median": 0.07477815356105566,
+      "mean": 0.15387154144803888,
+      "P90": 0.4332151669077575,
+      "max": 0.470739362295717
+    },
+    "correct_nonwinner_delta_vs_null": {
+      "N": 248,
+      "min": -0.3328724801540375,
+      "median": -0.02038937248289585,
+      "mean": -0.03751293524680565,
+      "P90": -0.0063290301244705895,
+      "max": 0.011104488745331764
+    },
+    "correct_nonwinner_rank_improved": 0,
+    "competitor_breakdown": {
+      "null": {
+        "N": 215,
+        "positive_relative_gain": 4
+      },
+      "candidate": {
+        "N": 33,
+        "positive_relative_gain": 5
+      }
+    },
+    "all_source_gap": {
+      "N": 25344,
+      "min": 3.809481859207153e-05,
+      "median": 1.1679318845272064,
+      "mean": 1.6537817115322284,
+      "P90": 3.660533538460732,
+      "max": 8.458181589841843
+    },
+    "all_source_correction_spread": {
+      "N": 25344,
+      "min": 0.0012325048446655273,
+      "median": 0.45644579199142754,
+      "mean": 0.425447366926642,
+      "P90": 0.4906527874059975,
+      "max": 0.5167260952293873
+    },
+    "support_vs_scoring_causality": "unknown: learned correction reads node features plus support, no counterfactual head call"
+  },
+  "B3": {
+    "failed_pairs": 41,
+    "failure_counts": {
+      "fewer_than_six_inliers": 38,
+      "insufficient_filtered_correspondences": 3
+    },
+    "failed_pair_stage_totals": {
+      "raw_pool_sources": 5904,
+      "raw_pool_correct_sources": 130,
+      "active_pool_sources": 5904,
+      "active_pool_correct_sources": 186,
+      "selected_sources": 1275,
+      "selected_correct_sources": 92,
+      "native_eligible_sources": 311,
+      "native_eligible_correct_sources": 33,
+      "common_filtered_sources": 311,
+      "common_filtered_correct_sources": 33,
+      "terminal_inliers_sources": 165,
+      "terminal_inliers_correct_sources": 22,
+      "raw_candidates": 23616,
+      "active_candidates": 23616,
+      "review_invalidated_candidates": 0,
+      "selected_quality_fail": 801,
+      "selected_native_rejected_quality_pass": 163,
+      "source_first_loss__model_reject_or_invalid": 4629,
+      "source_first_loss__native_rejection_quality_pass; final_iterative_gate_unknown": 163,
+      "source_first_loss__public_ransac_outlier": 146,
+      "source_first_loss__native_quality_failure": 801,
+      "new_correct_after_review": 125,
+      "raw_correct_moved_wrong": 69,
+      "source_first_loss__terminal_inlier": 165
+    },
+    "failed_pairs_filtered_lt3": 3,
+    "failed_pairs_filtered_3to5": 9,
+    "failed_pairs_filtered_ge6": 29,
+    "failed_candidate_displacements_px": {
+      "N": 23616,
+      "min": 0.011815360807247528,
+      "median": 1.8615085141833347,
+      "mean": 2.4373896467037,
+      "P90": 5.103416017453986,
+      "max": 17.895138179884494
+    },
+    "failed_selected_displacements_px": {
+      "N": 1275,
+      "min": 0.024213108099692907,
+      "median": 2.1700042349312865,
+      "mean": 2.598595039006169,
+      "P90": 5.186231343165348,
+      "max": 12.277646615922002
+    },
+    "failed_review_error_improved": 11980,
+    "failure_stage_spatial": {
+      "active_pool": {
+        "source_bbox_fraction": {
+          "N": 41,
+          "min": 0.9458515955401768,
+          "median": 0.9458515955401768,
+          "mean": 0.9458515955401768,
+          "P90": 0.9458515955401768,
+          "max": 0.9458515955401768
+        },
+        "occupied_source_cells": {
+          "N": 41,
+          "min": 144.0,
+          "median": 144.0,
+          "mean": 144.0,
+          "P90": 144.0,
+          "max": 144.0
+        }
+      },
+      "selected": {
+        "source_bbox_fraction": {
+          "N": 41,
+          "min": 0.8543175701653211,
+          "median": 0.9458515955401768,
+          "mean": 0.9279912979060587,
+          "P90": 0.9458515955401768,
+          "max": 0.9458515955401768
+        },
+        "occupied_source_cells": {
+          "N": 41,
+          "min": 15.0,
+          "median": 29.0,
+          "mean": 31.097560975609756,
+          "P90": 47.0,
+          "max": 62.0
+        }
+      },
+      "native_eligible": {
+        "source_bbox_fraction": {
+          "N": 41,
+          "min": 0.0,
+          "median": 0.8543175701653211,
+          "mean": 0.7476599056648005,
+          "P90": 0.9458515955401768,
+          "max": 0.9458515955401768
+        },
+        "occupied_source_cells": {
+          "N": 41,
+          "min": 1.0,
+          "median": 8.0,
+          "mean": 7.585365853658536,
+          "P90": 11.0,
+          "max": 13.0
+        }
+      },
+      "common_filtered": {
+        "source_bbox_fraction": {
+          "N": 41,
+          "min": 0.0,
+          "median": 0.8543175701653211,
+          "mean": 0.7476599056648005,
+          "P90": 0.9458515955401768,
+          "max": 0.9458515955401768
+        },
+        "occupied_source_cells": {
+          "N": 41,
+          "min": 1.0,
+          "median": 8.0,
+          "mean": 7.585365853658536,
+          "P90": 11.0,
+          "max": 13.0
+        }
+      },
+      "terminal_inliers": {
+        "source_bbox_fraction": {
+          "N": 38,
+          "min": 0.07381776239907728,
+          "median": 0.7627835447904652,
+          "mean": 0.6033371780084583,
+          "P90": 0.8543175701653211,
+          "max": 0.9458515955401768
+        },
+        "occupied_source_cells": {
+          "N": 41,
+          "min": 0.0,
+          "median": 4.0,
+          "mean": 4.024390243902439,
+          "P90": 5.0,
+          "max": 5.0
+        }
+      }
+    },
+    "raw_correct_moved_wrong_all176": 508,
+    "new_correct_after_review_all176": 821
+  },
+  "gaps": [
+    "Native iterative selector updated affine/iteration masks not saved; quality-pass native rejection cannot be fully decomposed without replay.",
+    "No per-stage model counterfactual: B2 vs B0 success attribution remains unknown; pools and all learned weights differ.",
+    "Support-only causal effect not identified: B1 correction also uses learned node features.",
+    "Final public matrix not retained in these traces; saved final RMSE/counts/inlier identities are retained and used verbatim."
+  ],
+  "executed": "only metadata hashing, saved trace arithmetic, saved internal-matrix projection; no RANSAC rerun, model construction, image reads, optimizer, new evaluation or test",
+  "remote_hashes_match_local": true
+}

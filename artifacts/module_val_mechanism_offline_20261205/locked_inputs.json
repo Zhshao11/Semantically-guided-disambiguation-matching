@@ -1,0 +1,79 @@
+{
+  "schema": "module_val_saved_trace_lock.v1",
+  "start_commit": "63d45b002b37d61ca935f4315829eded2625f93a",
+  "training_execution_commit": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+  "methods": {
+    "B0": {
+      "selected_epoch": 2,
+      "checkpoint_sha256": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda",
+      "model_digest": "ecab77ece63885ebfebc433d6f1c83bb518468673c448ef3b14e8a487063b756",
+      "config_sha256": "ce60917287a97214221b960ca22e0d3fb12abb7400097bc177c7cc896022206c",
+      "trace_sha256": "b178fa7dff4092b3bddd72783eec4f3411d66732817dc4b5af6c7cd011e68622"
+    },
+    "B1": {
+      "selected_epoch": 2,
+      "checkpoint_sha256": "0c93c2f70f772867bda5fc05b7a45fab18745bb9299a718a840a2153d336372f",
+      "model_digest": "7e18a0d022c2be58acd06e342423cb1dfb6dd6aa8f950ed6f26cd0e37d426922",
+      "config_sha256": "c93bb3eaad5c56ea82da49602f570e9a5edc33dfd66905737d4e4d9b13c22d1d",
+      "trace_sha256": "cf742d3356becfb4259cc904d1ba3c1d1c17cffb5288f0320196d7e79a24be80"
+    },
+    "B2": {
+      "selected_epoch": 2,
+      "checkpoint_sha256": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5",
+      "model_digest": "ee0fa797a359631b62246f9d2da10a7d47b853f4cabdb3b1e4f12f0208215eb6",
+      "config_sha256": "2233870e2f7279041b6a38af5ab7217aa30a5f9a7a2b2158a9f5b87efada0854",
+      "trace_sha256": "37bd3654e1fa8415cb8eafae96096add7e0a708d0f1429f15b545919c0b5f971"
+    },
+    "B3": {
+      "selected_epoch": 2,
+      "checkpoint_sha256": "b4838ff6e7aae4e2ddfd8c9f8f0e7a4fa0a4a766a7af73e2d246db3189119475",
+      "model_digest": "414b95c3fad81faaea809e4a867c8844120f170a3ba9a925c708e2662f5676b0",
+      "config_sha256": "5d23a4e85be6affafab17df127dca33d4b1e943c4876de74f9b99a619ac20d04",
+      "trace_sha256": "6cb612c1d4d260dd3198aa5f188618577d260a14fa9e1a167ea26fda09f4c0e8"
+    }
+  },
+  "permissions": {
+    "training": false,
+    "optimizer": false,
+    "threshold_changes": false,
+    "checkpoint_reselection": false,
+    "model_forward": false,
+    "real_evaluation": false,
+    "module_test": false,
+    "timing": false
+  },
+  "source": "existing selected epoch02 module_val records only",
+  "candidate_correctness": "<=2px diagnostic; SR strict<5px unchanged",
+  "input_sha256": {
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/candidate_module_v3_20261204/frozen/files.sha256.json": "aa6e27e6f0b24e621de29bf22d26e6b498d0ed1e99ef72f9d0089a701c796b8a",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B0/epoch02.pt": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B0/best.pt": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B0/selection.json": "dd8a18db6298638d3d6f833748d74373324ee688e76dc19865cc4c7db9079ce0",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B0/locked_config.json": "ce60917287a97214221b960ca22e0d3fb12abb7400097bc177c7cc896022206c",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B0/val_epoch02.jsonl": "6d67f6264738e60fcc044aa63749be5f3037a965abd3540691dc7b873511ccd2",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B0/val_epoch02_traces.jsonl.gz": "b178fa7dff4092b3bddd72783eec4f3411d66732817dc4b5af6c7cd011e68622",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B0/val_epoch02.summary.json": "c2c722857a964488a8346f85faede5deb6a5e571a77b39bbefd62e0e2c357005",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B1/epoch02.pt": "0c93c2f70f772867bda5fc05b7a45fab18745bb9299a718a840a2153d336372f",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B1/best.pt": "0c93c2f70f772867bda5fc05b7a45fab18745bb9299a718a840a2153d336372f",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B1/selection.json": "7b7e7aa693de4266578ed9cacd53f8ca8dfec721628b84a42a19e64a478f4908",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B1/locked_config.json": "c93bb3eaad5c56ea82da49602f570e9a5edc33dfd66905737d4e4d9b13c22d1d",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B1/val_epoch02.jsonl": "4da2e63b2639cdfcfc311b59e9f64531387e4f1f52f1096f40eab0ef17006b80",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B1/val_epoch02_traces.jsonl.gz": "cf742d3356becfb4259cc904d1ba3c1d1c17cffb5288f0320196d7e79a24be80",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B1/val_epoch02.summary.json": "6c51870c662a9caefafa88882aa63941a6cb6e6b6228802c2edd6a9522cf9571",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/epoch02.pt": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/best.pt": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/selection.json": "57cd76eb9d2080c696666b4f9758245a451d5de2f1b5206a897e88a33cf5f951",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/locked_config.json": "2233870e2f7279041b6a38af5ab7217aa30a5f9a7a2b2158a9f5b87efada0854",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/val_epoch02.jsonl": "d7f9632c5b8942ab9b11e9d2916575d76c29e249f6a9d16595338c8380bf0824",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/val_epoch02_traces.jsonl.gz": "37bd3654e1fa8415cb8eafae96096add7e0a708d0f1429f15b545919c0b5f971",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/val_epoch02.summary.json": "250bf1260d55692d548aab5e366ffa79f629891c025592c86596466836cd5bd6",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B3/epoch02.pt": "b4838ff6e7aae4e2ddfd8c9f8f0e7a4fa0a4a766a7af73e2d246db3189119475",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B3/best.pt": "b4838ff6e7aae4e2ddfd8c9f8f0e7a4fa0a4a766a7af73e2d246db3189119475",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B3/selection.json": "477fed8253db241f8b9c1f22282b4caa0230ce9ee3da40aac2955526dd1788fe",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B3/locked_config.json": "5d23a4e85be6affafab17df127dca33d4b1e943c4876de74f9b99a619ac20d04",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B3/val_epoch02.jsonl": "9e58da4f4a49766ca50770be42282a3f188900d0b1defa8d160d126dd0fc84df",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B3/val_epoch02_traces.jsonl.gz": "6cb612c1d4d260dd3198aa5f188618577d260a14fa9e1a167ea26fda09f4c0e8",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B3/val_epoch02.summary.json": "7f55427c34ac6feb11063c8bc40d8ebb0507fd1106a3790922b4c9ef9d0ee8df"
+  },
+  "remote_hashes_match_local": true
+}

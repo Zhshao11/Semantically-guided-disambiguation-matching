@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "input_files_unchanged": true,
+  "weights_hashed_only": true,
+  "model_or_optimizer_constructed": false,
+  "real_images_opened": false,
+  "real_forward_or_evaluation": false,
+  "module_test": false,
+  "source_trace_order_complete": 176,
+  "saved_common_masks_match_rows": true,
+  "saved_candidate_identity_correctness_recomputed": true,
+  "numpy_version": "2.5.5",
+  "opencv_version": "5.1.0"
+}
