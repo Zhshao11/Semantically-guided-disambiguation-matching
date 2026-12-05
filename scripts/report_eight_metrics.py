@@ -53,7 +53,7 @@ def main():
         table.append(row)
     (out/'summary.json').write_text(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
     with (out/'main_table.csv').open('w') as f:
-        w=csv.DictWriter(f,fieldnames=list(table[0]));w.writeheader();w.writerows(table)
+        w=csv.DictWriter(f,fieldnames=list(table[0]),lineterminator='\n');w.writeheader();w.writerows(table)
     print(json.dumps(table,ensure_ascii=False,indent=2))
 
 
