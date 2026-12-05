@@ -1,0 +1,95 @@
+{
+  "comparisons": [
+    {
+      "method": "B1",
+      "baseline": "B0",
+      "N": 316,
+      "parent_groups": 78,
+      "common_success": 165,
+      "gained_success": 25,
+      "lost_success": 21,
+      "common_failure": 105,
+      "B0_successes": 186,
+      "method_successes": 190,
+      "B0_SR_percent": 58.86075949367089,
+      "method_SR_percent": 60.12658227848101,
+      "delta_SR_percentage_points": 1.2658227848101267,
+      "delta_SR_CI95_pp": [
+        -2.8124999999999956,
+        5.379746835443033
+      ]
+    },
+    {
+      "method": "B2",
+      "baseline": "B0",
+      "N": 316,
+      "parent_groups": 78,
+      "common_success": 164,
+      "gained_success": 30,
+      "lost_success": 22,
+      "common_failure": 100,
+      "B0_successes": 186,
+      "method_successes": 194,
+      "B0_SR_percent": 58.86075949367089,
+      "method_SR_percent": 61.39240506329114,
+      "delta_SR_percentage_points": 2.5316455696202533,
+      "delta_SR_CI95_pp": [
+        -1.602564102564108,
+        6.79012345679012
+      ]
+    },
+    {
+      "method": "B3",
+      "baseline": "B0",
+      "N": 316,
+      "parent_groups": 78,
+      "common_success": 141,
+      "gained_success": 28,
+      "lost_success": 45,
+      "common_failure": 102,
+      "B0_successes": 186,
+      "method_successes": 169,
+      "B0_SR_percent": 58.86075949367089,
+      "method_SR_percent": 53.48101265822785,
+      "delta_SR_percentage_points": -5.379746835443038,
+      "delta_SR_CI95_pp": [
+        -10.624999999999996,
+        -0.31645569620253305
+      ]
+    }
+  ],
+  "bootstrap": {
+    "groups": 78,
+    "repeats": 2000,
+    "seed": 20261204,
+    "rng": "numpy.default_rng",
+    "group_order": "lexicographic",
+    "draw": "78 groups with replacement, preserve all pairs and repeated group multiplicity",
+    "identical_draw_matrix_for_all_methods": true,
+    "denominator": "actual pair count in each draw, not constant316",
+    "sampled_denominator_min": 312,
+    "sampled_denominator_max": 336,
+    "group_size_histogram": {
+      "4": 77,
+      "8": 1
+    },
+    "quantile": "percentile2.5/97.5, numpy linear",
+    "difference": "method SR minus B0 SR on the SAME sampled groups",
+    "units": "percentage points"
+  },
+  "success_definition": "saved valid finite RMSE strictly<5px; failure/null remains unsuccessful in full denominator",
+  "fixed_prediction_delivery_commit": "647ff70da16fd5aa6732f686d79be166fd40220a",
+  "input_sha256": {
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205/remote_results/results/B0/test/per_pair.jsonl": "2d44c7eb968a15bbbe2364901dca62caf2dc80979224cc946340894de69baf02",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205/remote_results/results/B1/test/per_pair.jsonl": "9daeb16c4ac3d47789d50129f79b02a3e71d0507a5ba209750eda88546895c8c",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205/remote_results/results/B2/test/per_pair.jsonl": "5ccdb1134ce769b94f0658f6dc4b5dad8d03a95f2697427f4be6a9cf2d5bab85",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205/remote_results/results/B3/test/per_pair.jsonl": "7eb4a27454b21073147deaac61a8a0af97bcb04e55cbdc7ef544d78a97689cb1",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205/protocol_binding.json": "1c98033dda2ec34a2a6a11f77d91a6164c0505b64aed8500ef19713ae3277653",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205/remote_results/results_manifest.json": "a621580f0e3d39b6e51bbc6d7adadd5334ad949d31727d4b662a4f79fbbcfb74",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/candidate_module_v3_20261204/frozen/files.sha256.json": "aa6e27e6f0b24e621de29bf22d26e6b498d0ed1e99ef72f9d0089a701c796b8a",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/candidate_module_v3_20261204/frozen/subsets/membership.json": "14c5ce1fd51af383f3fdd6f98959306d8e28556b580408108e3dce19d186a73a",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/candidate_module_v3_20261204/frozen/subsets/groups.json": "eede721cb2846ee9ac06f51573ecd5ba4e3314f6d2e33a5797b103cefd566407",
+    "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/candidate_module_v3_20261204/frozen/subsets/module_test.jsonl": "002f4275766bd805da7a29c4474cae628b939ccbb92888e3ed565e6261c9eb2f"
+  },
+  "no_images_weights_forward_solver_or_reselection": true
+}

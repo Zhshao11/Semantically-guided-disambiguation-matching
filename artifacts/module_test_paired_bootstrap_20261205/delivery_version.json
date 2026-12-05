@@ -1,0 +1,14 @@
+{
+  "start_commit": "647ff70da16fd5aa6732f686d79be166fd40220a",
+  "script": "scripts/module_test_paired_bootstrap.py",
+  "script_sha256": "5c74906e65669295a7309e8650b2d74c1f4f95a006904d4de247434dd965abc1",
+  "tests_passed": 3,
+  "all2000_literal_resample_checks_passed": true,
+  "methods_predictions_and_protocol_changed": false,
+  "forwards": 0,
+  "RANSAC_calls": 0,
+  "threshold_changes": false,
+  "reselection": false,
+  "status": "completed_and_stopped",
+  "final_commit": "recorded in external outputs/module_test_paired_bootstrap_20261205/delivery_receipt.json"
+}

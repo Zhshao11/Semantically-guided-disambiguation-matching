@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "all_2000_resamples_replayed_as_literal_pair_rows": true,
+  "identical_sample_multiplicity_and_varying_denominator": true,
+  "all_CIs_exactly_reproduced": true,
+  "all_inputs_unchanged": true,
+  "no_forward_or_RANSAC": true
+}
