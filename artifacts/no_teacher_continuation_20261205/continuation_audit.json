@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "methods": [
+    {
+      "method": "B0",
+      "presentation_stream_exact": true,
+      "source_unchanged": true,
+      "complete_state_restored": true,
+      "endpoint_optimizer_step_range": [
+        1500,
+        1500
+      ],
+      "missing_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "zero_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "endpoint_state_digest": "2e89dcd9f63dbed19fe6e054c8a2cf0c77aa9b80e0e197c471bf55b97049366e",
+      "endpoint_sha256": "92a8ebbef16d45be92b06a57c86b9f0b78e0d0a90a4a3e28e9c5eaf56df1aa73",
+      "scheduler_last_epoch": 1500,
+      "source_endpoint_sha256": "71f261a4b87df97f92119b8d29e20657903149be6399e200607950299f9e51dc",
+      "inherited_selection_observations_unchanged": true,
+      "new_val_passes": [
+        3,
+        4
+      ],
+      "module_test": false
+    },
+    {
+      "method": "B1",
+      "presentation_stream_exact": true,
+      "source_unchanged": true,
+      "complete_state_restored": true,
+      "endpoint_optimizer_step_range": [
+        1500,
+        1500
+      ],
+      "missing_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "zero_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "endpoint_state_digest": "ae58f8fbdeaf929e2f8ea5eacc81e564fbff941d25475448633082bde5473da4",
+      "endpoint_sha256": "9e84affb3a7c3fe20c5c96960c48f68cd11cac183dad67bb131c48b17db9e781",
+      "scheduler_last_epoch": 1500,
+      "source_endpoint_sha256": "ada851ba24ef2bb6906bdfff4628fce3c26598a3181559f44dca3432e6a4fcf3",
+      "inherited_selection_observations_unchanged": true,
+      "new_val_passes": [
+        3,
+        4
+      ],
+      "module_test": false
+    },
+    {
+      "method": "B2",
+      "presentation_stream_exact": true,
+      "source_unchanged": true,
+      "complete_state_restored": true,
+      "endpoint_optimizer_step_range": [
+        1500,
+        1500
+      ],
+      "missing_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "zero_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "endpoint_state_digest": "9c84fece9960fa6ce1e5ce23aa3ba757356470ad954c1aaa6c1e23bf93214bb0",
+      "endpoint_sha256": "44316dc0c2467f271168a99312d640f1a66ef51bed2290d2d7ddc2be5fae8ccb",
+      "scheduler_last_epoch": 1500,
+      "source_endpoint_sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c",
+      "inherited_selection_observations_unchanged": true,
+      "new_val_passes": [
+        3,
+        4
+      ],
+      "module_test": false
+    },
+    {
+      "method": "B3",
+      "presentation_stream_exact": true,
+      "source_unchanged": true,
+      "complete_state_restored": true,
+      "endpoint_optimizer_step_range": [
+        1500,
+        1500
+      ],
+      "missing_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "zero_gradient_windows": {
+        "structure": 0,
+        "router": 0,
+        "locator": 0,
+        "generator": 0
+      },
+      "endpoint_state_digest": "08bba40fbdfe22e76d0bfc75a7cb33cb63334de58943be9f9b0218880b3e5fb8",
+      "endpoint_sha256": "8ad7679aaff8ff97ad67ff88a3e41b74dee18ba7fd5669ca516b098ff62cefec",
+      "scheduler_last_epoch": 1500,
+      "source_endpoint_sha256": "bb74445dc2f420f0052afe255cd6972031f199f085c844e564ade0e7e03eb53a",
+      "inherited_selection_observations_unchanged": true,
+      "new_val_passes": [
+        3,
+        4
+      ],
+      "module_test": false
+    }
+  ],
+  "no_additional_mechanism_investigation": true
+}

@@ -1,0 +1,5 @@
+method,added_epochs,added_presentations,added_microbatches,added_updates,added_skips,cumulative_presentations,cumulative_updates,continuation_seconds,peak_allocated_MiB,peak_reserved_MiB,new_val_passes,module_test
+B0,2,3000,1500,750,0,6000,1500,186.97882047097664,489.31982421875,544.0,2,False
+B1,2,3000,1500,750,0,6000,1500,222.31344237097073,532.359375,590.0,2,False
+B2,2,3000,1500,750,0,6000,1500,1484.006529055012,496.54052734375,620.0,2,False
+B3,2,3000,1500,750,0,6000,1500,295.56854502501665,498.45654296875,554.0,2,False

@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "execution_commit": "29e195981cf08c798357a4428cb007809604775f",
+  "verified_package_files": 331,
+  "parents": [
+    {
+      "method": "B0",
+      "source_files_verified": 12,
+      "endpoint_sha256": "71f261a4b87df97f92119b8d29e20657903149be6399e200607950299f9e51dc"
+    },
+    {
+      "method": "B1",
+      "source_files_verified": 12,
+      "endpoint_sha256": "ada851ba24ef2bb6906bdfff4628fce3c26598a3181559f44dca3432e6a4fcf3"
+    },
+    {
+      "method": "B2",
+      "source_files_verified": 12,
+      "endpoint_sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c"
+    },
+    {
+      "method": "B3",
+      "source_files_verified": 12,
+      "endpoint_sha256": "bb74445dc2f420f0052afe255cd6972031f199f085c844e564ade0e7e03eb53a"
+    }
+  ],
+  "GPU": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17, NVIDIA GeForce RTX 5090, 580.178.04, 15 MiB",
+  "torch": "2.11.0+cu128",
+  "opencv": "5.0.0",
+  "numpy": "2.2.6",
+  "optimizer_constructed": false,
+  "images_read": false
+}

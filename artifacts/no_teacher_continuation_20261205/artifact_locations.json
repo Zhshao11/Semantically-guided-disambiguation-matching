@@ -1,0 +1,14 @@
+{
+  "full_snapshot": {
+    "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/results_snapshot.tar.gz",
+    "sha256": "88add2f30e386d963c1c68cd2910dab413a4d3e6f9529dfd29a10a8907fff6bb",
+    "bytes": 688205703
+  },
+  "extracted_runs": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs",
+  "remote_root": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205",
+  "compact_log_archive": {
+    "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/no_teacher_continuation_20261205/raw_training_validation_logs.tar.gz",
+    "sha256": "cbdc4e88e6b7063cff2e390790cffa1e49c34f3fb00e3df833f5550c39a866c3"
+  },
+  "note": "Complete model/optimizer/scheduler/scaler/RNG/stream checkpoints and all epoch traces retained in full snapshot/extracted runs; compact repo archive retains numeric logs/configuration/audits only."
+}

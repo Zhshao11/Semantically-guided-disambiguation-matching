@@ -1,0 +1,2582 @@
+[
+  {
+    "epoch": 1,
+    "method": "B0",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 88459,
+      "fraction": 0.0
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 307,
+      "fraction": 0.0
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 871,
+          "denominator": 25344,
+          "fraction": 0.034367108585858584
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 871,
+          "denominator": 45056,
+          "fraction": 0.019331498579545456
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 871,
+          "denominator": 25344,
+          "fraction": 0.034367108585858584
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 871,
+          "denominator": 45056,
+          "fraction": 0.019331498579545456
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 520,
+          "denominator": 10759,
+          "fraction": 0.048331629333581184
+        },
+        "source_grid_coverage": {
+          "numerator": 10759,
+          "denominator": 45056,
+          "fraction": 0.23879172585227273
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 520,
+          "denominator": 45056,
+          "fraction": 0.011541193181818182
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 370,
+          "denominator": 2735,
+          "fraction": 0.13528336380255943
+        },
+        "source_grid_coverage": {
+          "numerator": 2735,
+          "denominator": 45056,
+          "fraction": 0.06070223721590909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 370,
+          "denominator": 45056,
+          "fraction": 0.00821200284090909
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 370,
+          "denominator": 2735,
+          "fraction": 0.13528336380255943
+        },
+        "source_grid_coverage": {
+          "numerator": 2735,
+          "denominator": 45056,
+          "fraction": 0.06070223721590909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 370,
+          "denominator": 45056,
+          "fraction": 0.00821200284090909
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 307,
+          "denominator": 1725,
+          "fraction": 0.17797101449275363
+        },
+        "source_grid_coverage": {
+          "numerator": 1725,
+          "denominator": 45056,
+          "fraction": 0.038285688920454544
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 307,
+          "denominator": 45056,
+          "fraction": 0.006813742897727273
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 88459,
+      "nonwinner_favorable": 0,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 871,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 871,
+      "selected_sources": 10759,
+      "selected_correct_sources": 520,
+      "native_sources": 2735,
+      "native_correct_sources": 370,
+      "filtered_sources": 2735,
+      "filtered_correct_sources": 370,
+      "inlier_sources": 1725,
+      "inlier_correct_sources": 307,
+      "correct_nonwinner_candidates": 307,
+      "correct_nonwinner_favorable": 0
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 2,
+    "method": "B0",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 85657,
+      "fraction": 0.0
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 189,
+      "fraction": 0.0
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 980,
+          "denominator": 25344,
+          "fraction": 0.038667929292929296
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 980,
+          "denominator": 45056,
+          "fraction": 0.021750710227272728
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 980,
+          "denominator": 25344,
+          "fraction": 0.038667929292929296
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 980,
+          "denominator": 45056,
+          "fraction": 0.021750710227272728
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 723,
+          "denominator": 10723,
+          "fraction": 0.06742516086915976
+        },
+        "source_grid_coverage": {
+          "numerator": 10723,
+          "denominator": 45056,
+          "fraction": 0.23799272017045456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 723,
+          "denominator": 45056,
+          "fraction": 0.01604669744318182
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 523,
+          "denominator": 3111,
+          "fraction": 0.1681131468981035
+        },
+        "source_grid_coverage": {
+          "numerator": 3111,
+          "denominator": 45056,
+          "fraction": 0.06904740767045454
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 523,
+          "denominator": 45056,
+          "fraction": 0.011607776988636364
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 523,
+          "denominator": 3111,
+          "fraction": 0.1681131468981035
+        },
+        "source_grid_coverage": {
+          "numerator": 3111,
+          "denominator": 45056,
+          "fraction": 0.06904740767045454
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 523,
+          "denominator": 45056,
+          "fraction": 0.011607776988636364
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 410,
+          "denominator": 1944,
+          "fraction": 0.2109053497942387
+        },
+        "source_grid_coverage": {
+          "numerator": 1944,
+          "denominator": 45056,
+          "fraction": 0.043146306818181816
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 410,
+          "denominator": 45056,
+          "fraction": 0.009099786931818182
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 85657,
+      "nonwinner_favorable": 0,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 980,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 980,
+      "selected_sources": 10723,
+      "selected_correct_sources": 723,
+      "native_sources": 3111,
+      "native_correct_sources": 523,
+      "filtered_sources": 3111,
+      "filtered_correct_sources": 523,
+      "inlier_sources": 1944,
+      "inlier_correct_sources": 410,
+      "correct_nonwinner_candidates": 189,
+      "correct_nonwinner_favorable": 0
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 3,
+    "method": "B0",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 85155,
+      "fraction": 0.0
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 194,
+      "fraction": 0.0
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1076,
+          "denominator": 25344,
+          "fraction": 0.04245580808080808
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1076,
+          "denominator": 45056,
+          "fraction": 0.023881392045454544
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1076,
+          "denominator": 25344,
+          "fraction": 0.04245580808080808
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1076,
+          "denominator": 45056,
+          "fraction": 0.023881392045454544
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 960,
+          "denominator": 14001,
+          "fraction": 0.06856653096207414
+        },
+        "source_grid_coverage": {
+          "numerator": 14001,
+          "denominator": 45056,
+          "fraction": 0.31074662642045453
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 960,
+          "denominator": 45056,
+          "fraction": 0.02130681818181818
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 852,
+          "denominator": 3516,
+          "fraction": 0.24232081911262798
+        },
+        "source_grid_coverage": {
+          "numerator": 3516,
+          "denominator": 45056,
+          "fraction": 0.07803622159090909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 852,
+          "denominator": 45056,
+          "fraction": 0.018909801136363636
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 852,
+          "denominator": 3516,
+          "fraction": 0.24232081911262798
+        },
+        "source_grid_coverage": {
+          "numerator": 3516,
+          "denominator": 45056,
+          "fraction": 0.07803622159090909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 852,
+          "denominator": 45056,
+          "fraction": 0.018909801136363636
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 698,
+          "denominator": 2323,
+          "fraction": 0.3004735256134309
+        },
+        "source_grid_coverage": {
+          "numerator": 2323,
+          "denominator": 45056,
+          "fraction": 0.051558061079545456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 698,
+          "denominator": 45056,
+          "fraction": 0.015491832386363636
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 85155,
+      "nonwinner_favorable": 0,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1076,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1076,
+      "selected_sources": 14001,
+      "selected_correct_sources": 960,
+      "native_sources": 3516,
+      "native_correct_sources": 852,
+      "filtered_sources": 3516,
+      "filtered_correct_sources": 852,
+      "inlier_sources": 2323,
+      "inlier_correct_sources": 698,
+      "correct_nonwinner_candidates": 194,
+      "correct_nonwinner_favorable": 0
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 4,
+    "method": "B0",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 82452,
+      "fraction": 0.0
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 123,
+      "fraction": 0.0
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1193,
+          "denominator": 25344,
+          "fraction": 0.04707228535353535
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1193,
+          "denominator": 45056,
+          "fraction": 0.026478160511363636
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1193,
+          "denominator": 25344,
+          "fraction": 0.04707228535353535
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1193,
+          "denominator": 45056,
+          "fraction": 0.026478160511363636
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 1077,
+          "denominator": 12527,
+          "fraction": 0.08597429552167318
+        },
+        "source_grid_coverage": {
+          "numerator": 12527,
+          "denominator": 45056,
+          "fraction": 0.27803178267045453
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1077,
+          "denominator": 45056,
+          "fraction": 0.023903586647727272
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 957,
+          "denominator": 3420,
+          "fraction": 0.27982456140350875
+        },
+        "source_grid_coverage": {
+          "numerator": 3420,
+          "denominator": 45056,
+          "fraction": 0.07590553977272728
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 957,
+          "denominator": 45056,
+          "fraction": 0.021240234375
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 957,
+          "denominator": 3420,
+          "fraction": 0.27982456140350875
+        },
+        "source_grid_coverage": {
+          "numerator": 3420,
+          "denominator": 45056,
+          "fraction": 0.07590553977272728
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 957,
+          "denominator": 45056,
+          "fraction": 0.021240234375
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 813,
+          "denominator": 2383,
+          "fraction": 0.34116659672681493
+        },
+        "source_grid_coverage": {
+          "numerator": 2383,
+          "denominator": 45056,
+          "fraction": 0.05288973721590909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 813,
+          "denominator": 45056,
+          "fraction": 0.018044211647727272
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 82452,
+      "nonwinner_favorable": 0,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1193,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1193,
+      "selected_sources": 12527,
+      "selected_correct_sources": 1077,
+      "native_sources": 3420,
+      "native_correct_sources": 957,
+      "filtered_sources": 3420,
+      "filtered_correct_sources": 957,
+      "inlier_sources": 2383,
+      "inlier_correct_sources": 813,
+      "correct_nonwinner_candidates": 123,
+      "correct_nonwinner_favorable": 0
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 1,
+    "method": "B1",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 477,
+      "denominator": 88807,
+      "fraction": 0.0053711982163568185
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 7,
+      "denominator": 303,
+      "fraction": 0.0231023102310231
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 866,
+          "denominator": 25344,
+          "fraction": 0.03416982323232323
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 866,
+          "denominator": 45056,
+          "fraction": 0.01922052556818182
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 866,
+          "denominator": 25344,
+          "fraction": 0.03416982323232323
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 866,
+          "denominator": 45056,
+          "fraction": 0.01922052556818182
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 468,
+          "denominator": 9471,
+          "fraction": 0.04941400063351283
+        },
+        "source_grid_coverage": {
+          "numerator": 9471,
+          "denominator": 45056,
+          "fraction": 0.210205078125
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 468,
+          "denominator": 45056,
+          "fraction": 0.010387073863636364
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 295,
+          "denominator": 2078,
+          "fraction": 0.14196342637151108
+        },
+        "source_grid_coverage": {
+          "numerator": 2078,
+          "denominator": 45056,
+          "fraction": 0.04612038352272727
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 295,
+          "denominator": 45056,
+          "fraction": 0.006547407670454545
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 295,
+          "denominator": 2078,
+          "fraction": 0.14196342637151108
+        },
+        "source_grid_coverage": {
+          "numerator": 2078,
+          "denominator": 45056,
+          "fraction": 0.04612038352272727
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 295,
+          "denominator": 45056,
+          "fraction": 0.006547407670454545
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 233,
+          "denominator": 1310,
+          "fraction": 0.17786259541984734
+        },
+        "source_grid_coverage": {
+          "numerator": 1310,
+          "denominator": 45056,
+          "fraction": 0.029074928977272728
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 233,
+          "denominator": 45056,
+          "fraction": 0.005171342329545455
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 88807,
+      "nonwinner_favorable": 477,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 866,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 866,
+      "selected_sources": 9471,
+      "selected_correct_sources": 468,
+      "native_sources": 2078,
+      "native_correct_sources": 295,
+      "filtered_sources": 2078,
+      "filtered_correct_sources": 295,
+      "inlier_sources": 1310,
+      "inlier_correct_sources": 233,
+      "correct_nonwinner_candidates": 303,
+      "correct_nonwinner_favorable": 7
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 2,
+    "method": "B1",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 188,
+      "denominator": 86465,
+      "fraction": 0.0021742901752154053
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 9,
+      "denominator": 248,
+      "fraction": 0.036290322580645164
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1041,
+          "denominator": 25344,
+          "fraction": 0.04107481060606061
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1041,
+          "denominator": 45056,
+          "fraction": 0.023104580965909092
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1041,
+          "denominator": 25344,
+          "fraction": 0.04107481060606061
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1041,
+          "denominator": 45056,
+          "fraction": 0.023104580965909092
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 732,
+          "denominator": 10598,
+          "fraction": 0.06906963578033591
+        },
+        "source_grid_coverage": {
+          "numerator": 10598,
+          "denominator": 45056,
+          "fraction": 0.23521839488636365
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 732,
+          "denominator": 45056,
+          "fraction": 0.016246448863636364
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 538,
+          "denominator": 3138,
+          "fraction": 0.17144678138942002
+        },
+        "source_grid_coverage": {
+          "numerator": 3138,
+          "denominator": 45056,
+          "fraction": 0.06964666193181818
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 538,
+          "denominator": 45056,
+          "fraction": 0.011940696022727272
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 538,
+          "denominator": 3138,
+          "fraction": 0.17144678138942002
+        },
+        "source_grid_coverage": {
+          "numerator": 3138,
+          "denominator": 45056,
+          "fraction": 0.06964666193181818
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 538,
+          "denominator": 45056,
+          "fraction": 0.011940696022727272
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 410,
+          "denominator": 1925,
+          "fraction": 0.21298701298701297
+        },
+        "source_grid_coverage": {
+          "numerator": 1925,
+          "denominator": 45056,
+          "fraction": 0.042724609375
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 410,
+          "denominator": 45056,
+          "fraction": 0.009099786931818182
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 86465,
+      "nonwinner_favorable": 188,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1041,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1041,
+      "selected_sources": 10598,
+      "selected_correct_sources": 732,
+      "native_sources": 3138,
+      "native_correct_sources": 538,
+      "filtered_sources": 3138,
+      "filtered_correct_sources": 538,
+      "inlier_sources": 1925,
+      "inlier_correct_sources": 410,
+      "correct_nonwinner_candidates": 248,
+      "correct_nonwinner_favorable": 9
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 3,
+    "method": "B1",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 48,
+      "denominator": 84433,
+      "fraction": 0.0005684980990844811
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 0,
+      "denominator": 160,
+      "fraction": 0.0
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1110,
+          "denominator": 25344,
+          "fraction": 0.04379734848484849
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1110,
+          "denominator": 45056,
+          "fraction": 0.024636008522727272
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1110,
+          "denominator": 25344,
+          "fraction": 0.04379734848484849
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1110,
+          "denominator": 45056,
+          "fraction": 0.024636008522727272
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 964,
+          "denominator": 12390,
+          "fraction": 0.0778046811945117
+        },
+        "source_grid_coverage": {
+          "numerator": 12390,
+          "denominator": 45056,
+          "fraction": 0.2749911221590909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 964,
+          "denominator": 45056,
+          "fraction": 0.021395596590909092
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 738,
+          "denominator": 2900,
+          "fraction": 0.25448275862068964
+        },
+        "source_grid_coverage": {
+          "numerator": 2900,
+          "denominator": 45056,
+          "fraction": 0.06436434659090909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 738,
+          "denominator": 45056,
+          "fraction": 0.016379616477272728
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 738,
+          "denominator": 2900,
+          "fraction": 0.25448275862068964
+        },
+        "source_grid_coverage": {
+          "numerator": 2900,
+          "denominator": 45056,
+          "fraction": 0.06436434659090909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 738,
+          "denominator": 45056,
+          "fraction": 0.016379616477272728
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 595,
+          "denominator": 1958,
+          "fraction": 0.30388151174668027
+        },
+        "source_grid_coverage": {
+          "numerator": 1958,
+          "denominator": 45056,
+          "fraction": 0.04345703125
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 595,
+          "denominator": 45056,
+          "fraction": 0.013205788352272728
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 84433,
+      "nonwinner_favorable": 48,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1110,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1110,
+      "selected_sources": 12390,
+      "selected_correct_sources": 964,
+      "native_sources": 2900,
+      "native_correct_sources": 738,
+      "filtered_sources": 2900,
+      "filtered_correct_sources": 738,
+      "inlier_sources": 1958,
+      "inlier_correct_sources": 595,
+      "correct_nonwinner_candidates": 160,
+      "correct_nonwinner_favorable": 0
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 4,
+    "method": "B1",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 90,
+      "denominator": 82817,
+      "fraction": 0.0010867334001473127
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 2,
+      "denominator": 149,
+      "fraction": 0.013422818791946308
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1150,
+          "denominator": 25344,
+          "fraction": 0.04537563131313131
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1150,
+          "denominator": 45056,
+          "fraction": 0.025523792613636364
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1150,
+          "denominator": 25344,
+          "fraction": 0.04537563131313131
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1150,
+          "denominator": 45056,
+          "fraction": 0.025523792613636364
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 1029,
+          "denominator": 13453,
+          "fraction": 0.0764885155727347
+        },
+        "source_grid_coverage": {
+          "numerator": 13453,
+          "denominator": 45056,
+          "fraction": 0.298583984375
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1029,
+          "denominator": 45056,
+          "fraction": 0.022838245738636364
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 1189,
+          "denominator": 5422,
+          "fraction": 0.21929177425304316
+        },
+        "source_grid_coverage": {
+          "numerator": 5422,
+          "denominator": 45056,
+          "fraction": 0.12033913352272728
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1189,
+          "denominator": 45056,
+          "fraction": 0.026389382102272728
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 1189,
+          "denominator": 5422,
+          "fraction": 0.21929177425304316
+        },
+        "source_grid_coverage": {
+          "numerator": 5422,
+          "denominator": 45056,
+          "fraction": 0.12033913352272728
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1189,
+          "denominator": 45056,
+          "fraction": 0.026389382102272728
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 896,
+          "denominator": 3338,
+          "fraction": 0.26842420611144396
+        },
+        "source_grid_coverage": {
+          "numerator": 3338,
+          "denominator": 45056,
+          "fraction": 0.07408558238636363
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 896,
+          "denominator": 45056,
+          "fraction": 0.019886363636363636
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 82817,
+      "nonwinner_favorable": 90,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1150,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1150,
+      "selected_sources": 13453,
+      "selected_correct_sources": 1029,
+      "native_sources": 5422,
+      "native_correct_sources": 1189,
+      "filtered_sources": 5422,
+      "filtered_correct_sources": 1189,
+      "inlier_sources": 3338,
+      "inlier_correct_sources": 896,
+      "correct_nonwinner_candidates": 149,
+      "correct_nonwinner_favorable": 2
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 1,
+    "method": "B2",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 3612,
+      "denominator": 90656,
+      "fraction": 0.03984292269678786
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 114,
+      "denominator": 372,
+      "fraction": 0.3064516129032258
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 12,
+      "denominator": 31,
+      "fraction": 0.3870967741935484
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 1,
+      "denominator": 31,
+      "fraction": 0.03225806451612903
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 1,
+      "denominator": 31,
+      "fraction": 0.03225806451612903
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 1,
+      "denominator": 31,
+      "fraction": 0.03225806451612903
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 878,
+          "denominator": 25344,
+          "fraction": 0.03464330808080808
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 878,
+          "denominator": 45056,
+          "fraction": 0.019486860795454544
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 878,
+          "denominator": 25344,
+          "fraction": 0.03464330808080808
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 878,
+          "denominator": 45056,
+          "fraction": 0.019486860795454544
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 448,
+          "denominator": 8835,
+          "fraction": 0.05070741369552915
+        },
+        "source_grid_coverage": {
+          "numerator": 8835,
+          "denominator": 45056,
+          "fraction": 0.19608931107954544
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 448,
+          "denominator": 45056,
+          "fraction": 0.009943181818181818
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 255,
+          "denominator": 1893,
+          "fraction": 0.1347068145800317
+        },
+        "source_grid_coverage": {
+          "numerator": 1893,
+          "denominator": 45056,
+          "fraction": 0.04201438210227273
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 255,
+          "denominator": 45056,
+          "fraction": 0.005659623579545455
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 255,
+          "denominator": 1893,
+          "fraction": 0.1347068145800317
+        },
+        "source_grid_coverage": {
+          "numerator": 1893,
+          "denominator": 45056,
+          "fraction": 0.04201438210227273
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 255,
+          "denominator": 45056,
+          "fraction": 0.005659623579545455
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 208,
+          "denominator": 1241,
+          "fraction": 0.16760676873489122
+        },
+        "source_grid_coverage": {
+          "numerator": 1241,
+          "denominator": 45056,
+          "fraction": 0.027543501420454544
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 208,
+          "denominator": 45056,
+          "fraction": 0.004616477272727273
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 90656,
+      "nonwinner_favorable": 3612,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 878,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 878,
+      "selected_sources": 8835,
+      "selected_correct_sources": 448,
+      "native_sources": 1893,
+      "native_correct_sources": 255,
+      "filtered_sources": 1893,
+      "filtered_correct_sources": 255,
+      "inlier_sources": 1241,
+      "inlier_correct_sources": 208,
+      "correct_nonwinner_candidates": 372,
+      "correct_nonwinner_favorable": 114,
+      "correct_promotions": 31,
+      "correct_promotion_feedback_retained": 12,
+      "correct_promotion_native_retained": 1,
+      "correct_promotion_filtered_retained": 1,
+      "correct_promotion_inlier_retained": 1
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 2,
+    "method": "B2",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 15189,
+      "denominator": 86864,
+      "fraction": 0.17485955056179775
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 126,
+      "denominator": 248,
+      "fraction": 0.5080645161290323
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 28,
+      "denominator": 51,
+      "fraction": 0.5490196078431373
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 6,
+      "denominator": 51,
+      "fraction": 0.11764705882352941
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 6,
+      "denominator": 51,
+      "fraction": 0.11764705882352941
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 4,
+      "denominator": 51,
+      "fraction": 0.0784313725490196
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1027,
+          "denominator": 25344,
+          "fraction": 0.040522411616161616
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1027,
+          "denominator": 45056,
+          "fraction": 0.022793856534090908
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1027,
+          "denominator": 25344,
+          "fraction": 0.040522411616161616
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1027,
+          "denominator": 45056,
+          "fraction": 0.022793856534090908
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 785,
+          "denominator": 11489,
+          "fraction": 0.06832622508486379
+        },
+        "source_grid_coverage": {
+          "numerator": 11489,
+          "denominator": 45056,
+          "fraction": 0.25499378551136365
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 785,
+          "denominator": 45056,
+          "fraction": 0.017422762784090908
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 593,
+          "denominator": 3434,
+          "fraction": 0.17268491555037857
+        },
+        "source_grid_coverage": {
+          "numerator": 3434,
+          "denominator": 45056,
+          "fraction": 0.07621626420454546
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 593,
+          "denominator": 45056,
+          "fraction": 0.013161399147727272
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 593,
+          "denominator": 3434,
+          "fraction": 0.17268491555037857
+        },
+        "source_grid_coverage": {
+          "numerator": 3434,
+          "denominator": 45056,
+          "fraction": 0.07621626420454546
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 593,
+          "denominator": 45056,
+          "fraction": 0.013161399147727272
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 455,
+          "denominator": 2144,
+          "fraction": 0.21222014925373134
+        },
+        "source_grid_coverage": {
+          "numerator": 2144,
+          "denominator": 45056,
+          "fraction": 0.04758522727272727
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 455,
+          "denominator": 45056,
+          "fraction": 0.01009854403409091
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 86864,
+      "nonwinner_favorable": 15189,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1027,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1027,
+      "selected_sources": 11489,
+      "selected_correct_sources": 785,
+      "native_sources": 3434,
+      "native_correct_sources": 593,
+      "filtered_sources": 3434,
+      "filtered_correct_sources": 593,
+      "inlier_sources": 2144,
+      "inlier_correct_sources": 455,
+      "correct_nonwinner_candidates": 248,
+      "correct_nonwinner_favorable": 126,
+      "correct_promotions": 51,
+      "correct_promotion_feedback_retained": 28,
+      "correct_promotion_native_retained": 6,
+      "correct_promotion_filtered_retained": 6,
+      "correct_promotion_inlier_retained": 4
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 3,
+    "method": "B2",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 35080,
+      "denominator": 83784,
+      "fraction": 0.41869569368853243
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 106,
+      "denominator": 173,
+      "fraction": 0.6127167630057804
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 34,
+      "denominator": 41,
+      "fraction": 0.8292682926829268
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 7,
+      "denominator": 41,
+      "fraction": 0.17073170731707318
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 7,
+      "denominator": 41,
+      "fraction": 0.17073170731707318
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 4,
+      "denominator": 41,
+      "fraction": 0.0975609756097561
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1105,
+          "denominator": 25344,
+          "fraction": 0.04360006313131313
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1105,
+          "denominator": 45056,
+          "fraction": 0.024525035511363636
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1105,
+          "denominator": 25344,
+          "fraction": 0.04360006313131313
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1105,
+          "denominator": 45056,
+          "fraction": 0.024525035511363636
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 1020,
+          "denominator": 14715,
+          "fraction": 0.06931702344546381
+        },
+        "source_grid_coverage": {
+          "numerator": 14715,
+          "denominator": 45056,
+          "fraction": 0.3265935724431818
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1020,
+          "denominator": 45056,
+          "fraction": 0.02263849431818182
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 971,
+          "denominator": 4118,
+          "fraction": 0.23579407479358913
+        },
+        "source_grid_coverage": {
+          "numerator": 4118,
+          "denominator": 45056,
+          "fraction": 0.09139737215909091
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 971,
+          "denominator": 45056,
+          "fraction": 0.02155095880681818
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 971,
+          "denominator": 4118,
+          "fraction": 0.23579407479358913
+        },
+        "source_grid_coverage": {
+          "numerator": 4118,
+          "denominator": 45056,
+          "fraction": 0.09139737215909091
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 971,
+          "denominator": 45056,
+          "fraction": 0.02155095880681818
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 781,
+          "denominator": 2659,
+          "fraction": 0.29371944339977435
+        },
+        "source_grid_coverage": {
+          "numerator": 2659,
+          "denominator": 45056,
+          "fraction": 0.059015447443181816
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 781,
+          "denominator": 45056,
+          "fraction": 0.017333984375
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 83784,
+      "nonwinner_favorable": 35080,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1105,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1105,
+      "selected_sources": 14715,
+      "selected_correct_sources": 1020,
+      "native_sources": 4118,
+      "native_correct_sources": 971,
+      "filtered_sources": 4118,
+      "filtered_correct_sources": 971,
+      "inlier_sources": 2659,
+      "inlier_correct_sources": 781,
+      "correct_nonwinner_candidates": 173,
+      "correct_nonwinner_favorable": 106,
+      "correct_promotions": 41,
+      "correct_promotion_feedback_retained": 34,
+      "correct_promotion_native_retained": 7,
+      "correct_promotion_filtered_retained": 7,
+      "correct_promotion_inlier_retained": 4
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 4,
+    "method": "B2",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 55848,
+      "denominator": 81047,
+      "fraction": 0.6890816439843548
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 48,
+      "denominator": 90,
+      "fraction": 0.5333333333333333
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 16,
+      "denominator": 16,
+      "fraction": 1.0
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 5,
+      "denominator": 16,
+      "fraction": 0.3125
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 5,
+      "denominator": 16,
+      "fraction": 0.3125
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 2,
+      "denominator": 16,
+      "fraction": 0.125
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1162,
+          "denominator": 25344,
+          "fraction": 0.04584911616161616
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1162,
+          "denominator": 45056,
+          "fraction": 0.025790127840909092
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1162,
+          "denominator": 25344,
+          "fraction": 0.04584911616161616
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1162,
+          "denominator": 45056,
+          "fraction": 0.025790127840909092
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 1061,
+          "denominator": 14391,
+          "fraction": 0.07372663470224446
+        },
+        "source_grid_coverage": {
+          "numerator": 14391,
+          "denominator": 45056,
+          "fraction": 0.3194025213068182
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1061,
+          "denominator": 45056,
+          "fraction": 0.023548473011363636
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 1231,
+          "denominator": 5319,
+          "fraction": 0.23143448016544463
+        },
+        "source_grid_coverage": {
+          "numerator": 5319,
+          "denominator": 45056,
+          "fraction": 0.11805308948863637
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1231,
+          "denominator": 45056,
+          "fraction": 0.027321555397727272
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 1231,
+          "denominator": 5319,
+          "fraction": 0.23143448016544463
+        },
+        "source_grid_coverage": {
+          "numerator": 5319,
+          "denominator": 45056,
+          "fraction": 0.11805308948863637
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1231,
+          "denominator": 45056,
+          "fraction": 0.027321555397727272
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 963,
+          "denominator": 3291,
+          "fraction": 0.292616226071103
+        },
+        "source_grid_coverage": {
+          "numerator": 3291,
+          "denominator": 45056,
+          "fraction": 0.07304243607954546
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 963,
+          "denominator": 45056,
+          "fraction": 0.021373401988636364
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 81047,
+      "nonwinner_favorable": 55848,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1162,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1162,
+      "selected_sources": 14391,
+      "selected_correct_sources": 1061,
+      "native_sources": 5319,
+      "native_correct_sources": 1231,
+      "filtered_sources": 5319,
+      "filtered_correct_sources": 1231,
+      "inlier_sources": 3291,
+      "inlier_correct_sources": 963,
+      "correct_nonwinner_candidates": 90,
+      "correct_nonwinner_favorable": 48,
+      "correct_promotions": 16,
+      "correct_promotion_feedback_retained": 16,
+      "correct_promotion_native_retained": 5,
+      "correct_promotion_filtered_retained": 5,
+      "correct_promotion_inlier_retained": 2
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 1,
+    "method": "B3",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 180,
+      "denominator": 85292,
+      "fraction": 0.002110397223655208
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 10,
+      "denominator": 277,
+      "fraction": 0.036101083032490974
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 880,
+          "denominator": 25344,
+          "fraction": 0.034722222222222224
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 880,
+          "denominator": 45056,
+          "fraction": 0.01953125
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1106,
+          "denominator": 25344,
+          "fraction": 0.0436395202020202
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1106,
+          "denominator": 45056,
+          "fraction": 0.024547230113636364
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 773,
+          "denominator": 14746,
+          "fraction": 0.05242099552420996
+        },
+        "source_grid_coverage": {
+          "numerator": 14746,
+          "denominator": 45056,
+          "fraction": 0.32728160511363635
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 773,
+          "denominator": 45056,
+          "fraction": 0.01715642755681818
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 306,
+          "denominator": 2521,
+          "fraction": 0.12138040460134868
+        },
+        "source_grid_coverage": {
+          "numerator": 2521,
+          "denominator": 45056,
+          "fraction": 0.055952592329545456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 306,
+          "denominator": 45056,
+          "fraction": 0.006791548295454545
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 306,
+          "denominator": 2521,
+          "fraction": 0.12138040460134868
+        },
+        "source_grid_coverage": {
+          "numerator": 2521,
+          "denominator": 45056,
+          "fraction": 0.055952592329545456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 306,
+          "denominator": 45056,
+          "fraction": 0.006791548295454545
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 193,
+          "denominator": 1259,
+          "fraction": 0.15329626687847497
+        },
+        "source_grid_coverage": {
+          "numerator": 1259,
+          "denominator": 45056,
+          "fraction": 0.027943004261363636
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 193,
+          "denominator": 45056,
+          "fraction": 0.004283558238636364
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 85292,
+      "nonwinner_favorable": 180,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 880,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1106,
+      "selected_sources": 14746,
+      "selected_correct_sources": 773,
+      "native_sources": 2521,
+      "native_correct_sources": 306,
+      "filtered_sources": 2521,
+      "filtered_correct_sources": 306,
+      "inlier_sources": 1259,
+      "inlier_correct_sources": 193,
+      "correct_nonwinner_candidates": 277,
+      "correct_nonwinner_favorable": 10
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 2,
+    "method": "B3",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 294,
+      "denominator": 84768,
+      "fraction": 0.003468289920724802
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 8,
+      "denominator": 223,
+      "fraction": 0.03587443946188341
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 993,
+          "denominator": 25344,
+          "fraction": 0.039180871212121215
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 993,
+          "denominator": 45056,
+          "fraction": 0.02203924005681818
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1306,
+          "denominator": 25344,
+          "fraction": 0.051530934343434344
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1306,
+          "denominator": 45056,
+          "fraction": 0.02898615056818182
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 852,
+          "denominator": 7884,
+          "fraction": 0.1080669710806697
+        },
+        "source_grid_coverage": {
+          "numerator": 7884,
+          "denominator": 45056,
+          "fraction": 0.17498224431818182
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 852,
+          "denominator": 45056,
+          "fraction": 0.018909801136363636
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 406,
+          "denominator": 2422,
+          "fraction": 0.1676300578034682
+        },
+        "source_grid_coverage": {
+          "numerator": 2422,
+          "denominator": 45056,
+          "fraction": 0.053755326704545456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 406,
+          "denominator": 45056,
+          "fraction": 0.009011008522727272
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 406,
+          "denominator": 2422,
+          "fraction": 0.1676300578034682
+        },
+        "source_grid_coverage": {
+          "numerator": 2422,
+          "denominator": 45056,
+          "fraction": 0.053755326704545456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 406,
+          "denominator": 45056,
+          "fraction": 0.009011008522727272
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 286,
+          "denominator": 1338,
+          "fraction": 0.21375186846038863
+        },
+        "source_grid_coverage": {
+          "numerator": 1338,
+          "denominator": 45056,
+          "fraction": 0.029696377840909092
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 286,
+          "denominator": 45056,
+          "fraction": 0.00634765625
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 84768,
+      "nonwinner_favorable": 294,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 993,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1306,
+      "selected_sources": 7884,
+      "selected_correct_sources": 852,
+      "native_sources": 2422,
+      "native_correct_sources": 406,
+      "filtered_sources": 2422,
+      "filtered_correct_sources": 406,
+      "inlier_sources": 1338,
+      "inlier_correct_sources": 286,
+      "correct_nonwinner_candidates": 223,
+      "correct_nonwinner_favorable": 8
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 3,
+    "method": "B3",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 238,
+      "denominator": 86225,
+      "fraction": 0.0027602203537257174
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 4,
+      "denominator": 238,
+      "fraction": 0.01680672268907563
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1095,
+          "denominator": 25344,
+          "fraction": 0.043205492424242424
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1095,
+          "denominator": 45056,
+          "fraction": 0.024303089488636364
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1410,
+          "denominator": 25344,
+          "fraction": 0.055634469696969696
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1410,
+          "denominator": 45056,
+          "fraction": 0.031294389204545456
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 1165,
+          "denominator": 10643,
+          "fraction": 0.10946161796485954
+        },
+        "source_grid_coverage": {
+          "numerator": 10643,
+          "denominator": 45056,
+          "fraction": 0.23621715198863635
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1165,
+          "denominator": 45056,
+          "fraction": 0.025856711647727272
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 515,
+          "denominator": 2334,
+          "fraction": 0.22065124250214224
+        },
+        "source_grid_coverage": {
+          "numerator": 2334,
+          "denominator": 45056,
+          "fraction": 0.051802201704545456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 515,
+          "denominator": 45056,
+          "fraction": 0.011430220170454546
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 515,
+          "denominator": 2334,
+          "fraction": 0.22065124250214224
+        },
+        "source_grid_coverage": {
+          "numerator": 2334,
+          "denominator": 45056,
+          "fraction": 0.051802201704545456
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 515,
+          "denominator": 45056,
+          "fraction": 0.011430220170454546
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 387,
+          "denominator": 1334,
+          "fraction": 0.2901049475262369
+        },
+        "source_grid_coverage": {
+          "numerator": 1334,
+          "denominator": 45056,
+          "fraction": 0.02960759943181818
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 387,
+          "denominator": 45056,
+          "fraction": 0.008589311079545454
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 86225,
+      "nonwinner_favorable": 238,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1095,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1410,
+      "selected_sources": 10643,
+      "selected_correct_sources": 1165,
+      "native_sources": 2334,
+      "native_correct_sources": 515,
+      "filtered_sources": 2334,
+      "filtered_correct_sources": 515,
+      "inlier_sources": 1334,
+      "inlier_correct_sources": 387,
+      "correct_nonwinner_candidates": 238,
+      "correct_nonwinner_favorable": 4
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  },
+  {
+    "epoch": 4,
+    "method": "B3",
+    "pairs": 176,
+    "candidate_correctness": "saved <=2px diagnostic; not training8/12 or SR3/5",
+    "own_candidate_pools": true,
+    "B1_nonwinner_favorable": {
+      "numerator": 308,
+      "denominator": 83694,
+      "fraction": 0.003680072645589887
+    },
+    "B1_correct_nonwinner_favorable": {
+      "numerator": 6,
+      "denominator": 127,
+      "fraction": 0.047244094488188976
+    },
+    "B2_correct_promotion_feedback_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_native_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_filtered_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B2_correct_promotion_inlier_retained": {
+      "numerator": 0,
+      "denominator": 0,
+      "fraction": null
+    },
+    "B3_stages": {
+      "raw_pool": {
+        "correct_sources": {
+          "numerator": 1141,
+          "denominator": 25344,
+          "fraction": 0.04502051767676768
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1141,
+          "denominator": 45056,
+          "fraction": 0.02532404119318182
+        }
+      },
+      "active_pool": {
+        "correct_sources": {
+          "numerator": 1523,
+          "denominator": 25344,
+          "fraction": 0.06009311868686869
+        },
+        "source_grid_coverage": {
+          "numerator": 25344,
+          "denominator": 45056,
+          "fraction": 0.5625
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1523,
+          "denominator": 45056,
+          "fraction": 0.03380237926136364
+        }
+      },
+      "selected": {
+        "correct_sources": {
+          "numerator": 1428,
+          "denominator": 14743,
+          "fraction": 0.09685952655497525
+        },
+        "source_grid_coverage": {
+          "numerator": 14743,
+          "denominator": 45056,
+          "fraction": 0.3272150213068182
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 1428,
+          "denominator": 45056,
+          "fraction": 0.031693892045454544
+        }
+      },
+      "native": {
+        "correct_sources": {
+          "numerator": 982,
+          "denominator": 6483,
+          "fraction": 0.15147308344902052
+        },
+        "source_grid_coverage": {
+          "numerator": 6483,
+          "denominator": 45056,
+          "fraction": 0.1438876065340909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 982,
+          "denominator": 45056,
+          "fraction": 0.02179509943181818
+        }
+      },
+      "filtered": {
+        "correct_sources": {
+          "numerator": 982,
+          "denominator": 6483,
+          "fraction": 0.15147308344902052
+        },
+        "source_grid_coverage": {
+          "numerator": 6483,
+          "denominator": 45056,
+          "fraction": 0.1438876065340909
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 982,
+          "denominator": 45056,
+          "fraction": 0.02179509943181818
+        }
+      },
+      "inlier": {
+        "correct_sources": {
+          "numerator": 609,
+          "denominator": 2594,
+          "fraction": 0.23477255204317657
+        },
+        "source_grid_coverage": {
+          "numerator": 2594,
+          "denominator": 45056,
+          "fraction": 0.057572798295454544
+        },
+        "correct_source_grid_coverage": {
+          "numerator": 609,
+          "denominator": 45056,
+          "fraction": 0.01351651278409091
+        }
+      }
+    },
+    "counts": {
+      "nonwinner_candidates": 83694,
+      "nonwinner_favorable": 308,
+      "raw_pool_sources": 25344,
+      "raw_pool_correct_sources": 1141,
+      "active_pool_sources": 25344,
+      "active_pool_correct_sources": 1523,
+      "selected_sources": 14743,
+      "selected_correct_sources": 1428,
+      "native_sources": 6483,
+      "native_correct_sources": 982,
+      "filtered_sources": 6483,
+      "filtered_correct_sources": 982,
+      "inlier_sources": 2594,
+      "inlier_correct_sources": 609,
+      "correct_nonwinner_candidates": 127,
+      "correct_nonwinner_favorable": 6
+    },
+    "space_contract": "16x16 descriptive cells; no new filtering; fractions aggregate per-pair occupied cells /176*256"
+  }
+]

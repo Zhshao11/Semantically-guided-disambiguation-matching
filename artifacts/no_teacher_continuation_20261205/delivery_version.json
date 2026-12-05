@@ -1,0 +1,21 @@
+{
+  "start_commit": "5a1c33ce8d06eefaffc4d4463e4c9941e1620c1b",
+  "executed_commit": "29e195981cf08c798357a4428cb007809604775f",
+  "runtime_source_files_unchanged": true,
+  "method_code_unchanged": true,
+  "old_records_unchanged": true,
+  "tests_passed": 15,
+  "full_state_restore_passed": true,
+  "all_four_completed": true,
+  "added_epochs_per_group": 2,
+  "added_presentations_per_group": 3000,
+  "added_updates_per_group": 750,
+  "additional_real_probes": 0,
+  "module_test": false,
+  "delivery_scripts": {
+    "scripts/summarize_no_teacher_continuation.py": "c8055605907784d39b3d410edbe7f1df4b72c72ba690e4728318b076afb333bf",
+    "scripts/plot_no_teacher_continuation.py": "950ad781c2d2ffa7597e6300bca0e2cbc185565edea71ac37f2983804dad36be",
+    "scripts/report_no_teacher_continuation.py": "0d96aa8137b6e96c3e7c610476ff450edb02bfc8f6b01cf841139067db48d6c8"
+  },
+  "final_commit": "recorded in external output delivery_receipt.json to avoid self-reference"
+}

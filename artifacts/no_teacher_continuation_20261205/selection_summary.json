@@ -1,0 +1,146 @@
+[
+  {
+    "method": "B0",
+    "completed_epochs": 4,
+    "observations": [
+      {
+        "epoch": 1,
+        "checkpoint_sha": "9a8ed5ff8b29d6684044a0d4665460d3a56e5f392517bf7858e6738f32699905",
+        "SR5": 0.3068181818181818
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha": "ecab77ece63885ebfebc433d6f1c83bb518468673c448ef3b14e8a487063b756",
+        "SR5": 0.3465909090909091
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha": "eee83ce7ce778bc796787168e224d49fbd7514a2cfc336dadf59817316e26a1b",
+        "SR5": 0.48863636363636365
+      },
+      {
+        "epoch": 4,
+        "checkpoint_sha": "92def74e590ca30d88c41c919d53c7a1987484e0efc006c2feb0fd440a275379",
+        "SR5": 0.5
+      }
+    ],
+    "best": {
+      "epoch": 4,
+      "checkpoint_sha": "92def74e590ca30d88c41c919d53c7a1987484e0efc006c2feb0fd440a275379",
+      "SR5": 0.5
+    },
+    "frozen": null,
+    "test_consumed": false,
+    "checkpoint_digest_scope": "model_state_digest",
+    "selected_file": "epoch04.pt",
+    "selected_file_sha256": "0246ca48e543eb2163f4e1e2f8c26660967ea6c366c5052e5927914569331bbb"
+  },
+  {
+    "method": "B1",
+    "completed_epochs": 4,
+    "observations": [
+      {
+        "epoch": 1,
+        "checkpoint_sha": "47282811740b8bcccdf8112849c429ba27c87c2776ff559d87ac2f84c23e85ea",
+        "SR5": 0.25
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha": "7e18a0d022c2be58acd06e342423cb1dfb6dd6aa8f950ed6f26cd0e37d426922",
+        "SR5": 0.3181818181818182
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha": "6c892f380ecec42b9860270a2554e38be0fd00855fc674fc976fb91f8307dc48",
+        "SR5": 0.48295454545454547
+      },
+      {
+        "epoch": 4,
+        "checkpoint_sha": "13f039fd6fb0da08dddf8311a7cef5b8088859e7defe6df9bebe7cc8fe314aec",
+        "SR5": 0.5284090909090909
+      }
+    ],
+    "best": {
+      "epoch": 4,
+      "checkpoint_sha": "13f039fd6fb0da08dddf8311a7cef5b8088859e7defe6df9bebe7cc8fe314aec",
+      "SR5": 0.5284090909090909
+    },
+    "frozen": null,
+    "test_consumed": false,
+    "checkpoint_digest_scope": "model_state_digest",
+    "selected_file": "epoch04.pt",
+    "selected_file_sha256": "e6b8ef1bc31aca157b8b9dae951da350658da5756f1af49d4bf884edee513b10"
+  },
+  {
+    "method": "B2",
+    "completed_epochs": 4,
+    "observations": [
+      {
+        "epoch": 1,
+        "checkpoint_sha": "ba25af010046fa1ea45bab24f637708baaf3077233021c91168d058fba5fb3a3",
+        "SR5": 0.23295454545454544
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha": "ee0fa797a359631b62246f9d2da10a7d47b853f4cabdb3b1e4f12f0208215eb6",
+        "SR5": 0.375
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha": "58760912014179a66e5bcfeff2727e1f8262ba048a881588daf36ad95c74bfd5",
+        "SR5": 0.5
+      },
+      {
+        "epoch": 4,
+        "checkpoint_sha": "20c7f46b72fca7a38d81de9aaffb104e92214bc47cc657940cd37b732b658c83",
+        "SR5": 0.5284090909090909
+      }
+    ],
+    "best": {
+      "epoch": 4,
+      "checkpoint_sha": "20c7f46b72fca7a38d81de9aaffb104e92214bc47cc657940cd37b732b658c83",
+      "SR5": 0.5284090909090909
+    },
+    "frozen": null,
+    "test_consumed": false,
+    "checkpoint_digest_scope": "model_state_digest",
+    "selected_file": "epoch04.pt",
+    "selected_file_sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808"
+  },
+  {
+    "method": "B3",
+    "completed_epochs": 4,
+    "observations": [
+      {
+        "epoch": 1,
+        "checkpoint_sha": "1e6a2307b4d066fe5e4a97d7ce3065f8f5d4b61528d281c9be81b78765e225dd",
+        "SR5": 0.17613636363636365
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha": "414b95c3fad81faaea809e4a867c8844120f170a3ba9a925c708e2662f5676b0",
+        "SR5": 0.2897727272727273
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha": "5ca919851de92c4297e8dc45764afd9444880d8dfdd305500949e5c985e425eb",
+        "SR5": 0.3465909090909091
+      },
+      {
+        "epoch": 4,
+        "checkpoint_sha": "75b0794c22687812c64517710e4ee5dc2294ba784b262c0b56708475cafdb21e",
+        "SR5": 0.4318181818181818
+      }
+    ],
+    "best": {
+      "epoch": 4,
+      "checkpoint_sha": "75b0794c22687812c64517710e4ee5dc2294ba784b262c0b56708475cafdb21e",
+      "SR5": 0.4318181818181818
+    },
+    "frozen": null,
+    "test_consumed": false,
+    "checkpoint_digest_scope": "model_state_digest",
+    "selected_file": "epoch04.pt",
+    "selected_file_sha256": "02296d34a19cb32e32c95479ddf80fe6b93a85722cd5824caf8a8fe29dab2f1e"
+  }
+]
