@@ -1,0 +1,215 @@
+{
+  "passed": true,
+  "all_four_schedules_continuable": true,
+  "no_new_LR_rule_needed": true,
+  "methods": [
+    {
+      "method": "B0",
+      "full_endpoint_equals_epoch02": true,
+      "endpoint_sha256": "71f261a4b87df97f92119b8d29e20657903149be6399e200607950299f9e51dc",
+      "scheduler": {
+        "base_lrs": [
+          0.0003,
+          0.001
+        ],
+        "last_epoch": 750,
+        "_step_count": 751,
+        "_is_initial": false,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          0.0003,
+          0.001
+        ],
+        "lr_lambdas": [
+          null,
+          null
+        ]
+      },
+      "optimizer_state_entries": 127,
+      "scaler": null,
+      "parent_stream": {
+        "identity": "03938aee90b1da7e3afbda6ba7188dcd5ba6f696027e898690761ac167d19ced",
+        "epoch": 2,
+        "full_parent_cursor": 0,
+        "filtered_presentations": 3000
+      },
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "selection_observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "9a8ed5ff8b29d6684044a0d4665460d3a56e5f392517bf7858e6738f32699905",
+          "SR5": 0.3068181818181818
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "ecab77ece63885ebfebc433d6f1c83bb518468673c448ef3b14e8a487063b756",
+          "SR5": 0.3465909090909091
+        }
+      ]
+    },
+    {
+      "method": "B1",
+      "full_endpoint_equals_epoch02": true,
+      "endpoint_sha256": "ada851ba24ef2bb6906bdfff4628fce3c26598a3181559f44dca3432e6a4fcf3",
+      "scheduler": {
+        "base_lrs": [
+          0.0003,
+          0.001
+        ],
+        "last_epoch": 750,
+        "_step_count": 751,
+        "_is_initial": false,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          0.0003,
+          0.001
+        ],
+        "lr_lambdas": [
+          null,
+          null
+        ]
+      },
+      "optimizer_state_entries": 131,
+      "scaler": null,
+      "parent_stream": {
+        "identity": "03938aee90b1da7e3afbda6ba7188dcd5ba6f696027e898690761ac167d19ced",
+        "epoch": 2,
+        "full_parent_cursor": 0,
+        "filtered_presentations": 3000
+      },
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "selection_observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "47282811740b8bcccdf8112849c429ba27c87c2776ff559d87ac2f84c23e85ea",
+          "SR5": 0.25
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "7e18a0d022c2be58acd06e342423cb1dfb6dd6aa8f950ed6f26cd0e37d426922",
+          "SR5": 0.3181818181818182
+        }
+      ]
+    },
+    {
+      "method": "B2",
+      "full_endpoint_equals_epoch02": true,
+      "endpoint_sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c",
+      "scheduler": {
+        "base_lrs": [
+          0.0003,
+          0.001
+        ],
+        "last_epoch": 750,
+        "_step_count": 751,
+        "_is_initial": false,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          0.0003,
+          0.001
+        ],
+        "lr_lambdas": [
+          null,
+          null
+        ]
+      },
+      "optimizer_state_entries": 131,
+      "scaler": null,
+      "parent_stream": {
+        "identity": "03938aee90b1da7e3afbda6ba7188dcd5ba6f696027e898690761ac167d19ced",
+        "epoch": 2,
+        "full_parent_cursor": 0,
+        "filtered_presentations": 3000
+      },
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "selection_observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "ba25af010046fa1ea45bab24f637708baaf3077233021c91168d058fba5fb3a3",
+          "SR5": 0.23295454545454544
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "ee0fa797a359631b62246f9d2da10a7d47b853f4cabdb3b1e4f12f0208215eb6",
+          "SR5": 0.375
+        }
+      ]
+    },
+    {
+      "method": "B3",
+      "full_endpoint_equals_epoch02": true,
+      "endpoint_sha256": "bb74445dc2f420f0052afe255cd6972031f199f085c844e564ade0e7e03eb53a",
+      "scheduler": {
+        "base_lrs": [
+          0.0003,
+          0.001
+        ],
+        "last_epoch": 750,
+        "_step_count": 751,
+        "_is_initial": false,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          0.0003,
+          0.001
+        ],
+        "lr_lambdas": [
+          null,
+          null
+        ]
+      },
+      "optimizer_state_entries": 131,
+      "scaler": null,
+      "parent_stream": {
+        "identity": "03938aee90b1da7e3afbda6ba7188dcd5ba6f696027e898690761ac167d19ced",
+        "epoch": 2,
+        "full_parent_cursor": 0,
+        "filtered_presentations": 3000
+      },
+      "ledger": {
+        "accumulation": 2,
+        "microbatches_seen": 1500,
+        "presentations": 3000,
+        "accumulation_position": 0,
+        "supervised_microbatches": 0,
+        "actual_updates": 750,
+        "natural_skipped_windows": 0
+      },
+      "selection_observations": [
+        {
+          "epoch": 1,
+          "checkpoint_sha": "1e6a2307b4d066fe5e4a97d7ce3065f8f5d4b61528d281c9be81b78765e225dd",
+          "SR5": 0.17613636363636365
+        },
+        {
+          "epoch": 2,
+          "checkpoint_sha": "414b95c3fad81faaea809e4a867c8844120f170a3ba9a925c708e2662f5676b0",
+          "SR5": 0.2897727272727273
+        }
+      ]
+    }
+  ]
+}

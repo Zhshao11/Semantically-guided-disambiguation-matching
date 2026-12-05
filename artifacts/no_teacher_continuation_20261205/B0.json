@@ -1,0 +1,95 @@
+{
+  "schema": "same_run_no_teacher_continuation.v1",
+  "method": "B0",
+  "source_run": "/mnt/sda/zhushihao/b0_b3_no_teacher_module_v3_20261205/runs/B0",
+  "source_files": {
+    "endpoint.pt": "71f261a4b87df97f92119b8d29e20657903149be6399e200607950299f9e51dc",
+    "epoch01.pt": "a6f3518997d7ae821b18d35815f5029a7a9b727b4982d933154e3ad125ffc2bc",
+    "epoch02.pt": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda",
+    "best.pt": "bd7dc38f12708ba113c551414f408101041737d31ca496fbb1aae878fa621bda",
+    "selection.json": "dd8a18db6298638d3d6f833748d74373324ee688e76dc19865cc4c7db9079ce0",
+    "locked_config.json": "ce60917287a97214221b960ca22e0d3fb12abb7400097bc177c7cc896022206c",
+    "val_epoch01.jsonl": "2b8d2e94e225395164c0af26e1a87e70b98926e1f650f5a88cc0247afbcd4c8f",
+    "val_epoch02.jsonl": "6d67f6264738e60fcc044aa63749be5f3037a965abd3540691dc7b873511ccd2",
+    "val_epoch01.summary.json": "0c6e3171c8f5d6b8a0fc1a3d9638515b2f303dd96fe5c638c8733f9a900e42f0",
+    "val_epoch02.summary.json": "c2c722857a964488a8346f85faede5deb6a5e571a77b39bbefd62e0e2c357005",
+    "val_epoch01_traces.jsonl.gz": "937e75e186e08a79aef0cb83ea8a10674096b3f576b049900a42bf85abefe8fa",
+    "val_epoch02_traces.jsonl.gz": "b178fa7dff4092b3bddd72783eec4f3411d66732817dc4b5af6c7cd011e68622"
+  },
+  "parent_identity": {
+    "code_manifest_sha256": "af58552234f5e953eca67d274ce211143f24a898140659d6b7cb15d379947eab",
+    "config_hash": "aed958a2a1e62ee6f1eba8ab5e8c89e8cab5961e28664a79811805d03e3bbe8b",
+    "method": "B0",
+    "initial_sha256": "8c082810cae0b9a51a16dcacba2646cff4e959e579f94f590a5b701dee79eb34",
+    "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "teacher": false,
+    "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677"
+  },
+  "parent_config_hash": "aed958a2a1e62ee6f1eba8ab5e8c89e8cab5961e28664a79811805d03e3bbe8b",
+  "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677",
+  "inherited_counters": {
+    "presentations": 3000,
+    "actual_updates": 750,
+    "natural_skipped_windows": 0,
+    "microbatches": 1500,
+    "windows": 750
+  },
+  "epochs_to_run": [
+    3,
+    4
+  ],
+  "additional_presentations": 3000,
+  "total_presentations": 6000,
+  "scheduler": {
+    "type": "LambdaLR",
+    "lambda_rule": "constant1.0",
+    "resume_state": true,
+    "reset": false,
+    "last_epoch_at_entry": 750,
+    "learning_rates": [
+      0.0003,
+      0.001
+    ],
+    "reason": "Original constant schedule has no terminal horizon; continue without resetting or introducing another LR rule"
+  },
+  "precision": {
+    "AMP": false,
+    "scaler": null,
+    "TF32": false
+  },
+  "parameter_groups_unchanged": true,
+  "algorithm_loss_labels_thresholds_queries_unchanged": true,
+  "source_config_preserved": true,
+  "selection": {
+    "epochs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "metric": "SR5 strict<5px",
+    "tie": "earlier",
+    "reuse_epoch1_epoch2_records": true
+  },
+  "stream": {
+    "old_horizon": 2,
+    "new_horizon": 4,
+    "epoch_at_entry": 2,
+    "position_at_entry": 0,
+    "seed": 20261204,
+    "epoch3_seed": 20261206,
+    "epoch4_seed": 20261207,
+    "token": "zero_based_epoch*8044+full_zero_based_position",
+    "migration_explicit": true
+  },
+  "training_authorized": true,
+  "module_val_authorized": true,
+  "optimizer_authorized": true,
+  "module_test_authorized": false,
+  "teacher": false,
+  "external_weights": false,
+  "other_data": false,
+  "formal_timing": false,
+  "stop": "after epoch4 and four-observation selection; no automatic additional epochs",
+  "mechanism_rates": "existing checkpoint labels; B1 favorable relative delta numerator/denominator including null; B2 correct promotion feedback/native/common/inlier retention; B3 correct source and 16x16 spatial coverage at each saved stage"
+}
