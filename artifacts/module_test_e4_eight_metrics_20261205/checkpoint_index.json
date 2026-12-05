@@ -1,0 +1,30 @@
+[
+  {
+    "method": "B0",
+    "selected_epoch": 4,
+    "checkpoint_sha256": "0246ca48e543eb2163f4e1e2f8c26660967ea6c366c5052e5927914569331bbb",
+    "model_state_digest": "92def74e590ca30d88c41c919d53c7a1987484e0efc006c2feb0fd440a275379",
+    "checkpoint": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B0/epoch04.pt"
+  },
+  {
+    "method": "B1",
+    "selected_epoch": 4,
+    "checkpoint_sha256": "e6b8ef1bc31aca157b8b9dae951da350658da5756f1af49d4bf884edee513b10",
+    "model_state_digest": "13f039fd6fb0da08dddf8311a7cef5b8088859e7defe6df9bebe7cc8fe314aec",
+    "checkpoint": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B1/epoch04.pt"
+  },
+  {
+    "method": "B2",
+    "selected_epoch": 4,
+    "checkpoint_sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808",
+    "model_state_digest": "20c7f46b72fca7a38d81de9aaffb104e92214bc47cc657940cd37b732b658c83",
+    "checkpoint": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B2/epoch04.pt"
+  },
+  {
+    "method": "B3",
+    "selected_epoch": 4,
+    "checkpoint_sha256": "02296d34a19cb32e32c95479ddf80fe6b93a85722cd5824caf8a8fe29dab2f1e",
+    "model_state_digest": "75b0794c22687812c64517710e4ee5dc2294ba784b262c0b56708475cafdb21e",
+    "checkpoint": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B3/epoch04.pt"
+  }
+]

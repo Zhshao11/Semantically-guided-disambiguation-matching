@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "methods": 4,
+  "test_forwards_each": 316,
+  "metric_rows": [
+    {
+      "Method": "B0",
+      "Epoch": 4,
+      "SR (%)": 58.860759493670884,
+      "NCM": 7.6613924050632916,
+      "Recall (%)": 67.4458912300015,
+      "Precision (%)": 44.772975135364206,
+      "RMSE (pixel)": 4.986935022205705,
+      "Params (M)": 1.023342,
+      "GFLOPs": 7.004851981833333,
+      "Speed (FPS)": "not_measured_user_disabled"
+    },
+    {
+      "Method": "B1",
+      "Epoch": 4,
+      "SR (%)": 60.12658227848101,
+      "NCM": 10.639240506329115,
+      "Recall (%)": 67.62463299730908,
+      "Precision (%)": 43.00290189898666,
+      "RMSE (pixel)": 5.061138814465531,
+      "Params (M)": 1.027535,
+      "GFLOPs": 7.335332522666666,
+      "Speed (FPS)": "not_measured_user_disabled"
+    },
+    {
+      "Method": "B2",
+      "Epoch": 4,
+      "SR (%)": 61.392405063291136,
+      "NCM": 10.759493670886076,
+      "Recall (%)": 67.58809087442313,
+      "Precision (%)": 44.098405876484506,
+      "RMSE (pixel)": 4.816784959946508,
+      "Params (M)": 1.027599,
+      "GFLOPs": 7.010022143833333,
+      "Speed (FPS)": "not_measured_user_disabled"
+    },
+    {
+      "Method": "B3",
+      "Epoch": 4,
+      "SR (%)": 53.48101265822785,
+      "NCM": 7.110759493670886,
+      "Recall (%)": 55.31946405584441,
+      "Precision (%)": 40.17368274882964,
+      "RMSE (pixel)": 5.779895036987316,
+      "Params (M)": 1.027919,
+      "GFLOPs": 7.0262763165,
+      "Speed (FPS)": "not_measured_user_disabled"
+    }
+  ],
+  "FPS_disabled": true
+}

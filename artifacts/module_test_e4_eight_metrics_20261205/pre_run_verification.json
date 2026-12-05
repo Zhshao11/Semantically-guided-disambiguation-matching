@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "execution_commit": "da78de586b6adaabe3f637f4823c18cfb9711e06",
+  "checkpoint_and_config_hashes_verified": true,
+  "test_not_yet_consumed": true,
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6",
+  "opencv": "5.0.0",
+  "FPS": false,
+  "optimizer_constructed": false,
+  "images_read": false,
+  "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17"
+}

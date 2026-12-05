@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "methods": [
+    {
+      "method": "B0",
+      "passed": true,
+      "test_forward_calls": 316,
+      "complete_denominator": 316,
+      "full_role_and_order": true,
+      "counts_and_rmse_recomputed": true,
+      "no_forward_or_solver_in_audit": true,
+      "parameters_buffers_unchanged": true,
+      "source_checkpoint_sha256": "0246ca48e543eb2163f4e1e2f8c26660967ea6c366c5052e5927914569331bbb",
+      "test_file_count": 632,
+      "resource_file_count": 48,
+      "real_resource_FLOPs_pairs": 24,
+      "FPS_measured": false
+    },
+    {
+      "method": "B1",
+      "passed": true,
+      "test_forward_calls": 316,
+      "complete_denominator": 316,
+      "full_role_and_order": true,
+      "counts_and_rmse_recomputed": true,
+      "no_forward_or_solver_in_audit": true,
+      "parameters_buffers_unchanged": true,
+      "source_checkpoint_sha256": "e6b8ef1bc31aca157b8b9dae951da350658da5756f1af49d4bf884edee513b10",
+      "test_file_count": 632,
+      "resource_file_count": 48,
+      "real_resource_FLOPs_pairs": 24,
+      "FPS_measured": false
+    },
+    {
+      "method": "B2",
+      "passed": true,
+      "test_forward_calls": 316,
+      "complete_denominator": 316,
+      "full_role_and_order": true,
+      "counts_and_rmse_recomputed": true,
+      "no_forward_or_solver_in_audit": true,
+      "parameters_buffers_unchanged": true,
+      "source_checkpoint_sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808",
+      "test_file_count": 632,
+      "resource_file_count": 48,
+      "real_resource_FLOPs_pairs": 24,
+      "FPS_measured": false
+    },
+    {
+      "method": "B3",
+      "passed": true,
+      "test_forward_calls": 316,
+      "complete_denominator": 316,
+      "full_role_and_order": true,
+      "counts_and_rmse_recomputed": true,
+      "no_forward_or_solver_in_audit": true,
+      "parameters_buffers_unchanged": true,
+      "source_checkpoint_sha256": "02296d34a19cb32e32c95479ddf80fe6b93a85722cd5824caf8a8fe29dab2f1e",
+      "test_file_count": 632,
+      "resource_file_count": 48,
+      "real_resource_FLOPs_pairs": 24,
+      "FPS_measured": false
+    }
+  ],
+  "FPS_disabled_by_user": true
+}

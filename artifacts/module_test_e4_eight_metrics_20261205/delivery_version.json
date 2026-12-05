@@ -1,0 +1,15 @@
+{
+  "start_commit": "7871df863c5b85cdeb5cb366adbc08cb0f81d577",
+  "executed_commit": "da78de586b6adaabe3f637f4823c18cfb9711e06",
+  "initial_pre_test_exclusive_rejection_commit": "a1ee3eef023935cbc87356e653a74064051fd062",
+  "method_code_changed": false,
+  "metric_core_changed": false,
+  "test_model_forwards_each": 316,
+  "resource_FLOPs_pairs_each": 24,
+  "FPS": false,
+  "tests_passed": 9,
+  "independent_arithmetic_audit_passed": true,
+  "all_test_gates_consumed": true,
+  "audit_script_sha256": "4430057f57f5040420ac307ab481a6b0d6c70067d4b6dcdb2e69e0c98becc84b",
+  "delivery_commit": "in external output delivery_receipt.json"
+}

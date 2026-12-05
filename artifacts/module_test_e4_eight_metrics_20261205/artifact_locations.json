@@ -1,0 +1,12 @@
+{
+  "local_output": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205",
+  "remote_root": "/mnt/sda/zhushihao/b0_b3_module_test_e4_eight_metrics_20261205_nofps",
+  "full_raw_archive": {
+    "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/module_test_e4_eight_metrics_20261205/results_snapshot.tar.gz",
+    "sha256": "ebf97578c69fc8f8947543be6eba54d9e86e5582c66993d40bfa9003dc192fd8",
+    "bytes": 762658
+  },
+  "initial_failure_root": "/mnt/sda/zhushihao/b0_b3_module_test_e4_eight_metrics_20261205",
+  "FPS": "not_measured_user_disabled",
+  "stable_consumption_registry": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/module_test_consumption_e4"
+}
