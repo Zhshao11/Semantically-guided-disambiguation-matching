@@ -72,12 +72,21 @@ def run_test(config,out):
 def run_resources(config,out):
     out.mkdir(parents=True,exist_ok=False)
     claim_once(out/'resource_consumed.json',dict(method=config['method'],phase='module_val24_resources',test_images=False))
-    sys.argv=['measure_adapter.py','--adapter','scripts.module_test_eight_metrics_adapter:build',
-        '--adapter-config',str(Path(f"artifacts/module_test_e4_eight_metrics_20261205/{config['method']}.json").resolve()),
-        '--gpu',os.environ['CUDA_VISIBLE_DEVICES'],'--output',str(out),
-        '--sample-manifest',str(Path(config['resource_manifest']).resolve()),'--name',config['method']+'_epoch4']
-    runpy.run_path('artifacts/k4h1_independent_metrics_20261205/provided_toolkit/measure_adapter.py',run_name='__main__')
+    # User explicitly disabled FPS after the exclusive-GPU gate rejected an
+    # attempt BEFORE model/image access. Arithmetic counting needs no exclusivity.
+    from registration_metrics import count_parameters,measure_flops,gpu_metadata
+    torch.set_num_threads(4);torch.set_num_interop_threads(4)
+    bundle=adapter.build(config,'cuda:0')
+    parameters=count_parameters(bundle['model'])
+    flops=measure_flops(bundle['model'],bundle['samples'],bundle['prepare_inputs'],bundle['forward_fn'],
+        device='cuda:0',opaque_specs=bundle['opaque_specs'],opaque_ops_present=bundle['opaque_ops_present'])
+    result=dict(parameters=parameters,flops=flops,speed=None,Speed='not_measured_user_disabled',
+        sample_ids=[s.pair_id for s in bundle['samples']],metadata=bundle['metadata'],
+        GPU=gpu_metadata(os.environ['CUDA_VISIBLE_DEVICES']),GPU_exclusivity_required_for_FLOPs=False,
+        settings=dict(batch_size=1,FPS_enabled=False,cpu_threads=4,cv2_threads=1,AMP=False,TF32=False))
+    write(out/'resources.json',result)
     adapter.state_audit(out/'resource_state_audit.json')
+    print(json.dumps(dict(method=config['method'],Params_M=parameters['Params_M'],GFLOPs=flops['GFLOPs'],FPS='not_measured_user_disabled')),flush=True)
 
 
 def main():

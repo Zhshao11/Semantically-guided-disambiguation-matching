@@ -24,10 +24,12 @@
         "reselection": false,
         "method_changes": false,
         "official_val": false,
-        "official_test": false
+        "official_test": false,
+        "FPS": false
       },
       "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
-      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry",
+      "FPS": "user explicitly disabled before test access"
     },
     {
       "method": "B1",
@@ -52,10 +54,12 @@
         "reselection": false,
         "method_changes": false,
         "official_val": false,
-        "official_test": false
+        "official_test": false,
+        "FPS": false
       },
       "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
-      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry",
+      "FPS": "user explicitly disabled before test access"
     },
     {
       "method": "B2",
@@ -80,10 +84,12 @@
         "reselection": false,
         "method_changes": false,
         "official_val": false,
-        "official_test": false
+        "official_test": false,
+        "FPS": false
       },
       "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
-      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry",
+      "FPS": "user explicitly disabled before test access"
     },
     {
       "method": "B3",
@@ -108,10 +114,12 @@
         "reselection": false,
         "method_changes": false,
         "official_val": false,
-        "official_test": false
+        "official_test": false,
+        "FPS": false
       },
       "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
-      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry",
+      "FPS": "user explicitly disabled before test access"
     }
   ],
   "roles": {
@@ -147,10 +155,10 @@
     "manifest_sha256": "e599fa6a1d6389798ce332340d6afb8f56f7132ff4b3fd5f6ee53efb1658fd7a",
     "source_official_val_used": false,
     "changes_to_frozen_splits_or_matrices": false,
-    "rounds": 3,
-    "repeats": 5,
-    "warmup": 3,
-    "MAC_to_FLOPs": 2
+    "MAC_to_FLOPs": 2,
+    "FPS_enabled": false,
+    "FPS": "not_measured_user_disabled",
+    "measurement": "supplied count_parameters and measure_flops only; GPU sharing allowed for arithmetic counts"
   },
   "full_toolkit_unchanged": true,
   "no_new_checkpoint_selection": true,
@@ -164,5 +172,13 @@
     "other_data",
     "teacher",
     "new_model_selection"
-  ]
+  ],
+  "pre_test_environment_event": {
+    "initial_GPU_exclusivity_rejection": true,
+    "model_constructed": false,
+    "images_read": false,
+    "test_consumed": false,
+    "user_resolution": "先不测FPS",
+    "other_processes_not_stopped": true
+  }
 }

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/mnt/sda/zhushihao/b0_b3_module_test_e4_eight_metrics_20261205/scripts/run_module_test_eight_metrics.py", line 95, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/zhushihao/b0_b3_module_test_e4_eight_metrics_20261205/scripts/run_module_test_eight_metrics.py", line 92, in main
+    else:run_resources(config,Path(a.root)/a.method/'resources')
+  File "/mnt/sda/zhushihao/b0_b3_module_test_e4_eight_metrics_20261205/scripts/run_module_test_eight_metrics.py", line 79, in run_resources
+    runpy.run_path('artifacts/k4h1_independent_metrics_20261205/provided_toolkit/measure_adapter.py',run_name='__main__')
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 289, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 96, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/home/zzvr/miniconda3/envs/compared/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "artifacts/k4h1_independent_metrics_20261205/provided_toolkit/measure_adapter.py", line 85, in <module>
+    main()
+  File "artifacts/k4h1_independent_metrics_20261205/provided_toolkit/measure_adapter.py", line 38, in main
+    gpu_exclusive(args.gpu)
+  File "/mnt/sda/zhushihao/b0_b3_module_test_e4_eight_metrics_20261205/artifacts/k4h1_independent_metrics_20261205/provided_toolkit/registration_metrics.py", line 429, in gpu_exclusive
+    raise RuntimeError('GPU not exclusive; discard this measurement: '
+RuntimeError: GPU not exclusive; discard this measurement: [237204]

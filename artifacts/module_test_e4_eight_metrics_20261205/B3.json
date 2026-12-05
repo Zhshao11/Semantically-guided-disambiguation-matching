@@ -21,8 +21,10 @@
     "reselection": false,
     "method_changes": false,
     "official_val": false,
-    "official_test": false
+    "official_test": false,
+    "FPS": false
   },
   "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
-  "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+  "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry",
+  "FPS": "user explicitly disabled before test access"
 }
