@@ -16,7 +16,8 @@ def common_filtered_correspondences(source, target, scores, valid0, valid1):
     keep = np.isfinite(source).all(-1) & np.isfinite(target).all(-1) & np.isfinite(scores) & (scores >= 0)
     keep &= ((source >= 0) & (source <= 255)).all(-1) & ((target >= 0) & (target <= 255)).all(-1)
     ix = np.flatnonzero(keep)
-    keep[ix] &= mask_at(source[ix], valid0) & mask_at(target[ix], valid1)
+    if len(ix):
+        keep[ix] &= mask_at(source[ix], valid0) & mask_at(target[ix], valid1)
     return source[keep].copy(), target[keep].copy(), scores[keep].copy(), np.flatnonzero(keep)
 
 

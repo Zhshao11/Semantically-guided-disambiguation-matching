@@ -90,3 +90,11 @@ def test_checkpoint_bridge_uses_actual_terminal_and_requires_filter_outcome():
     assert matching_from_checkpoint(tr,np.eye(3))['NCM3']==0
     del row['final_correspondence']['common_filter_kept']
     with pytest.raises(ValueError):matching_from_checkpoint(tr,np.eye(3))
+
+
+def test_empty_or_entirely_filtered_matches_do_not_call_empty_remap():
+    mask=np.ones((256,256),bool);z=np.empty((0,2))
+    s,t,q,ix=common_filtered_correspondences(z,z,np.empty(0),mask,mask)
+    assert s.shape==t.shape==(0,2) and len(q)==len(ix)==0
+    s,t,q,ix=common_filtered_correspondences(np.array([[20.,20.]]),np.array([[256.,20.]]),np.array([1.]),mask,mask)
+    assert s.shape==t.shape==(0,2) and len(q)==0

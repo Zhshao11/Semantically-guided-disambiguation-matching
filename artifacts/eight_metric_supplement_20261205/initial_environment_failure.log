@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/mnt/sda/zhushihao/k4h1_metrics_supplement_20261205_v2/supplement_k4h1_eight_metrics.py", line 233, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/zhushihao/k4h1_metrics_supplement_20261205_v2/supplement_k4h1_eight_metrics.py", line 84, in main
+    model=old.ScratchK4H1(cfg).cuda();old.load_state(model,saved['model']);del saved
+  File "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204/sdgm/k4h1_scratch.py", line 38, in __init__
+    self.semantics=SemanticProvider(config['generator']['semantics'])
+  File "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204/sdgm/four_branch_semantics.py", line 106, in __init__
+    self.teacher = teacher if teacher is not None else FrozenDinoTeacher(config['teacher'])
+  File "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204/sdgm/four_branch_semantics.py", line 66, in __init__
+    from .semantic_teacher import load_teacher
+  File "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204/sdgm/semantic_teacher.py", line 17, in <module>
+    from .raw_lineage import sha256_file
+  File "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204/sdgm/raw_lineage.py", line 15, in <module>
+    import rasterio
+ModuleNotFoundError: No module named 'rasterio'
