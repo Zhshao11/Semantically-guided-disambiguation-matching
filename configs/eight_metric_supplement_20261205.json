@@ -1,0 +1,103 @@
+{
+  "schema": "historical_k4h1_eight_metric_supplement.v1",
+  "authority": "2026-12-05 user: 把这些指标补一下，后续跑实验也主要看这些指标; subsequent explicit 3px/5px and NIM definition replies",
+  "scope": "historical frozen full/module K4H1 only; one disclosed extra correspondence replay and separate resources; no tuning/checkpoint selection",
+  "supplemental_metrics_authorized": true,
+  "training_authorized": false,
+  "optimizer_authorized": false,
+  "strict_module_experiments_authorized": false,
+  "formal_training_authorized": false,
+  "allowed_phases": [
+    "resources",
+    "correspondences"
+  ],
+  "historical_root": "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204",
+  "historical_source_manifest_sha256": "0424ec8eed3d9f2ee610ed1f270327c25538bf5d37c68cf051bae80f940d4d95",
+  "start_review_commit": "1f8aa53ad584a435633764ce5708e1570dd865ac",
+  "supplement_source_sha256": {
+    "supplement_k4h1_eight_metrics.py": "26322d8954b329ab47697d9c2306d8461896a6cd0f27c7afa786fc6450d05497",
+    "eight_metric_reporting.py": "ff27f518570635ff93b212ebe05c1b36d3e3b551d514056e9dca94b226ac5a4b"
+  },
+  "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+  "physical_GPU": 6,
+  "flops_synthetic_seeds": [
+    2026120501,
+    2026120502
+  ],
+  "replay_max_abs_RMSE_difference_px": 0.001,
+  "metrics": {
+    "SR": "strict registration RMSE<5px; all planned pairs denominator",
+    "NCM": "final common-filtered preRANSAC correct edge count at strict3px, supplemental5px",
+    "Precision": "NCM / all final exported matches, macro per-pair, empty output0",
+    "NIM": "initial raw valid K4 correct edges at strict3px; exact target coordinate unique rows after correctness mask",
+    "Recall": "NCM3 / NIM3_target_unique; NIM0 undefined/null; no cap above100",
+    "RMSE": "mean of finite valid per-pair independent16x16 registration RMSE; median/P90 retained",
+    "Params": "all deployed network parameters including frozen public DINO; trainable subtotal separate",
+    "FLOPs": "2 per MAC; torch supported conv/matmul/attention kernels on synthetic full native inference, exclusions disclosed",
+    "Speed": "E2E ms/pair median/P90; measured total count/sum durations supplemental pairs/s"
+  },
+  "tracks": {
+    "full": {
+      "checkpoint_sha256": "6fb35a325fd00a85c2cc93a454013f5ff3d9fc1e52f310de5d8e364edac8096e",
+      "config_hash": "3365163ac11e8ea9504064c0483806e054b6f38974eabfa153850235ee3ff91d",
+      "selected_epoch": 27,
+      "timing_plan": {
+        "pair_ids": [
+          "osdataset/256/val/1",
+          "osdataset/256/val/42",
+          "osdataset/256/val/83",
+          "osdataset/256/val/125",
+          "osdataset/256/val/166",
+          "osdataset/256/val/207",
+          "osdataset/256/val/249",
+          "osdataset/256/val/290",
+          "osdataset/256/val/331",
+          "osdataset/256/val/373",
+          "osdataset/256/val/414",
+          "osdataset/256/val/455",
+          "osdataset/256/val/497",
+          "osdataset/256/val/538",
+          "osdataset/256/val/579",
+          "osdataset/256/val/621",
+          "osdataset/256/val/662",
+          "osdataset/256/val/703",
+          "osdataset/256/val/745",
+          "osdataset/256/val/786",
+          "osdataset/256/val/827",
+          "osdataset/256/val/869",
+          "osdataset/256/val/910",
+          "osdataset/256/val/952"
+        ],
+        "rounds": 3,
+        "warmup_per_pair_per_round": 3,
+        "repeats_per_pair_per_round": 5,
+        "profile_id": "full24x3_supplement"
+      },
+      "original_final_test_observations": 1,
+      "new_fixed_checkpoint_correspondence_observations": 1
+    },
+    "module": {
+      "checkpoint_sha256": "1ad1dbbde5d507a762947438ac875b52df5d1b127c351df3845df293fafd9241",
+      "config_hash": "2e641502ffc233080d8f2004208fcbacb7476593ea02c0c4bfb9a7a750af62d1",
+      "selected_epoch": 2,
+      "timing_plan": {
+        "pair_ids": [
+          "osdataset/256/train/6857",
+          "osdataset/256/train/5581",
+          "osdataset/256/train/3201",
+          "osdataset/256/train/5941",
+          "osdataset/256/train/4833",
+          "osdataset/256/train/2909",
+          "osdataset/256/train/1109",
+          "osdataset/256/train/857"
+        ],
+        "rounds": 1,
+        "warmup_per_pair_per_round": 1,
+        "repeats_per_pair_per_round": 3,
+        "profile_id": "module_val_quick8_supplement"
+      },
+      "original_final_test_observations": 1,
+      "new_fixed_checkpoint_correspondence_observations": 1
+    }
+  }
+}

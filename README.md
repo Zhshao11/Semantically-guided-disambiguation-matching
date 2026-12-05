@@ -378,3 +378,7 @@ H_new = A_s @ H @ inverse(A_o)
 - SpaceNet 9 使用官方公开文件布局和字段定义。[官方仓库](https://github.com/SpaceNetChallenge/SpaceNet9) · [发布页](https://spacenet.ai/sn9-challenge/)
 
 数据集原始文件与 Python 环境保留在服务器。仓库的 `artifacts/zzvr_20261125/` 保存本次运行的压缩清单、异常、图像诊断和测试证据。
+
+### 当前主要报告指标（2026-12-05）
+
+后续实验主表报告 SR、NCM、Recall、Precision、RMSE、Params、FLOPs、Speed，定义和接线见 [八项指标补充契约](docs/eight_metric_supplement_20261205.md)。SR采用独立配准RMSE严格<5px；NCM/Precision采用3px并附5px；Recall按用户指定的初始正确目标去重数NIM计算。原CI、失败数、有效数、中位/P90继续保留。历史固定checkpoint补测单独记账，不与新严格模块实验混同。
