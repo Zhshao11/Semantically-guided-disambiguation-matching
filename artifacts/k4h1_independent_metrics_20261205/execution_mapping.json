@@ -1,0 +1,12 @@
+{
+  "start_commit": "70bc7322ce44812a25b8136b18b2e0c7b94470d2",
+  "executed_adapter_commit": "617ea1e4117476ab7edad8b0d4091bd304e92df1",
+  "toolkit_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+  "raw_cache_binding": "input_binding.json",
+  "accuracy_entry": "supplied evaluate_cache.py unchanged",
+  "resource_entry": "supplied measure_adapter.py unchanged, then read-only state-digest audit",
+  "historical_model": "original full K4/H1 selectedepoch27 with original public teacher; not B0-B3 no-teacher scratch",
+  "no_training": true,
+  "no_test_image_read": true,
+  "resource_inputs_only_fixed24_val": true
+}

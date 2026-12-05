@@ -1,0 +1,3415 @@
+{
+  "parameters": {
+    "Params": 23233166,
+    "Params_M": 23.233166,
+    "trainable_parameters": 1176590
+  },
+  "speed": {
+    "Speed_FPS": 24.022075589198852,
+    "measurements": 360,
+    "timed_serial_loop_seconds": 14.98621543601621,
+    "E2E_ms_median": 41.4073865104001,
+    "E2E_ms_mean": 41.6214621071251,
+    "E2E_ms_P90": 42.05602101283148,
+    "peak_allocated_MiB": 169.99853515625,
+    "peak_reserved_MiB": 240.0,
+    "device": "cuda:0",
+    "physical_gpu": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+    "exclusive_GPU_checked": true,
+    "CPU_exclusive": false,
+    "GPU_metadata": "6, GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17, NVIDIA GeForce RTX 5090, 580.178.04, 32607 MiB",
+    "records": [
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.23788798460737,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.62911599269137,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.54932498931885,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.185720008797944,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.15469299722463,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.241468978114426,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 42.86471399245784,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.681387985590845,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.400724032428116,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.28091497113928,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.15729802288115,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.2660360452719,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.513116972055286,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.22335201827809,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.138091997709125,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.25208902405575,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.35954298544675,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.58947296673432,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.72335600014776,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.41976102255285,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 67.47407402144745,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.64088604738936,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.4722979767248,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.33786296006292,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.18151299189776,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.20394599158317,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.22112301411107,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.26184299821034,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.26329900464043,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.112423001322895,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.27528995741159,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.16780497133732,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.135588951874524,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.517709963954985,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.311497043352574,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.33663297398016,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.307014995254576,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.17100598523393,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.352892003487796,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.379448026418686,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.29576898412779,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.02783801499754,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.108637989964336,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.16076900390908,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.25760495662689,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.376021050382406,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.07240802841261,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 40.95757700270042,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 40.9282140317373,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.268821980338544,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.420219000428915,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.61002696491778,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.42610804410651,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.38360300567001,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.554176015779376,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.47335101151839,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.54407302848995,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.44033999182284,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.41182900639251,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.33670497685671,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.55596997588873,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.60082701127976,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.60895600216463,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.637045971583575,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.556707001291215,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 44.24244002439082,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.015632974449545,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.12480499316007,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.43449000548571,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.13021300872788,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.534599964506924,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.23169102240354,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.07367299729958,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.27561202039942,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.374838969204575,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.2882249802351,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.11835599178448,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.31564398994669,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.07876302441582,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.60759097430855,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 42.16600797371939,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.29043401917443,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.0522980382666,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.08458699192852,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.30874900147319,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.281647980213165,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.43968800781295,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.28083901014179,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.11828899476677,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.260844038333744,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.41098097898066,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.50013899197802,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.468345967587084,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.48456599796191,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.54075600672513,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 42.96624497510493,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.48945299675688,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.34102602256462,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.3415270159021,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.141850990243256,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.03972902521491,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.05233500013128,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.31433699512854,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.06846696231514,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.03810200467706,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.01566597819328,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 40.92530097113922,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.21455899439752,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.16346803493798,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.17451305501163,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 43.63052797270939,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.72510397620499,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.34329600492492,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.55699803959578,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.222932981327176,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 0,
+        "repeat": 0,
+        "E2E_ms": 41.322679026052356,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 0,
+        "repeat": 1,
+        "E2E_ms": 41.17094603134319,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 0,
+        "repeat": 2,
+        "E2E_ms": 41.026178980246186,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 0,
+        "repeat": 3,
+        "E2E_ms": 41.710835008416325,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 0,
+        "repeat": 4,
+        "E2E_ms": 41.229327965993434,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.34890204295516,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.232193005271256,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.51587397791445,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.55228298623115,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.2919030059129,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.262678045313805,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.183204972185194,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.19206202449277,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.44676896976307,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.34178999811411,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.9743669917807,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.826775996014476,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.69981204904616,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.79525998188183,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.92617902299389,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.92832799162716,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.827200970146805,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.89277300611138,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.72997997375205,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 42.042878980282694,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.91511799581349,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.878452990204096,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.76003602333367,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.74918303033337,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 42.128886037971824,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.87975497916341,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.92888300167397,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 42.097634985111654,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 42.159043019637465,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.91309801535681,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.819531994406134,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.80196899687871,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.67003702605143,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.92912601865828,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.73073102720082,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.890884982421994,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.82497400324792,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.855176037643105,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 42.00655600288883,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.969499026890844,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 42.55362303229049,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.9849039753899,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.79850401123986,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.7488839593716,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.905925958417356,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.933433967642486,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.80963599355891,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.87588597415015,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.73847002675757,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.916425980161875,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 42.10502200294286,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.993561026174575,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.74861701903865,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.929032013285905,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 42.06965398043394,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.81642201729119,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 42.235416010953486,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.913112974725664,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.847432032227516,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.790793009568006,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.95491399150342,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 42.14124701684341,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 42.163991020061076,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 42.095798009540886,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.948591999243945,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.8028780259192,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.64165200199932,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.91919899312779,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.626696998719126,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.7447270010598,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.83237795950845,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.78575798869133,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 42.09101799642667,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.980399983003736,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.72566701890901,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.82406002655625,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.65887302951887,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.711939964443445,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.90761497011408,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.84095998061821,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.57699801726267,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.60140501335263,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.5675489930436,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.81784501997754,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.650590021163225,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 42.02109499601647,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.8058589566499,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.819518024567515,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 42.10862499894574,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.97213501902297,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 42.35956002958119,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 42.067199014127254,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 43.67482697125524,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 42.537707020528615,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 42.49480599537492,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 42.054779012687504,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.97883204324171,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.80996201466769,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.946701996494085,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 42.219511000439525,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 42.069104965776205,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.80601198459044,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.75153700634837,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.89753596438095,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 42.09350800374523,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.94933804683387,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.89794103149325,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.75784799735993,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.67791502550244,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.87719902256504,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 41.8799240142107,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.74837999744341,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 42.08600503625348,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.93996702088043,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.72598896548152,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 1,
+        "repeat": 0,
+        "E2E_ms": 46.08460399322212,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 1,
+        "repeat": 1,
+        "E2E_ms": 41.70551599236205,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 1,
+        "repeat": 2,
+        "E2E_ms": 41.82958899764344,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 1,
+        "repeat": 3,
+        "E2E_ms": 41.78095801034942,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 1,
+        "repeat": 4,
+        "E2E_ms": 41.77256004186347,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.35709797265008,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.503885993734,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.13218403654173,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.203463973943144,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/1",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.68985097203404,
+        "accepted_matches": 64,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.189615963958204,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.292842011898756,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.340630035847425,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 40.999990014825016,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.066395002417266,
+        "accepted_matches": 21,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.00190702592954,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.192495031282306,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.14141495665535,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.130931000225246,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.20946995681152,
+        "accepted_matches": 27,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.073029045946896,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.262938000727445,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.28244298044592,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.21449601370841,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.07230500085279,
+        "accepted_matches": 30,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.14586499053985,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.15086595993489,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.190878953784704,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.46564000984654,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.30165302194655,
+        "accepted_matches": 47,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.334256005939096,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.10562999267131,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.18758701952174,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.454621008597314,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.40050697606057,
+        "accepted_matches": 37,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.43792204558849,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.242844017688185,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.25715600093827,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.254730022046715,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.40784603077918,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.303780977614224,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.25412803841755,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.143906011711806,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.16432199953124,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.26910999184474,
+        "accepted_matches": 76,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.309045045636594,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.51553602423519,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.24534601578489,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.39366798335686,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.109229961875826,
+        "accepted_matches": 43,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.12373699899763,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.34028602857143,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.302265017293394,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.116041014902294,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.113926039543,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.206545021850616,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.15545202512294,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.39689804287627,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.2917269859463,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.2530199973844,
+        "accepted_matches": 36,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.08077200362459,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.07250302331522,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.51088197249919,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.29024298163131,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.51012998772785,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.34579305537045,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.27712902845815,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.37023101793602,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.63287696428597,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.4052419946529,
+        "accepted_matches": 26,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.165267990436405,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.24363197479397,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 40.967920038383454,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.24808101914823,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.202288994099945,
+        "accepted_matches": 31,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.35922301793471,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.13923601107672,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.12974199233577,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.40692699002102,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.46540496731177,
+        "accepted_matches": 28,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.39105597278103,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.12310899654403,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.04322305647656,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.15888004889712,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.38186696218327,
+        "accepted_matches": 33,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.265024978201836,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.14413895877078,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.16031795274466,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 40.93830002238974,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 43.21330296806991,
+        "accepted_matches": 74,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.81761696236208,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.84134799288586,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.822550003416836,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 43.25504996813834,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 42.20482299569994,
+        "accepted_matches": 45,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 42.08847403060645,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 42.460058990400285,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 42.42307099048048,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 42.80729702441022,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 42.1592119964771,
+        "accepted_matches": 40,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.14791302708909,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.51883802842349,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.35365999536589,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.30928200902417,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.26160900341347,
+        "accepted_matches": 38,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.184251953382045,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.36707802535966,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.27829399658367,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.38439800590277,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.15308803739026,
+        "accepted_matches": 57,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 40.934210002887994,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.01626999909058,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.23542096931487,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.23800102388486,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 40.967604028992355,
+        "accepted_matches": 22,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.13964398857206,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.08014999656007,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.02307703578845,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.339910007081926,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.41909797908738,
+        "accepted_matches": 29,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 2,
+        "repeat": 0,
+        "E2E_ms": 41.23928101034835,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 2,
+        "repeat": 1,
+        "E2E_ms": 41.2668350036256,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 2,
+        "repeat": 2,
+        "E2E_ms": 41.75730200950056,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 2,
+        "repeat": 3,
+        "E2E_ms": 41.30441800225526,
+        "accepted_matches": 17,
+        "status": "estimated"
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "round": 2,
+        "repeat": 4,
+        "E2E_ms": 41.36530798859894,
+        "accepted_matches": 17,
+        "status": "estimated"
+      }
+    ]
+  },
+  "flops": {
+    "GFLOPs": 23.377577181499998,
+    "GFLOPs_median": 23.377577148,
+    "GFLOPs_min": 23.377576764,
+    "GFLOPs_max": 23.37757764,
+    "pairs": 24,
+    "MAC_convention": "1MAC=2FLOPs",
+    "scope": "forward conv/GEMM/attention plus declared opaque ops; excludes elementwise,normalization,interpolation,indexing,transfers and OpenCV geometry",
+    "records": [
+      {
+        "pair_id": "osdataset/256/val/1",
+        "registered_FLOPs": 23377577460,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577460,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540772,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/42",
+        "registered_FLOPs": 23377577028,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577028,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540340,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/83",
+        "registered_FLOPs": 23377577064,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577064,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540376,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/125",
+        "registered_FLOPs": 23377576956,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377576956,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540268,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/166",
+        "registered_FLOPs": 23377577136,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577136,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540448,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/207",
+        "registered_FLOPs": 23377577160,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577160,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540472,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/249",
+        "registered_FLOPs": 23377577424,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577424,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540736,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/290",
+        "registered_FLOPs": 23377577592,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577592,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540904,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/331",
+        "registered_FLOPs": 23377577328,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577328,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540640,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/373",
+        "registered_FLOPs": 23377577268,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577268,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540580,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/414",
+        "registered_FLOPs": 23377577220,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577220,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540532,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/455",
+        "registered_FLOPs": 23377577640,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577640,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540952,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/497",
+        "registered_FLOPs": 23377576884,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377576884,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540196,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/538",
+        "registered_FLOPs": 23377576992,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377576992,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540304,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/579",
+        "registered_FLOPs": 23377577040,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577040,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540352,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/621",
+        "registered_FLOPs": 23377577136,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577136,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540448,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/662",
+        "registered_FLOPs": 23377577484,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577484,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540796,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/703",
+        "registered_FLOPs": 23377577316,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577316,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540628,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/745",
+        "registered_FLOPs": 23377577016,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577016,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540328,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/786",
+        "registered_FLOPs": 23377576968,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377576968,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540280,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/827",
+        "registered_FLOPs": 23377577424,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577424,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540736,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/869",
+        "registered_FLOPs": 23377576872,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377576872,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540184,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/910",
+        "registered_FLOPs": 23377577184,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377577184,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540496,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      },
+      {
+        "pair_id": "osdataset/256/val/952",
+        "registered_FLOPs": 23377576764,
+        "opaque_FLOPs": 0,
+        "total_FLOPs": 23377576764,
+        "opaque_breakdown": {},
+        "registered_breakdown": {
+          "aten.convolution": 5015900160,
+          "aten.bmm": 336108304,
+          "aten.mm": 378540076,
+          "aten.addmm": 15700148224,
+          "aten._scaled_dot_product_efficient_attention": 1946880000
+        }
+      }
+    ],
+    "torch_version": "2.11.0+cu128"
+  },
+  "sample_ids": [
+    "osdataset/256/val/1",
+    "osdataset/256/val/42",
+    "osdataset/256/val/83",
+    "osdataset/256/val/125",
+    "osdataset/256/val/166",
+    "osdataset/256/val/207",
+    "osdataset/256/val/249",
+    "osdataset/256/val/290",
+    "osdataset/256/val/331",
+    "osdataset/256/val/373",
+    "osdataset/256/val/414",
+    "osdataset/256/val/455",
+    "osdataset/256/val/497",
+    "osdataset/256/val/538",
+    "osdataset/256/val/579",
+    "osdataset/256/val/621",
+    "osdataset/256/val/662",
+    "osdataset/256/val/703",
+    "osdataset/256/val/745",
+    "osdataset/256/val/786",
+    "osdataset/256/val/827",
+    "osdataset/256/val/869",
+    "osdataset/256/val/910",
+    "osdataset/256/val/952"
+  ],
+  "adapter": "k4h1_independent_metrics_adapter:build",
+  "metadata": {
+    "demo_only": false,
+    "precision": "FP32, noAMP/noTF32, historical cuDNN deterministic; float64 internal affine",
+    "checkpoint": "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204/runs/full/best.pt",
+    "checkpoint_sha256": "6fb35a325fd00a85c2cc93a454013f5ff3d9fc1e52f310de5d8e364edac8096e",
+    "selected_epoch": 27,
+    "sample_manifest": "/mnt/sda/zhushihao/k4h1_independent_metrics_20261205/provided_toolkit/fixed24_samples.json",
+    "sample_manifest_sha256": "2cd206875c86d89a1f63e266dce54a44107a92cd9a66befac9adafe746502ec8",
+    "native_thresholds": {
+      "output": "reports/matching_foundation_20261129",
+      "context_config": "configs/os_context_descriptor.json",
+      "structure_context_checkpoint": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+      "structure_context_sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+      "candidate_policy": "A original4structure; B first2structure+2structure_context, original1024grid/144sources/24px sequentialNMS; downstream never uses heterogeneous generator scores or generator identity",
+      "context_endpoint_policy": "first preregistered context seed2706, fixed5000 endpoint, not selected by validation quality",
+      "geometry": {
+        "model": "affine development only",
+        "proposal_trials": 4096,
+        "coarse_threshold_px": 12.0,
+        "hypotheses": 8,
+        "diversity_px": 4.0,
+        "minimum_source_triangle_area": 32.0,
+        "minimum_linear_singular": 0.1,
+        "maximum_linear_singular": 10.0,
+        "fine_geometry_sigma_px": 4.0,
+        "selection_gate_px": 8.0,
+        "hypothesis_relative_margin": 0.01,
+        "final_trials": 2048,
+        "final_threshold_px": 3.0,
+        "minimum_inliers": 6,
+        "minimum_source_bbox_area_fraction": 0.05,
+        "irls_iterations": 3,
+        "seed": 2026112901
+      },
+      "refiner": {
+        "feature_scales": [
+          4,
+          2
+        ],
+        "channels": [
+          64,
+          32
+        ],
+        "projection_dim": 32,
+        "stage1_radius_px": 16,
+        "stage1_spacing_px": 4,
+        "stage2_radius_px": 4,
+        "stage2_spacing_px": 1,
+        "temperature": 0.1,
+        "continuous_residual_bound_px": 0.5,
+        "confidence_threshold": 0.5,
+        "chunk_queries": 48,
+        "interpretation": "local evidence from actual stride4/stride2 feature maps, learned soft coordinates plus bounded fine residual; no claim of native base-label precision"
+      },
+      "training": {
+        "seed": 2026112902,
+        "sampler_seed": 2026112903,
+        "batch_size": 4,
+        "queries_per_pair": 24,
+        "steps": 2000,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "gradient_clip": 1.0,
+        "scheduler": "constant",
+        "capture_radius_px": 12.0,
+        "heatmap_sigma_px": [
+          2.0,
+          0.75
+        ],
+        "coordinate_weight": 0.25,
+        "confidence_weight": 0.5,
+        "correct_local_px": 3.0,
+        "source_policy": "same sampled source points for both complete candidate pools, equal A/B loss weighting; no GT candidate injection; only train split, original epoch affine augmentation",
+        "smoke_pairs": 32,
+        "smoke_steps": 200,
+        "reset_after_smoke": true
+      },
+      "development": {
+        "validation": "all fixed952 validation pairs, perturbations unchanged, never official test",
+        "primary_metric": "RMSE of estimated vs synthetic optical->SAR displacement on fixed17x17 source probes with valid GT overlap",
+        "success_thresholds_px": [
+          1.0,
+          2.0,
+          3.0,
+          5.0
+        ],
+        "primary_success_px": 3.0,
+        "failure_policy": "report operational abstention separately from estimated-transform errors above threshold; all attempted pairs in denominator",
+        "timing": "warmup then CUDA synchronize; A/B alternate first; each includes frozen extraction/generation/coarse geometry/refinement/selection/robust fit; data loading/render excluded, per-stage saved",
+        "not_paper_protocol": true,
+        "formal_paper_dataset_methods_evaluation": "unconfirmed; requires explicit protocol confirmation before formal experiments"
+      },
+      "bootstrap": {
+        "seed": 2026112904,
+        "replicates": 2000
+      },
+      "cuda_device": 6,
+      "sealed": "OS final test and UBCv2 remain sealed; WHU/SRIF/SpaceNet9 not added to this development experiment"
+    },
+    "includes": "structure encoder + actual A/R candidate banks + public frozen DINO + SAR semantic adapter + K4H1 + actual locator + native singleton selector",
+    "source": "unchanged historical full deployment; no no-teacher/module B0-B3 model substituted",
+    "preprocessing": "each call CPU uint8/255 and H2D; teacher historical explicit x255 and native public preprocessing",
+    "reference_is_input": false,
+    "arithmetic_audit": "no custom opaque CUDA ops; native torch conv/matmul/SDPA visible; xFormers explicitly disabled by historical loader; grid_sample/normalization/interpolation/indexing and QR/SVD/CPU geometric solver arithmetic not counted by agreed major-arithmetic convention",
+    "plan_sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf"
+  },
+  "software": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "opencv": "5.0.0"
+  },
+  "settings": {
+    "cpu_threads": 4,
+    "cv2_threads": 1,
+    "batch_size": 1,
+    "cudnn_benchmark": false,
+    "tf32": false,
+    "rounds": 3,
+    "repeats": 5,
+    "warmup": 3
+  },
+  "table_row": {
+    "Method": "K4/H1_full_epoch27",
+    "SR (%)": 91.92216981132076,
+    "NCM": 31.83195754716981,
+    "Recall (%)": 76.39984126697756,
+    "Precision (%)": 62.69130565541749,
+    "RMSE (pixel)": 2.717612423827219,
+    "Params (M)": 23.233166,
+    "GFLOPs": 23.377577181499998,
+    "Speed (FPS)": 24.022075589198852
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "execution_commit": "617ea1e4117476ab7edad8b0d4091bd304e92df1",
+  "files": {
+    "provided_toolkit/verify_implementation.py": "3cc1640a8f7ca3be3906447ca709c2b0cddf8857f773bfd0888b8a1e1cb7530e",
+    "provided_toolkit/requirements.txt": "2ccff16ed4de0cf1a061ab4170b2762671fa955739a1b637c6e8196f9a1b38a9",
+    "provided_toolkit/registration_metrics.py": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+    "provided_toolkit/verification_cli.json": "9ac35cf2f68da5a089d08bb15760d10a217d35388d303b793cb8760961b85833",
+    "provided_toolkit/verification_cpu.json": "3fa303f76b32f4adfabae123a957a088407a392bfaf0b6969380bf45a19e4688",
+    "provided_toolkit/measure_adapter.py": "5ebebcb3aed3536c317dce51a26def85d0cf8e017dbe3457bf6c06474d12a761",
+    "provided_toolkit/八项指标计算协议与独立实现.md": "d0520bfe4cefb4e0308fcc09fe8e7f0ee2c24978cbee90771665c57a3d93aa89",
+    "provided_toolkit/fixed24_samples.json": "2cd206875c86d89a1f63e266dce54a44107a92cd9a66befac9adafe746502ec8",
+    "provided_toolkit/SHA256SUMS.txt": "53ea5d2647247038bab6ae7118858b3ad4b2a66935ecaed6bb14a32615778b4f",
+    "provided_toolkit/adapter_example.py": "052025933df0a95fce345de39ce7962f3da7496de25b0992821ed260bab4c209",
+    "provided_toolkit/evaluate_cache.py": "7b695abc05270308cbb1c9d0b62d18ad29e3b5ce56a314f6aabc0f0c22840752",
+    "provided_toolkit/verification_gpu.json": "14dfcda8788150a4c5a327d80e668b36dcb39ef3335a919f777da13373acf90a",
+    "k4h1_independent_metrics_adapter.py": "bd544c6ed0cbab978773f1132f5cede41ce3dddf00c044addea39873ef45a321",
+    "adapter_config.json": "c67336945b2116205d7bc3422f5a1a054aa5b1a661c0630a756306bc7e58feff",
+    "correspondences.npz": "4c84d63ce3c447fc0ffd3d976005c8543b8a64d94380a4b658744654ab475d34",
+    "plan.json": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf"
+  },
+  "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+  "no_training": true,
+  "no_test_image_read": true
+}

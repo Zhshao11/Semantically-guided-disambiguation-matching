@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "full_planned_pairs": 1696,
+  "cached_preRANSAC_rows": 127792,
+  "new_RANSAC_returned_rows": 81641,
+  "all_counts_target_deduplicated_after_strict3px": true,
+  "Recall_Precision_in_0_100": true,
+  "zero_correct_initial_pairs": 5,
+  "zero_denominator_scored_zero": true,
+  "max_RMSE_difference_vs_prior": 1.7763568394002505e-15,
+  "max_matrix_element_difference_vs_prior": 0.0,
+  "matrices_exactly_reproduced": true,
+  "RMSE_reproduced_within_1e_12": true,
+  "independently_recomputed_first_five": {
+    "SR_percent": 91.92216981132076,
+    "NCM": 31.83195754716981,
+    "Recall_percent": 76.39984126697756,
+    "Precision_percent": 62.69130565541749,
+    "RMSE_pixel": 2.717612423827219
+  },
+  "fixed24_real_input_flop_records": 24,
+  "serial_speed_records": 360,
+  "speed_formula_verified": true,
+  "all_params_including_teacher": true,
+  "no_model_or_image_forward_in_this_audit": true,
+  "no_new_test_image_read": true
+}

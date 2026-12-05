@@ -1,0 +1,186 @@
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:45: UserWarning: xFormers is disabled (SwiGLU)
+  warnings.warn("xFormers is disabled (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:29: UserWarning: xFormers is disabled (Attention)
+  warnings.warn("xFormers is disabled (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is disabled (Block)
+  warnings.warn("xFormers is disabled (Block)")
+/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/external/semantic_teacher_v1/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{
+  "parameters": {
+    "Params": 23233166,
+    "Params_M": 23.233166,
+    "trainable_parameters": 1176590
+  },
+  "sample_ids": [
+    "osdataset/256/val/1",
+    "osdataset/256/val/42",
+    "osdataset/256/val/83",
+    "osdataset/256/val/125",
+    "osdataset/256/val/166",
+    "osdataset/256/val/207",
+    "osdataset/256/val/249",
+    "osdataset/256/val/290",
+    "osdataset/256/val/331",
+    "osdataset/256/val/373",
+    "osdataset/256/val/414",
+    "osdataset/256/val/455",
+    "osdataset/256/val/497",
+    "osdataset/256/val/538",
+    "osdataset/256/val/579",
+    "osdataset/256/val/621",
+    "osdataset/256/val/662",
+    "osdataset/256/val/703",
+    "osdataset/256/val/745",
+    "osdataset/256/val/786",
+    "osdataset/256/val/827",
+    "osdataset/256/val/869",
+    "osdataset/256/val/910",
+    "osdataset/256/val/952"
+  ],
+  "adapter": "k4h1_independent_metrics_adapter:build",
+  "metadata": {
+    "demo_only": false,
+    "precision": "FP32, noAMP/noTF32, historical cuDNN deterministic; float64 internal affine",
+    "checkpoint": "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204/runs/full/best.pt",
+    "checkpoint_sha256": "6fb35a325fd00a85c2cc93a454013f5ff3d9fc1e52f310de5d8e364edac8096e",
+    "selected_epoch": 27,
+    "sample_manifest": "/mnt/sda/zhushihao/k4h1_independent_metrics_20261205/provided_toolkit/fixed24_samples.json",
+    "sample_manifest_sha256": "2cd206875c86d89a1f63e266dce54a44107a92cd9a66befac9adafe746502ec8",
+    "native_thresholds": {
+      "output": "reports/matching_foundation_20261129",
+      "context_config": "configs/os_context_descriptor.json",
+      "structure_context_checkpoint": "reports/os_context_formal_20261127/seed2026112706/checkpoints/structure_context_step05000.pt",
+      "structure_context_sha256": "797cfedf5b5c3a3e4820d83052f188cc8b82bf81b638bca800babe8c837189cf",
+      "candidate_policy": "A original4structure; B first2structure+2structure_context, original1024grid/144sources/24px sequentialNMS; downstream never uses heterogeneous generator scores or generator identity",
+      "context_endpoint_policy": "first preregistered context seed2706, fixed5000 endpoint, not selected by validation quality",
+      "geometry": {
+        "model": "affine development only",
+        "proposal_trials": 4096,
+        "coarse_threshold_px": 12.0,
+        "hypotheses": 8,
+        "diversity_px": 4.0,
+        "minimum_source_triangle_area": 32.0,
+        "minimum_linear_singular": 0.1,
+        "maximum_linear_singular": 10.0,
+        "fine_geometry_sigma_px": 4.0,
+        "selection_gate_px": 8.0,
+        "hypothesis_relative_margin": 0.01,
+        "final_trials": 2048,
+        "final_threshold_px": 3.0,
+        "minimum_inliers": 6,
+        "minimum_source_bbox_area_fraction": 0.05,
+        "irls_iterations": 3,
+        "seed": 2026112901
+      },
+      "refiner": {
+        "feature_scales": [
+          4,
+          2
+        ],
+        "channels": [
+          64,
+          32
+        ],
+        "projection_dim": 32,
+        "stage1_radius_px": 16,
+        "stage1_spacing_px": 4,
+        "stage2_radius_px": 4,
+        "stage2_spacing_px": 1,
+        "temperature": 0.1,
+        "continuous_residual_bound_px": 0.5,
+        "confidence_threshold": 0.5,
+        "chunk_queries": 48,
+        "interpretation": "local evidence from actual stride4/stride2 feature maps, learned soft coordinates plus bounded fine residual; no claim of native base-label precision"
+      },
+      "training": {
+        "seed": 2026112902,
+        "sampler_seed": 2026112903,
+        "batch_size": 4,
+        "queries_per_pair": 24,
+        "steps": 2000,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "gradient_clip": 1.0,
+        "scheduler": "constant",
+        "capture_radius_px": 12.0,
+        "heatmap_sigma_px": [
+          2.0,
+          0.75
+        ],
+        "coordinate_weight": 0.25,
+        "confidence_weight": 0.5,
+        "correct_local_px": 3.0,
+        "source_policy": "same sampled source points for both complete candidate pools, equal A/B loss weighting; no GT candidate injection; only train split, original epoch affine augmentation",
+        "smoke_pairs": 32,
+        "smoke_steps": 200,
+        "reset_after_smoke": true
+      },
+      "development": {
+        "validation": "all fixed952 validation pairs, perturbations unchanged, never official test",
+        "primary_metric": "RMSE of estimated vs synthetic optical->SAR displacement on fixed17x17 source probes with valid GT overlap",
+        "success_thresholds_px": [
+          1.0,
+          2.0,
+          3.0,
+          5.0
+        ],
+        "primary_success_px": 3.0,
+        "failure_policy": "report operational abstention separately from estimated-transform errors above threshold; all attempted pairs in denominator",
+        "timing": "warmup then CUDA synchronize; A/B alternate first; each includes frozen extraction/generation/coarse geometry/refinement/selection/robust fit; data loading/render excluded, per-stage saved",
+        "not_paper_protocol": true,
+        "formal_paper_dataset_methods_evaluation": "unconfirmed; requires explicit protocol confirmation before formal experiments"
+      },
+      "bootstrap": {
+        "seed": 2026112904,
+        "replicates": 2000
+      },
+      "cuda_device": 6,
+      "sealed": "OS final test and UBCv2 remain sealed; WHU/SRIF/SpaceNet9 not added to this development experiment"
+    },
+    "includes": "structure encoder + actual A/R candidate banks + public frozen DINO + SAR semantic adapter + K4H1 + actual locator + native singleton selector",
+    "source": "unchanged historical full deployment; no no-teacher/module B0-B3 model substituted",
+    "preprocessing": "each call CPU uint8/255 and H2D; teacher historical explicit x255 and native public preprocessing",
+    "reference_is_input": false,
+    "arithmetic_audit": "no custom opaque CUDA ops; native torch conv/matmul/SDPA visible; xFormers explicitly disabled by historical loader; grid_sample/normalization/interpolation/indexing and QR/SVD/CPU geometric solver arithmetic not counted by agreed major-arithmetic convention",
+    "plan_sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf"
+  },
+  "software": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "opencv": "5.0.0"
+  },
+  "settings": {
+    "cpu_threads": 4,
+    "cv2_threads": 1,
+    "batch_size": 1,
+    "cudnn_benchmark": false,
+    "tf32": false,
+    "rounds": 3,
+    "repeats": 5,
+    "warmup": 3
+  },
+  "table_row": {
+    "Method": "K4/H1_full_epoch27",
+    "SR (%)": 91.92216981132076,
+    "NCM": 31.83195754716981,
+    "Recall (%)": 76.39984126697756,
+    "Precision (%)": 62.69130565541749,
+    "RMSE (pixel)": 2.717612423827219,
+    "Params (M)": 23.233166,
+    "GFLOPs": 23.377577181499998,
+    "Speed (FPS)": 24.022075589198852
+  }
+}
+{
+  "GFLOPs": 23.377577181499998,
+  "Speed_FPS": 24.022075589198852
+}

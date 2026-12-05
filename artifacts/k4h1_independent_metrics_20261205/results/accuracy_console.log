@@ -1,0 +1,30 @@
+{
+  "SR_percent": 91.92216981132076,
+  "NCM": 31.83195754716981,
+  "Recall_percent": 76.39984126697756,
+  "Precision_percent": 62.69130565541749,
+  "RMSE_pixel": 2.717612423827219,
+  "RMSE_median_pixel": 2.345209630494153,
+  "RMSE_P90_pixel": 4.712020771146866,
+  "valid_estimates": 1696,
+  "failed_estimates": 0,
+  "matching_details": {
+    "pairs": 1696,
+    "NCM_mean": 31.83195754716981,
+    "Recall_macro_percent": 76.39984126697756,
+    "Precision_macro_percent": 62.69130565541749,
+    "Recall_micro_percent": 79.1111045983412,
+    "Precision_micro_percent": 66.12731348219644,
+    "initial_correct_unique_total": 68242,
+    "NOM_total": 81641,
+    "NCM_total": 53987,
+    "zero_initial_correct_pairs": 5,
+    "empty_output_pairs": 0
+  },
+  "plan_sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+  "cache_sha256": "4c84d63ce3c447fc0ffd3d976005c8543b8a64d94380a4b658744654ab475d34",
+  "split": "test",
+  "numpy_version": "2.2.6",
+  "opencv_version": "5.0.0",
+  "masks": "OS affine reference support"
+}
