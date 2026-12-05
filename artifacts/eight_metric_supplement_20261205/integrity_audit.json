@@ -1,0 +1,31 @@
+{
+  "start_commit": "1f8aa53ad584a435633764ce5708e1570dd865ac",
+  "executed_code_commit": "c39c4011d7db0cc102a313fb423f8b85ebcb8c49",
+  "existing_methods_losses_labels_configs_v3_frozen_unchanged": true,
+  "protected_tracked_paths": 186,
+  "dataset_partition_or_matrices_changed": false,
+  "strict_module_permissions_unchanged": true,
+  "sources": [
+    {
+      "path": "sdgm/eight_metric_reporting.py",
+      "sha256": "2ce1d393294fa63ba68a6e3374e815b1fd94c1d0246b75edf8f4dba051c3015d"
+    },
+    {
+      "path": "scripts/supplement_k4h1_eight_metrics.py",
+      "sha256": "cd959c931fd8fc84296e1c242308dd207f02e7fbe402565d433da65989f6cddc"
+    },
+    {
+      "path": "scripts/report_eight_metrics.py",
+      "sha256": "6b551ecee0757532a5cf6f767b11cf0c1aecd5a490e081bdeec2c70c73dee546"
+    },
+    {
+      "path": "configs/eight_metric_supplement_20261205.json",
+      "sha256": "96e0f7f74179e8a48bf5f67dc736ca7662330cf2b85192175b1d607abd4cd1a7"
+    },
+    {
+      "path": "tests/test_eight_metric_reporting.py",
+      "sha256": "c5d1dbc244dee48fe331eae910ba56f441c7ba71797cc2a92366bdd3f7897b8f"
+    }
+  ],
+  "archive_sha256": "9a15850e05d40a9778eaf94e17af46c9659d7a6e1d95dd272079c7b290731168"
+}

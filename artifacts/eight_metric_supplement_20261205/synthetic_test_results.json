@@ -1,0 +1,187 @@
+{
+  "passed": 45,
+  "failed": 0,
+  "scope": "synthetic metric-boundary/independent re-computation tests plus existing scratch and module-v3 regression; no dataset images in tests",
+  "cases": [
+    {
+      "name": "test_strict3_5_and_initial_target_dedup",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_empty_prediction_and_zero_nim_undefined_not_fabricated",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_new_refinement_can_exceed_initial_nim_no_clip",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_dedup_is_target_not_source_and_only_correct_initial_entries",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_aggregation_macro_micro_missing_and_defined_count",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_registration_full_denominator_strict5_mean_includes_large_errors",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_common_filter_gt_free_does_not_filter_by_reference_error",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_params_include_frozen_and_shared_count_once",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_checkpoint_bridge_uses_actual_terminal_and_requires_filter_outcome",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_empty_or_entirely_filtered_matches_do_not_call_empty_remap",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_saved_correspondences_independent_recompute_and_tamper_detection",
+      "suite": "tests.test_eight_metric_reporting"
+    },
+    {
+      "name": "test_all_active_project_gradients_no_updates_and_teacher_frozen",
+      "suite": "tests.test_k4h1_scratch"
+    },
+    {
+      "name": "test_pinned_geometry_exact_and_strict_threshold_denominator",
+      "suite": "tests.test_k4h1_scratch"
+    },
+    {
+      "name": "test_full_and_module_independent_initialization_and_budgets",
+      "suite": "tests.test_k4h1_scratch"
+    },
+    {
+      "name": "test_empty_prediction_is_geometry_failure_without_remap",
+      "suite": "tests.test_k4h1_scratch"
+    },
+    {
+      "name": "test_role_whitelist_side_hashes_groups_and_unused_paths",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_frozen_digest_and_matrix_tampering_denied",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_parent8044_filter_tokens_microbatch_and_resume_no_duplicates",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_parent_online_local_rng_draw_order_and_no_public_rng_use",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix0]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix1]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix2]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_coordinate_restore_independent_grid_and_warp[matrix3]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_strict_boundaries_and_predicted_out_of_bounds_not_dropped[3.0-False-True]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_strict_boundaries_and_predicted_out_of_bounds_not_dropped[5.0-False-False]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_common_backend_locked_parameters_float32_rng_reset_and_minimum_inliers",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_failures_missing_no_probes_nonfinite_degenerate_keep_planned_denominator",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_common_filter_boundaries_support_finite_duplicates_no_topk",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_two_epoch_val_selection_tie_earlier_test_freeze_authorization_once",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_independent_recompute_unequal_groups_bootstrap_and_paired_samples",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_accumulation_presentation_budget_not_750_hard_target_and_resume_contract",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_all_real_permissions_fail_before_any_decoding_or_model_call",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_b3_active_export_coordinates_eligibility_identity_and_mismatch",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_public_adapter_regression_uses_actual_localized_endpoints_no_virtual_points[B0]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_public_adapter_regression_uses_actual_localized_endpoints_no_virtual_points[B1]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_public_adapter_regression_uses_actual_localized_endpoints_no_virtual_points[B2]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_reference_changes_only_evaluation_not_inference_geometry",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B0]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B1]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B2]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_extract_chain_omits_native_backend_preserves_eligibility_and_B3_no_second_query[B3]",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_common_rejects_nonfinite_rank_deficient_fitted_outputs",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_registered_main_table_blocks_native_seen_base_and_unpaired_budgets",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_saved_matrix_hash_is_consumed_without_redraw_and_index_cannot_be_replaced",
+      "suite": "tests.test_module_v3_protocol"
+    },
+    {
+      "name": "test_initialization_admission_requires_every_inherited_dependency_and_shared_state",
+      "suite": "tests.test_module_v3_protocol"
+    }
+  ]
+}

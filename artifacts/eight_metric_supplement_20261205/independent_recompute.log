@@ -1,0 +1,36 @@
+[
+  {
+    "experiment": "full",
+    "SR_pct": 91.92216981132076,
+    "NCM": 40.237028301886795,
+    "Recall_pct": 169.08881047958812,
+    "Recall_defined_N": "1694/1696",
+    "Precision_pct": 51.41881491647787,
+    "RMSE_pixel": 2.717612423827219,
+    "Params_M": 23.233166,
+    "GFLOPs_supported_kernels_min": 23.377576392,
+    "GFLOPs_supported_kernels_max": 23.377576524,
+    "Speed_E2E_median_ms": 46.39033251442015,
+    "Speed_E2E_P90_ms": 48.16239106585272,
+    "measured_E2E_pairs_per_second": 21.180800764545804,
+    "NCM5": 62.46639150943396,
+    "Precision5_pct": 80.84584721747235
+  },
+  {
+    "experiment": "module",
+    "SR_pct": 41.139240506329116,
+    "NCM": 5.8924050632911396,
+    "Recall_pct": 41.16697573305874,
+    "Recall_defined_N": "315/316",
+    "Precision_pct": 27.31894300702672,
+    "RMSE_pixel": 6.5863613060768085,
+    "Params_M": 23.233166,
+    "GFLOPs_supported_kernels_min": 23.37757638,
+    "GFLOPs_supported_kernels_max": 23.377576404,
+    "Speed_E2E_median_ms": 43.44872149522416,
+    "Speed_E2E_P90_ms": 56.95149140083231,
+    "measured_E2E_pairs_per_second": 21.370030669489125,
+    "NCM5": 9.651898734177216,
+    "Precision5_pct": 45.62915711593691
+  }
+]

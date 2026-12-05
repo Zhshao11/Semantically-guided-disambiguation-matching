@@ -27,10 +27,11 @@ def recompute(directory):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--supplement-root',required=True);p.add_argument('--output',required=True)
+    p.add_argument('--tracks',nargs='+',default=['full','module'],help='Registered experiment IDs, e.g. B0 B1 B2 B3')
     args=p.parse_args();root=Path(args.supplement_root);out=Path(args.output)
     out.mkdir(parents=True,exist_ok=False)
     result={};table=[]
-    for track in ['full','module']:
+    for track in args.tracks:
         corr=root/'runs'/track/'correspondences';resource=root/'runs'/track/'resources'
         matches=recompute(corr)
         reg=json.loads((corr/'registration_summary.json').read_text())

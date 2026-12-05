@@ -98,3 +98,22 @@ def test_empty_or_entirely_filtered_matches_do_not_call_empty_remap():
     assert s.shape==t.shape==(0,2) and len(q)==len(ix)==0
     s,t,q,ix=common_filtered_correspondences(np.array([[20.,20.]]),np.array([[256.,20.]]),np.array([1.]),mask,mask)
     assert s.shape==t.shape==(0,2) and len(q)==0
+
+
+def test_saved_correspondences_independent_recompute_and_tamper_detection(tmp_path):
+    import json
+    from scripts.report_eight_metrics import recompute
+    a=np.array([[20.,20.],[40.,40.],[60.,60.]])
+    b=a+[[0,0],[3,0],[5,0]]
+    row=matching_record('p',a,b,np.ones(3,bool),a,b,np.eye(3))
+    (tmp_path/'expected_pair_ids.json').write_text(json.dumps(['p']))
+    (tmp_path/'matching_records.jsonl').write_text(json.dumps(row)+'\n')
+    (tmp_path/'matching_summary.json').write_text(json.dumps(summarize_matching([row],['p'])))
+    (tmp_path/'correspondences').mkdir()
+    def save(target):
+        np.savez_compressed(tmp_path/'correspondences/0000.npz',initial_source=a,initial_target=b,
+            initial_valid=np.ones(3,bool),final_source=a,final_target=target,A_forward=np.eye(3),pair_id=np.asarray('p'))
+    save(b)
+    assert recompute(tmp_path)['NCM3']==1
+    save(a)
+    with pytest.raises(ValueError,match='summary differs'):recompute(tmp_path)

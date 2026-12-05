@@ -1,0 +1,15 @@
+{
+  "start_commit": "1f8aa53ad584a435633764ce5708e1570dd865ac",
+  "registered_code_commit": "e98e86b2ac0dfe12f3987e35ab775331349f0779",
+  "compatibility_commit": "84a18ee8f2911447e88cbc67d87f6b1ccf77d152",
+  "executed_code_commit": "c39c4011d7db0cc102a313fb423f8b85ebcb8c49",
+  "executed_remote_root": "/mnt/sda/zhushihao/k4h1_metrics_supplement_20261205_v3",
+  "historical_root": "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204",
+  "python": "/mnt/sda/zhushihao/Semantically-guided-disambiguation-matching/.venv/bin/python",
+  "first_attempt": "missing module import; stopped before admission/model/image/forward",
+  "second_attempt": "wrong sibling environment missing rasterio; partial constructor only; no dataset images or forward",
+  "third_attempt": "same verified historical model chain; empty-filter handling covered before execution",
+  "model_or_protocol_tuning": false,
+  "training_authorized": false,
+  "strict_module_training_authorized": false
+}

@@ -1,0 +1,40 @@
+{
+  "start_commit": "1f8aa53ad584a435633764ce5708e1570dd865ac",
+  "executed_code_commit": "c39c4011d7db0cc102a313fb423f8b85ebcb8c49",
+  "delivery_commit": "full final SHA in external outputs/eight_metric_supplement_20261205/delivery_receipt.json; avoids commit self-reference",
+  "real_observations": {
+    "full_correspondence_passes": 1,
+    "module_correspondence_passes": 1,
+    "full_speed_measurements": 360,
+    "module_speed_measurements": 24,
+    "synthetic_FLOP_forwards_per_checkpoint": 2
+  },
+  "matching_primary_radius_px": 3,
+  "supplemental_radius_px": 5,
+  "SR_strict_threshold_px": 5,
+  "NIM": "initial raw valid K4 correct<3px; target coordinates unique",
+  "Recall": "NCM3/NIM; no cap; NIM0 null",
+  "tests_passed": 45,
+  "independent_recompute": "all matching and registration summaries exactly matched",
+  "all_parameter_updates": 0,
+  "formal_training_authorized": false,
+  "strict_module_experiments_authorized": false,
+  "artifact_sha256": {
+    "REPORT.md": "7ade39c463ba1c47588fcd000b783c61d661e81562a06dbad56e4d2c5392be2c",
+    "download_verification.json": "f1a8658424bd5c77c0c36d8ba59231002bf7e53ddae59da4ef12292cd8094ce8",
+    "execution_mapping.json": "76c1e42cd74bd9c373ec50233face067ed6bf6e2cdce8faadb1cbfee9d3cc9de",
+    "independent_recompute.log": "8e49312c99b117ffcc007221b45d300a9c9da94514a39e448632e5db63b13330",
+    "initial_environment_failure.log": "d3244138d946b2c11e052cfdbbe48740c9b4d0561eefd56f8626c2c4a5237640",
+    "initial_import_failure.log": "20f119e78082502d4a43ca0e4426d3811af9fd0c9936b4e517bbf80b571b367f",
+    "integrity_audit.json": "6447bb6656ebb95aea4d3a9dc6f928e500be920f53cb219c3f97e1a13e199dd6",
+    "main_table.csv": "29614ca54f9a46227d9da7143125a0cf2c4752669ddd9fa08b97bf461d67ee6c",
+    "recomputed/main_table.csv": "29614ca54f9a46227d9da7143125a0cf2c4752669ddd9fa08b97bf461d67ee6c",
+    "recomputed/summary.json": "40053c9548eba9e0c71b6d312537ad28919c62c92087a681bcbad893dce4dc75",
+    "remote_measurements.tar.gz": "9a15850e05d40a9778eaf94e17af46c9659d7a6e1d95dd272079c7b290731168",
+    "start_state.json": "1cb53b4f40fa40c15b877baf13298b23bd7123ab1d0c19b88836206cbb3bf556",
+    "summary.json": "40053c9548eba9e0c71b6d312537ad28919c62c92087a681bcbad893dce4dc75",
+    "synthetic_junit.xml": "f092fc59df72ad29fa265815d977575969c5f1be9e9b853e19744ed8019d7c56",
+    "synthetic_test_log.txt": "c2b426c3eaf0c24f008d04cd6f0ac9a283e81691cf98d6daf3b07422bbfc8190",
+    "synthetic_test_results.json": "64d06a05c2d67fbced049483e90cfbf6d8f6533e5d5cf439b5d6c4a4e1ee58d0"
+  }
+}
