@@ -15,8 +15,8 @@
   "historical_source_manifest_sha256": "0424ec8eed3d9f2ee610ed1f270327c25538bf5d37c68cf051bae80f940d4d95",
   "start_review_commit": "1f8aa53ad584a435633764ce5708e1570dd865ac",
   "supplement_source_sha256": {
-    "supplement_k4h1_eight_metrics.py": "26322d8954b329ab47697d9c2306d8461896a6cd0f27c7afa786fc6450d05497",
-    "eight_metric_reporting.py": "ff27f518570635ff93b212ebe05c1b36d3e3b551d514056e9dca94b226ac5a4b"
+    "supplement_k4h1_eight_metrics.py": "cd959c931fd8fc84296e1c242308dd207f02e7fbe402565d433da65989f6cddc",
+    "eight_metric_reporting.py": "8b6774fa4e938e02664581f91d6209fd79a1c41eb37be65878d824a0af66767f"
   },
   "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
   "physical_GPU": 6,
@@ -99,5 +99,7 @@
       "original_final_test_observations": 1,
       "new_fixed_checkpoint_correspondence_observations": 1
     }
-  }
+  },
+  "packaging_revision": 2,
+  "prior_attempt": "module import failed before admission/model/image loads; no observations consumed"
 }

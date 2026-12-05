@@ -34,6 +34,9 @@ def main():
         corr=root/'runs'/track/'correspondences';resource=root/'runs'/track/'resources'
         matches=recompute(corr)
         reg=json.loads((corr/'registration_summary.json').read_text())
+        saved=[json.loads(s) for s in (corr/'matching_records.jsonl').read_text().splitlines()]
+        independent=registration_columns([dict(pair_id=r['pair_id'],solved=r['replay_rmse_px'] is not None,rmse_px=r['replay_rmse_px']) for r in saved], [r['pair_id'] for r in saved])
+        if reg!=independent:raise ValueError('Independent registration summary differs')
         resources=json.loads((resource/'parameter_inventory.json').read_text())
         flops=json.loads((resource/'FLOPs.json').read_text())
         speed=json.loads((resource/'timing_summary.json').read_text())

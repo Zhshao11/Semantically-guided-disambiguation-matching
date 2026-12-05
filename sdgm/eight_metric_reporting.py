@@ -9,7 +9,7 @@ import numpy as np
 
 def common_filtered_correspondences(source, target, scores, valid0, valid1):
     """Same native256 common filter, BEFORE RANSAC and without GT."""
-    from .module_evaluation import mask_at
+    from .os8044_reference.geomcore.evaluation import _mask_at as mask_at
     source, target, scores = np.asarray(source, float), np.asarray(target, float), np.asarray(scores, float)
     if source.shape != target.shape or source.ndim != 2 or source.shape[1] != 2 or scores.shape != (len(source),):
         raise ValueError('Expected Nx2/Nx2/N correspondences')

@@ -50,7 +50,7 @@ def main():
     import numpy as np
     import torch
     import scripts.run_k4h1_scratch as old
-    from sdgm.module_evaluation import mask_at
+    from sdgm.os8044_reference.geomcore.evaluation import _mask_at as mask_at
     spec=importlib.util.spec_from_file_location('sdgm.eight_metric_reporting',registration.parent/'eight_metric_reporting.py')
     metrics=importlib.util.module_from_spec(spec);spec.loader.exec_module(metrics)
     for name, sha in reg['supplement_source_sha256'].items():
