@@ -1,0 +1,16 @@
+{
+  "target": "historical full8044 K4/H1; selected epoch27; no model or threshold changes",
+  "historical_root": "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204",
+  "historical_source_manifest_sha256": "0424ec8eed3d9f2ee610ed1f270327c25538bf5d37c68cf051bae80f940d4d95",
+  "historical_config_hash": "3365163ac11e8ea9504064c0483806e054b6f38974eabfa153850235ee3ff91d",
+  "checkpoint_sha256": "6fb35a325fd00a85c2cc93a454013f5ff3d9fc1e52f310de5d8e364edac8096e",
+  "fixed24_manifest": "/mnt/sda/zhushihao/k4h1_independent_metrics_20261205/provided_toolkit/fixed24_samples.json",
+  "fixed24_sha256": "2cd206875c86d89a1f63e266dce54a44107a92cd9a66befac9adafe746502ec8",
+  "physical_GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+  "accuracy_mode": "offline full1696 saved pre-RANSAC correspondences only; no test images or new test forward",
+  "resources_mode": "supplied measure_adapter unchanged; fixed24 real val; fresh independent process; speed before FLOPs",
+  "training": false,
+  "new_checkpoint_selection": false,
+  "new_test_image_read": false,
+  "module_experiment_access": false
+}

@@ -1,0 +1,5 @@
+# Accuracy: validated with numpy 2.2.6 and OpenCV 5.0.0 on zzvr.
+numpy>=1.24
+opencv-python>=4.8
+# Resource measurement additionally requires a matching PyTorch/CUDA install.
+# Validated: torch 2.11.0+cu128. Install from the official PyTorch instructions.

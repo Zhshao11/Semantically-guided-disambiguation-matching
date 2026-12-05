@@ -1,0 +1,33 @@
+{
+  "start_commit": "70bc7322ce44812a25b8136b18b2e0c7b94470d2",
+  "working_tree_clean_before_task": true,
+  "model": "historical full8044 K4/H1, public frozen DINO retained exactly as trained",
+  "selected_epoch": 27,
+  "selected_checkpoint_sha256": "6fb35a325fd00a85c2cc93a454013f5ff3d9fc1e52f310de5d8e364edac8096e",
+  "historical_root": "/mnt/sda/zhushihao/k4h1_scratch_os8044_20261204",
+  "prior_cache_source": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/eight_metric_supplement_20261205/attempt3/runs/full/correspondences/correspondences",
+  "packed_cache_sha256": "4c84d63ce3c447fc0ffd3d976005c8543b8a64d94380a4b658744654ab475d34",
+  "packed_cache_pairs": 1696,
+  "packed_cache_match_rows": 127792,
+  "mapping": "new I = prior cache final_source/final_target/final_scores; these are actual post-native/post-common-filter PRE-RANSAC endpoints. Prior initial_* is rawK4 and is NOT used as new I.",
+  "lossless_coordinate_pack": true,
+  "frozen_plan_sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+  "fixed24_exactly_matches_parent_plan": true,
+  "new_test_image_access": false,
+  "training": false,
+  "checkpoint_selection": false,
+  "supplied_toolkit_files": {
+    "verify_implementation.py": "3cc1640a8f7ca3be3906447ca709c2b0cddf8857f773bfd0888b8a1e1cb7530e",
+    "requirements.txt": "2ccff16ed4de0cf1a061ab4170b2762671fa955739a1b637c6e8196f9a1b38a9",
+    "registration_metrics.py": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+    "verification_cli.json": "9ac35cf2f68da5a089d08bb15760d10a217d35388d303b793cb8760961b85833",
+    "verification_cpu.json": "3fa303f76b32f4adfabae123a957a088407a392bfaf0b6969380bf45a19e4688",
+    "measure_adapter.py": "5ebebcb3aed3536c317dce51a26def85d0cf8e017dbe3457bf6c06474d12a761",
+    "八项指标计算协议与独立实现.md": "d0520bfe4cefb4e0308fcc09fe8e7f0ee2c24978cbee90771665c57a3d93aa89",
+    "fixed24_samples.json": "2cd206875c86d89a1f63e266dce54a44107a92cd9a66befac9adafe746502ec8",
+    "SHA256SUMS.txt": "53ea5d2647247038bab6ae7118858b3ad4b2a66935ecaed6bb14a32615778b4f",
+    "adapter_example.py": "052025933df0a95fce345de39ce7962f3da7496de25b0992821ed260bab4c209",
+    "evaluate_cache.py": "7b695abc05270308cbb1c9d0b62d18ad29e3b5ce56a314f6aabc0f0c22840752",
+    "verification_gpu.json": "14dfcda8788150a4c5a327d80e668b36dcb39ef3335a919f777da13373acf90a"
+  }
+}

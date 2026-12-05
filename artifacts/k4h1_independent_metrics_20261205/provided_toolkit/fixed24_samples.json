@@ -1,0 +1,847 @@
+{
+  "description": "Same ordered 24 frozen validation pairs used for all six baseline resource measurements",
+  "plan_sha256": "6a982d8af5b6c186b2224a6c521faf87d50c19864a8606947f32e8f2173d4caf",
+  "pair_ids": [
+    "osdataset/256/val/1",
+    "osdataset/256/val/42",
+    "osdataset/256/val/83",
+    "osdataset/256/val/125",
+    "osdataset/256/val/166",
+    "osdataset/256/val/207",
+    "osdataset/256/val/249",
+    "osdataset/256/val/290",
+    "osdataset/256/val/331",
+    "osdataset/256/val/373",
+    "osdataset/256/val/414",
+    "osdataset/256/val/455",
+    "osdataset/256/val/497",
+    "osdataset/256/val/538",
+    "osdataset/256/val/579",
+    "osdataset/256/val/621",
+    "osdataset/256/val/662",
+    "osdataset/256/val/703",
+    "osdataset/256/val/745",
+    "osdataset/256/val/786",
+    "osdataset/256/val/827",
+    "osdataset/256/val/869",
+    "osdataset/256/val/910",
+    "osdataset/256/val/952"
+  ],
+  "samples": [
+    {
+      "pair_id": "osdataset/256/val/1",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt1.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar1.png",
+      "optical_sha256": "8900b9af2df9c28c3ead6ac9d4dee53dca95a632341175d0b6dc1071024a76d4",
+      "sar_sha256": "8a539bc1f542729951faec384b8fa595de82c7a757db83c661196c0cd418e58d",
+      "A_forward": [
+        [
+          0.9035040438895157,
+          -0.01610070538054345,
+          22.64209465114989
+        ],
+        [
+          0.08265911355078906,
+          0.9057571593796397,
+          1.8244453208275786
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 1.9388193697613971,
+        "uniform_scale": 0.9057833585743108,
+        "translation_px": [
+          8.286020311043838,
+          0.3475201194572506
+        ],
+        "shear_deg": [
+          0.9204389918042333,
+          3.288463203220422
+        ]
+      },
+      "augmentation_seed": "17868302453298054855",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/42",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt42.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar42.png",
+      "optical_sha256": "53a44e97805f31522df4f0de81878566e5d77e4efeb6340ef7a098e29973f064",
+      "sar_sha256": "280260b055d19032a5716dd6cb86bc0a99674f99a1f39b800cb1e39c8a468c05",
+      "A_forward": [
+        [
+          1.0398090896494463,
+          0.04934234896964055,
+          -8.053208633364875
+        ],
+        [
+          -0.07175489932366012,
+          1.0418891306009719,
+          -6.611391884662936
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -5.302259635261553,
+        "uniform_scale": 1.0419906631902534,
+        "translation_px": [
+          3.3135997905687056,
+          -10.419277396805676
+        ],
+        "shear_deg": [
+          -2.5908409937249886,
+          1.35466436206735
+        ]
+      },
+      "augmentation_seed": "14246233757300776776",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/83",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt83.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar83.png",
+      "optical_sha256": "47583a7c4ffa8a4dcb276434dec616014638e1f2a05b803d9cc783fbe3523629",
+      "sar_sha256": "ba6b70d345a6f4dc1120c3eef8c38283b0931f6c38df4278aa18c5879d74b7b6",
+      "A_forward": [
+        [
+          0.9404227501256485,
+          0.11249383516410251,
+          -8.242946154563086
+        ],
+        [
+          -0.11452555276975165,
+          0.940713251191868,
+          15.400027647582988
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -8.137168754196487,
+        "uniform_scale": 0.9471649571682629,
+        "translation_px": [
+          -1.496081530119838,
+          -6.761040803597179
+        ],
+        "shear_deg": [
+          -1.3179183046014509,
+          1.193825634425055
+        ]
+      },
+      "augmentation_seed": "1283263138172893960",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/125",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt125.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar125.png",
+      "optical_sha256": "aff11c181fead3f23fd36f3c331483b0321f97179222a448c7d2e97606a04b68",
+      "sar_sha256": "d0dbf5b59a643c566a1cebb2ff63c84574b34d069c670f17cd1dcda74f5b54b3",
+      "A_forward": [
+        [
+          1.0046372255969325,
+          0.026068812944990825,
+          4.742237899806014
+        ],
+        [
+          0.05127295269880936,
+          1.0053122340890073,
+          5.020216739243693
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 0.5000423183800446,
+        "uniform_scale": 1.005046438724564,
+        "translation_px": [
+          8.657257813901236,
+          12.234828054690336
+        ],
+        "shear_deg": [
+          1.9854497969484353,
+          2.4215865688058695
+        ]
+      },
+      "augmentation_seed": "12118761669163972730",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/166",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt166.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar166.png",
+      "optical_sha256": "8a69b7dde5156629281af4eddef730015e248710f06765d8c469eb64f815b3e4",
+      "sar_sha256": "f9cfa1c35029e40875fc89da5873bd9499d77f1dc3adb99b837c244763f45ede",
+      "A_forward": [
+        [
+          1.038539505235392,
+          0.10426051856439857,
+          -12.550575164558012
+        ],
+        [
+          0.022477778781978958,
+          1.031341525435084,
+          7.651264761909147
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -3.2505667672869487,
+        "uniform_scale": 1.035594059176575,
+        "translation_px": [
+          5.656427869915294,
+          14.513226049584656
+        ],
+        "shear_deg": [
+          2.5219749232709976,
+          4.490462607026425
+        ]
+      },
+      "augmentation_seed": "12192710566227194288",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/207",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt207.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar207.png",
+      "optical_sha256": "71bea0acb7b3034aafdf265e596ba982704e21020ff72f5634396ecada0469a5",
+      "sar_sha256": "a7a73ec00595ef824add819473f394488f2363156cb8e6572108c8e3f599fe73",
+      "A_forward": [
+        [
+          0.9417013882906718,
+          -0.17846055099707417,
+          28.629694151065436
+        ],
+        [
+          0.07206638367045681,
+          0.9285324351066954,
+          -5.459537742319299
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 7.05590645801475,
+        "uniform_scale": 0.9434221357390626,
+        "translation_px": [
+          -1.5570990940008649,
+          -5.383188348232391
+        ],
+        "shear_deg": [
+          -3.8234689013720824,
+          -2.679713346505852
+        ]
+      },
+      "augmentation_seed": "5117527427281088770",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/249",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt249.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar249.png",
+      "optical_sha256": "58e05e0903300ea61cf15863b38679f34a6889993c52145f010ffa706688003d",
+      "sar_sha256": "1bfcbb87360aebeaee48423db7229a8473f0dedc01aa27a0421d197b0f3af476",
+      "A_forward": [
+        [
+          0.9253188433447675,
+          0.17844013040909162,
+          -27.26990219543515
+        ],
+        [
+          -0.11664503302635755,
+          0.9169276786071694,
+          28.161295258320266
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -7.7329043117760365,
+        "uniform_scale": 0.9325992809966892,
+        "translation_px": [
+          -14.04063304181809,
+          2.697332569873769
+        ],
+        "shear_deg": [
+          3.2795857565246607,
+          0.5481368709622192
+        ]
+      },
+      "augmentation_seed": "9909202160374101295",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/290",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt290.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar290.png",
+      "optical_sha256": "2d99bd8997b84f17c5988f65c35637e6e53296659f6eca19364ae9b7f5d7f13b",
+      "sar_sha256": "cc21e6429c24bfe3e4fb36e99d9e8afe909ce1e86d01a0a2c42ee96f7145a1ce",
+      "A_forward": [
+        [
+          0.9778032080951926,
+          -0.0591554002582983,
+          4.446253575969507
+        ],
+        [
+          0.03968409217156458,
+          0.9777143431518195,
+          -8.782890078012372
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 0.2614899229493606,
+        "uniform_scale": 0.977974136886555,
+        "translation_px": [
+          -5.926150924826469,
+          -6.5645895742809195
+        ],
+        "shear_deg": [
+          -3.2008997249628814,
+          2.0625808367198752
+        ]
+      },
+      "augmentation_seed": "7756738847478587182",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/331",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt331.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar331.png",
+      "optical_sha256": "64211113f3ed3ed819791bea5ccf6a5e28c058632af42a305e754235603d7ed8",
+      "sar_sha256": "e523e717a2fff204fb4ec1ad2888dcb060cb749be579d25c6d5c388836f393b9",
+      "A_forward": [
+        [
+          1.060878991408643,
+          0.046242298724737,
+          -18.768241235295605
+        ],
+        [
+          0.07356512208672948,
+          1.0651834303010148,
+          -5.390890412144188
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 2.057636709679496,
+        "uniform_scale": 1.0628362939081353,
+        "translation_px": [
+          -5.110276743289678,
+          12.299550017293196
+        ],
+        "shear_deg": [
+          4.543430147646006,
+          1.9091064697743718
+        ]
+      },
+      "augmentation_seed": "10598648357133484300",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/373",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt373.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar373.png",
+      "optical_sha256": "11aaaf83feecb3054206bdc21822122a18eaf4a50333bfba80b01e61ba2651f9",
+      "sar_sha256": "0ebc5752598d463df332261879f75e7b3172f0318432fae11736abf90790a458",
+      "A_forward": [
+        [
+          1.003637607683731,
+          0.11743476512014255,
+          -12.205659682285471
+        ],
+        [
+          -0.09197334292428747,
+          1.000965148577203,
+          16.2000409008907
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -5.991888940444019,
+        "uniform_scale": 1.0077553004713165,
+        "translation_px": [
+          3.231067850208408,
+          4.59649612163744
+        ],
+        "shear_deg": [
+          0.6995505084984597,
+          0.7559284546554146
+        ]
+      },
+      "augmentation_seed": "7624907403464554485",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/414",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt414.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar414.png",
+      "optical_sha256": "8079ed3b4b966cd1d3bedc8ddb37ebb18a0f1892a06e143c4212af7e54d7a919",
+      "sar_sha256": "be1b7c9e842ce6205171a3c04a53e7cfffbfdb0be8aa9679ec3ca4c09ebab535",
+      "A_forward": [
+        [
+          1.013963498224734,
+          -0.11279085950690082,
+          26.54332162525452
+        ],
+        [
+          0.10860742845063634,
+          1.0132542231279458,
+          -29.363830506157967
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 9.622643221823743,
+        "uniform_scale": 1.0178517295814957,
+        "translation_px": [
+          13.942833061778263,
+          -13.826469929888752
+        ],
+        "shear_deg": [
+          3.2708862155181997,
+          -3.5089004162647597
+        ]
+      },
+      "transform_origin": "T02_existing_fixed_val",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/455",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt455.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar455.png",
+      "optical_sha256": "a1c486cc82e1b56f8992098cce6ba0efd03ec92a07494f974485ab8512854e71",
+      "sar_sha256": "8192a59f430d78e68befad40021f3238f824ee2399a6d80ce0e12f729cbde6ec",
+      "A_forward": [
+        [
+          0.9545104811821288,
+          -0.09984891671508127,
+          24.64868170109021
+        ],
+        [
+          0.09479950766174962,
+          0.9540960780637957,
+          -5.224418918296863
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 4.691728521790155,
+        "uniform_scale": 0.9590662031898682,
+        "translation_px": [
+          6.118031170638766,
+          1.0097682617101853
+        ],
+        "shear_deg": [
+          -1.2826929400075349,
+          0.980139633162115
+        ]
+      },
+      "augmentation_seed": "6024623355973778981",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/497",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt497.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar497.png",
+      "optical_sha256": "c7debb6516ff24efd689f7cf3fbfc639bffd2bd993444fe1d480e2e00f4788b1",
+      "sar_sha256": "4dcd1f6fea818869e5b08efb6823dfd15e7b4dd85e078324bffedc20f4668467",
+      "A_forward": [
+        [
+          1.0665585995253972,
+          0.11505974995064945,
+          -8.094377430612582
+        ],
+        [
+          -0.15444757977871404,
+          1.069441544636759,
+          17.174084988872593
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -4.186231049578948,
+        "uniform_scale": 1.074987518770525,
+        "translation_px": [
+          15.061962127583374,
+          6.335815508273324
+        ],
+        "shear_deg": [
+          1.954522317414468,
+          -4.053453294220337
+        ]
+      },
+      "augmentation_seed": "1331364396037073647",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/538",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt538.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar538.png",
+      "optical_sha256": "3294fdbe9d402bc6fd3507ecda6cb4edf2e0ff8de5cfe9eec89a1c085c09ae3c",
+      "sar_sha256": "5840b9a70587e6c93312568731721f6973e9a0615094f7e11c07580dd28d977e",
+      "A_forward": [
+        [
+          1.052444708745529,
+          -0.08512786712197566,
+          6.3396258979989
+        ],
+        [
+          0.08550361360055415,
+          1.0524807307166868,
+          -12.765008833968977
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 5.476082433262654,
+        "uniform_scale": 1.0558011081298047,
+        "translation_px": [
+          2.172523205001962,
+          4.827995066479254
+        ],
+        "shear_deg": [
+          0.8518905845728062,
+          -0.8314106615252612
+        ]
+      },
+      "augmentation_seed": "6866938288782955659",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/579",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt579.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar579.png",
+      "optical_sha256": "2d74c1d64283eabe3e65f601a730ee1ddbc9ac5cb6b50c6497c0c1eb9a0132c0",
+      "sar_sha256": "7eb99e4c43f6777e0eadd55f4b63ea5937d7ecdc0c8e63deeec01bcb6d0644e2",
+      "A_forward": [
+        [
+          1.0122538501341738,
+          -0.19611451822770082,
+          23.369712709986047
+        ],
+        [
+          0.13906151650702617,
+          1.0024662517918843,
+          -17.115038145397932
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 9.73448922038007,
+        "uniform_scale": 1.021192181634698,
+        "translation_px": [
+          -0.07252247193865813,
+          0.9297523127131484
+        ],
+        "shear_deg": [
+          -1.3346023158548403,
+          -1.9122672553820808
+        ]
+      },
+      "augmentation_seed": "13872092194190723768",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/621",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt621.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar621.png",
+      "optical_sha256": "9e90c6b1978c3bfa2830a7de9b450f11f249f8d80330aa304678fe7244206027",
+      "sar_sha256": "1dc57f2e735a9723c61d2eba3055e41b98c5ec1d7ccc5bb33bfc72a9dcf823d1",
+      "A_forward": [
+        [
+          1.0232509722284076,
+          -0.02746459583246568,
+          -1.3579603174732
+        ],
+        [
+          0.05808755433783483,
+          1.0235079473857145,
+          -20.034087376653503
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 0.4807911149417663,
+        "uniform_scale": 1.023702375614824,
+        "translation_px": [
+          -1.895197326990612,
+          -9.630660906900967
+        ],
+        "shear_deg": [
+          -1.0563028584418523,
+          2.7682686056365533
+        ]
+      },
+      "augmentation_seed": "3781495108573172338",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/662",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt662.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar662.png",
+      "optical_sha256": "6096c465224d4dc19188b539f4a4ad221e5f8cf72a1c68befa3de6003bdf65e9",
+      "sar_sha256": "fc8f63b4cef6ae9e64d75c0a350804def5679cc33d991a882332000131baa8b1",
+      "A_forward": [
+        [
+          0.9278879102361457,
+          -0.04740629216247469,
+          16.051178006712135
+        ],
+        [
+          0.14772671693863826,
+          0.9372096332467635,
+          -14.326961352616806
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 5.308651448027524,
+        "uniform_scale": 0.93757577129993,
+        "translation_px": [
+          0.8125843111051836,
+          -3.4975767039780834
+        ],
+        "shear_deg": [
+          2.4129625884948647,
+          3.737346652339859
+        ]
+      },
+      "augmentation_seed": "9518230383277198108",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/703",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt703.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar703.png",
+      "optical_sha256": "f73be8e0b7cff258783b99b8916e446cd3b7584b9fe206d78bc4589419864a48",
+      "sar_sha256": "15209bd4231af484c0d1319a7bfb46e1cf62e0cb8d41b6a02939b178ccac7b38",
+      "A_forward": [
+        [
+          1.01080185856773,
+          -0.10992152385599085,
+          18.200164903626188
+        ],
+        [
+          0.04436660613694079,
+          1.0079688975824819,
+          4.607765608997596
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 2.474502023852976,
+        "uniform_scale": 1.011774839107952,
+        "translation_px": [
+          5.562407579372941,
+          11.280542333223984
+        ],
+        "shear_deg": [
+          -3.7491519904184867,
+          0.0387390264651728
+        ]
+      },
+      "augmentation_seed": "362338688487646037",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/745",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt745.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar745.png",
+      "optical_sha256": "d4d32ed759b1ed0cd0fd67eb7142735f765a73821ef90b074c99d974e5ee52ca",
+      "sar_sha256": "667511ed83867e52fe9178334c14c25601624f22981960255f75280b225957ab",
+      "A_forward": [
+        [
+          1.0254421326647127,
+          -0.05603152124764138,
+          -5.114459892756727
+        ],
+        [
+          0.06565246649755964,
+          1.0263917756430323,
+          -4.420867519442481
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 5.637165047350097,
+        "uniform_scale": 1.0269319241186716,
+        "translation_px": [
+          -9.014606937080128,
+          7.314773353482991
+        ],
+        "shear_deg": [
+          2.512445692482701,
+          -1.9738845025594323
+        ]
+      },
+      "augmentation_seed": "9093927440366089262",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/786",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt786.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar786.png",
+      "optical_sha256": "8d00eaaef365f34998a90166dc83d93ccb4b8de7871d81c6d1be227b44dd447c",
+      "sar_sha256": "4a35c7aa82ac8f5d7dc33c6ed7d5cb599b8e7a81d8c4f42dfef7dea28aa25c3d",
+      "A_forward": [
+        [
+          0.9982163698565378,
+          0.03539434947163709,
+          -17.940001261659134
+        ],
+        [
+          -0.015675794300641685,
+          0.9965269285704277,
+          10.132697045839734
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -4.897013927819616,
+        "uniform_scale": 0.9959107911812318,
+        "translation_px": [
+          -13.654634547316832,
+          7.691216665237441
+        ],
+        "shear_deg": [
+          -2.862854414950635,
+          3.9973261841019863
+        ]
+      },
+      "augmentation_seed": "9171655036194214220",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/827",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt827.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar827.png",
+      "optical_sha256": "0132a26beded4cbb7be14cf7f3dcb614a3da9e4b30c101598d2d5253d2c12c08",
+      "sar_sha256": "c8a782db6b88bb7a82456d49c06481e47bf7b3a1d4a5a6606c1935fb59d3a8ed",
+      "A_forward": [
+        [
+          0.902705571689112,
+          0.039617101701202605,
+          21.368311901083402
+        ],
+        [
+          0.0549540152427325,
+          0.9028727940183215,
+          -0.5505076252912886
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 0.1013113097131857,
+        "uniform_scale": 0.9028013310096819,
+        "translation_px": [
+          14.014452758348526,
+          -5.927589444506893
+        ],
+        "shear_deg": [
+          2.61377777417795,
+          3.382385083975173
+        ]
+      },
+      "augmentation_seed": "6596440506126351085",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/869",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt869.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar869.png",
+      "optical_sha256": "ad5ca4ba5b395170cc28aceb433b039060d3b7cc312c83e0fc8a5a1f90c81491",
+      "sar_sha256": "ac70541a3baca7a2e02c9a5167ff82d34d54314df0b55453e314767b738117b1",
+      "A_forward": [
+        [
+          1.0636952403295523,
+          0.1076070489254706,
+          -18.109093143286316
+        ],
+        [
+          -0.08819765161005783,
+          1.0607014977149036,
+          -5.462721756324939
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": -8.768312110839798,
+        "uniform_scale": 1.0647084494460473,
+        "translation_px": [
+          3.7319487367291018,
+          -8.968481377957083
+        ],
+        "shear_deg": [
+          -2.975534296686634,
+          4.028401879126946
+        ]
+      },
+      "augmentation_seed": "11055767703845481799",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/910",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt910.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar910.png",
+      "optical_sha256": "22bd5ca2e0c1ff51c5a9f5209d4a556fbc00436fe6cfd28bc51544aa7f5a0103",
+      "sar_sha256": "a4ded25888c72cbd7891d49ae9a43422bf008d4b57ad733294a66a4af225d861",
+      "A_forward": [
+        [
+          1.0030395204613052,
+          -0.2120784615136983,
+          32.35846544909545
+        ],
+        [
+          0.12901637374132255,
+          0.9884220793762709,
+          -10.476136347371266
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 9.980834804607454,
+        "uniform_scale": 1.0102202593288934,
+        "translation_px": [
+          5.706000464915331,
+          4.4972664251218895
+        ],
+        "shear_deg": [
+          -2.1290920948831693,
+          -2.651385318773273
+        ]
+      },
+      "augmentation_seed": "9263763635376652587",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    },
+    {
+      "pair_id": "osdataset/256/val/952",
+      "optical_path": "Patch-level Subset/OSdataset/256/val/opt952.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/val/sar952.png",
+      "optical_sha256": "7d9e408d99dcee3df2fe45586b71e13509c959120d74090fa7acbe7ca6708abb",
+      "sar_sha256": "6e3ef7be7dce1a1d9a1bc5c51b9a62ede54f561701d60aeeef2a95a835f49702",
+      "A_forward": [
+        [
+          1.0148030688737395,
+          -0.08672964080355373,
+          -4.703711919932488
+        ],
+        [
+          0.04172901276411337,
+          1.0104431716793907,
+          -15.3132934447666
+        ]
+      ],
+      "parameters": {
+        "rotation_deg": 5.533844233554774,
+        "uniform_scale": 1.0140975705982704,
+        "translation_px": [
+          -13.8743498409838,
+          -8.661339928219828
+        ],
+        "shear_deg": [
+          0.6279843152753042,
+          -3.1791508148530303
+        ]
+      },
+      "augmentation_seed": "18181553972735927116",
+      "transform_origin": "T03_fixed_val_v1",
+      "split": "val"
+    }
+  ]
+}

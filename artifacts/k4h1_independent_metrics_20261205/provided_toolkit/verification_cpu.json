@@ -1,0 +1,69 @@
+{
+  "synthetic_checks": true,
+  "resources": {
+    "passed": true,
+    "device": "cpu",
+    "physical_gpu": null,
+    "toy_parameters": 18,
+    "toy_forward_FLOPs": 4718592,
+    "opaque_addition_and_restore": true,
+    "standard_counter_equal": true,
+    "serial_FPS_smoke": 440.4124682334387
+  },
+  "baseline_10176_pairs": {
+    "eloftr": {
+      "pairs": 1696,
+      "max_RMSE_abs_difference": 1.7763568394002505e-15,
+      "SR_percent": 80.89622641509433,
+      "NCM": 318.52240566037733,
+      "Recall_percent": 84.89637474856269,
+      "Precision_percent": 61.936661554534865,
+      "RMSE_pixel": 3.220920845027419
+    },
+    "aspanformer": {
+      "pairs": 1696,
+      "max_RMSE_abs_difference": 3.552713678800501e-15,
+      "SR_percent": 72.22877358490567,
+      "NCM": 350.4516509433962,
+      "Recall_percent": 93.4717253567248,
+      "Precision_percent": 57.858623977568676,
+      "RMSE_pixel": 3.8587046312211264
+    },
+    "topicfm": {
+      "pairs": 1696,
+      "max_RMSE_abs_difference": 3.552713678800501e-15,
+      "SR_percent": 69.33962264150944,
+      "NCM": 101.15389150943396,
+      "Recall_percent": 66.94550006135619,
+      "Precision_percent": 44.78250481194609,
+      "RMSE_pixel": 4.67265685426908
+    },
+    "casmtr": {
+      "pairs": 1696,
+      "max_RMSE_abs_difference": 1.7763568394002505e-15,
+      "SR_percent": 89.74056603773585,
+      "NCM": 46.240566037735846,
+      "Recall_percent": 96.8962264975359,
+      "Precision_percent": 82.22593169715961,
+      "RMSE_pixel": 2.1264236981965228
+    },
+    "geoformer": {
+      "pairs": 1696,
+      "max_RMSE_abs_difference": 3.552713678800501e-15,
+      "SR_percent": 66.15566037735849,
+      "NCM": 86.63207547169812,
+      "Recall_percent": 81.31159121331912,
+      "Precision_percent": 44.52541462585252,
+      "RMSE_pixel": 4.389488120405464
+    },
+    "xoftr": {
+      "pairs": 1696,
+      "max_RMSE_abs_difference": 1.7763568394002505e-15,
+      "SR_percent": 74.1745283018868,
+      "NCM": 263.9510613207547,
+      "Recall_percent": 71.4415101083206,
+      "Precision_percent": 59.6114920224826,
+      "RMSE_pixel": 3.6132623928705847
+    }
+  }
+}

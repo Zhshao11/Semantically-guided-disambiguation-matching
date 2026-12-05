@@ -1,0 +1,13 @@
+{
+  "synthetic_checks": true,
+  "resources": {
+    "passed": true,
+    "device": "cpu",
+    "physical_gpu": null,
+    "toy_parameters": 18,
+    "toy_forward_FLOPs": 4718592,
+    "opaque_addition_and_restore": true,
+    "standard_counter_equal": true,
+    "serial_FPS_smoke": 2955.2991573376785
+  }
+}

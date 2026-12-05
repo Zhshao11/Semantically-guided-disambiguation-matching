@@ -1,0 +1,13 @@
+{
+  "synthetic_checks": true,
+  "resources": {
+    "passed": true,
+    "device": "cuda:0",
+    "physical_gpu": "GPU-cb2b0088-8405-6617-efa1-a749f688608a",
+    "toy_parameters": 18,
+    "toy_forward_FLOPs": 4718592,
+    "opaque_addition_and_restore": true,
+    "standard_counter_equal": true,
+    "serial_FPS_smoke": 737.3323575264701
+  }
+}

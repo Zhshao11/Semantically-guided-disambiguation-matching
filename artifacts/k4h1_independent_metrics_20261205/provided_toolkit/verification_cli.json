@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "offline_CLI_pairs": 1696,
+  "offline_CLI_matches_baseline": true,
+  "resource_CLI_CPU_and_GPU_passed": true,
+  "measurements_per_run": 360,
+  "merged_eight_metric_fields_passed": true,
+  "demo_results_are_not_network_benchmark": true
+}
