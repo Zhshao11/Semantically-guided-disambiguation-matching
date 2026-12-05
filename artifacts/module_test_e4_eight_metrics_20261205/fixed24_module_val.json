@@ -1,0 +1,565 @@
+{
+  "schema": "module_val_resource_fixed24.v1",
+  "role": "module_val",
+  "parent_role_pairs": 176,
+  "selection": "metadata-only np.linspace(0,175,24,dtype=int) in frozen order, before test access",
+  "positions_zero_based": [
+    0,
+    7,
+    15,
+    22,
+    30,
+    38,
+    45,
+    53,
+    60,
+    68,
+    76,
+    83,
+    91,
+    98,
+    106,
+    114,
+    121,
+    129,
+    136,
+    144,
+    152,
+    159,
+    167,
+    175
+  ],
+  "pair_ids": [
+    "osdataset/256/train/197",
+    "osdataset/256/train/616",
+    "osdataset/256/train/860",
+    "osdataset/256/train/1527",
+    "osdataset/256/train/1963",
+    "osdataset/256/train/2271",
+    "osdataset/256/train/2698",
+    "osdataset/256/train/2742",
+    "osdataset/256/train/2909",
+    "osdataset/256/train/3333",
+    "osdataset/256/train/3949",
+    "osdataset/256/train/4084",
+    "osdataset/256/train/4572",
+    "osdataset/256/train/4835",
+    "osdataset/256/train/5219",
+    "osdataset/256/train/5455",
+    "osdataset/256/train/5806",
+    "osdataset/256/train/5950",
+    "osdataset/256/train/6129",
+    "osdataset/256/train/6489",
+    "osdataset/256/train/6857",
+    "osdataset/256/train/7060",
+    "osdataset/256/train/7644",
+    "osdataset/256/train/7852"
+  ],
+  "samples": [
+    {
+      "pair_id": "osdataset/256/train/197",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt197.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar197.png",
+      "optical_sha256": "21202d058a28d0d33d44a1f5f7cf4d98711c948aee8f41bd4e6625b052523e53",
+      "sar_sha256": "87202108e7e6041f3298f1ec27ce521311f863f3822110f03e1623860435cebe",
+      "A_forward": [
+        [
+          1.0439994262778327,
+          -0.03989024325577284,
+          -12.970418168123103
+        ],
+        [
+          -0.024200934485730803,
+          1.0425001452585012,
+          -5.796998332210308
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1042"
+    },
+    {
+      "pair_id": "osdataset/256/train/616",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt616.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar616.png",
+      "optical_sha256": "745c84689fbc5ec45f1928aef0f8f4644d2a71e2b2b7c428a3a27fb6d1cc2c5b",
+      "sar_sha256": "da0c7687b29b57bfd95bd6502297a163e04742322d61ca2bc24367f673ef82e1",
+      "A_forward": [
+        [
+          0.9689886545235892,
+          0.09655132260624028,
+          -18.28421039769657
+        ],
+        [
+          -0.1591748318393203,
+          0.9756955112211524,
+          27.072833927618206
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1136"
+    },
+    {
+      "pair_id": "osdataset/256/train/860",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt860.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar860.png",
+      "optical_sha256": "16f2001d875ce76be7e5401a16c0df7f8dfbd56d1bba4e9a0a2f798b359d1566",
+      "sar_sha256": "3a4cc07cb36e533c14070f7fe1fb462318b6a00dbeadd3fda2236205dbdf8424",
+      "A_forward": [
+        [
+          1.015902904016108,
+          0.13226273427899582,
+          -9.253173271241963
+        ],
+        [
+          -0.21386333037157765,
+          1.0293253415178105,
+          9.898332309360015
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1191"
+    },
+    {
+      "pair_id": "osdataset/256/train/1527",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt1527.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar1527.png",
+      "optical_sha256": "649bf923e7624bfb66442d69d60be35f728df238b273d6cbceefcce971002cd0",
+      "sar_sha256": "50754f04d3eeb920c41a82c624a93b2d6f02ec8f1f87f307b11eb1d9610b26b5",
+      "A_forward": [
+        [
+          0.9965442919201498,
+          0.08626260322687788,
+          -14.496184096914831
+        ],
+        [
+          0.005144219019496448,
+          0.9899702363742332,
+          -8.902787953632867
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1341"
+    },
+    {
+      "pair_id": "osdataset/256/train/1963",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt1963.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar1963.png",
+      "optical_sha256": "bced26acfe12d89f34b8a4ffaccde4d0117a7d68c8c849b2375ed558d3cb0f9a",
+      "sar_sha256": "fa775ddd2da3bee1864968aaf692884985d8b25a16e5b7577313d1796aa2233a",
+      "A_forward": [
+        [
+          0.9514871644594046,
+          0.11755879296918766,
+          -10.29457359447781
+        ],
+        [
+          -0.14461450149841865,
+          0.9555333725589156,
+          26.657739985420122
+        ]
+      ],
+      "parent_group": "osdataset/512/train/144"
+    },
+    {
+      "pair_id": "osdataset/256/train/2271",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt2271.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar2271.png",
+      "optical_sha256": "13cac8008bf591c166a737b0d4c74186e8a3e2e78ba7082493aa70065e9842e6",
+      "sar_sha256": "2b2503fdd8b0fd753a13baccf51c607249f92a5d7da691d46e1f127e96429e04",
+      "A_forward": [
+        [
+          1.0839341464861347,
+          0.11523044567105861,
+          -28.094293771201748
+        ],
+        [
+          -0.020812393636685016,
+          1.0741746913405306,
+          -17.508049596083055
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1509"
+    },
+    {
+      "pair_id": "osdataset/256/train/2698",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt2698.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar2698.png",
+      "optical_sha256": "c3b99aa84f513af3257e6905ca0a36dee44ad8b92dbab6c015376224258cf2eb",
+      "sar_sha256": "755d89d32493def3ad01bc54ab723d435c02564ad4f20de40d7f85b774a7d126",
+      "A_forward": [
+        [
+          0.9454961393958726,
+          -0.2054483106443227,
+          25.562295489302073
+        ],
+        [
+          0.13143166178994112,
+          0.9333020861163471,
+          -10.32486367321198
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1605"
+    },
+    {
+      "pair_id": "osdataset/256/train/2742",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt2742.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar2742.png",
+      "optical_sha256": "e687dcf7ce8cda10de694fa093e670f1256064eb6cf343a4982b4d2c0a12d047",
+      "sar_sha256": "6a95d299a3193f0f7c40d3ddf5609b848ce23392382f9193050abf2b87c988ff",
+      "A_forward": [
+        [
+          1.0044136702065314,
+          -0.21646757929559324,
+          20.177365932349133
+        ],
+        [
+          0.09067814650214,
+          0.982837675306559,
+          -5.833429275752252
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1615"
+    },
+    {
+      "pair_id": "osdataset/256/train/2909",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt2909.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar2909.png",
+      "optical_sha256": "7e657d5d116cf378e71059c595895714982015ad4bfd34c1960fa68d7361a723",
+      "sar_sha256": "ae8bdb97e2219c7043480efc6fd0f23f0db8380ab9fbf28c6cdc430c11441d0a",
+      "A_forward": [
+        [
+          1.029305567045601,
+          -0.07102630741602707,
+          16.85517295894823
+        ],
+        [
+          0.04059469615755716,
+          1.029423389790723,
+          -18.30486009709753
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1653"
+    },
+    {
+      "pair_id": "osdataset/256/train/3333",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt3333.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar3333.png",
+      "optical_sha256": "0d24ae738b8c54ca9bf1f3cc333be044b0ba15f6e09bb2c7c8706ee376ecf98f",
+      "sar_sha256": "90b4e6b013d8293041b3e609feaaef34cf48c02927718b06aef6fd516099ffed",
+      "A_forward": [
+        [
+          0.9816091788862508,
+          -0.09138021261241895,
+          19.152989608716126
+        ],
+        [
+          0.12239350093220719,
+          0.9847611553730703,
+          -27.585443079412542
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1749"
+    },
+    {
+      "pair_id": "osdataset/256/train/3949",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt3949.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar3949.png",
+      "optical_sha256": "f4e72aec677e4b20c0d0e356bf854e9e88a3953a2803ba39b870c58c07bf2102",
+      "sar_sha256": "c0058de0247d0211ec146d3a9eb717fe664b656f396bd6c47336f3298c500103",
+      "A_forward": [
+        [
+          0.9305363207515901,
+          -0.12961756986369635,
+          37.46749854905008
+        ],
+        [
+          0.12235481976592624,
+          0.929938395745537,
+          -15.286460852457054
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1888"
+    },
+    {
+      "pair_id": "osdataset/256/train/4084",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt4084.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar4084.png",
+      "optical_sha256": "cc61630c5de4c1a0bcaf02951a0db87fe98e5099745d76827dd786f856b23ff1",
+      "sar_sha256": "6a7f919ab7878d23c1988f79c7299a9bb21bff8b008bc45786d44c05f6f2641f",
+      "A_forward": [
+        [
+          1.031400691156243,
+          0.13945964286800233,
+          -36.47097471252482
+        ],
+        [
+          -0.18043719381529044,
+          1.0363216879516681,
+          27.80341539421306
+        ]
+      ],
+      "parent_group": "osdataset/512/train/1917"
+    },
+    {
+      "pair_id": "osdataset/256/train/4572",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt4572.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar4572.png",
+      "optical_sha256": "10f7e2609c0bbb53fca96876abcb9f12d4c9237f5f6313c765c6383682da9fe7",
+      "sar_sha256": "3de135cd65af54327adb71462599027f42c48b64fca2a36c89e07bd702cb2936",
+      "A_forward": [
+        [
+          1.0804394940509774,
+          -0.01052097866805826,
+          -3.171973304927178
+        ],
+        [
+          -0.1266528946015886,
+          1.0845128472502203,
+          -3.3020667829481454
+        ]
+      ],
+      "parent_group": "osdataset/512/train/216"
+    },
+    {
+      "pair_id": "osdataset/256/train/4835",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt4835.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar4835.png",
+      "optical_sha256": "de404e130b4c28e5b49426a466a92cd1e662142d91b5928759d1fc01c82aa114",
+      "sar_sha256": "93ffa87f22b9d5f47d073fd3e8b331ce1e845af59a56202183f25f7bc6f24a11",
+      "A_forward": [
+        [
+          1.0084471302029034,
+          -0.06588075488427789,
+          0.32611642569398214
+        ],
+        [
+          0.054079936479050315,
+          1.007354072297268,
+          -4.092591170134341
+        ]
+      ],
+      "parent_group": "osdataset/512/train/276"
+    },
+    {
+      "pair_id": "osdataset/256/train/5219",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt5219.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar5219.png",
+      "optical_sha256": "32b102ac581c9eda90c483ea391b5bb0e4128a44e41bcf9c79bb55e2f5d56e45",
+      "sar_sha256": "13a11afbf0599d8a05a0f8792f4667bca9a128464ec9c94cf78dd7af2024cdc2",
+      "A_forward": [
+        [
+          1.0288681531201334,
+          -0.22269489619174004,
+          39.05383516007038
+        ],
+        [
+          0.09564093786935642,
+          1.0089485106003933,
+          -27.381741269362763
+        ]
+      ],
+      "parent_group": "osdataset/512/train/362"
+    },
+    {
+      "pair_id": "osdataset/256/train/5455",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt5455.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar5455.png",
+      "optical_sha256": "76deadf05be3ef8a9dea8f7779361bea0dba1648c577b6f126fd8938c8c903fd",
+      "sar_sha256": "1faed2e0fe75744f17474d89a756021ce16aacd3865ad97aa6bfb26e05e3bd14",
+      "A_forward": [
+        [
+          1.0898148842566686,
+          -0.07635241991283606,
+          9.673690906895104
+        ],
+        [
+          0.13775876991017263,
+          1.0927035174593493,
+          -25.85042419881333
+        ]
+      ],
+      "parent_group": "osdataset/512/train/415"
+    },
+    {
+      "pair_id": "osdataset/256/train/5806",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt5806.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar5806.png",
+      "optical_sha256": "051cba212f70eca1a65e45f1d38c0ae9b57997b92a8271010db572adb28d5ffb",
+      "sar_sha256": "9785f2ee5e6349ae40fa4a402c49378d45448bab92f48db48decca6b893809d0",
+      "A_forward": [
+        [
+          0.9351208393342897,
+          -0.23750334016289398,
+          44.416035409985184
+        ],
+        [
+          0.1760750628184442,
+          0.9243860060762091,
+          -5.978818746610983
+        ]
+      ],
+      "parent_group": "osdataset/512/train/495"
+    },
+    {
+      "pair_id": "osdataset/256/train/5950",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt5950.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar5950.png",
+      "optical_sha256": "6539fc070a8d9db0da963172916735fa23d4485a00b2c8fc573fb1caa3abbc4b",
+      "sar_sha256": "becfe5c349b4715b6e5374be97982d292e4d2eda29e5469edfc6859632d6f9e3",
+      "A_forward": [
+        [
+          1.0248845708486793,
+          0.16903656549987045,
+          -27.420204889031922
+        ],
+        [
+          -0.10281101173272685,
+          1.0136550254639014,
+          26.574232230294072
+        ]
+      ],
+      "parent_group": "osdataset/512/train/527"
+    },
+    {
+      "pair_id": "osdataset/256/train/6129",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt6129.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar6129.png",
+      "optical_sha256": "26e14c6ff987cd8f5ba61538c42f31b6478ec93cc7823d1cbb4bd6af7f40a345",
+      "sar_sha256": "df87936ff5a6dddc4386375470feb9ad87b260b34a85ba426cbfbc853993ace0",
+      "A_forward": [
+        [
+          0.9055065776348346,
+          0.02424082685331164,
+          14.394921256970846
+        ],
+        [
+          -0.042883950737386684,
+          0.9054099581934513,
+          17.41967699305951
+        ]
+      ],
+      "parent_group": "osdataset/512/train/568"
+    },
+    {
+      "pair_id": "osdataset/256/train/6489",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt6489.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar6489.png",
+      "optical_sha256": "ba54ece7ee75e27ada4fea149d25794389f4e10c86a6a1a27303c52503807108",
+      "sar_sha256": "62f965d2205d1fdb062d7f7049868f6400887491c3d910bd6c610e5e19bf452c",
+      "A_forward": [
+        [
+          0.9824333529235808,
+          0.078918886762168,
+          -9.454366863923156
+        ],
+        [
+          -0.08893476756815477,
+          0.9825596075611017,
+          19.7071427749449
+        ]
+      ],
+      "parent_group": "osdataset/512/train/649"
+    },
+    {
+      "pair_id": "osdataset/256/train/6857",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt6857.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar6857.png",
+      "optical_sha256": "bc54e6c7c25f79dfe947c29a0f42d6acb01d89e829143ee90e2cf805ca4fa465",
+      "sar_sha256": "c2228ccf57c5ef448525dff3b170da855ad43f38d32e672471a1586a4da0323e",
+      "A_forward": [
+        [
+          1.0344164890984437,
+          -0.061073444641512806,
+          8.843187521960175
+        ],
+        [
+          0.18064820063550716,
+          1.0485456181887143,
+          -24.94881515251052
+        ]
+      ],
+      "parent_group": "osdataset/512/train/731"
+    },
+    {
+      "pair_id": "osdataset/256/train/7060",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt7060.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar7060.png",
+      "optical_sha256": "c769526b57159981088ebc692328db175785be3baa3939764049a7f8710f188b",
+      "sar_sha256": "7a39a072b4475773fcdb219a8e007f5723dc234eef8eb35a4e43a186b93cc698",
+      "A_forward": [
+        [
+          1.0197385542452282,
+          -0.07261381311499494,
+          2.9433527706427896
+        ],
+        [
+          0.03349978753905147,
+          1.0187695833339003,
+          -19.536253268216882
+        ]
+      ],
+      "parent_group": "osdataset/512/train/777"
+    },
+    {
+      "pair_id": "osdataset/256/train/7644",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt7644.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar7644.png",
+      "optical_sha256": "35171be24a161d2d82a65103309fe5b2dc82508a1f98c5e90628fbcb842ed5eb",
+      "sar_sha256": "f9fa580a04203c254cb3f3c55d3d9b5102d6bee1f55d05dee97b9732bdaa1c7c",
+      "A_forward": [
+        [
+          1.007771397867399,
+          -0.09334410152298529,
+          -2.086635830922731
+        ],
+        [
+          0.18196461651064047,
+          1.023321400957898,
+          -23.46801585009129
+        ]
+      ],
+      "parent_group": "osdataset/512/train/908"
+    },
+    {
+      "pair_id": "osdataset/256/train/7852",
+      "split": "train",
+      "optical_path": "Patch-level Subset/OSdataset/256/train/opt7852.png",
+      "sar_path": "Patch-level Subset/OSdataset/256/train/sar7852.png",
+      "optical_sha256": "0438767c5d4a3b1cf8f56fd23228bd97d9908351d0a39d4d5effb2a73b8d061f",
+      "sar_sha256": "5ab7276f07ba5690435e723e31cb3cb1c83deea451d633c534988318185e7962",
+      "A_forward": [
+        [
+          1.0572977333503808,
+          0.07301589350767301,
+          -27.65616720784213
+        ],
+        [
+          -0.09612914189877923,
+          1.0581985040266453,
+          -2.334789445522162
+        ]
+      ],
+      "parent_group": "osdataset/512/train/955"
+    }
+  ],
+  "evaluation_instances_sha256": "e3c5236773bd00295e3bddbe70d5ec71dbd853859f688bfeea5a6296557a791b"
+}

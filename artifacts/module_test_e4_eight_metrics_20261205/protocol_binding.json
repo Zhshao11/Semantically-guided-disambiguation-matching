@@ -1,0 +1,168 @@
+{
+  "start_commit": "7871df863c5b85cdeb5cb366adbc08cb0f81d577",
+  "methods": [
+    {
+      "method": "B0",
+      "selected_epoch": 4,
+      "source_run": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B0",
+      "checkpoint_sha256": "0246ca48e543eb2163f4e1e2f8c26660967ea6c366c5052e5927914569331bbb",
+      "model_state_digest": "92def74e590ca30d88c41c919d53c7a1987484e0efc006c2feb0fd440a275379",
+      "source_config_sha256": "ce60917287a97214221b960ca22e0d3fb12abb7400097bc177c7cc896022206c",
+      "resource_manifest": "artifacts/module_test_e4_eight_metrics_20261205/fixed24_module_val.json",
+      "resource_manifest_sha256": "e599fa6a1d6389798ce332340d6afb8f56f7132ff4b3fd5f6ee53efb1658fd7a",
+      "test_plan": "artifacts/module_test_e4_eight_metrics_20261205/module_test_plan.json",
+      "test_plan_sha256": "a93c9d0573acb0b680e6a23eb1e1515144e0a3502ee167392eb73d805a1fdade",
+      "tool_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+      "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+      "dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677",
+      "permissions": {
+        "module_test_once": true,
+        "resource_fixed24_module_val": true,
+        "optimizer": false,
+        "training": false,
+        "reselection": false,
+        "method_changes": false,
+        "official_val": false,
+        "official_test": false
+      },
+      "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+    },
+    {
+      "method": "B1",
+      "selected_epoch": 4,
+      "source_run": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B1",
+      "checkpoint_sha256": "e6b8ef1bc31aca157b8b9dae951da350658da5756f1af49d4bf884edee513b10",
+      "model_state_digest": "13f039fd6fb0da08dddf8311a7cef5b8088859e7defe6df9bebe7cc8fe314aec",
+      "source_config_sha256": "c93bb3eaad5c56ea82da49602f570e9a5edc33dfd66905737d4e4d9b13c22d1d",
+      "resource_manifest": "artifacts/module_test_e4_eight_metrics_20261205/fixed24_module_val.json",
+      "resource_manifest_sha256": "e599fa6a1d6389798ce332340d6afb8f56f7132ff4b3fd5f6ee53efb1658fd7a",
+      "test_plan": "artifacts/module_test_e4_eight_metrics_20261205/module_test_plan.json",
+      "test_plan_sha256": "a93c9d0573acb0b680e6a23eb1e1515144e0a3502ee167392eb73d805a1fdade",
+      "tool_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+      "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+      "dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677",
+      "permissions": {
+        "module_test_once": true,
+        "resource_fixed24_module_val": true,
+        "optimizer": false,
+        "training": false,
+        "reselection": false,
+        "method_changes": false,
+        "official_val": false,
+        "official_test": false
+      },
+      "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+    },
+    {
+      "method": "B2",
+      "selected_epoch": 4,
+      "source_run": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B2",
+      "checkpoint_sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808",
+      "model_state_digest": "20c7f46b72fca7a38d81de9aaffb104e92214bc47cc657940cd37b732b658c83",
+      "source_config_sha256": "2233870e2f7279041b6a38af5ab7217aa30a5f9a7a2b2158a9f5b87efada0854",
+      "resource_manifest": "artifacts/module_test_e4_eight_metrics_20261205/fixed24_module_val.json",
+      "resource_manifest_sha256": "e599fa6a1d6389798ce332340d6afb8f56f7132ff4b3fd5f6ee53efb1658fd7a",
+      "test_plan": "artifacts/module_test_e4_eight_metrics_20261205/module_test_plan.json",
+      "test_plan_sha256": "a93c9d0573acb0b680e6a23eb1e1515144e0a3502ee167392eb73d805a1fdade",
+      "tool_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+      "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+      "dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677",
+      "permissions": {
+        "module_test_once": true,
+        "resource_fixed24_module_val": true,
+        "optimizer": false,
+        "training": false,
+        "reselection": false,
+        "method_changes": false,
+        "official_val": false,
+        "official_test": false
+      },
+      "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+    },
+    {
+      "method": "B3",
+      "selected_epoch": 4,
+      "source_run": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B3",
+      "checkpoint_sha256": "02296d34a19cb32e32c95479ddf80fe6b93a85722cd5824caf8a8fe29dab2f1e",
+      "model_state_digest": "75b0794c22687812c64517710e4ee5dc2294ba784b262c0b56708475cafdb21e",
+      "source_config_sha256": "5d23a4e85be6affafab17df127dca33d4b1e943c4876de74f9b99a619ac20d04",
+      "resource_manifest": "artifacts/module_test_e4_eight_metrics_20261205/fixed24_module_val.json",
+      "resource_manifest_sha256": "e599fa6a1d6389798ce332340d6afb8f56f7132ff4b3fd5f6ee53efb1658fd7a",
+      "test_plan": "artifacts/module_test_e4_eight_metrics_20261205/module_test_plan.json",
+      "test_plan_sha256": "a93c9d0573acb0b680e6a23eb1e1515144e0a3502ee167392eb73d805a1fdade",
+      "tool_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+      "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+      "dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677",
+      "permissions": {
+        "module_test_once": true,
+        "resource_fixed24_module_val": true,
+        "optimizer": false,
+        "training": false,
+        "reselection": false,
+        "method_changes": false,
+        "official_val": false,
+        "official_test": false
+      },
+      "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
+      "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+    }
+  ],
+  "roles": {
+    "module_train": {
+      "pairs": 1500,
+      "parent_groups": 372
+    },
+    "module_val": {
+      "pairs": 176,
+      "parent_groups": 44
+    },
+    "module_test": {
+      "pairs": 316,
+      "parent_groups": 78
+    }
+  },
+  "selected_checkpoints_locked": true,
+  "test_pairs": 316,
+  "test_groups": 78,
+  "tool_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+  "metric_policy": {
+    "SR": "independent probe RMSE strict<5px",
+    "correct": "strict<3px then exact target dedup",
+    "I": "native eligible endpoints after common validity filtering before public RANSAC",
+    "O": "accepted public RANSAC returned rows, unchanged subset of I",
+    "Recall": "NCM/C(I), zero denominator0, macro over316",
+    "Precision": "NCM/len(O), zero denominator0, macro over316",
+    "RMSE": "mean over all valid finite per-pair errors"
+  },
+  "resource": {
+    "pairs": 24,
+    "role": "module_val",
+    "manifest_sha256": "e599fa6a1d6389798ce332340d6afb8f56f7132ff4b3fd5f6ee53efb1658fd7a",
+    "source_official_val_used": false,
+    "changes_to_frozen_splits_or_matrices": false,
+    "rounds": 3,
+    "repeats": 5,
+    "warmup": 3,
+    "MAC_to_FLOPs": 2
+  },
+  "full_toolkit_unchanged": true,
+  "no_new_checkpoint_selection": true,
+  "old_validation_metrics_not_rewritten": true,
+  "test_access_claim": "Test consumed before execution separately per method; no automatic retry or repeated inference",
+  "user_authorized_once": true,
+  "forbidden": [
+    "training",
+    "optimizer",
+    "method_or_threshold_changes",
+    "other_data",
+    "teacher",
+    "new_model_selection"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "method": "B3",
+  "selected_epoch": 4,
+  "source_run": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B3",
+  "checkpoint_sha256": "02296d34a19cb32e32c95479ddf80fe6b93a85722cd5824caf8a8fe29dab2f1e",
+  "model_state_digest": "75b0794c22687812c64517710e4ee5dc2294ba784b262c0b56708475cafdb21e",
+  "source_config_sha256": "5d23a4e85be6affafab17df127dca33d4b1e943c4876de74f9b99a619ac20d04",
+  "resource_manifest": "artifacts/module_test_e4_eight_metrics_20261205/fixed24_module_val.json",
+  "resource_manifest_sha256": "e599fa6a1d6389798ce332340d6afb8f56f7132ff4b3fd5f6ee53efb1658fd7a",
+  "test_plan": "artifacts/module_test_e4_eight_metrics_20261205/module_test_plan.json",
+  "test_plan_sha256": "a93c9d0573acb0b680e6a23eb1e1515144e0a3502ee167392eb73d805a1fdade",
+  "tool_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+  "frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+  "dataset_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+  "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677",
+  "permissions": {
+    "module_test_once": true,
+    "resource_fixed24_module_val": true,
+    "optimizer": false,
+    "training": false,
+    "reselection": false,
+    "method_changes": false,
+    "official_val": false,
+    "official_test": false
+  },
+  "inference": "original predict_item + extract_for_common_fit native eligibility; public filter and accepted RANSAC output from supplied core",
+  "precision": "FP32 noAMP/noTF32; historical deterministic cudnn, internal float64 geometry"
+}
