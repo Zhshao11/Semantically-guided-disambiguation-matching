@@ -80,3 +80,21 @@ def test_resources_only_frozen_module_val_and_exact_matrices():
     for p in f['samples']:assert p['A_forward']==b.saved_instance('module_val',p['pair_id'])['A_forward']
     plan=json.loads(Path('artifacts/module_test_e4_eight_metrics_20261205/module_test_plan.json').read_text())
     assert plan['module_test']==b.instances['module_test'] and len(plan['module_test'])==316
+
+
+def test_user_FPS_opt_out_never_calls_timer_or_exclusive_gate(tmp_path,monkeypatch):
+    import registration_metrics as core
+    from scripts import run_module_test_eight_metrics as runner
+    monkeypatch.setattr(core,'benchmark_speed',lambda *a,**k:pytest.fail('FPS disabled'))
+    monkeypatch.setattr(core,'gpu_exclusive',lambda *a,**k:pytest.fail('No exclusivity needed for arithmetic'))
+    monkeypatch.setattr(core,'gpu_metadata',lambda *a,**k:'synthetic metadata only')
+    monkeypatch.setattr(core,'measure_flops',lambda *a,**k:dict(GFLOPs=1.,synthetic_stub=True))
+    monkeypatch.setattr(torch,'set_num_interop_threads',lambda *a:None)
+    monkeypatch.setattr(runner.adapter,'build',lambda *a:dict(model=torch.nn.Linear(1,1),samples=[pair()],
+        prepare_inputs=prepare_inputs,forward_fn=forward_fn,opaque_specs=(),opaque_ops_present=False,metadata={'synthetic_stub':True}))
+    monkeypatch.setattr(runner.adapter,'state_audit',lambda *a:None)
+    monkeypatch.setenv('CUDA_VISIBLE_DEVICES','synthetic-no-device')
+    runner.run_resources({'method':'B0'},tmp_path/'resources')
+    r=json.loads((tmp_path/'resources/resources.json').read_text())
+    assert r['speed'] is None and r['Speed']=='not_measured_user_disabled'
+    assert not r['settings']['FPS_enabled']
