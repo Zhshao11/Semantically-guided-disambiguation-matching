@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "tests": 126,
+  "by_module": {
+    "tests.test_b2_node_interventions": 31,
+    "tests.test_candidate_mechanisms": 27,
+    "tests.test_candidate_mechanism_checkpoints": 36,
+    "tests.test_no_teacher_four_group": 10,
+    "tests.test_cardinality_4x1": 22
+  },
+  "actual_final_log": "combined_tests.log",
+  "scope": "CPU synthetic only; real checkpoint audit strictly metadata/load only",
+  "real_image_forwards": 0,
+  "optimizer_constructions": 0,
+  "parameter_updates": 0,
+  "training": false,
+  "validation": false,
+  "test": false,
+  "timing": false,
+  "exact_reference_feedback1_and_default_B0_B1_B2_output_tolerance": 0.0,
+  "actual_symmetric_locator_zero_displacement": {
+    "fixed_tolerance_px": 1e-05,
+    "max_measured_abs_px": 0.0,
+    "source": "synthetic_examples/audit.json"
+  },
+  "unverified": [
+    "Real-image output identity after code change not run",
+    "Production support-to-acceptance assembly blocked",
+    "Production postselect placement/budget/quality assembly blocked",
+    "Nontrivial feedback strength on real data untested"
+  ]
+}

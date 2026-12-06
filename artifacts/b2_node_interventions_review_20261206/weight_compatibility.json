@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "checkpoints": {
+    "B1": {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B1/epoch04.pt",
+      "sha256": "e6b8ef1bc31aca157b8b9dae951da350658da5756f1af49d4bf884edee513b10",
+      "model_state_digest": "13f039fd6fb0da08dddf8311a7cef5b8088859e7defe6df9bebe7cc8fe314aec",
+      "config_sha256": "c93bb3eaad5c56ea82da49602f570e9a5edc33dfd66905737d4e4d9b13c22d1d",
+      "source_selection_sha256": "2ca8d9cd015e249ab30ac21b4c9dab53eec9094e40af091a3a41d83d5442a5ec",
+      "epoch": 4,
+      "consumed_module_test": true,
+      "test_completion_sha256": "e68852b64f1ce0bc9327f5a8d4687ebc2c3f76fe0c5808088c2cdc5f37c65527",
+      "loaded_into_B2": false,
+      "use": "source metadata only; not loaded into the B2 system"
+    },
+    "B2": {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch04.pt",
+      "sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808",
+      "model_state_digest": "20c7f46b72fca7a38d81de9aaffb104e92214bc47cc657940cd37b732b658c83",
+      "config_sha256": "2233870e2f7279041b6a38af5ab7217aa30a5f9a7a2b2158a9f5b87efada0854",
+      "source_selection_sha256": "d203b6bc6aa30fd686e0ac721f53170adbf3811b5f4565a41086a994aa305208",
+      "epoch": 4,
+      "consumed_module_test": true,
+      "test_completion_sha256": "883efe4030cff0eca4e0e4d79b973cacb53c155267d071bd2f8ea8edf0315c8e",
+      "loaded_into_B2": true,
+      "use": "strict CPU loading, no forward"
+    },
+    "B3": {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B3/epoch04.pt",
+      "sha256": "02296d34a19cb32e32c95479ddf80fe6b93a85722cd5824caf8a8fe29dab2f1e",
+      "model_state_digest": "75b0794c22687812c64517710e4ee5dc2294ba784b262c0b56708475cafdb21e",
+      "config_sha256": "5d23a4e85be6affafab17df127dca33d4b1e943c4876de74f9b99a619ac20d04",
+      "source_selection_sha256": "81148cdbd868f75b92141f47a5db873d6ab1588f28e3acf2d9a9971d8cc50b6f",
+      "epoch": 4,
+      "consumed_module_test": true,
+      "test_completion_sha256": "387227eff5ea88111cc00c71106483274ac915a649099dcfcc1a99a51e360e65",
+      "loaded_into_B2": false,
+      "use": "source metadata only; not loaded into the B2 system"
+    }
+  },
+  "B2_strict_load": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "new_parameter_keys": [],
+  "B2_tensors": 137,
+  "B2_total_parameters": 1027599,
+  "B2_model_state_unchanged": true,
+  "frozen_read_model_all_eval": true,
+  "frozen_read_model_all_requires_grad_false": true,
+  "frozen_read_model_all_grad_none": true,
+  "B3_locator_comparison": {
+    "keys": 18,
+    "same_keys": true,
+    "same_shapes": true,
+    "equal_values": 2,
+    "different_values": [
+      "locator.optical.0.weight",
+      "locator.optical.0.bias",
+      "locator.optical.1.weight",
+      "locator.optical.1.bias",
+      "locator.sar.0.weight",
+      "locator.sar.0.bias",
+      "locator.sar.1.weight",
+      "locator.sar.1.bias",
+      "locator.residual.0.weight",
+      "locator.residual.0.bias",
+      "locator.residual.2.weight",
+      "locator.residual.2.bias",
+      "locator.quality.0.weight",
+      "locator.quality.0.bias",
+      "locator.quality.2.weight",
+      "locator.quality.2.bias"
+    ]
+  },
+  "B1_support_relation_comparison": {
+    "keys": 6,
+    "same_keys": true,
+    "same_shapes": true,
+    "equal_values": 0,
+    "different_values": [
+      "generator.relations.1.left.weight",
+      "generator.relations.1.left.bias",
+      "generator.relations.1.right.weight",
+      "generator.relations.1.relative.weight",
+      "generator.relations.1.support_score.weight",
+      "generator.relations.1.support_score.bias"
+    ]
+  },
+  "same_locator_configs": true,
+  "feature_semantics": {
+    "B2": "own trained encoder stride4/stride2 maps, same B2 locator projections; original A*x terminal query",
+    "B3": "same architecture/physical pixel centers, but own independently trained encoder/locator and preselection raw candidate centers",
+    "shape_match_proves_semantics": false,
+    "cross_system_weights_transferred": false,
+    "B2_own_locator_available": true,
+    "placement_and_quality_policy_approved": false
+  },
+  "support": {
+    "formula": "joint_support reuses learned left/right/relative/support_score of last relation",
+    "no_parameter_free_equivalent_present": true,
+    "B2_own_relation_keys": [
+      "generator.relations.1.left.weight",
+      "generator.relations.1.left.bias",
+      "generator.relations.1.right.weight",
+      "generator.relations.1.relative.weight",
+      "generator.relations.1.support_score.weight",
+      "generator.relations.1.support_score.bias"
+    ],
+    "B1_weights_not_loaded": true,
+    "B2_weights_same_shapes_different_values": {
+      "keys": 6,
+      "same_keys": true,
+      "same_shapes": true,
+      "equal_values": 0,
+      "different_values": [
+        "generator.relations.1.left.weight",
+        "generator.relations.1.left.bias",
+        "generator.relations.1.right.weight",
+        "generator.relations.1.relative.weight",
+        "generator.relations.1.support_score.weight",
+        "generator.relations.1.support_score.bias"
+      ]
+    },
+    "existing_support_to_acceptance_mapping": null
+  },
+  "optimizer_constructed": false,
+  "model_forward": false,
+  "real_images_read": false,
+  "updates": 0,
+  "no_initialization_exposure_reaudit": true
+}

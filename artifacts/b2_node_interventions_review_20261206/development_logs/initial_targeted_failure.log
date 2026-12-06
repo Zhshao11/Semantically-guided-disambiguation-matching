@@ -1,0 +1,17 @@
+................F.........                                               [100%]
+=================================== FAILURES ===================================
+_____ test_trace_disabled_enabled_RNG_and_GT_isolation_unknown_downstream ______
+
+    def test_trace_disabled_enabled_RNG_and_GT_isolation_unknown_downstream():
+        _,x,gt,_,m=b2();out=b2_forward(m,x,cfg(),capture_support=True);state=object_digest(out);rng=torch.get_rng_state().clone()
+        assert b2_checkpoints(None,None,None,None,code_version=None,checkpoint_source=None,enabled=False) is None
+        support=joint_support_observation(m,x,out,weight_source='b2_existing_last_relation')
+        t=trace(cfg(),out,x,support=support)
+        a=offline_label_flows(t,gt[0].numpy());matrix=gt[0].numpy().copy();matrix[:,2]+=100.;b=offline_label_flows(t,matrix)
+>       assert a!=b and state==object_digest(out) and torch.equal(rng,torch.get_rng_state())
+E       AssertionError: assert ({'pair_id': 'synthetic/pair-0', 'candidate_radius_px': 2.0, 'diagnostic_only': True, 'boundary': '<=, existing candidate diagnostic; independent of strict3px matches andstrict5px SR', ...} != {'pair_id': 'synthetic/pair-0', 'candidate_radius_px': 2.0, 'diagnostic_only': True, 'boundary': '<=, existing candidate diagnostic; independent of strict3px matches andstrict5px SR', ...})
+
+tests/test_b2_node_interventions.py:229: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_b2_node_interventions.py::test_trace_disabled_enabled_RNG_and_GT_isolation_unknown_downstream
+1 failed, 25 passed in 1.80s

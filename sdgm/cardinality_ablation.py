@@ -147,7 +147,11 @@ class CardinalityAffine(nn.Module):
 
     def forward(self, source_xy, candidate_xy, candidate_logits, source_features, candidate_features,
                 source_valid, candidate_valid, source_image_hw, target_image_hw, *, semantic_fields=None,
-                mechanism_context=None):
+                mechanism_context=None, feedback_scale=1., capture_relation_input=False):
+        # Review-only caller may scale the actual additive feedback residual.
+        # Default/one keeps the exact original addition, including null update.
+        if type(feedback_scale) not in (int, float) or not math.isfinite(feedback_scale) or feedback_scale < 0:
+            raise ValueError('Finite nonnegative scalar feedback strength required')
         c = self.config['module']
         x = prepare_inputs(source_xy, candidate_xy, candidate_logits, source_features, candidate_features,
                            source_valid, candidate_valid, source_image_hw, target_image_hw, c)
@@ -227,7 +231,8 @@ class CardinalityAffine(nn.Module):
         feedback_input = torch.cat([branch_nodes, z, geometry], -1)
         candidate_update = self.feedback(feedback_input).squeeze(-1)
         null_update = self.feedback_reject(masked_mean(feedback_input, cv[:, None].expand(-1, h, -1, -1), 3))
-        final = initial+torch.cat([candidate_update, null_update], -1)
+        feedback_update = torch.cat([candidate_update, null_update], -1)
+        final = initial+feedback_update if feedback_scale == 1. else initial+feedback_scale*feedback_update
         probability = final.softmax(-1)
         soft, soft_valid, soft_log = weighted_affine(*fit_args, probability[..., :k],
                                                      x['source_image_hw'], x['target_image_hw'], self.config['fit'])
@@ -242,7 +247,7 @@ class CardinalityAffine(nn.Module):
         both_valid = soft_valid & hard_valid
         gap = torch.where(both_valid, projection_rmse(soft.detach(), hard.detach(), controls), 0.)
         auxiliary = torch.cat([self.auxiliary(nodes).squeeze(-1).masked_fill(~cv, -torch.inf), self.auxiliary_reject(context)], -1)
-        return dict(edge_features=nodes, explicit_evidence=evidence, semantic_available=semantic_available,
+        result = dict(edge_features=nodes, explicit_evidence=evidence, semantic_available=semantic_available,
                     initial_logits=initial, final_logits=final, final_prob=probability,
                     auxiliary_logits=auxiliary, selected_candidate=selected, selected_valid=selected_valid,
                     selected_weight=selected_weight, affine_soft=soft, affine_hard=hard,
@@ -261,3 +266,8 @@ class CardinalityAffine(nn.Module):
                         feedback_geometry=geometry, feedback_candidate_valid=cv,
                         soft_hard_rmse_px=gap, soft_hard_valid=both_valid, control_xy=controls,
                         slots='fixed retained query identities; invalid ZERO matrices; no selection or deduplication'))
+        if capture_relation_input:
+            result['diagnostics'].update(feedback_candidate_update=candidate_update,
+                feedback_null_update=null_update, feedback_scale=feedback_scale,
+                relation_input_for_joint_support=relation_input)
+        return result

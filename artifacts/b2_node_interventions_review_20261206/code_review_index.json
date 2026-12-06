@@ -1,0 +1,264 @@
+[
+  {
+    "file": "sdgm/cardinality_ablation.py",
+    "sha256": "5e0b76a3937b1c86627551b5fe2f1dc0e3a7db415f53638112fb8e440080a66c",
+    "functions": [
+      {
+        "name": "prepare_inputs",
+        "line": 13
+      },
+      {
+        "name": "top_one_inputs",
+        "line": 36
+      },
+      {
+        "name": "geometry_knn",
+        "line": 57
+      },
+      {
+        "name": "CardinalityAffine",
+        "line": 95
+      },
+      {
+        "name": "CardinalityAffine.__init__",
+        "line": 96
+      },
+      {
+        "name": "CardinalityAffine._prefit_adjustment",
+        "line": 138
+      },
+      {
+        "name": "CardinalityAffine._feedback_geometry",
+        "line": 144
+      },
+      {
+        "name": "CardinalityAffine.forward",
+        "line": 148
+      }
+    ]
+  },
+  {
+    "file": "sdgm/b2_node_interventions.py",
+    "sha256": "b55d5adecd52731a20ea27d46020773a2e2499a3e6280e19bedf121f2400d17c",
+    "functions": [
+      {
+        "name": "PendingResearchDecision",
+        "line": 22
+      },
+      {
+        "name": "validate_config",
+        "line": 26
+      },
+      {
+        "name": "b2_forward",
+        "line": 46
+      },
+      {
+        "name": "reference_export",
+        "line": 65
+      },
+      {
+        "name": "prepared_b2_path",
+        "line": 71
+      },
+      {
+        "name": "joint_support_observation",
+        "line": 92
+      },
+      {
+        "name": "acceptance_competition",
+        "line": 112
+      },
+      {
+        "name": "frozen_read",
+        "line": 144
+      },
+      {
+        "name": "refine_selected_coordinates",
+        "line": 160
+      }
+    ]
+  },
+  {
+    "file": "sdgm/b2_node_checkpoints.py",
+    "sha256": "1a668a89fdab4366e33361d8931bfd41a4b783af719bd3ec0da8d020b466fd95",
+    "functions": [
+      {
+        "name": "b2_checkpoints",
+        "line": 13
+      },
+      {
+        "name": "offline_label_flows",
+        "line": 96
+      }
+    ]
+  },
+  {
+    "file": "scripts/audit_b2_node_review_weights.py",
+    "sha256": "ff7a4f3ed14f468913567d8c8b1e350500387af1f6069eee2fe6f1bc1e112d6d",
+    "functions": [
+      {
+        "name": "sha",
+        "line": 15
+      },
+      {
+        "name": "read",
+        "line": 16
+      },
+      {
+        "name": "main",
+        "line": 19
+      }
+    ]
+  },
+  {
+    "file": "scripts/prepare_b2_node_review.py",
+    "sha256": "e6968f0189fe80b7b5e8d7e260895b778fe0a94098a97f22dd0d9e7f3ecb631e",
+    "functions": [
+      {
+        "name": "main",
+        "line": 10
+      }
+    ]
+  },
+  {
+    "file": "scripts/export_b2_node_synthetic_examples.py",
+    "sha256": "5ede84fc003caadbfcef6533e3929518005c482c4b0d5056319d31c18dfd7108",
+    "functions": [
+      {
+        "name": "main",
+        "line": 17
+      }
+    ]
+  },
+  {
+    "file": "tests/test_b2_node_interventions.py",
+    "sha256": "9a89d425ece89a9d2e5d1eaed4d1d4e8c8a472d3e2aac0767cc488235bbd01ab",
+    "functions": [
+      {
+        "name": "synthetic_scope",
+        "line": 32
+      },
+      {
+        "name": "cfg",
+        "line": 41
+      },
+      {
+        "name": "b2",
+        "line": 47
+      },
+      {
+        "name": "meta_for",
+        "line": 50
+      },
+      {
+        "name": "trace",
+        "line": 56
+      },
+      {
+        "name": "test_shared_default_numerics_equal_pre_edit_source",
+        "line": 62
+      },
+      {
+        "name": "test_reference_and_scale1_and_disabled_paths_exact",
+        "line": 79
+      },
+      {
+        "name": "test_scale0_removes_actual_additive_updates_both_candidate_and_null_only",
+        "line": 88
+      },
+      {
+        "name": "test_nonzero_production_nodes_remain_blocked_not_silent_reference",
+        "line": 100
+      },
+      {
+        "name": "test_support_formula_and_source_exclusive_neighbor_normalization",
+        "line": 106
+      },
+      {
+        "name": "fake_competition",
+        "line": 126
+      },
+      {
+        "name": "test_support_zero_exact_and_nonzero_only_acceptance_of_bound_identity",
+        "line": 136
+      },
+      {
+        "name": "SyntheticLocator",
+        "line": 148
+      },
+      {
+        "name": "SyntheticLocator.__init__",
+        "line": 149
+      },
+      {
+        "name": "SyntheticLocator.forward",
+        "line": 151
+      },
+      {
+        "name": "refine_case",
+        "line": 165
+      },
+      {
+        "name": "test_refine_disabled_and_zero_displacement_exact_selected_only_batch_counts",
+        "line": 173
+      },
+      {
+        "name": "test_nonzero_coordinate_move_preserves_unselected_rows_and_original_packet_scores",
+        "line": 184
+      },
+      {
+        "name": "test_refine_engineering_failure_keeps_original_coordinate_and_qualification",
+        "line": 193
+      },
+      {
+        "name": "test_actual_locator_operator_uses_physical_features_and_frozen_B2_compatible_interface",
+        "line": 202
+      },
+      {
+        "name": "test_all_invalid_reject_empty_and_three_points_insufficient",
+        "line": 211
+      },
+      {
+        "name": "test_trace_disabled_enabled_RNG_and_GT_isolation_unknown_downstream",
+        "line": 225
+      },
+      {
+        "name": "test_stable_identity_after_candidate_reordering_not_rank_or_nearest",
+        "line": 239
+      },
+      {
+        "name": "test_synthetic_backward_feedback_and_selected_coordinate_branch_frozen",
+        "line": 252
+      },
+      {
+        "name": "test_exact_reference_terminal_export_reuses_original_B2_adapter",
+        "line": 263
+      },
+      {
+        "name": "test_strict_state_loading_no_new_keys_missing_weights_rejected",
+        "line": 275
+      },
+      {
+        "name": "test_mutual_exclusion_and_review_permissions",
+        "line": 284
+      },
+      {
+        "name": "test_refinement_trace_records_displacement_validity_fallback_without_fabricating_downstream",
+        "line": 288
+      },
+      {
+        "name": "test_offline_counts_cover_correct_and_wrong_promotion_costs_and_original_correct_loss",
+        "line": 304
+      },
+      {
+        "name": "test_capture_off_on_full_output_numerics_and_rng_equal",
+        "line": 318
+      },
+      {
+        "name": "test_prepared_assembly_reference_feedback1_and_trace_share_original_export_exactly",
+        "line": 328
+      }
+    ]
+  }
+]

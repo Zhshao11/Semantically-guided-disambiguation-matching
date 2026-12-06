@@ -1,0 +1,47 @@
+............................F........................................... [ 58%]
+....................................................                     [100%]
+=================================== FAILURES ===================================
+____________ test_capture_off_on_full_output_numerics_and_rng_equal ____________
+
+    def test_capture_off_on_full_output_numerics_and_rng_equal():
+        _,x,_,_,m=b2();before=object_digest(m.state_dict());rng=torch.get_rng_state().clone()
+        a=b2_forward(m,x,cfg());b=b2_forward(m,x,cfg(),capture_nodes=True)
+>       stripped=copy.deepcopy(b)
+                 ^^^^^^^^^^^^^^^^
+
+tests/test_b2_node_interventions.py:317: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../../../.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/copy.py:136: in deepcopy
+    y = copier(x, memo)
+        ^^^^^^^^^^^^^^^
+../../../../.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/copy.py:221: in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+                             ^^^^^^^^^^^^^^^^^^^^^
+../../../../.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/copy.py:143: in deepcopy
+    y = copier(memo)
+        ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[[ 1.2783,  0.0180,  0.8401,  ..., -1.3361,  1.7909, -0.5215],
+          [ 1.4641,  0.0863,  0.1339,  ..., -0..., -1.2124],
+          [ 1.9032, -1.1625, -0.0610,  ..., -1.4014,  2.0901, -0.7673]]]],
+       grad_fn=<WhereBackward0>)
+memo = {4692635072: {}}
+
+    def __deepcopy__(self, memo):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__deepcopy__, (self,), self, memo)
+        if not self.is_leaf:
+>           raise RuntimeError(
+                "Only Tensors created explicitly by the user "
+                "(graph leaves) support the deepcopy protocol at the moment.  "
+                "If you were attempting to deepcopy a module, this may be because "
+                "of a torch.nn.utils.weight_norm usage, "
+                "see https://github.com/pytorch/pytorch/pull/103001"
+            )
+E           RuntimeError: Only Tensors created explicitly by the user (graph leaves) support the deepcopy protocol at the moment.  If you were attempting to deepcopy a module, this may be because of a torch.nn.utils.weight_norm usage, see https://github.com/pytorch/pytorch/pull/103001
+
+.venv/lib/python3.12/site-packages/torch/_tensor.py:138: RuntimeError
+=========================== short test summary info ============================
+FAILED tests/test_b2_node_interventions.py::test_capture_off_on_full_output_numerics_and_rng_equal
+1 failed, 123 passed in 4.76s

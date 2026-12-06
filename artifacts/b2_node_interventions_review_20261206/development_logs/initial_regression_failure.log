@@ -1,0 +1,28 @@
+......................................................F................. [ 75%]
+.......................                                                  [100%]
+=================================== FAILURES ===================================
+__ test_B0_previous_core_and_adapter_exact_output_rng_and_memory_save_reload ___
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10f347c20>
+
+    def test_B0_previous_core_and_adapter_exact_output_rng_and_memory_save_reload(monkeypatch):
+        cfg,x,gt,_,m,meta=circuit('baseline_continue',monkeypatch)
+        # Compare the actual prior core text with the same fixed synthetic state.
+        ns={'__name__':'sdgm._checkpoint_previous_core','__package__':'sdgm'}
+        exec(compile(subprocess.check_output(['git','show',BASE+':sdgm/cardinality_ablation.py'],text=True),'prior_core','exec'),ns)
+        previous_mechanism=subprocess.check_output(['git','show',BASE+':sdgm/candidate_mechanisms.py'],text=True)
+        previous_mechanism=previous_mechanism.replace('from .cardinality_ablation import CardinalityAffine, prepare_inputs','')
+        exec(compile(previous_mechanism,'prior_mechanism','exec'),ns)
+        old=ns['MechanismAffine'](cfg,settings('baseline_continue'));old.load_state_dict(m.state_dict())
+        for name in ['score','reject','feedback','feedback_reject']:setattr(old,name,getattr(m,name))
+        before=torch.get_rng_state().clone();a=old(**x);b=m(**x)
+>       assert object_digest(a)==object_digest(b) and torch.equal(before,torch.get_rng_state())
+E       AssertionError: assert ('529ca3cb0cc2...df63397804e51' == '97917430b2a2...d08aa434d0fdc'
+E         
+E         - 97917430b2a24286c6fb551e27ca191a8a8a95ddfb72b0c0a10d08aa434d0fdc
+E         + 529ca3cb0cc24d7c19049f3f657c837c8a03da1f6106a715744df63397804e51)
+
+tests/test_candidate_mechanism_checkpoints.py:310: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_candidate_mechanism_checkpoints.py::test_B0_previous_core_and_adapter_exact_output_rng_and_memory_save_reload
+1 failed, 94 passed in 4.42s

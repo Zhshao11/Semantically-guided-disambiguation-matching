@@ -1,0 +1,412 @@
+method,key,shape,dtype,numel
+B1,structure.source_feature_xy,"[144, 2]",torch.int64,288
+B1,structure.target_feature_xy,"[1024, 2]",torch.int64,2048
+B1,structure.optical_adapter.0.weight,"[16, 1, 3, 3]",torch.float32,144
+B1,structure.optical_adapter.1.weight,[16],torch.float32,16
+B1,structure.optical_adapter.1.bias,[16],torch.float32,16
+B1,structure.sar_adapter.0.weight,"[16, 1, 3, 3]",torch.float32,144
+B1,structure.sar_adapter.1.weight,[16],torch.float32,16
+B1,structure.sar_adapter.1.bias,[16],torch.float32,16
+B1,structure.encoder.1.weight,"[32, 16, 3, 3]",torch.float32,4608
+B1,structure.encoder.2.weight,[32],torch.float32,32
+B1,structure.encoder.2.bias,[32],torch.float32,32
+B1,structure.encoder.4.layers.0.weight,"[32, 32, 3, 3]",torch.float32,9216
+B1,structure.encoder.4.layers.1.weight,[32],torch.float32,32
+B1,structure.encoder.4.layers.1.bias,[32],torch.float32,32
+B1,structure.encoder.4.layers.3.weight,"[32, 32, 3, 3]",torch.float32,9216
+B1,structure.encoder.4.layers.4.weight,[32],torch.float32,32
+B1,structure.encoder.4.layers.4.bias,[32],torch.float32,32
+B1,structure.encoder.6.weight,"[64, 32, 3, 3]",torch.float32,18432
+B1,structure.encoder.7.weight,[64],torch.float32,64
+B1,structure.encoder.7.bias,[64],torch.float32,64
+B1,structure.encoder.9.layers.0.weight,"[64, 64, 3, 3]",torch.float32,36864
+B1,structure.encoder.9.layers.1.weight,[64],torch.float32,64
+B1,structure.encoder.9.layers.1.bias,[64],torch.float32,64
+B1,structure.encoder.9.layers.3.weight,"[64, 64, 3, 3]",torch.float32,36864
+B1,structure.encoder.9.layers.4.weight,[64],torch.float32,64
+B1,structure.encoder.9.layers.4.bias,[64],torch.float32,64
+B1,structure.encoder.11.weight,"[128, 64, 3, 3]",torch.float32,73728
+B1,structure.encoder.12.weight,[128],torch.float32,128
+B1,structure.encoder.12.bias,[128],torch.float32,128
+B1,structure.encoder.14.layers.0.weight,"[128, 128, 3, 3]",torch.float32,147456
+B1,structure.encoder.14.layers.1.weight,[128],torch.float32,128
+B1,structure.encoder.14.layers.1.bias,[128],torch.float32,128
+B1,structure.encoder.14.layers.3.weight,"[128, 128, 3, 3]",torch.float32,147456
+B1,structure.encoder.14.layers.4.weight,[128],torch.float32,128
+B1,structure.encoder.14.layers.4.bias,[128],torch.float32,128
+B1,router.raw_strength,[],torch.float32,1
+B1,router.alpha_max,[],torch.float32,1
+B1,router.optical.phi.weight,"[64, 128, 1, 1]",torch.float32,8192
+B1,router.optical.phi.bias,[64],torch.float32,64
+B1,router.optical.assignment.weight,"[64, 128, 1, 1]",torch.float32,8192
+B1,router.optical.assignment.bias,[64],torch.float32,64
+B1,router.sar.phi.weight,"[64, 128, 1, 1]",torch.float32,8192
+B1,router.sar.phi.bias,[64],torch.float32,64
+B1,router.sar.assignment.weight,"[64, 128, 1, 1]",torch.float32,8192
+B1,router.sar.assignment.bias,[64],torch.float32,64
+B1,router.compatibility_o.weight,"[64, 64]",torch.float32,4096
+B1,router.compatibility_s.weight,"[64, 64]",torch.float32,4096
+B1,locator.offset4,"[81, 2]",torch.float32,162
+B1,locator.offset2,"[81, 2]",torch.float32,162
+B1,locator.optical.0.weight,"[32, 64, 1, 1]",torch.float32,2048
+B1,locator.optical.0.bias,[32],torch.float32,32
+B1,locator.optical.1.weight,"[32, 32, 1, 1]",torch.float32,1024
+B1,locator.optical.1.bias,[32],torch.float32,32
+B1,locator.sar.0.weight,"[32, 64, 1, 1]",torch.float32,2048
+B1,locator.sar.0.bias,[32],torch.float32,32
+B1,locator.sar.1.weight,"[32, 32, 1, 1]",torch.float32,1024
+B1,locator.sar.1.bias,[32],torch.float32,32
+B1,locator.residual.0.weight,"[64, 81]",torch.float32,5184
+B1,locator.residual.0.bias,[64],torch.float32,64
+B1,locator.residual.2.weight,"[2, 64]",torch.float32,128
+B1,locator.residual.2.bias,[2],torch.float32,2
+B1,locator.quality.0.weight,"[64, 166]",torch.float32,10624
+B1,locator.quality.0.bias,[64],torch.float32,64
+B1,locator.quality.2.weight,"[1, 64]",torch.float32,64
+B1,locator.quality.2.bias,[1],torch.float32,1
+B1,generator.queries,"[1, 128]",torch.float32,128
+B1,generator.fixed_preferences,"[1, 3]",torch.float32,3
+B1,generator.source_projection.weight,"[32, 128]",torch.float32,4096
+B1,generator.source_projection.bias,[32],torch.float32,32
+B1,generator.target_projection.weight,"[32, 128]",torch.float32,4096
+B1,generator.target_projection.bias,[32],torch.float32,32
+B1,generator.encoder.0.weight,"[128, 136]",torch.float32,17408
+B1,generator.encoder.0.bias,[128],torch.float32,128
+B1,generator.encoder.2.weight,"[128, 128]",torch.float32,16384
+B1,generator.encoder.2.bias,[128],torch.float32,128
+B1,generator.encoder.3.weight,[128],torch.float32,128
+B1,generator.encoder.3.bias,[128],torch.float32,128
+B1,generator.relations.0.left.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.0.left.bias,[128],torch.float32,128
+B1,generator.relations.0.right.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.0.relative.weight,"[128, 4]",torch.float32,512
+B1,generator.relations.0.support_score.weight,"[1, 128]",torch.float32,128
+B1,generator.relations.0.support_score.bias,[1],torch.float32,1
+B1,generator.relations.0.no_support.weight,"[1, 128]",torch.float32,128
+B1,generator.relations.0.no_support.bias,[1],torch.float32,1
+B1,generator.relations.0.message.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.0.message.bias,[128],torch.float32,128
+B1,generator.relations.0.update.0.weight,"[128, 384]",torch.float32,49152
+B1,generator.relations.0.update.0.bias,[128],torch.float32,128
+B1,generator.relations.0.update.2.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.0.update.2.bias,[128],torch.float32,128
+B1,generator.relations.0.norm.weight,[128],torch.float32,128
+B1,generator.relations.0.norm.bias,[128],torch.float32,128
+B1,generator.relations.1.left.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.1.left.bias,[128],torch.float32,128
+B1,generator.relations.1.right.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.1.relative.weight,"[128, 4]",torch.float32,512
+B1,generator.relations.1.support_score.weight,"[1, 128]",torch.float32,128
+B1,generator.relations.1.support_score.bias,[1],torch.float32,1
+B1,generator.relations.1.no_support.weight,"[1, 128]",torch.float32,128
+B1,generator.relations.1.no_support.bias,[1],torch.float32,1
+B1,generator.relations.1.message.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.1.message.bias,[128],torch.float32,128
+B1,generator.relations.1.update.0.weight,"[128, 384]",torch.float32,49152
+B1,generator.relations.1.update.0.bias,[128],torch.float32,128
+B1,generator.relations.1.update.2.weight,"[128, 128]",torch.float32,16384
+B1,generator.relations.1.update.2.bias,[128],torch.float32,128
+B1,generator.relations.1.norm.weight,[128],torch.float32,128
+B1,generator.relations.1.norm.bias,[128],torch.float32,128
+B1,generator.key.weight,"[128, 128]",torch.float32,16384
+B1,generator.value.weight,"[128, 128]",torch.float32,16384
+B1,generator.branch_state.0.weight,"[128, 256]",torch.float32,32768
+B1,generator.branch_state.0.bias,[128],torch.float32,128
+B1,generator.score.0.weight,"[128, 256]",torch.float32,32768
+B1,generator.score.0.bias,[128],torch.float32,128
+B1,generator.score.2.weight,"[1, 128]",torch.float32,128
+B1,generator.score.2.bias,[1],torch.float32,1
+B1,generator.reject.0.weight,"[128, 256]",torch.float32,32768
+B1,generator.reject.0.bias,[128],torch.float32,128
+B1,generator.reject.2.weight,"[1, 128]",torch.float32,128
+B1,generator.reject.2.bias,[1],torch.float32,1
+B1,generator.feedback.0.weight,"[128, 260]",torch.float32,33280
+B1,generator.feedback.0.bias,[128],torch.float32,128
+B1,generator.feedback.2.weight,"[1, 128]",torch.float32,128
+B1,generator.feedback.2.bias,[1],torch.float32,1
+B1,generator.feedback_reject.0.weight,"[128, 260]",torch.float32,33280
+B1,generator.feedback_reject.0.bias,[128],torch.float32,128
+B1,generator.feedback_reject.2.weight,"[1, 128]",torch.float32,128
+B1,generator.feedback_reject.2.bias,[1],torch.float32,1
+B1,generator.auxiliary.weight,"[1, 128]",torch.float32,128
+B1,generator.auxiliary.bias,[1],torch.float32,1
+B1,generator.auxiliary_reject.weight,"[1, 128]",torch.float32,128
+B1,generator.auxiliary_reject.bias,[1],torch.float32,1
+B1,generator.correction.network.0.weight,"[32, 129]",torch.float32,4128
+B1,generator.correction.network.0.bias,[32],torch.float32,32
+B1,generator.correction.network.2.weight,"[1, 32]",torch.float32,32
+B1,generator.correction.network.2.bias,[1],torch.float32,1
+B2,structure.source_feature_xy,"[144, 2]",torch.int64,288
+B2,structure.target_feature_xy,"[1024, 2]",torch.int64,2048
+B2,structure.optical_adapter.0.weight,"[16, 1, 3, 3]",torch.float32,144
+B2,structure.optical_adapter.1.weight,[16],torch.float32,16
+B2,structure.optical_adapter.1.bias,[16],torch.float32,16
+B2,structure.sar_adapter.0.weight,"[16, 1, 3, 3]",torch.float32,144
+B2,structure.sar_adapter.1.weight,[16],torch.float32,16
+B2,structure.sar_adapter.1.bias,[16],torch.float32,16
+B2,structure.encoder.1.weight,"[32, 16, 3, 3]",torch.float32,4608
+B2,structure.encoder.2.weight,[32],torch.float32,32
+B2,structure.encoder.2.bias,[32],torch.float32,32
+B2,structure.encoder.4.layers.0.weight,"[32, 32, 3, 3]",torch.float32,9216
+B2,structure.encoder.4.layers.1.weight,[32],torch.float32,32
+B2,structure.encoder.4.layers.1.bias,[32],torch.float32,32
+B2,structure.encoder.4.layers.3.weight,"[32, 32, 3, 3]",torch.float32,9216
+B2,structure.encoder.4.layers.4.weight,[32],torch.float32,32
+B2,structure.encoder.4.layers.4.bias,[32],torch.float32,32
+B2,structure.encoder.6.weight,"[64, 32, 3, 3]",torch.float32,18432
+B2,structure.encoder.7.weight,[64],torch.float32,64
+B2,structure.encoder.7.bias,[64],torch.float32,64
+B2,structure.encoder.9.layers.0.weight,"[64, 64, 3, 3]",torch.float32,36864
+B2,structure.encoder.9.layers.1.weight,[64],torch.float32,64
+B2,structure.encoder.9.layers.1.bias,[64],torch.float32,64
+B2,structure.encoder.9.layers.3.weight,"[64, 64, 3, 3]",torch.float32,36864
+B2,structure.encoder.9.layers.4.weight,[64],torch.float32,64
+B2,structure.encoder.9.layers.4.bias,[64],torch.float32,64
+B2,structure.encoder.11.weight,"[128, 64, 3, 3]",torch.float32,73728
+B2,structure.encoder.12.weight,[128],torch.float32,128
+B2,structure.encoder.12.bias,[128],torch.float32,128
+B2,structure.encoder.14.layers.0.weight,"[128, 128, 3, 3]",torch.float32,147456
+B2,structure.encoder.14.layers.1.weight,[128],torch.float32,128
+B2,structure.encoder.14.layers.1.bias,[128],torch.float32,128
+B2,structure.encoder.14.layers.3.weight,"[128, 128, 3, 3]",torch.float32,147456
+B2,structure.encoder.14.layers.4.weight,[128],torch.float32,128
+B2,structure.encoder.14.layers.4.bias,[128],torch.float32,128
+B2,router.raw_strength,[],torch.float32,1
+B2,router.alpha_max,[],torch.float32,1
+B2,router.optical.phi.weight,"[64, 128, 1, 1]",torch.float32,8192
+B2,router.optical.phi.bias,[64],torch.float32,64
+B2,router.optical.assignment.weight,"[64, 128, 1, 1]",torch.float32,8192
+B2,router.optical.assignment.bias,[64],torch.float32,64
+B2,router.sar.phi.weight,"[64, 128, 1, 1]",torch.float32,8192
+B2,router.sar.phi.bias,[64],torch.float32,64
+B2,router.sar.assignment.weight,"[64, 128, 1, 1]",torch.float32,8192
+B2,router.sar.assignment.bias,[64],torch.float32,64
+B2,router.compatibility_o.weight,"[64, 64]",torch.float32,4096
+B2,router.compatibility_s.weight,"[64, 64]",torch.float32,4096
+B2,locator.offset4,"[81, 2]",torch.float32,162
+B2,locator.offset2,"[81, 2]",torch.float32,162
+B2,locator.optical.0.weight,"[32, 64, 1, 1]",torch.float32,2048
+B2,locator.optical.0.bias,[32],torch.float32,32
+B2,locator.optical.1.weight,"[32, 32, 1, 1]",torch.float32,1024
+B2,locator.optical.1.bias,[32],torch.float32,32
+B2,locator.sar.0.weight,"[32, 64, 1, 1]",torch.float32,2048
+B2,locator.sar.0.bias,[32],torch.float32,32
+B2,locator.sar.1.weight,"[32, 32, 1, 1]",torch.float32,1024
+B2,locator.sar.1.bias,[32],torch.float32,32
+B2,locator.residual.0.weight,"[64, 81]",torch.float32,5184
+B2,locator.residual.0.bias,[64],torch.float32,64
+B2,locator.residual.2.weight,"[2, 64]",torch.float32,128
+B2,locator.residual.2.bias,[2],torch.float32,2
+B2,locator.quality.0.weight,"[64, 166]",torch.float32,10624
+B2,locator.quality.0.bias,[64],torch.float32,64
+B2,locator.quality.2.weight,"[1, 64]",torch.float32,64
+B2,locator.quality.2.bias,[1],torch.float32,1
+B2,generator.queries,"[1, 128]",torch.float32,128
+B2,generator.fixed_preferences,"[1, 3]",torch.float32,3
+B2,generator.source_projection.weight,"[32, 128]",torch.float32,4096
+B2,generator.source_projection.bias,[32],torch.float32,32
+B2,generator.target_projection.weight,"[32, 128]",torch.float32,4096
+B2,generator.target_projection.bias,[32],torch.float32,32
+B2,generator.encoder.0.weight,"[128, 136]",torch.float32,17408
+B2,generator.encoder.0.bias,[128],torch.float32,128
+B2,generator.encoder.2.weight,"[128, 128]",torch.float32,16384
+B2,generator.encoder.2.bias,[128],torch.float32,128
+B2,generator.encoder.3.weight,[128],torch.float32,128
+B2,generator.encoder.3.bias,[128],torch.float32,128
+B2,generator.relations.0.left.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.0.left.bias,[128],torch.float32,128
+B2,generator.relations.0.right.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.0.relative.weight,"[128, 4]",torch.float32,512
+B2,generator.relations.0.support_score.weight,"[1, 128]",torch.float32,128
+B2,generator.relations.0.support_score.bias,[1],torch.float32,1
+B2,generator.relations.0.no_support.weight,"[1, 128]",torch.float32,128
+B2,generator.relations.0.no_support.bias,[1],torch.float32,1
+B2,generator.relations.0.message.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.0.message.bias,[128],torch.float32,128
+B2,generator.relations.0.update.0.weight,"[128, 384]",torch.float32,49152
+B2,generator.relations.0.update.0.bias,[128],torch.float32,128
+B2,generator.relations.0.update.2.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.0.update.2.bias,[128],torch.float32,128
+B2,generator.relations.0.norm.weight,[128],torch.float32,128
+B2,generator.relations.0.norm.bias,[128],torch.float32,128
+B2,generator.relations.1.left.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.1.left.bias,[128],torch.float32,128
+B2,generator.relations.1.right.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.1.relative.weight,"[128, 4]",torch.float32,512
+B2,generator.relations.1.support_score.weight,"[1, 128]",torch.float32,128
+B2,generator.relations.1.support_score.bias,[1],torch.float32,1
+B2,generator.relations.1.no_support.weight,"[1, 128]",torch.float32,128
+B2,generator.relations.1.no_support.bias,[1],torch.float32,1
+B2,generator.relations.1.message.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.1.message.bias,[128],torch.float32,128
+B2,generator.relations.1.update.0.weight,"[128, 384]",torch.float32,49152
+B2,generator.relations.1.update.0.bias,[128],torch.float32,128
+B2,generator.relations.1.update.2.weight,"[128, 128]",torch.float32,16384
+B2,generator.relations.1.update.2.bias,[128],torch.float32,128
+B2,generator.relations.1.norm.weight,[128],torch.float32,128
+B2,generator.relations.1.norm.bias,[128],torch.float32,128
+B2,generator.key.weight,"[128, 128]",torch.float32,16384
+B2,generator.value.weight,"[128, 128]",torch.float32,16384
+B2,generator.branch_state.0.weight,"[128, 256]",torch.float32,32768
+B2,generator.branch_state.0.bias,[128],torch.float32,128
+B2,generator.score.0.weight,"[128, 256]",torch.float32,32768
+B2,generator.score.0.bias,[128],torch.float32,128
+B2,generator.score.2.weight,"[1, 128]",torch.float32,128
+B2,generator.score.2.bias,[1],torch.float32,1
+B2,generator.reject.0.weight,"[128, 256]",torch.float32,32768
+B2,generator.reject.0.bias,[128],torch.float32,128
+B2,generator.reject.2.weight,"[1, 128]",torch.float32,128
+B2,generator.reject.2.bias,[1],torch.float32,1
+B2,generator.feedback.0.weight,"[128, 260]",torch.float32,33280
+B2,generator.feedback.0.bias,[128],torch.float32,128
+B2,generator.feedback.2.weight,"[1, 128]",torch.float32,128
+B2,generator.feedback.2.bias,[1],torch.float32,1
+B2,generator.feedback_reject.0.weight,"[128, 260]",torch.float32,33280
+B2,generator.feedback_reject.0.bias,[128],torch.float32,128
+B2,generator.feedback_reject.2.weight,"[1, 128]",torch.float32,128
+B2,generator.feedback_reject.2.bias,[1],torch.float32,1
+B2,generator.auxiliary.weight,"[1, 128]",torch.float32,128
+B2,generator.auxiliary.bias,[1],torch.float32,1
+B2,generator.auxiliary_reject.weight,"[1, 128]",torch.float32,128
+B2,generator.auxiliary_reject.bias,[1],torch.float32,1
+B2,generator.correction.network.0.weight,"[32, 131]",torch.float32,4192
+B2,generator.correction.network.0.bias,[32],torch.float32,32
+B2,generator.correction.network.2.weight,"[1, 32]",torch.float32,32
+B2,generator.correction.network.2.bias,[1],torch.float32,1
+B3,structure.source_feature_xy,"[144, 2]",torch.int64,288
+B3,structure.target_feature_xy,"[1024, 2]",torch.int64,2048
+B3,structure.optical_adapter.0.weight,"[16, 1, 3, 3]",torch.float32,144
+B3,structure.optical_adapter.1.weight,[16],torch.float32,16
+B3,structure.optical_adapter.1.bias,[16],torch.float32,16
+B3,structure.sar_adapter.0.weight,"[16, 1, 3, 3]",torch.float32,144
+B3,structure.sar_adapter.1.weight,[16],torch.float32,16
+B3,structure.sar_adapter.1.bias,[16],torch.float32,16
+B3,structure.encoder.1.weight,"[32, 16, 3, 3]",torch.float32,4608
+B3,structure.encoder.2.weight,[32],torch.float32,32
+B3,structure.encoder.2.bias,[32],torch.float32,32
+B3,structure.encoder.4.layers.0.weight,"[32, 32, 3, 3]",torch.float32,9216
+B3,structure.encoder.4.layers.1.weight,[32],torch.float32,32
+B3,structure.encoder.4.layers.1.bias,[32],torch.float32,32
+B3,structure.encoder.4.layers.3.weight,"[32, 32, 3, 3]",torch.float32,9216
+B3,structure.encoder.4.layers.4.weight,[32],torch.float32,32
+B3,structure.encoder.4.layers.4.bias,[32],torch.float32,32
+B3,structure.encoder.6.weight,"[64, 32, 3, 3]",torch.float32,18432
+B3,structure.encoder.7.weight,[64],torch.float32,64
+B3,structure.encoder.7.bias,[64],torch.float32,64
+B3,structure.encoder.9.layers.0.weight,"[64, 64, 3, 3]",torch.float32,36864
+B3,structure.encoder.9.layers.1.weight,[64],torch.float32,64
+B3,structure.encoder.9.layers.1.bias,[64],torch.float32,64
+B3,structure.encoder.9.layers.3.weight,"[64, 64, 3, 3]",torch.float32,36864
+B3,structure.encoder.9.layers.4.weight,[64],torch.float32,64
+B3,structure.encoder.9.layers.4.bias,[64],torch.float32,64
+B3,structure.encoder.11.weight,"[128, 64, 3, 3]",torch.float32,73728
+B3,structure.encoder.12.weight,[128],torch.float32,128
+B3,structure.encoder.12.bias,[128],torch.float32,128
+B3,structure.encoder.14.layers.0.weight,"[128, 128, 3, 3]",torch.float32,147456
+B3,structure.encoder.14.layers.1.weight,[128],torch.float32,128
+B3,structure.encoder.14.layers.1.bias,[128],torch.float32,128
+B3,structure.encoder.14.layers.3.weight,"[128, 128, 3, 3]",torch.float32,147456
+B3,structure.encoder.14.layers.4.weight,[128],torch.float32,128
+B3,structure.encoder.14.layers.4.bias,[128],torch.float32,128
+B3,router.raw_strength,[],torch.float32,1
+B3,router.alpha_max,[],torch.float32,1
+B3,router.optical.phi.weight,"[64, 128, 1, 1]",torch.float32,8192
+B3,router.optical.phi.bias,[64],torch.float32,64
+B3,router.optical.assignment.weight,"[64, 128, 1, 1]",torch.float32,8192
+B3,router.optical.assignment.bias,[64],torch.float32,64
+B3,router.sar.phi.weight,"[64, 128, 1, 1]",torch.float32,8192
+B3,router.sar.phi.bias,[64],torch.float32,64
+B3,router.sar.assignment.weight,"[64, 128, 1, 1]",torch.float32,8192
+B3,router.sar.assignment.bias,[64],torch.float32,64
+B3,router.compatibility_o.weight,"[64, 64]",torch.float32,4096
+B3,router.compatibility_s.weight,"[64, 64]",torch.float32,4096
+B3,locator.offset4,"[81, 2]",torch.float32,162
+B3,locator.offset2,"[81, 2]",torch.float32,162
+B3,locator.optical.0.weight,"[32, 64, 1, 1]",torch.float32,2048
+B3,locator.optical.0.bias,[32],torch.float32,32
+B3,locator.optical.1.weight,"[32, 32, 1, 1]",torch.float32,1024
+B3,locator.optical.1.bias,[32],torch.float32,32
+B3,locator.sar.0.weight,"[32, 64, 1, 1]",torch.float32,2048
+B3,locator.sar.0.bias,[32],torch.float32,32
+B3,locator.sar.1.weight,"[32, 32, 1, 1]",torch.float32,1024
+B3,locator.sar.1.bias,[32],torch.float32,32
+B3,locator.residual.0.weight,"[64, 81]",torch.float32,5184
+B3,locator.residual.0.bias,[64],torch.float32,64
+B3,locator.residual.2.weight,"[2, 64]",torch.float32,128
+B3,locator.residual.2.bias,[2],torch.float32,2
+B3,locator.quality.0.weight,"[64, 166]",torch.float32,10624
+B3,locator.quality.0.bias,[64],torch.float32,64
+B3,locator.quality.2.weight,"[1, 64]",torch.float32,64
+B3,locator.quality.2.bias,[1],torch.float32,1
+B3,generator.queries,"[1, 128]",torch.float32,128
+B3,generator.fixed_preferences,"[1, 3]",torch.float32,3
+B3,generator.source_projection.weight,"[32, 128]",torch.float32,4096
+B3,generator.source_projection.bias,[32],torch.float32,32
+B3,generator.target_projection.weight,"[32, 128]",torch.float32,4096
+B3,generator.target_projection.bias,[32],torch.float32,32
+B3,generator.encoder.0.weight,"[128, 136]",torch.float32,17408
+B3,generator.encoder.0.bias,[128],torch.float32,128
+B3,generator.encoder.2.weight,"[128, 128]",torch.float32,16384
+B3,generator.encoder.2.bias,[128],torch.float32,128
+B3,generator.encoder.3.weight,[128],torch.float32,128
+B3,generator.encoder.3.bias,[128],torch.float32,128
+B3,generator.relations.0.left.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.0.left.bias,[128],torch.float32,128
+B3,generator.relations.0.right.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.0.relative.weight,"[128, 4]",torch.float32,512
+B3,generator.relations.0.support_score.weight,"[1, 128]",torch.float32,128
+B3,generator.relations.0.support_score.bias,[1],torch.float32,1
+B3,generator.relations.0.no_support.weight,"[1, 128]",torch.float32,128
+B3,generator.relations.0.no_support.bias,[1],torch.float32,1
+B3,generator.relations.0.message.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.0.message.bias,[128],torch.float32,128
+B3,generator.relations.0.update.0.weight,"[128, 384]",torch.float32,49152
+B3,generator.relations.0.update.0.bias,[128],torch.float32,128
+B3,generator.relations.0.update.2.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.0.update.2.bias,[128],torch.float32,128
+B3,generator.relations.0.norm.weight,[128],torch.float32,128
+B3,generator.relations.0.norm.bias,[128],torch.float32,128
+B3,generator.relations.1.left.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.1.left.bias,[128],torch.float32,128
+B3,generator.relations.1.right.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.1.relative.weight,"[128, 4]",torch.float32,512
+B3,generator.relations.1.support_score.weight,"[1, 128]",torch.float32,128
+B3,generator.relations.1.support_score.bias,[1],torch.float32,1
+B3,generator.relations.1.no_support.weight,"[1, 128]",torch.float32,128
+B3,generator.relations.1.no_support.bias,[1],torch.float32,1
+B3,generator.relations.1.message.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.1.message.bias,[128],torch.float32,128
+B3,generator.relations.1.update.0.weight,"[128, 384]",torch.float32,49152
+B3,generator.relations.1.update.0.bias,[128],torch.float32,128
+B3,generator.relations.1.update.2.weight,"[128, 128]",torch.float32,16384
+B3,generator.relations.1.update.2.bias,[128],torch.float32,128
+B3,generator.relations.1.norm.weight,[128],torch.float32,128
+B3,generator.relations.1.norm.bias,[128],torch.float32,128
+B3,generator.key.weight,"[128, 128]",torch.float32,16384
+B3,generator.value.weight,"[128, 128]",torch.float32,16384
+B3,generator.branch_state.0.weight,"[128, 256]",torch.float32,32768
+B3,generator.branch_state.0.bias,[128],torch.float32,128
+B3,generator.score.0.weight,"[128, 256]",torch.float32,32768
+B3,generator.score.0.bias,[128],torch.float32,128
+B3,generator.score.2.weight,"[1, 128]",torch.float32,128
+B3,generator.score.2.bias,[1],torch.float32,1
+B3,generator.reject.0.weight,"[128, 256]",torch.float32,32768
+B3,generator.reject.0.bias,[128],torch.float32,128
+B3,generator.reject.2.weight,"[1, 128]",torch.float32,128
+B3,generator.reject.2.bias,[1],torch.float32,1
+B3,generator.feedback.0.weight,"[128, 260]",torch.float32,33280
+B3,generator.feedback.0.bias,[128],torch.float32,128
+B3,generator.feedback.2.weight,"[1, 128]",torch.float32,128
+B3,generator.feedback.2.bias,[1],torch.float32,1
+B3,generator.feedback_reject.0.weight,"[128, 260]",torch.float32,33280
+B3,generator.feedback_reject.0.bias,[128],torch.float32,128
+B3,generator.feedback_reject.2.weight,"[1, 128]",torch.float32,128
+B3,generator.feedback_reject.2.bias,[1],torch.float32,1
+B3,generator.auxiliary.weight,"[1, 128]",torch.float32,128
+B3,generator.auxiliary.bias,[1],torch.float32,1
+B3,generator.auxiliary_reject.weight,"[1, 128]",torch.float32,128
+B3,generator.auxiliary_reject.bias,[1],torch.float32,1
+B3,generator.correction.network.0.weight,"[32, 141]",torch.float32,4512
+B3,generator.correction.network.0.bias,[32],torch.float32,32
+B3,generator.correction.network.2.weight,"[1, 32]",torch.float32,32
+B3,generator.correction.network.2.bias,[1],torch.float32,1
