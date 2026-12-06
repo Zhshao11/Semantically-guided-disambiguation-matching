@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "examples": 5,
+  "model_state_unchanged": true,
+  "public_RNG_unchanged": true,
+  "symmetric_feature_locator_zero_displacement_max_abs_px": 0.0,
+  "fixed_tolerance_px": 1e-05,
+  "reference_and_feedback0_1_tolerance": 0.0,
+  "frozen_locator_state_unchanged": true,
+  "real_images": false,
+  "real_weights": false,
+  "optimizer": false,
+  "updates": 0,
+  "downstream_nodes": "not_executed; null status fields"
+}

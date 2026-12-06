@@ -1,0 +1,52 @@
+{
+  "start_commit": "d495c20a8484d6d7e96e375c15d4f36973dea227",
+  "start_workspace_clean": true,
+  "implementation_commit": "b90e285cc3a27073f9030338553dd344f9d5cfb7",
+  "only_existing_source_modified": "sdgm/cardinality_ablation.py",
+  "new_source_files": [
+    "sdgm/b2_node_interventions.py",
+    "sdgm/b2_node_checkpoints.py"
+  ],
+  "unchanged_source_files": {
+    "sdgm/candidate_mechanisms.py": {
+      "sha256": "d2868e9419fb7352b61737ee76b6851e2dcdee104154fb702809cabe86f69230",
+      "unchanged": true
+    },
+    "sdgm/candidate_support.py": {
+      "sha256": "5a16257e0e8ce2a3ac7cdfbd639f1ed3259d99cdad5b84e7bd251a1dcf2a401d",
+      "unchanged": true
+    },
+    "sdgm/no_teacher_mechanism_scratch.py": {
+      "sha256": "91ef9ae5ee89bba53fa24972de71d3a227370bff0b1aea5157f7ee2a3654d822",
+      "unchanged": true
+    },
+    "sdgm/local_refinement.py": {
+      "sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "unchanged": true
+    },
+    "sdgm/module_method_adapter.py": {
+      "sha256": "fe387da0f0f3649188ed4206cb9e9a458ead27f9feb7a74e91678398c579a812",
+      "unchanged": true
+    },
+    "sdgm/multicandidate_geometry.py": {
+      "sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "unchanged": true
+    },
+    "sdgm/module_evaluation.py": {
+      "sha256": "1e8f36ff032a87c4c94174fe1fcd0776011401574d317cb2894eacfdf9e9136e",
+      "unchanged": true
+    },
+    "AGENTS.md": {
+      "sha256": "f6f6e55c1a6b992b1a680a6907941ba03c400af2a8ce406c1c0e38047bcc6302",
+      "unchanged": true
+    }
+  },
+  "frozen_metadata_hashes_verified": true,
+  "source_checkpoints_unchanged": true,
+  "all_real_permissions_closed": true,
+  "real_image_forwards": 0,
+  "optimizer_constructions": 0,
+  "updates": 0,
+  "real_evaluation": false,
+  "timing": false
+}

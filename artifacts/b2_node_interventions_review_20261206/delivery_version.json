@@ -1,0 +1,22 @@
+{
+  "start_commit": "d495c20a8484d6d7e96e375c15d4f36973dea227",
+  "implementation_commit": "b90e285cc3a27073f9030338553dd344f9d5cfb7",
+  "final_delivery_commit": "external outputs/b2_node_interventions_review_20261206/delivery_receipt.json",
+  "source_changed_after_synthetic_tests": false,
+  "new_tests": 31,
+  "regression_tests": 95,
+  "total_passed": 126,
+  "real_image_forward": false,
+  "optimizer": false,
+  "parameter_updates": 0,
+  "training": false,
+  "validation": false,
+  "module_test": false,
+  "timing": false,
+  "reference_and_feedback_ready_for_review": true,
+  "support_real_assembly": "blocked pending learned support source/mapping and accepted-source policy",
+  "postselect_real_assembly": "blocked pending existing A*x locator placement/quality/query budget decision",
+  "weight_metadata_audit_strict_load": true,
+  "cross_system_weight_transfer": false,
+  "all_real_execution_permissions": false
+}
