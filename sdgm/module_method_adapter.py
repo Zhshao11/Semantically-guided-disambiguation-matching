@@ -84,7 +84,8 @@ def predicted_endpoint_export(method, output, raw, active, local, index, source_
 
 
 def extract_for_common_fit(method, output, raw, active, local, index, source_ids, candidate_ids,
-                           refiner, maps, source_support, target_support, foundation, *, checkpoint_details=None):
+                           refiner, maps, source_support, target_support, foundation, *, checkpoint_details=None,
+                           localization_center='affine', capture_center_details=False):
     """Future tensor adapter: unchanged locator/selection, omit native final fit.
 
     This function is not called on real images in this delivery.
@@ -93,6 +94,10 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
     from .four_branch_localization import refine_one_branch
     from .multicandidate_geometry import choose_after_refinement
     from .geometry import homogeneous
+    if localization_center not in ('affine', 'selected_candidate'):
+        raise ValueError('Unknown localization center policy')
+    if localization_center != 'affine' and method != 'B2':
+        raise ValueError('Selected-center comparison is registered only for B2')
     if method == 'B3':
         validate_b3_contract(output, active, local)
     valid_coarse = bool(output['hard_valid'][index, 0])
@@ -116,6 +121,20 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
             centers = source[0] @ matrix[:, :2].T + matrix[:, 2]
             valid = output['selected_valid'][index, 0] & active['source_valid'][index]
             valid &= torch.isfinite(source[0]).all(-1) & torch.isfinite(centers).all(-1)
+            # Query eligibility remains EXACTLY the original affine-center mask.
+            # A replacement center changes observations, never the query budget.
+            affine_centers = centers
+            candidate_centers = None
+            if localization_center == 'selected_candidate' or capture_center_details:
+                choice = output['selected_candidate'][index, 0]
+                rows = torch.arange(n, device=source.device)
+                candidate_centers = raw['candidate_xy'][index, rows, choice.clamp(0, 3)]
+                candidate_ok = (choice >= 0) & (choice < 4) & raw['candidate_valid'][index, rows, choice.clamp(0, 3)]
+                candidate_ok &= torch.isfinite(candidate_centers).all(-1)
+                if localization_center == 'selected_candidate':
+                    if bool((valid & ~candidate_ok).any()):
+                        raise ValueError('Selected identity/coordinate invalid: cannot preserve reference query eligibility')
+                    centers = candidate_centers
             localized = refine_one_branch(refiner, {k: v[index:index+1] for k, v in maps.items()}, source, centers,
                 valid, source_support[index:index+1], target_support[index:index+1], foundation['refiner']['chunk_queries'])
             target, eligibility, quality = localized['refined'], localized['valid'], localized['probability']
@@ -130,6 +149,21 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
                 for stage in ['stage4_active', 'stage2_active']:
                     if stage in localized:
                         checkpoint_details[stage] = localized[stage].copy()
+                if capture_center_details:
+                    checkpoint_details['localization_center'] = dict(
+                        status='observed', policy=localization_center,
+                        affine_centers=affine_centers.detach().cpu().numpy().copy(),
+                        selected_candidate_centers=candidate_centers.detach().cpu().numpy().copy(),
+                        actual_centers=centers.detach().cpu().numpy().copy(),
+                        query_eligible=valid.cpu().numpy().copy(),
+                        endpoint=target.copy(), quality=quality.copy(), valid=eligibility.copy(),
+                        stage4_active=localized['stage4_active'].copy(),
+                        stage2_active=localized['stage2_active'].copy(),
+                        query_count=int(valid.sum()),
+                        locator_forward_calls=(int(valid.sum())+foundation['refiner']['chunk_queries']-1)//foundation['refiner']['chunk_queries'],
+                        coordinate_frame='original256_pixelcenters_xy', units='pixels',
+                        coordinate_fallback=False, quality_source='this_localization_pass',
+                        native_accepted=selected['accepted'].copy())
         return predicted_endpoint_export(method, output, raw, active, local, index, source_ids, candidate_ids,
                                          localized=localized, native_accepted=selected['accepted'])
 

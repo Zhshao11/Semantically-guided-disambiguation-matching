@@ -1,8 +1,8 @@
 """Review-only, mutually exclusive B2 node interventions; no runtime/optimizer.
 
-Reference and feedback strength use the original generator/export. Support and
-selected-coordinate refinement expose tested node operators, but assembled
-real-data paths stay blocked pending the documented research choices. No GT API.
+Reference and feedback strength use the original generator/export. The selected
+center path replaces one original localization center, without another query.
+Support assembly and the legacy extra-query operator remain blocked. No GT API.
 """
 from contextlib import contextmanager
 import math
@@ -15,8 +15,8 @@ from .cardinality_ablation import prepare_inputs
 from .coarse import sample_support
 from .module_method_adapter import extract_for_common_fit
 
-PATHS=('b2_reference','b2_feedback_scale','b2_support_accept','b2_postselect_refine')
-FLAGS=('feedback_enabled','support_enabled','refine_enabled')
+PATHS=('b2_reference','b2_feedback_scale','b2_support_accept','b2_selected_center_localize','b2_postselect_refine')
+FLAGS=('feedback_enabled','support_enabled','refine_enabled','selected_center_enabled')
 
 
 class PendingResearchDecision(RuntimeError):
@@ -29,8 +29,9 @@ def validate_config(config):
     flags=[config.get(k,False) for k in FLAGS]
     if any(type(x) is not bool for x in flags) or sum(flags)>1:
         raise ValueError('Three interventions are mutually exclusive')
-    expected={'b2_reference':(False,False,False),'b2_feedback_scale':(True,False,False),
-              'b2_support_accept':(False,True,False),'b2_postselect_refine':(False,False,True)}
+    expected={'b2_reference':(False,False,False,False),'b2_feedback_scale':(True,False,False,False),
+              'b2_support_accept':(False,True,False,False),'b2_postselect_refine':(False,False,True,False),
+              'b2_selected_center_localize':(False,False,False,True)}
     if any(flags) and tuple(flags)!=expected[config['path']]:
         raise ValueError('Enabled intervention does not match path')
     scale=config.get('feedback_scale',1.)
@@ -53,9 +54,9 @@ def b2_forward(generator,inputs,config,*,capture_nodes=False,capture_support=Fal
     if generator.mechanism_config['method']!='affine_higher_order_support':
         raise ValueError('Must supply the actual B2 generator')
     if config.get('support_enabled'):
-        raise PendingResearchDecision('B1 support is learned; source/readout mapping and acceptance binding need review')
+        raise PendingResearchDecision('B2 own relation training is audited; support mapping and pre-hard-fit binding still need review')
     if config.get('refine_enabled'):
-        raise PendingResearchDecision('B2 already localizes at A*x; raw-candidate replacement vs extra endpoint pass/budget unresolved')
+        raise PendingResearchDecision('Legacy extra-query interface retired; use equal-budget selected-center path')
     scale=config['feedback_scale'] if config.get('feedback_enabled') else 1.
     capture=capture_nodes or capture_support
     kwargs={} if scale==1. and not capture else dict(feedback_scale=scale,capture_relation_input=capture)
@@ -70,17 +71,25 @@ def reference_export(output,inputs,index,source_ids,candidate_ids,refiner,maps,s
 
 def prepared_b2_path(generator,inputs,config,meta,index,refiner,maps,source_support,target_support,foundation,*,
                      record=False,code_version=None,checkpoint_source=None):
-    """Reference/feedback assembly from ALREADY supplied features, no data runner.
+    """Reference/feedback/selected-center assembly from supplied features only.
 
-    Pending paths fail in b2_forward before localization. Public geometry stays
+    Pending support/legacy paths fail before localization. Public geometry stays
     outside this function, exactly as in the deployed export protocol.
     """
     if record and (not code_version or checkpoint_source is None):
         raise ValueError('Explicit code and checkpoint provenance required for trace')
     output=b2_forward(generator,inputs,config,capture_nodes=record)
     details={} if record else None
-    packet=reference_export(output,inputs,index,meta['source_ids'][index],meta['candidate_ids'][index],
-        refiner,maps,source_support,target_support,foundation,details=details)
+    if config.get('selected_center_enabled'):
+        # Same B2 locator/features/two-stage sampler, exactly one original pass.
+        with frozen_read(refiner):
+            packet=extract_for_common_fit('B2',output,inputs,inputs,None,index,
+                meta['source_ids'][index],meta['candidate_ids'][index],refiner,maps,
+                source_support,target_support,foundation,checkpoint_details=details,
+                localization_center='selected_candidate',capture_center_details=record)
+    else:
+        packet=reference_export(output,inputs,index,meta['source_ids'][index],meta['candidate_ids'][index],
+            refiner,maps,source_support,target_support,foundation,details=details)
     trace=None
     if record:
         from .b2_node_checkpoints import b2_checkpoints

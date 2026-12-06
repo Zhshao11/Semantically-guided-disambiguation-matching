@@ -26,6 +26,10 @@ def b2_checkpoints(config,output,inputs,meta,index=0,*,code_version,checkpoint_s
         nullable_unexecuted_nodes=True)
     if packet is None:
         trace['summary']['final_eligible_correspondences']=None
+    center=None if details is None else details.get('localization_center')
+    trace['b2_node_extension']['localization_budget']=None if center is None else dict(
+        query_count=center['query_count'],locator_forward_calls=center['locator_forward_calls'],
+        policy=center['policy'],extra_localization_passes=0)
     i=index;d=output['diagnostics'];initial=_array(output['initial_logits'])[i,0];final=_array(output['final_logits'])[i,0]
     update=_array(d['feedback_candidate_update'])[i,0];null_update=_array(d['feedback_null_update'])[i,0,:,0]
     for s,record in enumerate(trace['records']):
@@ -61,7 +65,27 @@ def b2_checkpoints(config,output,inputs,meta,index=0,*,code_version,checkpoint_s
             inlier=None if common_estimate is None else native.get('common_ransac_inlier'),
             geometry_success=None if common_estimate is None else common_estimate['success'],
             geometry_status=None if common_estimate is None else common_estimate['status'])
+        center_obs=dict(status='not_executed', policy=None, affine_center=None,
+            selected_candidate_center=None, actual_center=None, endpoint=None, quality=None,
+            valid=None, query_eligible=None, native_accepted=None, units='pixels')
+        if center is not None:
+            center_obs=dict(status='observed', policy=center['policy'],
+                candidate_id=selected_id, coordinate_frame=center['coordinate_frame'],units=center['units'],
+                **{name:_value(center[key][s]) for name,key in dict(
+                    affine_center='affine_centers',selected_candidate_center='selected_candidate_centers',
+                    actual_center='actual_centers',endpoint='endpoint',quality='quality',valid='valid',
+                    query_eligible='query_eligible',native_accepted='native_accepted',
+                    stage4_active='stage4_active',stage2_active='stage2_active').items()},
+                quality_source=center['quality_source'],coordinate_fallback=False,
+                invalid_policy='original_locator_valid_and_native_rules; no coordinate fallback')
+            if not center_obs['query_eligible']:
+                center_obs['status']='not_queried'
+                for key in ['actual_center','endpoint','quality','valid','stage4_active','stage2_active']:
+                    center_obs[key]=None
+            if selected_id is None:
+                center_obs['selected_candidate_center']=None
         record['node_observations']=dict(
+            selected_center_localization=center_obs,
             feedback=dict(strength=d['feedback_scale'],candidate_pre_scores=_value(initial[s,:4]),
                 candidate_post_scores=_value(final[s,:4]),candidate_unscaled_increment=_value(update[s]),
                 null_pre_score=_value(initial[s,4]),null_unscaled_increment=_value(null_update[s]),null_post_score=_value(final[s,4]),
