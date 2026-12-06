@@ -1,0 +1,677 @@
+{
+  "passed": true,
+  "base_commit": "53b8d562dd3dc12cefd8c59766ba169b76afed3a",
+  "initial_checkpoint": {
+    "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/initial.pt",
+    "sha256": "428b328cb1fca6a8ed3bcc384f1b5d92d894c7f5160e216a1bb8a5924b3bb5e9"
+  },
+  "checkpoints": [
+    {
+      "epoch": 1,
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch01.pt",
+      "sha256": "97d7b9e18d5e35c43e67acb30e2ab4bf71ee38c937be403f16956f654ef30e9b",
+      "model_digest": "ba25af010046fa1ea45bab24f637708baaf3077233021c91168d058fba5fb3a3",
+      "actual_updates": 375,
+      "identity": {
+        "code_manifest_sha256": "af58552234f5e953eca67d274ce211143f24a898140659d6b7cb15d379947eab",
+        "config_hash": "124361235e10807bc37b38242ac5f61c9150ad99429ca7a3420d430e36273aa9",
+        "method": "B2",
+        "initial_sha256": "428b328cb1fca6a8ed3bcc384f1b5d92d894c7f5160e216a1bb8a5924b3bb5e9",
+        "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "teacher": false,
+        "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677"
+      }
+    },
+    {
+      "epoch": 2,
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch02.pt",
+      "sha256": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5",
+      "model_digest": "ee0fa797a359631b62246f9d2da10a7d47b853f4cabdb3b1e4f12f0208215eb6",
+      "actual_updates": 750,
+      "identity": {
+        "code_manifest_sha256": "af58552234f5e953eca67d274ce211143f24a898140659d6b7cb15d379947eab",
+        "config_hash": "124361235e10807bc37b38242ac5f61c9150ad99429ca7a3420d430e36273aa9",
+        "method": "B2",
+        "initial_sha256": "428b328cb1fca6a8ed3bcc384f1b5d92d894c7f5160e216a1bb8a5924b3bb5e9",
+        "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "teacher": false,
+        "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677"
+      }
+    },
+    {
+      "epoch": 3,
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch03.pt",
+      "sha256": "6013885fc1626829174dd20262e0a6f1f0f7ec80c2b355f263a23feab2c9653e",
+      "model_digest": "58760912014179a66e5bcfeff2727e1f8262ba048a881588daf36ad95c74bfd5",
+      "actual_updates": 1125,
+      "identity": {
+        "parent_identity": {
+          "code_manifest_sha256": "af58552234f5e953eca67d274ce211143f24a898140659d6b7cb15d379947eab",
+          "config_hash": "124361235e10807bc37b38242ac5f61c9150ad99429ca7a3420d430e36273aa9",
+          "method": "B2",
+          "initial_sha256": "428b328cb1fca6a8ed3bcc384f1b5d92d894c7f5160e216a1bb8a5924b3bb5e9",
+          "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+          "teacher": false,
+          "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677"
+        },
+        "parent_endpoint_sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c",
+        "continuation_config_hash": "59e1eac4bdfd72fafd48d9b0dd65e953b1d374653436f543d024b901c414c15d",
+        "code_manifest_sha256": "9756068825e8d6954a8e5fbd3d309472113fa5ccab019c5034514b91989032b2",
+        "method": "B2",
+        "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "teacher": false,
+        "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677"
+      }
+    },
+    {
+      "epoch": 4,
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch04.pt",
+      "sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808",
+      "model_digest": "20c7f46b72fca7a38d81de9aaffb104e92214bc47cc657940cd37b732b658c83",
+      "actual_updates": 1500,
+      "identity": {
+        "parent_identity": {
+          "code_manifest_sha256": "af58552234f5e953eca67d274ce211143f24a898140659d6b7cb15d379947eab",
+          "config_hash": "124361235e10807bc37b38242ac5f61c9150ad99429ca7a3420d430e36273aa9",
+          "method": "B2",
+          "initial_sha256": "428b328cb1fca6a8ed3bcc384f1b5d92d894c7f5160e216a1bb8a5924b3bb5e9",
+          "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+          "teacher": false,
+          "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677"
+        },
+        "parent_endpoint_sha256": "2c6cc4c35a618a30fda452761a5b08a2e05db0b11b72a73ed80deb436a1dea2c",
+        "continuation_config_hash": "59e1eac4bdfd72fafd48d9b0dd65e953b1d374653436f543d024b901c414c15d",
+        "code_manifest_sha256": "9756068825e8d6954a8e5fbd3d309472113fa5ccab019c5034514b91989032b2",
+        "method": "B2",
+        "GPU_uuid": "GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17",
+        "teacher": false,
+        "data_package_hash": "366b6b51dcbfa6e4581bd5457f1a79ae0b7faa9fe9a2b5434d8022bc66a30677"
+      }
+    }
+  ],
+  "relation_keys": [
+    "generator.relations.1.left.weight",
+    "generator.relations.1.left.bias",
+    "generator.relations.1.right.weight",
+    "generator.relations.1.relative.weight",
+    "generator.relations.1.support_score.weight",
+    "generator.relations.1.support_score.bias"
+  ],
+  "parameter_epoch_evidence": [
+    {
+      "epoch": 1,
+      "key": "generator.relations.1.left.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 87,
+      "optimizer_group": 1,
+      "parameter_digest": "6fe891cf31f5eaca5bb043aa8fd43457205f35f4d58e1f709f43a497f74cdea1",
+      "initial_parameter_digest": "89b2c9eafdad4612716ac724d4904bc0fbff0696746e20cf329375df64f35780",
+      "delta_from_initial_L2": 1.7453843773122282,
+      "delta_from_previous_epoch_L2": 1.7453843773122282,
+      "adam_step": 375,
+      "exp_avg_L2": 0.0007008675336056917,
+      "exp_avg_sq_sum": 8.556164961480536e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 1,
+      "key": "generator.relations.1.left.bias",
+      "shape": [
+        128
+      ],
+      "optimizer_parameter_id": 88,
+      "optimizer_group": 1,
+      "parameter_digest": "9b6369abacc800de49f86b99914f8fcd460fc9ce91badabda72513c070696d98",
+      "initial_parameter_digest": "d97b060d28fb65c9c7f967dc02a5f32a6846b890a567664a5b7f8bd8b7dfb702",
+      "delta_from_initial_L2": 0.12701314007451103,
+      "delta_from_previous_epoch_L2": 0.12701314007451103,
+      "adam_step": 375,
+      "exp_avg_L2": 7.082035333394387e-05,
+      "exp_avg_sq_sum": 5.427386704573434e-07,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 1,
+      "key": "generator.relations.1.right.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 89,
+      "optimizer_group": 1,
+      "parameter_digest": "ec3146393c905a77efc666b77aa98a5430652826bc289c152359ffa9e5b1a8c1",
+      "initial_parameter_digest": "df838c6814a5e63f4e7d5a7d5087003f35beb49724a7cd30f68ba982fa4926a4",
+      "delta_from_initial_L2": 2.108669576467042,
+      "delta_from_previous_epoch_L2": 2.108669576467042,
+      "adam_step": 375,
+      "exp_avg_L2": 0.0007574538788718522,
+      "exp_avg_sq_sum": 6.156032638951307e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 1,
+      "key": "generator.relations.1.relative.weight",
+      "shape": [
+        128,
+        4
+      ],
+      "optimizer_parameter_id": 90,
+      "optimizer_group": 1,
+      "parameter_digest": "5f1132acc97bf0257cb08bf9df325966c0031a7925a1bad0b8eb0fc2fd8e95c7",
+      "initial_parameter_digest": "f541827f7445a1686d3bca5e6f556b47e5630a2d205990c9b343843d508a8a62",
+      "delta_from_initial_L2": 0.5661327428412669,
+      "delta_from_previous_epoch_L2": 0.5661327428412669,
+      "adam_step": 375,
+      "exp_avg_L2": 6.337606293552934e-05,
+      "exp_avg_sq_sum": 1.1523889063640475e-06,
+      "exp_avg_nonzero": 512,
+      "exp_avg_sq_nonzero": 512
+    },
+    {
+      "epoch": 1,
+      "key": "generator.relations.1.support_score.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "optimizer_parameter_id": 91,
+      "optimizer_group": 1,
+      "parameter_digest": "2145d63751b8206029567405993b7103732448b62a1cd7b6b2d1b8effe351850",
+      "initial_parameter_digest": "92fc63ce59657a7552f4a67f0f99b058ca31fee600d3857a2cf362c2bebd6bd0",
+      "delta_from_initial_L2": 0.18367457742748977,
+      "delta_from_previous_epoch_L2": 0.18367457742748977,
+      "adam_step": 375,
+      "exp_avg_L2": 0.0006784927608228117,
+      "exp_avg_sq_sum": 8.387144032084848e-05,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 1,
+      "key": "generator.relations.1.support_score.bias",
+      "shape": [
+        1
+      ],
+      "optimizer_parameter_id": 92,
+      "optimizer_group": 1,
+      "parameter_digest": "3d24b35c9771c953041c7a26e33e95e2449080581a29a15ec1457d07a193a652",
+      "initial_parameter_digest": "4763db06e94edf81fb82615ccd0a9ce107a836449ead06df60199501c390b45d",
+      "delta_from_initial_L2": 0.0184391587972641,
+      "delta_from_previous_epoch_L2": 0.0184391587972641,
+      "adam_step": 375,
+      "exp_avg_L2": 0.00011281441402388737,
+      "exp_avg_sq_sum": 8.268542615041952e-07,
+      "exp_avg_nonzero": 1,
+      "exp_avg_sq_nonzero": 1
+    },
+    {
+      "epoch": 2,
+      "key": "generator.relations.1.left.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 87,
+      "optimizer_group": 1,
+      "parameter_digest": "2c85a5bc43d873fec6308555e86e1ab5540e4ff18c799fff23497b220a5772dc",
+      "initial_parameter_digest": "89b2c9eafdad4612716ac724d4904bc0fbff0696746e20cf329375df64f35780",
+      "delta_from_initial_L2": 1.8422074641005473,
+      "delta_from_previous_epoch_L2": 0.5290334107768085,
+      "adam_step": 750,
+      "exp_avg_L2": 0.0009754478385063266,
+      "exp_avg_sq_sum": 6.195289243020763e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 2,
+      "key": "generator.relations.1.left.bias",
+      "shape": [
+        128
+      ],
+      "optimizer_parameter_id": 88,
+      "optimizer_group": 1,
+      "parameter_digest": "32c4b59eafbaa2a1cba18af66aa615683e338147480f3ce17a148a3062aadf3a",
+      "initial_parameter_digest": "d97b060d28fb65c9c7f967dc02a5f32a6846b890a567664a5b7f8bd8b7dfb702",
+      "delta_from_initial_L2": 0.13309797583446636,
+      "delta_from_previous_epoch_L2": 0.026914316435764047,
+      "adam_step": 750,
+      "exp_avg_L2": 0.0001002500182239173,
+      "exp_avg_sq_sum": 3.9966067561002586e-07,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 2,
+      "key": "generator.relations.1.right.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 89,
+      "optimizer_group": 1,
+      "parameter_digest": "07676a8978dd3e1585d8f7f783f2b39c6536620365f46750e1cecbe158edc1a3",
+      "initial_parameter_digest": "df838c6814a5e63f4e7d5a7d5087003f35beb49724a7cd30f68ba982fa4926a4",
+      "delta_from_initial_L2": 2.1759364243949824,
+      "delta_from_previous_epoch_L2": 0.4887346180633321,
+      "adam_step": 750,
+      "exp_avg_L2": 0.001000860164831954,
+      "exp_avg_sq_sum": 4.5164317879689846e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 2,
+      "key": "generator.relations.1.relative.weight",
+      "shape": [
+        128,
+        4
+      ],
+      "optimizer_parameter_id": 90,
+      "optimizer_group": 1,
+      "parameter_digest": "e798d7dad4235e9bdfd204b6f22e2cf8c884d1cbc6ab2b9cf38c85cd461b1efd",
+      "initial_parameter_digest": "f541827f7445a1686d3bca5e6f556b47e5630a2d205990c9b343843d508a8a62",
+      "delta_from_initial_L2": 0.5947585588903325,
+      "delta_from_previous_epoch_L2": 0.09475402365525894,
+      "adam_step": 750,
+      "exp_avg_L2": 5.258408350685548e-05,
+      "exp_avg_sq_sum": 8.035719470670378e-07,
+      "exp_avg_nonzero": 512,
+      "exp_avg_sq_nonzero": 512
+    },
+    {
+      "epoch": 2,
+      "key": "generator.relations.1.support_score.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "optimizer_parameter_id": 91,
+      "optimizer_group": 1,
+      "parameter_digest": "edfbcbb6d819c1f15054589f82a0961f11018e2ad6293b42d8d88f1aec16ccc8",
+      "initial_parameter_digest": "92fc63ce59657a7552f4a67f0f99b058ca31fee600d3857a2cf362c2bebd6bd0",
+      "delta_from_initial_L2": 0.17736917186854154,
+      "delta_from_previous_epoch_L2": 0.03311762336981709,
+      "adam_step": 750,
+      "exp_avg_L2": 0.0005674542130250667,
+      "exp_avg_sq_sum": 5.9467324035278324e-05,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 2,
+      "key": "generator.relations.1.support_score.bias",
+      "shape": [
+        1
+      ],
+      "optimizer_parameter_id": 92,
+      "optimizer_group": 1,
+      "parameter_digest": "9413bdbc2e4733c5a0e56fd156e4ae07844ac3dba260d131df746c2257d20ff1",
+      "initial_parameter_digest": "4763db06e94edf81fb82615ccd0a9ce107a836449ead06df60199501c390b45d",
+      "delta_from_initial_L2": 0.019393958151340485,
+      "delta_from_previous_epoch_L2": 0.0009547993540763855,
+      "adam_step": 750,
+      "exp_avg_L2": 7.011411798885092e-05,
+      "exp_avg_sq_sum": 6.352228183459374e-07,
+      "exp_avg_nonzero": 1,
+      "exp_avg_sq_nonzero": 1
+    },
+    {
+      "epoch": 3,
+      "key": "generator.relations.1.left.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 87,
+      "optimizer_group": 1,
+      "parameter_digest": "e9a49b2c30f87d6ef8f31fb438b21249b050e52631fb93220c47cfbb59fb6673",
+      "initial_parameter_digest": "89b2c9eafdad4612716ac724d4904bc0fbff0696746e20cf329375df64f35780",
+      "delta_from_initial_L2": 1.996126132924562,
+      "delta_from_previous_epoch_L2": 0.7925831888979763,
+      "adam_step": 1125,
+      "exp_avg_L2": 0.0008601600413915884,
+      "exp_avg_sq_sum": 4.63510472483988e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 3,
+      "key": "generator.relations.1.left.bias",
+      "shape": [
+        128
+      ],
+      "optimizer_parameter_id": 88,
+      "optimizer_group": 1,
+      "parameter_digest": "a85efe688d9890a41cb099a5468fc9f27e8a2ad44b09e2679395bd9b3a61c5ed",
+      "initial_parameter_digest": "d97b060d28fb65c9c7f967dc02a5f32a6846b890a567664a5b7f8bd8b7dfb702",
+      "delta_from_initial_L2": 0.14876289814655044,
+      "delta_from_previous_epoch_L2": 0.0543943016338193,
+      "adam_step": 1125,
+      "exp_avg_L2": 8.10994162184897e-05,
+      "exp_avg_sq_sum": 3.052591711133132e-07,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 3,
+      "key": "generator.relations.1.right.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 89,
+      "optimizer_group": 1,
+      "parameter_digest": "c942638552251f1baa54824299f543b31653a7d7ce52366f54560b28dafb1b32",
+      "initial_parameter_digest": "df838c6814a5e63f4e7d5a7d5087003f35beb49724a7cd30f68ba982fa4926a4",
+      "delta_from_initial_L2": 2.4298214099475706,
+      "delta_from_previous_epoch_L2": 0.7854762315336679,
+      "adam_step": 1125,
+      "exp_avg_L2": 0.0008421749563913272,
+      "exp_avg_sq_sum": 3.4515310213307615e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 3,
+      "key": "generator.relations.1.relative.weight",
+      "shape": [
+        128,
+        4
+      ],
+      "optimizer_parameter_id": 90,
+      "optimizer_group": 1,
+      "parameter_digest": "e5433ef7a5579993dac7288612db00ff56c1b60765f98cab979e2f8d19835da6",
+      "initial_parameter_digest": "f541827f7445a1686d3bca5e6f556b47e5630a2d205990c9b343843d508a8a62",
+      "delta_from_initial_L2": 0.6499054382387338,
+      "delta_from_previous_epoch_L2": 0.21964798798251098,
+      "adam_step": 1125,
+      "exp_avg_L2": 4.994977348964284e-05,
+      "exp_avg_sq_sum": 5.636758580590472e-07,
+      "exp_avg_nonzero": 512,
+      "exp_avg_sq_nonzero": 512
+    },
+    {
+      "epoch": 3,
+      "key": "generator.relations.1.support_score.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "optimizer_parameter_id": 91,
+      "optimizer_group": 1,
+      "parameter_digest": "705c1dc42cea4528d62ea197b3c0ccd32c2d98b407ce4e9ed3c21a7837a1e9f6",
+      "initial_parameter_digest": "92fc63ce59657a7552f4a67f0f99b058ca31fee600d3857a2cf362c2bebd6bd0",
+      "delta_from_initial_L2": 0.1797838819176438,
+      "delta_from_previous_epoch_L2": 0.047608865358326174,
+      "adam_step": 1125,
+      "exp_avg_L2": 0.0007371786640719517,
+      "exp_avg_sq_sum": 4.225640542165898e-05,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 3,
+      "key": "generator.relations.1.support_score.bias",
+      "shape": [
+        1
+      ],
+      "optimizer_parameter_id": 92,
+      "optimizer_group": 1,
+      "parameter_digest": "a6c1ffbb962272aa812f61e24dbfdd825d1cf53ffebc76d1abbcd536a8570245",
+      "initial_parameter_digest": "4763db06e94edf81fb82615ccd0a9ce107a836449ead06df60199501c390b45d",
+      "delta_from_initial_L2": 0.019331052899360657,
+      "delta_from_previous_epoch_L2": 6.290525197982788e-05,
+      "adam_step": 1125,
+      "exp_avg_L2": 0.0002665312495082617,
+      "exp_avg_sq_sum": 5.296660106068884e-07,
+      "exp_avg_nonzero": 1,
+      "exp_avg_sq_nonzero": 1
+    },
+    {
+      "epoch": 4,
+      "key": "generator.relations.1.left.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 87,
+      "optimizer_group": 1,
+      "parameter_digest": "83806450ab830420853506cee190f8bb335340bb7f336d4b842b6f1f6773afa0",
+      "initial_parameter_digest": "89b2c9eafdad4612716ac724d4904bc0fbff0696746e20cf329375df64f35780",
+      "delta_from_initial_L2": 2.163572553607742,
+      "delta_from_previous_epoch_L2": 0.7085914927631235,
+      "adam_step": 1500,
+      "exp_avg_L2": 0.0006155767496219994,
+      "exp_avg_sq_sum": 3.463044155973741e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 4,
+      "key": "generator.relations.1.left.bias",
+      "shape": [
+        128
+      ],
+      "optimizer_parameter_id": 88,
+      "optimizer_group": 1,
+      "parameter_digest": "f9be4b3a2862e9e47c639d090c38ad96e0cc4bd4c22146d84692d41c4c7ceeed",
+      "initial_parameter_digest": "d97b060d28fb65c9c7f967dc02a5f32a6846b890a567664a5b7f8bd8b7dfb702",
+      "delta_from_initial_L2": 0.16003679682337332,
+      "delta_from_previous_epoch_L2": 0.03921389542705582,
+      "adam_step": 1500,
+      "exp_avg_L2": 4.794784767648746e-05,
+      "exp_avg_sq_sum": 2.3248978650537364e-07,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 4,
+      "key": "generator.relations.1.right.weight",
+      "shape": [
+        128,
+        128
+      ],
+      "optimizer_parameter_id": 89,
+      "optimizer_group": 1,
+      "parameter_digest": "ea5c64913e5a5335c3a1cde98afb7d926fb818b827d8daa66e954f024b7e2eca",
+      "initial_parameter_digest": "df838c6814a5e63f4e7d5a7d5087003f35beb49724a7cd30f68ba982fa4926a4",
+      "delta_from_initial_L2": 2.677743436956621,
+      "delta_from_previous_epoch_L2": 0.6446616490286704,
+      "adam_step": 1500,
+      "exp_avg_L2": 0.0005205692345021466,
+      "exp_avg_sq_sum": 2.6353717729047185e-05,
+      "exp_avg_nonzero": 16384,
+      "exp_avg_sq_nonzero": 16384
+    },
+    {
+      "epoch": 4,
+      "key": "generator.relations.1.relative.weight",
+      "shape": [
+        128,
+        4
+      ],
+      "optimizer_parameter_id": 90,
+      "optimizer_group": 1,
+      "parameter_digest": "f107f1f9410e9ebdfd8b0f254d8d4f742ac9fff0d46d172a2d29f15f6abb7442",
+      "initial_parameter_digest": "f541827f7445a1686d3bca5e6f556b47e5630a2d205990c9b343843d508a8a62",
+      "delta_from_initial_L2": 0.681606194486437,
+      "delta_from_previous_epoch_L2": 0.13776472224256917,
+      "adam_step": 1500,
+      "exp_avg_L2": 2.985596449539556e-05,
+      "exp_avg_sq_sum": 3.945698347586129e-07,
+      "exp_avg_nonzero": 512,
+      "exp_avg_sq_nonzero": 512
+    },
+    {
+      "epoch": 4,
+      "key": "generator.relations.1.support_score.weight",
+      "shape": [
+        1,
+        128
+      ],
+      "optimizer_parameter_id": 91,
+      "optimizer_group": 1,
+      "parameter_digest": "0d62223eb7758ead21bcd64267f4df0b76a64b18cb29ca4617c64187e495a408",
+      "initial_parameter_digest": "92fc63ce59657a7552f4a67f0f99b058ca31fee600d3857a2cf362c2bebd6bd0",
+      "delta_from_initial_L2": 0.18508176857976824,
+      "delta_from_previous_epoch_L2": 0.03493870668673571,
+      "adam_step": 1500,
+      "exp_avg_L2": 0.00043307914520548116,
+      "exp_avg_sq_sum": 2.9911404636484562e-05,
+      "exp_avg_nonzero": 128,
+      "exp_avg_sq_nonzero": 128
+    },
+    {
+      "epoch": 4,
+      "key": "generator.relations.1.support_score.bias",
+      "shape": [
+        1
+      ],
+      "optimizer_parameter_id": 92,
+      "optimizer_group": 1,
+      "parameter_digest": "4470d64891a9ae9a82776ac2b9911f9ce8486dc01ae523a0f96394d397e2617e",
+      "initial_parameter_digest": "4763db06e94edf81fb82615ccd0a9ce107a836449ead06df60199501c390b45d",
+      "delta_from_initial_L2": 0.019787326455116272,
+      "delta_from_previous_epoch_L2": 0.00045627355575561523,
+      "adam_step": 1500,
+      "exp_avg_L2": 5.2834719099337235e-05,
+      "exp_avg_sq_sum": 5.045291686656128e-07,
+      "exp_avg_nonzero": 1,
+      "exp_avg_sq_nonzero": 1
+    }
+  ],
+  "training_log_evidence": [
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/training.jsonl",
+      "sha256": "0d29a390a4dd5d5605ff294999f19d13f3d8060616cfb5d04b97ffe12376593c",
+      "windows": 750,
+      "generator_nonzero_gradient_windows": 750,
+      "generator_gradient_tensor_counts": [
+        71
+      ],
+      "individual_relation_gradients_recorded": false
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/continuation_training.jsonl",
+      "sha256": "ad4f8efdc7bcd4553d98932c7d42ef9ab79efca8a3176f3e9b6d72c3553b3f33",
+      "windows": 750,
+      "generator_nonzero_gradient_windows": 750,
+      "generator_gradient_tensor_counts": [
+        71
+      ],
+      "individual_relation_gradients_recorded": false
+    }
+  ],
+  "historical_sources": [
+    {
+      "stage": "first_two_epochs",
+      "revision": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+      "path": "sdgm/four_branch_affine.py",
+      "sha256": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "first_two_epochs",
+      "revision": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+      "path": "sdgm/cardinality_ablation.py",
+      "sha256": "9b9e2f572610a5a97276d78f24806a91eeb3ffe33ed0c569ef0eef679d8628fe",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "first_two_epochs",
+      "revision": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+      "path": "sdgm/no_teacher_mechanism_scratch.py",
+      "sha256": "91ef9ae5ee89bba53fa24972de71d3a227370bff0b1aea5157f7ee2a3654d822",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "first_two_epochs",
+      "revision": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+      "path": "sdgm/candidate_mechanisms.py",
+      "sha256": "d2868e9419fb7352b61737ee76b6851e2dcdee104154fb702809cabe86f69230",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "first_two_epochs",
+      "revision": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+      "path": "scripts/run_no_teacher_four_group.py",
+      "sha256": "1bf6edd16ff1da7d9e653c436d1b7dae29e84181c1b9119a6e980362d9806117",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "continuation",
+      "revision": "29e195981cf08c798357a4428cb007809604775f",
+      "path": "sdgm/four_branch_affine.py",
+      "sha256": "eae634f140e63e23aff163119feab221daba51e6d32b965080a8c88c5a8e08e7",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "continuation",
+      "revision": "29e195981cf08c798357a4428cb007809604775f",
+      "path": "sdgm/cardinality_ablation.py",
+      "sha256": "9b9e2f572610a5a97276d78f24806a91eeb3ffe33ed0c569ef0eef679d8628fe",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "continuation",
+      "revision": "29e195981cf08c798357a4428cb007809604775f",
+      "path": "sdgm/no_teacher_mechanism_scratch.py",
+      "sha256": "91ef9ae5ee89bba53fa24972de71d3a227370bff0b1aea5157f7ee2a3654d822",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "continuation",
+      "revision": "29e195981cf08c798357a4428cb007809604775f",
+      "path": "sdgm/candidate_mechanisms.py",
+      "sha256": "d2868e9419fb7352b61737ee76b6851e2dcdee104154fb702809cabe86f69230",
+      "execution_manifest_matched": true
+    },
+    {
+      "stage": "continuation",
+      "revision": "29e195981cf08c798357a4428cb007809604775f",
+      "path": "scripts/continue_no_teacher_four_group.py",
+      "sha256": "18470738266c288d97c16ded2da7e6a166c0fd36ca36027247df1a27f896c8a8",
+      "execution_manifest_matched": true
+    }
+  ],
+  "execution_manifests": [
+    {
+      "stage": "first_two_epochs",
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/execution_manifest.json",
+      "sha256": "af58552234f5e953eca67d274ce211143f24a898140659d6b7cb15d379947eab",
+      "execution_commit": "ed9c435d10f4de80ffe219c1b9b46e128a36f8bf",
+      "checkpoint_identity_matched": true
+    },
+    {
+      "stage": "continuation",
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/Semantically-guided-disambiguation-matching/artifacts/no_teacher_continuation_20261205/execution_manifest.json",
+      "sha256": "9756068825e8d6954a8e5fbd3d309472113fa5ccab019c5034514b91989032b2",
+      "execution_commit": "29e195981cf08c798357a4428cb007809604775f",
+      "checkpoint_identity_matched": true
+    }
+  ],
+  "conclusion": "All six B2 own last-relation compatibility parameters participated in the original relation computation and have nonzero saved Adam moments, steps and epoch-to-epoch changes. This is not support-to-acceptance calibration evidence.",
+  "limits": [
+    "No individual per-step relation gradients were logged; cannot assert nonzero at every update.",
+    "Weight changes alone could include AdamW decay; nonzero first/second moments separately substantiate gradient history.",
+    "The B1 sigmoid/max/neighbor-mean recombination was not the B2 training objective. Its utility, calibration and acceptance mapping remain unverified."
+  ],
+  "optimizer_constructed": false,
+  "model_forward": false,
+  "real_images_read": false,
+  "parameter_updates": 0,
+  "B1_or_B3_weights_loaded": false,
+  "final_strict_load": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "new_parameter_keys": [],
+  "support_mapping": "design_only_pending_review",
+  "all_real_permissions": false
+}

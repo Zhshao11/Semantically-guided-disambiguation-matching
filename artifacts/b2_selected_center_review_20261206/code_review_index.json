@@ -1,0 +1,202 @@
+{
+  "implementation_commit": "46ed8de23a6b3e877ac4cbeac5a57b8005868908",
+  "files": [
+    {
+      "path": "sdgm/module_method_adapter.py",
+      "sha256": "6d212be8dfa86cbc7d1b6dd0faa7a937b18e0e4920690bbe97079b6d0cac9279",
+      "functions": [
+        {
+          "name": "numpy",
+          "line": 16
+        },
+        {
+          "name": "validate_b3_contract",
+          "line": 20
+        },
+        {
+          "name": "predicted_endpoint_export",
+          "line": 38
+        },
+        {
+          "name": "extract_for_common_fit",
+          "line": 86
+        },
+        {
+          "name": "ModuleMethodAdapter",
+          "line": 171
+        }
+      ]
+    },
+    {
+      "path": "sdgm/b2_node_interventions.py",
+      "sha256": "e1fd5d81d407694e73f57e4d3dffc0249256420dcf97c3d607ca1d2c2a16404a",
+      "functions": [
+        {
+          "name": "PendingResearchDecision",
+          "line": 22
+        },
+        {
+          "name": "validate_config",
+          "line": 26
+        },
+        {
+          "name": "b2_forward",
+          "line": 47
+        },
+        {
+          "name": "reference_export",
+          "line": 66
+        },
+        {
+          "name": "prepared_b2_path",
+          "line": 72
+        },
+        {
+          "name": "joint_support_observation",
+          "line": 101
+        },
+        {
+          "name": "acceptance_competition",
+          "line": 121
+        },
+        {
+          "name": "frozen_read",
+          "line": 153
+        },
+        {
+          "name": "refine_selected_coordinates",
+          "line": 169
+        }
+      ]
+    },
+    {
+      "path": "sdgm/b2_node_checkpoints.py",
+      "sha256": "935beeabd85da14f90febdba97af2433388bff1a1acab40ac0a1e9be4a8c9c0f",
+      "functions": [
+        {
+          "name": "b2_checkpoints",
+          "line": 13
+        },
+        {
+          "name": "offline_label_flows",
+          "line": 120
+        }
+      ]
+    },
+    {
+      "path": "scripts/audit_b2_support_training.py",
+      "sha256": "a17b6b568ee01ef2d15221b23d3b9b463ef705dcce0a0314e562490abb081b66",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 17
+        },
+        {
+          "name": "read",
+          "line": 18
+        },
+        {
+          "name": "main",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "path": "scripts/build_b2_selected_center_review.py",
+      "sha256": "3c6fc30add4eed7dd999ee49b88e62e72fe3d9d8ba6a668a4eabf024da208e04",
+      "functions": [
+        {
+          "name": "sha",
+          "line": 13
+        },
+        {
+          "name": "read",
+          "line": 14
+        },
+        {
+          "name": "write",
+          "line": 15
+        },
+        {
+          "name": "main",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "path": "tests/test_b2_selected_center.py",
+      "sha256": "ef01c87d500b9c69978347450ca67436e571c8a5a7b1c072a0ea88ad9b6bbc85",
+      "functions": [
+        {
+          "name": "center_config",
+          "line": 22
+        },
+        {
+          "name": "Locator",
+          "line": 26
+        },
+        {
+          "name": "terminal_case",
+          "line": 43
+        },
+        {
+          "name": "export",
+          "line": 57
+        },
+        {
+          "name": "toolkit",
+          "line": 63
+        },
+        {
+          "name": "test_default_adapter_exact_pre_review_source_packets_details_rng",
+          "line": 72
+        },
+        {
+          "name": "test_center_only_replacement_same_mask_budget_mixed_slots_new_endpoints_quality",
+          "line": 83
+        },
+        {
+          "name": "test_new_valid_quality_drive_native_filter_terminal_no_fallback_acceptance",
+          "line": 101
+        },
+        {
+          "name": "test_nonzero_local_displacement_keeps_identity_scores_pool_and_upstream_matrix",
+          "line": 115
+        },
+        {
+          "name": "test_boundaries_and_reference_query_eligibility",
+          "line": 123
+        },
+        {
+          "name": "test_query_mask_uses_reference_finite_centers_not_replacement_centers",
+          "line": 145
+        },
+        {
+          "name": "test_complete_path_recording_disabled_exact_GT_isolated_and_frozen_state_restored",
+          "line": 154
+        },
+        {
+          "name": "test_selected_candidate_identity_follows_permutation_not_slot_number",
+          "line": 188
+        },
+        {
+          "name": "test_three_active_interventions_and_retired_extra_pass_cannot_combine",
+          "line": 199
+        },
+        {
+          "name": "test_replacement_not_exposed_as_other_methods_or_GT_api",
+          "line": 203
+        },
+        {
+          "name": "test_actual_two_stage_locator_failure_uses_its_new_valid_and_quality",
+          "line": 210
+        },
+        {
+          "name": "test_all_six_own_relation_parameters_have_synthetic_original_loss_gradient",
+          "line": 222
+        }
+      ]
+    }
+  ],
+  "patch": "review.patch"
+}

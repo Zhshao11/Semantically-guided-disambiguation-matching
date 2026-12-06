@@ -1,0 +1,11 @@
+{
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.12.14",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "execution_device": "local CPU",
+  "CUDA_used": false,
+  "zzvr_real_execution": false,
+  "benchmark": false
+}

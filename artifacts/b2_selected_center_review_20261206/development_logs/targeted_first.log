@@ -1,0 +1,35 @@
+..............F.....................................                     [100%]
+=================================== FAILURES ===================================
+____ test_query_mask_uses_reference_finite_centers_not_replacement_centers _____
+
+    def test_query_mask_uses_reference_finite_centers_not_replacement_centers():
+        x,out,meta,kw=terminal_case();out['affine_hard'][0,0,0,0]=torch.nan
+>       p,d=export(x,out,meta,kw)
+            ^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_b2_selected_center.py:147: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_b2_selected_center.py:59: in export
+    packet=extract_for_common_fit('B2',out,x,x,None,index,meta['source_ids'][index],meta['candidate_ids'][index],**kw,checkpoint_details=details,localization_center=policy,capture_center_details=capture)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sdgm/module_method_adapter.py:142: in extract_for_common_fit
+    dict(matrices=[homogeneous(matrix.cpu().numpy())]), foundation['geometry'], foundation['refiner']['confidence_threshold'])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+matrix = array([[nan,  0.,  2.],
+       [ 0.,  1.,  0.],
+       [ 0.,  0.,  1.]])
+
+    def homogeneous(matrix):
+        matrix = np.asarray(matrix, dtype=np.float64)
+        if matrix.shape == (2, 3):
+            matrix = np.vstack([matrix, [0.0, 0.0, 1.0]])
+        if matrix.shape != (3, 3) or not np.isfinite(matrix).all():
+>           raise ValueError("Expected a finite 2x3 or 3x3 matrix")
+E           ValueError: Expected a finite 2x3 or 3x3 matrix
+
+sdgm/geometry.py:17: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_b2_selected_center.py::test_query_mask_uses_reference_finite_centers_not_replacement_centers
+1 failed, 51 passed in 1.89s

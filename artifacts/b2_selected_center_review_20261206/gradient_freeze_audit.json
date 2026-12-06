@@ -1,0 +1,29 @@
+{
+  "scope": "synthetic assertions only, no optimizer or updates",
+  "checks": [
+    {
+      "test": "test_all_six_own_relation_parameters_have_synthetic_original_loss_gradient",
+      "passed": true,
+      "evidence": "all six gradients finite and nonzero from original mechanism_loss; model state digest unchanged"
+    },
+    {
+      "test": "test_complete_path_recording_disabled_exact_GT_isolated_and_frozen_state_restored",
+      "passed": true,
+      "evidence": "locator parameters/buffers unchanged, all locator grads None, input mixed module modes/requires_grad restored, scoring gradients present, CPU RNG exact"
+    },
+    {
+      "test": "test_actual_two_stage_locator_failure_uses_its_new_valid_and_quality",
+      "passed": true,
+      "evidence": "actual untrained locator buffers/parameters unchanged for both synthetic no-support and low-quality cases"
+    },
+    {
+      "test": "test_strict_state_loading_no_new_keys_missing_weights_rejected",
+      "passed": true,
+      "evidence": "strict loading and missing weight rejection retained"
+    }
+  ],
+  "trained_B2_checkpoint_forward": false,
+  "weight_metadata_strict_load": "support_parameter_training_evidence.json",
+  "new_parameter_keys": [],
+  "all_real_permissions": false
+}

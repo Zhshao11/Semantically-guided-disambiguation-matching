@@ -1,0 +1,30 @@
+{
+  "implementation_commit": "46ed8de23a6b3e877ac4cbeac5a57b8005868908",
+  "self_excluded": true,
+  "files": {
+    "REPORT.md": "6e5ef35d7303eea69907fb86958867233f8a54bed264db6580396bf1dca37f2b",
+    "b2_feedback_scale.json": "1a097b92eef5a4196d59aac7bd7d7843c80a570cc8ec527931d37fa70a42c475",
+    "b2_reference.json": "0548729a51e5296cb6d9e8812c6a5a2cd11e1b50250cf3053530bc0dd017435e",
+    "b2_selected_center_localize.json": "672947ed5f2808987f8289add0cbd9e50f597c10c79c68266bdbc5b7c31fa51d",
+    "b2_support_accept.json": "9042fbb096cdcae45a1e3fc42963216a6241676d1908621867d012264ca88985",
+    "call_chain.md": "f1928f071ca11a44e6c8218624e565988ef2ff11c1d5b3777062d4bf05ac4f38",
+    "checkpoint_contract.md": "62f1980caad69b12df564ca9d6a4dfa8b3286d8bea1847aa648aae93c42fdd26",
+    "code_review_index.json": "9f79dec4e2170a5b017a489effa39135584a078689f0a67bc7ff2c9cdf6f35f9",
+    "combined_tests.log": "b1b9c66ce054af98d1fdbb38bc25fab3197fe6366d1c66cb27efa060ea4ea537",
+    "combined_tests.xml": "4a5f101e629c7578b5f5d80dd934a5c0b6cf98ae6d4cf10ef6515ffcf3b5d6c2",
+    "config_build.log": "47cdf670130f9b27ef9c82fbf5478957a6e47ecbae7e7590be8dc5a42e21fd04",
+    "delivery_version.json": "2a5565744468a13174e34d98fb5f78908604373582392fea355f907c346da476",
+    "development_logs/targeted_first.log": "dc306382e463d6be7a44248ab5dd1333c62b0531ecf8e0619ff085748675c48d",
+    "environment.json": "845b6ececa6abc36ade951e9993d3d879d8908828dee084ecd739d8bbb486b35",
+    "gradient_freeze_audit.json": "7e0ddad9bb88bdcded8214fde36fd1ddda561041496afa6650eef8a247b2eefc",
+    "protocol_binding.json": "2692bd5895acdb24fa97902259fd079797cda51025c676ad30f722e03a6fc7d4",
+    "review.patch": "eda4f3d914aaaa949f925b9b65aedbf3c4e1b356d4a2696e43bf0c720223ea38",
+    "source_integrity.json": "bba21754462f831bb4ac18196fafa56e1545c2f1c3219be924335e5c9119d925",
+    "support_accept_design.md": "c36f49c3a2248ca65e2c0f75c6c728e1f33faaefbe83cd2b4bb00806f9532439",
+    "support_parameter_training_evidence.json": "8d0ed6159efac38530a402f0e6ac0076bfba03165dbc361026321b8b2980b38c",
+    "support_weight_audit.log": "417d523475bbb65102ea5627f2813c08643b256fde9d3e2703236c472300232f",
+    "synthetic_example_audit.json": "e8086c59d7333312b03d54c74e4f01fde25268d12277c7207f83def75e4c12ac",
+    "synthetic_test_results.json": "e9c5cd9aaf16ed3681a1be467a40ac922fa4b707d858f6d2660220c2604618c0",
+    "synthetic_trace_example.json": "4bbd40e5f0796270a786615b0e4ad59608b077f81a34ce25783af10d9e432c5b"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "relation_parameters": 6,
+  "epoch_parameter_records": 24,
+  "logs": [
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/training.jsonl",
+      "sha256": "0d29a390a4dd5d5605ff294999f19d13f3d8060616cfb5d04b97ffe12376593c",
+      "windows": 750,
+      "generator_nonzero_gradient_windows": 750,
+      "generator_gradient_tensor_counts": [
+        71
+      ],
+      "individual_relation_gradients_recorded": false
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/continuation_training.jsonl",
+      "sha256": "ad4f8efdc7bcd4553d98932c7d42ef9ab79efca8a3176f3e9b6d72c3553b3f33",
+      "windows": 750,
+      "generator_nonzero_gradient_windows": 750,
+      "generator_gradient_tensor_counts": [
+        71
+      ],
+      "individual_relation_gradients_recorded": false
+    }
+  ],
+  "optimizer_constructed": false,
+  "model_forward": false
+}

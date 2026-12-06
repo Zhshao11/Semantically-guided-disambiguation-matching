@@ -1,0 +1,18 @@
+{
+  "implementation_commit": "46ed8de23a6b3e877ac4cbeac5a57b8005868908",
+  "source": "test_b2_node_interventions.b2 and test_four_branch_localization.case; random artificial features and no trained checkpoint",
+  "example": "synthetic_trace_example.json",
+  "source_queries": 16,
+  "localization_budget": {
+    "query_count": 16,
+    "locator_forward_calls": 1,
+    "policy": "selected_candidate",
+    "extra_localization_passes": 0
+  },
+  "public_backend": "sdgm.module_evaluation.estimate_common on artificial packet only; independent supplied backend also covered by unit tests",
+  "common_status": "estimated",
+  "raw_packet_row_map": "synthetic_public_row_identity_map",
+  "real_images_read": false,
+  "optimizer_constructed": false,
+  "updates": 0
+}

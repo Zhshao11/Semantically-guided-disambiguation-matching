@@ -1,0 +1,85 @@
+{
+  "schema": "b2_node_review_config.v2",
+  "base_commit": "d495c20a8484d6d7e96e375c15d4f36973dea227",
+  "checkpoint_source": {
+    "method": "B2",
+    "selected_epoch": 4,
+    "checkpoint_sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808",
+    "model_state_digest": "20c7f46b72fca7a38d81de9aaffb104e92214bc47cc657940cd37b732b658c83",
+    "checkpoint": "/mnt/sda/zhushihao/b0_b3_no_teacher_continue_e34_20261205/runs/B2/epoch04.pt"
+  },
+  "inherited_config": {
+    "path": "artifacts/no_teacher_four_group_20261205/B2.json",
+    "sha256": "2233870e2f7279041b6a38af5ab7217aa30a5f9a7a2b2158a9f5b87efada0854"
+  },
+  "original_model_weights_unchanged": true,
+  "original_loss_labels_thresholds_unchanged": true,
+  "data": {
+    "counts": {
+      "module_train": {
+        "pairs": 1500,
+        "parent_groups": 372
+      },
+      "module_val": {
+        "pairs": 176,
+        "parent_groups": 44
+      },
+      "module_test": {
+        "pairs": 316,
+        "parent_groups": 78
+      }
+    },
+    "full_frozen_package": "artifacts/candidate_module_v3_20261204/frozen",
+    "package_index_sha256": "aa6e27e6f0b24e621de29bf22d26e6b498d0ed1e99ef72f9d0089a701c796b8a",
+    "membership_sha256": "14c5ce1fd51af383f3fdd6f98959306d8e28556b580408108e3dce19d186a73a",
+    "evaluation_instances_sha256": "e3c5236773bd00295e3bddbe70d5ec71dbd853859f688bfeea5a6296557a791b",
+    "groups_sha256": "eede721cb2846ee9ac06f51573ecd5ba4e3314f6d2e33a5797b103cefd566407",
+    "test_already_consumed": true
+  },
+  "evaluation": {
+    "metric_core": "artifacts/k4h1_independent_metrics_20261205/provided_toolkit/registration_metrics.py",
+    "metric_core_sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+    "SR": "RMSE strict<5px",
+    "matching_correctness": "strict<3px",
+    "candidate_diagnostic": "existing<=2px offline only",
+    "public_backend": "same frozen full-affine RANSAC",
+    "queries": "same original budget; no approved extra pass"
+  },
+  "permissions": {
+    "optimizer": false,
+    "training": false,
+    "real_forward": false,
+    "module_train": false,
+    "engineering_zero": false,
+    "module_val": false,
+    "module_test": false,
+    "timing": false,
+    "weight_transfer": false,
+    "automatic_next_stage": false
+  },
+  "feedback_enabled": false,
+  "support_enabled": false,
+  "refine_enabled": false,
+  "feedback_scale": 1.0,
+  "new_learned_parameters": 0,
+  "training_policy": "none; if new training later needed, public start and equal added-budget B2 reference require separate approval",
+  "path": "b2_selected_center_localize",
+  "status": {
+    "implementation": "original_B2_with_equal_budget_center_replacement",
+    "synthetic_ready": true,
+    "real_validation": false,
+    "blocking_choices": []
+  },
+  "review_base_commit": "53b8d562dd3dc12cefd8c59766ba169b76afed3a",
+  "selected_center_enabled": true,
+  "localization_center": {
+    "policy": "selected_original_candidate",
+    "reference_center": "internal_hard_affine_Ax",
+    "query_eligibility": "original_selected_valid_and_source_valid_and_finite_source_and_finite_Ax",
+    "query_budget": "same single two-stage localization pass and original chunking",
+    "weight_source": "same B2 own locator and own projected features",
+    "quality_valid_source": "this pass only",
+    "fallback": "none; original invalid/native rules",
+    "upstream_changed": false
+  }
+}

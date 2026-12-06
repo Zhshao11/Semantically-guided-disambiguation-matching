@@ -1,0 +1,121 @@
+{
+  "base_commit": "53b8d562dd3dc12cefd8c59766ba169b76afed3a",
+  "implementation_commit": "46ed8de23a6b3e877ac4cbeac5a57b8005868908",
+  "starting_worktree": "clean",
+  "user_modifications_overwritten": false,
+  "changed_source_files": [
+    {
+      "path": "scripts/audit_b2_support_training.py",
+      "sha256": "a17b6b568ee01ef2d15221b23d3b9b463ef705dcce0a0314e562490abb081b66",
+      "implementation_commit_file_sha256": "a17b6b568ee01ef2d15221b23d3b9b463ef705dcce0a0314e562490abb081b66",
+      "exact_match": true
+    },
+    {
+      "path": "scripts/build_b2_selected_center_review.py",
+      "sha256": "3c6fc30add4eed7dd999ee49b88e62e72fe3d9d8ba6a668a4eabf024da208e04",
+      "implementation_commit_file_sha256": "3c6fc30add4eed7dd999ee49b88e62e72fe3d9d8ba6a668a4eabf024da208e04",
+      "exact_match": true
+    },
+    {
+      "path": "sdgm/b2_node_checkpoints.py",
+      "sha256": "935beeabd85da14f90febdba97af2433388bff1a1acab40ac0a1e9be4a8c9c0f",
+      "implementation_commit_file_sha256": "935beeabd85da14f90febdba97af2433388bff1a1acab40ac0a1e9be4a8c9c0f",
+      "exact_match": true
+    },
+    {
+      "path": "sdgm/b2_node_interventions.py",
+      "sha256": "e1fd5d81d407694e73f57e4d3dffc0249256420dcf97c3d607ca1d2c2a16404a",
+      "implementation_commit_file_sha256": "e1fd5d81d407694e73f57e4d3dffc0249256420dcf97c3d607ca1d2c2a16404a",
+      "exact_match": true
+    },
+    {
+      "path": "sdgm/module_method_adapter.py",
+      "sha256": "6d212be8dfa86cbc7d1b6dd0faa7a937b18e0e4920690bbe97079b6d0cac9279",
+      "implementation_commit_file_sha256": "6d212be8dfa86cbc7d1b6dd0faa7a937b18e0e4920690bbe97079b6d0cac9279",
+      "exact_match": true
+    },
+    {
+      "path": "tests/test_b2_selected_center.py",
+      "sha256": "ef01c87d500b9c69978347450ca67436e571c8a5a7b1c072a0ea88ad9b6bbc85",
+      "implementation_commit_file_sha256": "ef01c87d500b9c69978347450ca67436e571c8a5a7b1c072a0ea88ad9b6bbc85",
+      "exact_match": true
+    }
+  ],
+  "protected_sources": [
+    {
+      "path": "sdgm/cardinality_ablation.py",
+      "sha256": "5e0b76a3937b1c86627551b5fe2f1dc0e3a7db415f53638112fb8e440080a66c",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "sdgm/candidate_support.py",
+      "sha256": "5a16257e0e8ce2a3ac7cdfbd639f1ed3259d99cdad5b84e7bd251a1dcf2a401d",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "sdgm/candidate_mechanisms.py",
+      "sha256": "d2868e9419fb7352b61737ee76b6851e2dcdee104154fb702809cabe86f69230",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "sdgm/local_refinement.py",
+      "sha256": "2d8e0f3d0eaf3925430eb42dce78d0383a918472fe791b548e5845269da8f461",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "sdgm/four_branch_localization.py",
+      "sha256": "13827709364aaba470417064568be1d06db6cea6f067179eea328987abe0b969",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "sdgm/multicandidate_geometry.py",
+      "sha256": "cb4d0ccc6550f4e3292e1d4c39f00aac63d2098f6323d3c9529bf0f865129fca",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "sdgm/no_teacher_mechanism_scratch.py",
+      "sha256": "91ef9ae5ee89bba53fa24972de71d3a227370bff0b1aea5157f7ee2a3654d822",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "scripts/module_test_eight_metrics_adapter.py",
+      "sha256": "5030e95c60f5383104dda4c24aa3baeed70a5d10e6ea3da7a187232110873715",
+      "unchanged_from_review_base": true
+    },
+    {
+      "path": "artifacts/k4h1_independent_metrics_20261205/provided_toolkit/registration_metrics.py",
+      "sha256": "f8d39e34579a7b39f8cd9946813a4e81e9a18ecaa1e126255556ee2edf5c7b7d",
+      "unchanged_from_review_base": true
+    }
+  ],
+  "original_artifacts_and_frozen_files_unchanged": true,
+  "weights_unchanged": [
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_four_group_20261205/audit_work/runs/B2/initial.pt",
+      "sha256": "428b328cb1fca6a8ed3bcc384f1b5d92d894c7f5160e216a1bb8a5924b3bb5e9",
+      "unchanged_after_read_audit": true
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch01.pt",
+      "sha256": "97d7b9e18d5e35c43e67acb30e2ab4bf71ee38c937be403f16956f654ef30e9b",
+      "unchanged_after_read_audit": true
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch02.pt",
+      "sha256": "92b49cc3c7d3334bae48febfb8b3dba71b0925daee28ea54d4c54f04130e26d5",
+      "unchanged_after_read_audit": true
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch03.pt",
+      "sha256": "6013885fc1626829174dd20262e0a6f1f0f7ec80c2b355f263a23feab2c9653e",
+      "unchanged_after_read_audit": true
+    },
+    {
+      "path": "/Users/shihao/Documents/ChatGPT/研究内容一（重构）/outputs/no_teacher_continuation_20261205/remote_results/runs/B2/epoch04.pt",
+      "sha256": "4dfe84eefd14fe671b14305986e4532e83955298ef4a9704b1091e6f2d02e808",
+      "unchanged_after_read_audit": true
+    }
+  ],
+  "local_files_match_implementation_commit": true,
+  "all_real_permissions": false
+}

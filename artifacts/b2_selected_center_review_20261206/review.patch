@@ -1,0 +1,583 @@
+diff --git a/scripts/audit_b2_support_training.py b/scripts/audit_b2_support_training.py
+new file mode 100644
+index 0000000..6a650e4
+--- /dev/null
++++ b/scripts/audit_b2_support_training.py
+@@ -0,0 +1,93 @@
++"""Read saved B2 parameter/Adam metadata only: never instantiate an optimizer/forward."""
++import argparse
++import hashlib
++import json
++from pathlib import Path
++import subprocess
++import sys
++
++import torch
++from sdgm.no_teacher_mechanism_scratch import NoTeacherMechanismScratch
++from sdgm.four_branch_smoke_audit import object_digest
++
++BASE='53b8d562dd3dc12cefd8c59766ba169b76afed3a'
++PARTS=('left','right','relative','support_score')
++
++
++def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
++def read(path):return json.loads(Path(path).read_text())
++
++
++def main():
++    parser=argparse.ArgumentParser();parser.add_argument('--run',required=True);parser.add_argument('--initial',required=True);parser.add_argument('--output',required=True)
++    parser.add_argument('--first-manifest',default='../outputs/no_teacher_four_group_20261205/audit_work/execution_manifest.json')
++    parser.add_argument('--continued-manifest',default='artifacts/no_teacher_continuation_20261205/execution_manifest.json');a=parser.parse_args()
++    run=Path(a.run).resolve();initial=Path(a.initial).resolve();dest=Path(a.output);dest.mkdir(parents=True,exist_ok=True)
++    def forbidden(*a,**k):raise PermissionError('No model forward or optimizer in saved-state audit')
++    torch.nn.Module._call_impl=forbidden;torch.optim.Optimizer.__init__=forbidden
++    def guard(event,args):
++        if event=='open' and isinstance(args[0],(str,bytes)) and str(args[0]).lower().endswith(('.png','.jpg','.jpeg','.tif','.tiff')):raise PermissionError('Images prohibited')
++    sys.addaudithook(guard)
++    c=read(run/'locked_config.json');selected=read(run/'selection.json');prior=read('artifacts/b2_node_interventions_review_20261206/weight_compatibility.json')
++    assert selected['best']['epoch']==4 and sha(run/'epoch04.pt')==selected['selected_file_sha256']==prior['checkpoints']['B2']['sha256']
++    with torch.random.fork_rng(devices=[]):model=NoTeacherMechanismScratch(c)
++    names={id(p):n for n,p in model.named_parameters()}
++    groups=[list(model.structure.parameters()),list(model.router.parameters())+list(model.locator.parameters())+list(model.generator.parameters())]
++    group_names=[[names[id(p)] for p in group] for group in groups]
++    keys=[n for n in dict(model.named_parameters()) if n.startswith('generator.relations.1.') and n.split('.')[3] in PARTS]
++    assert len(keys)==6
++    start=torch.load(initial,map_location='cpu',weights_only=False)
++    previous={k:start['model'][k].clone() for k in keys};rows=[];checkpoints=[]
++    for epoch in range(1,5):
++        path=run/f'epoch{epoch:02d}.pt';s=torch.load(path,map_location='cpu',weights_only=False)
++        # Exact name order is the source-defined optimizer group order, no optimizer constructed.
++        pg=s['optimizer']['param_groups'];assert len(pg)==len(group_names)
++        lookup={}
++        for group,named in zip(pg,group_names):
++            assert len(group['params'])==len(named)
++            lookup.update(zip(named,group['params']))
++        model.load_state_dict(s['model'],strict=True)
++        assert object_digest(model.state_dict())==object_digest(s['model'])
++        checkpoints.append(dict(epoch=epoch,path=str(path),sha256=sha(path),model_digest=object_digest(s['model']),actual_updates=s['actual_updates'],identity=s['identity']))
++        for key in keys:
++            v=s['model'][key];state=s['optimizer']['state'][lookup[key]];moment=state['exp_avg'];second=state['exp_avg_sq']
++            row=dict(epoch=epoch,key=key,shape=list(v.shape),optimizer_parameter_id=lookup[key],optimizer_group=1,
++                parameter_digest=object_digest(v),initial_parameter_digest=object_digest(start['model'][key]),
++                delta_from_initial_L2=float((v-start['model'][key]).double().norm()),
++                delta_from_previous_epoch_L2=float((v-previous[key]).double().norm()),
++                adam_step=int(state['step']),exp_avg_L2=float(moment.double().norm()),exp_avg_sq_sum=float(second.double().sum()),
++                exp_avg_nonzero=int(torch.count_nonzero(moment)),exp_avg_sq_nonzero=int(torch.count_nonzero(second)))
++            assert row['adam_step']==s['actual_updates'] and row['exp_avg_L2']>0 and row['exp_avg_sq_sum']>0 and row['delta_from_initial_L2']>0 and row['delta_from_previous_epoch_L2']>0
++            rows.append(row);previous[key]=v.clone()
++    assert sha(initial)==checkpoints[-1]['identity']['parent_identity']['initial_sha256']
++    logs=[]
++    for path in [initial.parent/'training.jsonl',run/'continuation_training.jsonl']:
++        windows=[json.loads(l) for l in path.read_text().splitlines() if l.strip()]
++        logs.append(dict(path=str(path),sha256=sha(path),windows=len(windows),
++            generator_nonzero_gradient_windows=sum(w['gradients']['generator']['L2']>0 for w in windows),
++            generator_gradient_tensor_counts=sorted({w['gradients']['generator']['tensors'] for w in windows}),
++            individual_relation_gradients_recorded=False))
++    # Actual training source is historical, not inferred just from today's class.
++    sources=[];manifests=[]
++    for label,mp in [('first_two_epochs',a.first_manifest),('continuation',a.continued_manifest)]:
++        manifest=read(mp);revision=manifest['execution_commit'];mh=sha(mp)
++        identity=checkpoints[-1]['identity']
++        assert mh==(identity['parent_identity']['code_manifest_sha256'] if label=='first_two_epochs' else identity['code_manifest_sha256'])
++        manifests.append(dict(stage=label,path=str(Path(mp).resolve()),sha256=mh,execution_commit=revision,checkpoint_identity_matched=True))
++        paths=['sdgm/four_branch_affine.py','sdgm/cardinality_ablation.py','sdgm/no_teacher_mechanism_scratch.py','sdgm/candidate_mechanisms.py',
++               'scripts/run_no_teacher_four_group.py' if label=='first_two_epochs' else 'scripts/continue_no_teacher_four_group.py']
++        for path in paths:
++            data=subprocess.check_output(['git','show',revision+':'+path]);h=hashlib.sha256(data).hexdigest()
++            assert h==manifest['files'][path]
++            sources.append(dict(stage=label,revision=revision,path=path,sha256=h,execution_manifest_matched=True))
++    report=dict(passed=True,base_commit=BASE,initial_checkpoint=dict(path=str(initial),sha256=sha(initial)),checkpoints=checkpoints,relation_keys=keys,parameter_epoch_evidence=rows,training_log_evidence=logs,historical_sources=sources,execution_manifests=manifests,
++        conclusion='All six B2 own last-relation compatibility parameters participated in the original relation computation and have nonzero saved Adam moments, steps and epoch-to-epoch changes. This is not support-to-acceptance calibration evidence.',
++        limits=['No individual per-step relation gradients were logged; cannot assert nonzero at every update.','Weight changes alone could include AdamW decay; nonzero first/second moments separately substantiate gradient history.','The B1 sigmoid/max/neighbor-mean recombination was not the B2 training objective. Its utility, calibration and acceptance mapping remain unverified.'],
++        optimizer_constructed=False,model_forward=False,real_images_read=False,parameter_updates=0,B1_or_B3_weights_loaded=False,
++        final_strict_load=True,missing_keys=[],unexpected_keys=[],new_parameter_keys=[],
++        support_mapping='design_only_pending_review',all_real_permissions=False)
++    (dest/'support_parameter_training_evidence.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
++    print(json.dumps(dict(passed=True,relation_parameters=len(keys),epoch_parameter_records=len(rows),logs=logs,optimizer_constructed=False,model_forward=False),ensure_ascii=False,indent=2))
++
++
++if __name__=='__main__':main()
+diff --git a/scripts/build_b2_selected_center_review.py b/scripts/build_b2_selected_center_review.py
+new file mode 100644
+index 0000000..f927c96
+--- /dev/null
++++ b/scripts/build_b2_selected_center_review.py
+@@ -0,0 +1,47 @@
++"""Configuration-only review package. Verify frozen metadata, no images or model."""
++import hashlib
++import json
++from pathlib import Path
++
++from sdgm.b2_node_interventions import validate_config
++
++BASE='53b8d562dd3dc12cefd8c59766ba169b76afed3a'
++DEST=Path('artifacts/b2_selected_center_review_20261206')
++OLD=Path('artifacts/b2_node_interventions_review_20261206')
++
++
++def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
++def read(p):return json.loads(Path(p).read_text())
++def write(p,v):Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
++
++
++def main():
++    DEST.mkdir(exist_ok=True,parents=True);binding=read(OLD/'protocol_binding.json')
++    root=Path('artifacts/candidate_module_v3_20261204/frozen')
++    for path,expected in binding['frozen_hashes'].items():assert sha(root/path)==expected,path
++    template=read(OLD/'b2_reference.json')
++    assert sha(template['evaluation']['metric_core'])==template['evaluation']['metric_core_sha256']
++    assert sha(template['inherited_config']['path'])==template['inherited_config']['sha256']
++    paths=['b2_reference','b2_feedback_scale','b2_support_accept','b2_selected_center_localize']
++    statuses={}
++    for path in paths:
++        c=read(OLD/(path+'.json')) if path!='b2_selected_center_localize' else read(OLD/'b2_reference.json')
++        c.update(schema='b2_node_review_config.v2',review_base_commit=BASE,path=path,selected_center_enabled=path=='b2_selected_center_localize')
++        c['refine_enabled']=False
++        if path=='b2_selected_center_localize':
++            c['localization_center']=dict(policy='selected_original_candidate',reference_center='internal_hard_affine_Ax',query_eligibility='original_selected_valid_and_source_valid_and_finite_source_and_finite_Ax',
++                query_budget='same single two-stage localization pass and original chunking',weight_source='same B2 own locator and own projected features',quality_valid_source='this pass only',fallback='none; original invalid/native rules',upstream_changed=False)
++            c['status']=dict(implementation='original_B2_with_equal_budget_center_replacement',synthetic_ready=True,real_validation=False,blocking_choices=[])
++        if path=='b2_support_accept':
++            c['status'].update(implementation='blocked; original observation and synthetic late gate interfaces only',
++                parameter_training_evidence='support_parameter_training_evidence.json',support_to_acceptance_mapping=None,
++                blocking_choices=['Review support mapping design and its separate train-only fitting protocol','Approve and implement pre-hard-fit probability/weight/soft-hard fit reassembly before any execution'])
++        if path=='b2_feedback_scale':c['status']['scope']='entire learned feedback residual, candidate and null together; not geometry-only ablation'
++        validate_config(c);assert not any(c['permissions'].values());write(DEST/(path+'.json'),c);statuses[path]=c['status']
++    binding.update(review_base_commit=BASE,paths=statuses,shared_code_delta='opt-in B2 localization center and opt-in trace; affine default exact; no new parameters',
++        metadata_hashes_verified=True,real_image_validation=False,legacy_postselect_refine='retired and runtime-blocked; no extra pass configuration',initial_exposure_reaudit=False)
++    write(DEST/'protocol_binding.json',binding)
++    print(json.dumps(dict(passed=True,frozen_files_verified=len(binding['frozen_hashes']),configs=paths,all_real_permissions=False),ensure_ascii=False))
++
++
++if __name__=='__main__':main()
+diff --git a/sdgm/b2_node_checkpoints.py b/sdgm/b2_node_checkpoints.py
+index f9e2650..1196ebf 100644
+--- a/sdgm/b2_node_checkpoints.py
++++ b/sdgm/b2_node_checkpoints.py
+@@ -26,6 +26,10 @@ def b2_checkpoints(config,output,inputs,meta,index=0,*,code_version,checkpoint_s
+         nullable_unexecuted_nodes=True)
+     if packet is None:
+         trace['summary']['final_eligible_correspondences']=None
++    center=None if details is None else details.get('localization_center')
++    trace['b2_node_extension']['localization_budget']=None if center is None else dict(
++        query_count=center['query_count'],locator_forward_calls=center['locator_forward_calls'],
++        policy=center['policy'],extra_localization_passes=0)
+     i=index;d=output['diagnostics'];initial=_array(output['initial_logits'])[i,0];final=_array(output['final_logits'])[i,0]
+     update=_array(d['feedback_candidate_update'])[i,0];null_update=_array(d['feedback_null_update'])[i,0,:,0]
+     for s,record in enumerate(trace['records']):
+@@ -61,7 +65,27 @@ def b2_checkpoints(config,output,inputs,meta,index=0,*,code_version,checkpoint_s
+             inlier=None if common_estimate is None else native.get('common_ransac_inlier'),
+             geometry_success=None if common_estimate is None else common_estimate['success'],
+             geometry_status=None if common_estimate is None else common_estimate['status'])
++        center_obs=dict(status='not_executed', policy=None, affine_center=None,
++            selected_candidate_center=None, actual_center=None, endpoint=None, quality=None,
++            valid=None, query_eligible=None, native_accepted=None, units='pixels')
++        if center is not None:
++            center_obs=dict(status='observed', policy=center['policy'],
++                candidate_id=selected_id, coordinate_frame=center['coordinate_frame'],units=center['units'],
++                **{name:_value(center[key][s]) for name,key in dict(
++                    affine_center='affine_centers',selected_candidate_center='selected_candidate_centers',
++                    actual_center='actual_centers',endpoint='endpoint',quality='quality',valid='valid',
++                    query_eligible='query_eligible',native_accepted='native_accepted',
++                    stage4_active='stage4_active',stage2_active='stage2_active').items()},
++                quality_source=center['quality_source'],coordinate_fallback=False,
++                invalid_policy='original_locator_valid_and_native_rules; no coordinate fallback')
++            if not center_obs['query_eligible']:
++                center_obs['status']='not_queried'
++                for key in ['actual_center','endpoint','quality','valid','stage4_active','stage2_active']:
++                    center_obs[key]=None
++            if selected_id is None:
++                center_obs['selected_candidate_center']=None
+         record['node_observations']=dict(
++            selected_center_localization=center_obs,
+             feedback=dict(strength=d['feedback_scale'],candidate_pre_scores=_value(initial[s,:4]),
+                 candidate_post_scores=_value(final[s,:4]),candidate_unscaled_increment=_value(update[s]),
+                 null_pre_score=_value(initial[s,4]),null_unscaled_increment=_value(null_update[s]),null_post_score=_value(final[s,4]),
+diff --git a/sdgm/b2_node_interventions.py b/sdgm/b2_node_interventions.py
+index e3e41c4..8936f85 100644
+--- a/sdgm/b2_node_interventions.py
++++ b/sdgm/b2_node_interventions.py
+@@ -1,8 +1,8 @@
+ """Review-only, mutually exclusive B2 node interventions; no runtime/optimizer.
+ 
+-Reference and feedback strength use the original generator/export. Support and
+-selected-coordinate refinement expose tested node operators, but assembled
+-real-data paths stay blocked pending the documented research choices. No GT API.
++Reference and feedback strength use the original generator/export. The selected
++center path replaces one original localization center, without another query.
++Support assembly and the legacy extra-query operator remain blocked. No GT API.
+ """
+ from contextlib import contextmanager
+ import math
+@@ -15,8 +15,8 @@ from .cardinality_ablation import prepare_inputs
+ from .coarse import sample_support
+ from .module_method_adapter import extract_for_common_fit
+ 
+-PATHS=('b2_reference','b2_feedback_scale','b2_support_accept','b2_postselect_refine')
+-FLAGS=('feedback_enabled','support_enabled','refine_enabled')
++PATHS=('b2_reference','b2_feedback_scale','b2_support_accept','b2_selected_center_localize','b2_postselect_refine')
++FLAGS=('feedback_enabled','support_enabled','refine_enabled','selected_center_enabled')
+ 
+ 
+ class PendingResearchDecision(RuntimeError):
+@@ -29,8 +29,9 @@ def validate_config(config):
+     flags=[config.get(k,False) for k in FLAGS]
+     if any(type(x) is not bool for x in flags) or sum(flags)>1:
+         raise ValueError('Three interventions are mutually exclusive')
+-    expected={'b2_reference':(False,False,False),'b2_feedback_scale':(True,False,False),
+-              'b2_support_accept':(False,True,False),'b2_postselect_refine':(False,False,True)}
++    expected={'b2_reference':(False,False,False,False),'b2_feedback_scale':(True,False,False,False),
++              'b2_support_accept':(False,True,False,False),'b2_postselect_refine':(False,False,True,False),
++              'b2_selected_center_localize':(False,False,False,True)}
+     if any(flags) and tuple(flags)!=expected[config['path']]:
+         raise ValueError('Enabled intervention does not match path')
+     scale=config.get('feedback_scale',1.)
+@@ -53,9 +54,9 @@ def b2_forward(generator,inputs,config,*,capture_nodes=False,capture_support=Fal
+     if generator.mechanism_config['method']!='affine_higher_order_support':
+         raise ValueError('Must supply the actual B2 generator')
+     if config.get('support_enabled'):
+-        raise PendingResearchDecision('B1 support is learned; source/readout mapping and acceptance binding need review')
++        raise PendingResearchDecision('B2 own relation training is audited; support mapping and pre-hard-fit binding still need review')
+     if config.get('refine_enabled'):
+-        raise PendingResearchDecision('B2 already localizes at A*x; raw-candidate replacement vs extra endpoint pass/budget unresolved')
++        raise PendingResearchDecision('Legacy extra-query interface retired; use equal-budget selected-center path')
+     scale=config['feedback_scale'] if config.get('feedback_enabled') else 1.
+     capture=capture_nodes or capture_support
+     kwargs={} if scale==1. and not capture else dict(feedback_scale=scale,capture_relation_input=capture)
+@@ -70,17 +71,25 @@ def reference_export(output,inputs,index,source_ids,candidate_ids,refiner,maps,s
+ 
+ def prepared_b2_path(generator,inputs,config,meta,index,refiner,maps,source_support,target_support,foundation,*,
+                      record=False,code_version=None,checkpoint_source=None):
+-    """Reference/feedback assembly from ALREADY supplied features, no data runner.
++    """Reference/feedback/selected-center assembly from supplied features only.
+ 
+-    Pending paths fail in b2_forward before localization. Public geometry stays
++    Pending support/legacy paths fail before localization. Public geometry stays
+     outside this function, exactly as in the deployed export protocol.
+     """
+     if record and (not code_version or checkpoint_source is None):
+         raise ValueError('Explicit code and checkpoint provenance required for trace')
+     output=b2_forward(generator,inputs,config,capture_nodes=record)
+     details={} if record else None
+-    packet=reference_export(output,inputs,index,meta['source_ids'][index],meta['candidate_ids'][index],
+-        refiner,maps,source_support,target_support,foundation,details=details)
++    if config.get('selected_center_enabled'):
++        # Same B2 locator/features/two-stage sampler, exactly one original pass.
++        with frozen_read(refiner):
++            packet=extract_for_common_fit('B2',output,inputs,inputs,None,index,
++                meta['source_ids'][index],meta['candidate_ids'][index],refiner,maps,
++                source_support,target_support,foundation,checkpoint_details=details,
++                localization_center='selected_candidate',capture_center_details=record)
++    else:
++        packet=reference_export(output,inputs,index,meta['source_ids'][index],meta['candidate_ids'][index],
++            refiner,maps,source_support,target_support,foundation,details=details)
+     trace=None
+     if record:
+         from .b2_node_checkpoints import b2_checkpoints
+diff --git a/sdgm/module_method_adapter.py b/sdgm/module_method_adapter.py
+index 229c0a3..cb9b6ec 100644
+--- a/sdgm/module_method_adapter.py
++++ b/sdgm/module_method_adapter.py
+@@ -84,7 +84,8 @@ def predicted_endpoint_export(method, output, raw, active, local, index, source_
+ 
+ 
+ def extract_for_common_fit(method, output, raw, active, local, index, source_ids, candidate_ids,
+-                           refiner, maps, source_support, target_support, foundation, *, checkpoint_details=None):
++                           refiner, maps, source_support, target_support, foundation, *, checkpoint_details=None,
++                           localization_center='affine', capture_center_details=False):
+     """Future tensor adapter: unchanged locator/selection, omit native final fit.
+ 
+     This function is not called on real images in this delivery.
+@@ -93,6 +94,10 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
+     from .four_branch_localization import refine_one_branch
+     from .multicandidate_geometry import choose_after_refinement
+     from .geometry import homogeneous
++    if localization_center not in ('affine', 'selected_candidate'):
++        raise ValueError('Unknown localization center policy')
++    if localization_center != 'affine' and method != 'B2':
++        raise ValueError('Selected-center comparison is registered only for B2')
+     if method == 'B3':
+         validate_b3_contract(output, active, local)
+     valid_coarse = bool(output['hard_valid'][index, 0])
+@@ -116,6 +121,20 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
+             centers = source[0] @ matrix[:, :2].T + matrix[:, 2]
+             valid = output['selected_valid'][index, 0] & active['source_valid'][index]
+             valid &= torch.isfinite(source[0]).all(-1) & torch.isfinite(centers).all(-1)
++            # Query eligibility remains EXACTLY the original affine-center mask.
++            # A replacement center changes observations, never the query budget.
++            affine_centers = centers
++            candidate_centers = None
++            if localization_center == 'selected_candidate' or capture_center_details:
++                choice = output['selected_candidate'][index, 0]
++                rows = torch.arange(n, device=source.device)
++                candidate_centers = raw['candidate_xy'][index, rows, choice.clamp(0, 3)]
++                candidate_ok = (choice >= 0) & (choice < 4) & raw['candidate_valid'][index, rows, choice.clamp(0, 3)]
++                candidate_ok &= torch.isfinite(candidate_centers).all(-1)
++                if localization_center == 'selected_candidate':
++                    if bool((valid & ~candidate_ok).any()):
++                        raise ValueError('Selected identity/coordinate invalid: cannot preserve reference query eligibility')
++                    centers = candidate_centers
+             localized = refine_one_branch(refiner, {k: v[index:index+1] for k, v in maps.items()}, source, centers,
+                 valid, source_support[index:index+1], target_support[index:index+1], foundation['refiner']['chunk_queries'])
+             target, eligibility, quality = localized['refined'], localized['valid'], localized['probability']
+@@ -130,6 +149,21 @@ def extract_for_common_fit(method, output, raw, active, local, index, source_ids
+                 for stage in ['stage4_active', 'stage2_active']:
+                     if stage in localized:
+                         checkpoint_details[stage] = localized[stage].copy()
++                if capture_center_details:
++                    checkpoint_details['localization_center'] = dict(
++                        status='observed', policy=localization_center,
++                        affine_centers=affine_centers.detach().cpu().numpy().copy(),
++                        selected_candidate_centers=candidate_centers.detach().cpu().numpy().copy(),
++                        actual_centers=centers.detach().cpu().numpy().copy(),
++                        query_eligible=valid.cpu().numpy().copy(),
++                        endpoint=target.copy(), quality=quality.copy(), valid=eligibility.copy(),
++                        stage4_active=localized['stage4_active'].copy(),
++                        stage2_active=localized['stage2_active'].copy(),
++                        query_count=int(valid.sum()),
++                        locator_forward_calls=(int(valid.sum())+foundation['refiner']['chunk_queries']-1)//foundation['refiner']['chunk_queries'],
++                        coordinate_frame='original256_pixelcenters_xy', units='pixels',
++                        coordinate_fallback=False, quality_source='this_localization_pass',
++                        native_accepted=selected['accepted'].copy())
+         return predicted_endpoint_export(method, output, raw, active, local, index, source_ids, candidate_ids,
+                                          localized=localized, native_accepted=selected['accepted'])
+ 
+diff --git a/tests/test_b2_selected_center.py b/tests/test_b2_selected_center.py
+new file mode 100644
+index 0000000..a3c9aa5
+--- /dev/null
++++ b/tests/test_b2_selected_center.py
+@@ -0,0 +1,233 @@
++"""Equal-budget center comparison. Artificial tensors only; no optimizer."""
++import copy
++import importlib.util
++from pathlib import Path
++import subprocess
++
++import numpy as np
++import pytest
++import torch
++from torch import nn
++
++from sdgm.b2_node_interventions import prepared_b2_path, validate_config, frozen_read
++from sdgm.module_method_adapter import extract_for_common_fit
++from sdgm.four_branch_smoke_audit import object_digest
++from sdgm.b2_node_checkpoints import offline_label_flows
++from test_b2_node_interventions import b2, cfg, meta_for, synthetic_scope
++from test_four_branch_localization import case as local_case
++
++BASE='53b8d562dd3dc12cefd8c59766ba169b76afed3a'
++
++
++def center_config(enabled=True):
++    return dict(cfg(),path='b2_selected_center_localize',selected_center_enabled=enabled)
++
++
++class Locator(nn.Module):
++    def __init__(self,kind='zero'):
++        super().__init__();self.weight=nn.Parameter(torch.tensor(0.));self.register_buffer('marker',torch.tensor(1.));self.kind=kind;self.seen=[]
++    def forward(self,maps,source,center,valid,ss,ts):
++        assert not self.training and not torch.is_grad_enabled()
++        self.seen.append((source.clone(),center.clone(),valid.clone()))
++        xy=center.clone();ok=valid.clone();q=torch.full_like(valid,.9,dtype=xy.dtype)
++        if self.kind=='move':xy+=torch.tensor([1.,-1.])
++        if self.kind=='invalid':ok[:]=False
++        if self.kind=='low':q[:]=.1
++        if self.kind=='nan':xy[:]=torch.nan;ok[:]=False
++        if self.kind=='outside':xy[...,0]=300.;ok[:]=False
++        if self.kind=='quality_by_center':q=torch.where(center[...,0]-source[...,0,None]>3.,.1,.9)
++        stage=dict(active=valid.clone(),valid=valid[...,None].clone(),prob=torch.ones_like(valid[...,None],dtype=xy.dtype))
++        return dict(first=xy,refined=xy,residual=torch.zeros_like(xy),valid=ok,probability=q,stage4=stage,stage2=stage)
++
++
++def terminal_case(batch=1):
++    args=local_case();source=args['source_xy'].repeat(batch,1,1);n=source.shape[1]
++    slot=torch.arange(n)%4
++    candidates=source[:,:,None].repeat(1,1,4,1)+torch.tensor([18.,18.])
++    candidates[:,torch.arange(n),slot]=source+torch.tensor([4.,1.])
++    x=dict(source_xy=source,candidate_xy=candidates,source_valid=torch.ones(batch,n,dtype=torch.bool),candidate_valid=torch.ones(batch,n,4,dtype=torch.bool))
++    affine=torch.eye(3)[:2].repeat(batch,1,1,1);affine[:,:,:,2]=torch.tensor([2.,0.])
++    out=dict(selected_candidate=slot[None,None].repeat(batch,1,1),selected_valid=torch.ones(batch,1,n,dtype=torch.bool),affine_hard=affine,hard_valid=torch.ones(batch,1,dtype=torch.bool))
++    meta=meta_for(x)
++    kw=dict(refiner=Locator().eval(),maps={k:v.repeat(batch,1,1,1) for k,v in args['maps'].items()},source_support=args['source_support'].repeat(batch,1,1,1),target_support=args['target_support'].repeat(batch,1,1,1),foundation=copy.deepcopy(args['foundation']))
++    kw['foundation']['refiner']['chunk_queries']=5
++    return x,out,meta,kw
++
++
++def export(x,out,meta,kw,index=0,policy='selected_candidate',capture=True):
++    details={}
++    packet=extract_for_common_fit('B2',out,x,x,None,index,meta['source_ids'][index],meta['candidate_ids'][index],**kw,checkpoint_details=details,localization_center=policy,capture_center_details=capture)
++    return packet,details
++
++
++def toolkit(packet,mask):
++    p=Path('artifacts/k4h1_independent_metrics_20261205/provided_toolkit/registration_metrics.py')
++    spec=importlib.util.spec_from_file_location('independent_metrics_center_test',p);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
++    ids=np.flatnonzero(packet.eligible)
++    s,t,q,kept=module.filter_initial_matches(packet.source_xy[ids],packet.target_xy[ids],packet.scores[ids],mask0=mask,mask1=mask)
++    result=module.common_affine_output(s,t)
++    return ids[kept],result
++
++
++def test_default_adapter_exact_pre_review_source_packets_details_rng():
++    x,out,meta,kw=terminal_case();source=subprocess.check_output(['git','show',BASE+':sdgm/module_method_adapter.py'],text=True)
++    ns={'__name__':'sdgm._old_center_adapter','__package__':'sdgm'};exec(compile(source,'old_adapter.py','exec'),ns)
++    for method in ['B0','B1','B2']:
++        d1={};d2={};before=object_digest((x,out,kw['refiner'].state_dict()));rng=torch.get_rng_state().clone()
++        a=ns['extract_for_common_fit'](method,out,x,x,None,0,meta['source_ids'][0],meta['candidate_ids'][0],**kw,checkpoint_details=d1)
++        b=extract_for_common_fit(method,out,x,x,None,0,meta['source_ids'][0],meta['candidate_ids'][0],**kw,checkpoint_details=d2)
++        assert object_digest(vars(a))==object_digest(vars(b)) and object_digest(d1)==object_digest(d2)
++        assert before==object_digest((x,out,kw['refiner'].state_dict())) and torch.equal(rng,torch.get_rng_state())
++
++
++def test_center_only_replacement_same_mask_budget_mixed_slots_new_endpoints_quality():
++    x,out,meta,kw=terminal_case();before=object_digest((x,out));ref,rd=export(x,out,meta,kw,policy='affine');reference_calls=len(kw['refiner'].seen);kw['refiner'].seen.clear()
++    variant,vd=export(x,out,meta,kw)
++    r=rd['localization_center'];v=vd['localization_center']
++    np.testing.assert_array_equal(r['query_eligible'],v['query_eligible'])
++    assert len(kw['refiner'].seen)==reference_calls==v['locator_forward_calls']==4
++    assert v['query_count']==16 and sum(z[0].shape[1] for z in kw['refiner'].seen)==16
++    np.testing.assert_array_equal(v['actual_centers'],x['candidate_xy'][0,torch.arange(16),out['selected_candidate'][0,0]].numpy())
++    np.testing.assert_array_equal(variant.target_xy,v['actual_centers'])
++    np.testing.assert_array_equal(ref.target_xy,r['affine_centers'])
++    np.testing.assert_array_equal(variant.scores,v['quality'])
++    assert before==object_digest((x,out)) and variant.candidate_ids==ref.candidate_ids
++    kept,(fitted,matrix,status)=toolkit(variant,np.ones((256,256),bool))
++    assert len(kept)==16 and matrix is not None
++    np.testing.assert_allclose(np.asarray(matrix)[:2,2],[4.,1.],atol=1e-5,rtol=0)
++
++
++@pytest.mark.parametrize('kind',['invalid','low','nan','outside','quality_by_center'])
++def test_new_valid_quality_drive_native_filter_terminal_no_fallback_acceptance(kind):
++    x,out,meta,kw=terminal_case();reference,_=export(x,out,meta,kw,policy='affine')
++    assert reference.eligible.all()
++    kw['refiner']=Locator(kind).eval();packet,details=export(x,out,meta,kw)
++    d=details['localization_center']
++    assert not packet.eligible.any() and not d['native_accepted'].any()
++    np.testing.assert_array_equal(packet.scores,d['quality'])
++    assert not d['coordinate_fallback'] and d['quality_source']=='this_localization_pass'
++    if kind=='nan':assert np.isnan(packet.target_xy).all()
++    if kind=='outside':assert (packet.target_xy[:,0]==300.).all()
++    if kind in ['low','quality_by_center']:assert (packet.scores<.5).all() and d['valid'].all()
++    kept,(_,matrix,status)=toolkit(packet,np.ones((256,256),bool));assert not len(kept) and matrix is None
++
++
++def test_nonzero_local_displacement_keeps_identity_scores_pool_and_upstream_matrix():
++    x,out,meta,kw=terminal_case();kw['refiner']=Locator('move').eval();before=object_digest((x,out))
++    p,d=export(x,out,meta,kw);centers=d['localization_center']['selected_candidate_centers']
++    np.testing.assert_array_equal(p.target_xy,centers+[1.,-1.]);assert before==object_digest((x,out))
++    assert p.candidate_ids==[meta['candidate_ids'][0][i][out['selected_candidate'][0,0,i]] for i in range(16)]
++
++
++@pytest.mark.parametrize('mode',['hard_invalid','all_null','all_invalid','three','mixed_batch','bad_selected'])
++def test_boundaries_and_reference_query_eligibility(mode):
++    x,out,meta,kw=terminal_case(batch=2 if mode=='mixed_batch' else 1)
++    if mode=='hard_invalid':out['hard_valid'][:]=False
++    if mode in ['all_null','all_invalid']:
++        out['selected_candidate'][:]=-1;out['selected_valid'][:]=False
++        if mode=='all_invalid':x['candidate_valid'][:]=False
++    if mode=='three':out['selected_valid'][:,:,3:]=False
++    if mode=='mixed_batch':out['selected_valid'][1,:,7:]=False
++    if mode=='bad_selected':x['candidate_xy'][0,0,out['selected_candidate'][0,0,0]]=torch.nan
++    if mode=='bad_selected':
++        with pytest.raises(ValueError,match='preserve reference query eligibility'):export(x,out,meta,kw)
++        assert not kw['refiner'].seen;return
++    for i in range(len(x['source_xy'])):
++        kw['refiner'].seen.clear();p,d=export(x,out,meta,kw,index=i)
++        if mode=='hard_invalid':assert not len(p.source_xy) and not kw['refiner'].seen;continue
++        expected=out['selected_valid'][i,0].numpy()
++        np.testing.assert_array_equal(d['localization_center']['query_eligible'],expected)
++        assert sum(z[0].shape[1] for z in kw['refiner'].seen)==int(expected.sum())
++        kept,(_,matrix,_)=toolkit(p,np.ones((256,256),bool))
++        if mode in ['all_null','all_invalid','three']:assert matrix is None
++
++
++def test_query_mask_uses_reference_finite_centers_not_replacement_centers():
++    x,out,meta,kw=terminal_case();out['affine_hard'][0,0,0,0]=torch.nan
++    # Inconsistent hard_valid + nonfinite matrix preserves the original explicit
++    # homogeneous-matrix error; neither policy may use finite candidates to query.
++    for policy in ['affine','selected_candidate']:
++        with pytest.raises(ValueError,match='finite 2x3 or 3x3'):export(x,out,meta,kw,policy=policy)
++        assert not kw['refiner'].seen
++
++
++def test_complete_path_recording_disabled_exact_GT_isolated_and_frozen_state_restored():
++    _,x,gt,_,model=b2();args=local_case();meta=meta_for(x);head=args['refiner']
++    kw={k:args[k] for k in ['maps','source_support','target_support','foundation']};kw['refiner']=head
++    original=prepared_b2_path(model,x,cfg(),meta,0,**kw)
++    disabled=prepared_b2_path(model,x,center_config(False),meta,0,**kw)
++    assert object_digest(original)==object_digest(disabled)
++    # Intentionally start mixed modes/flags; variant must restore them, no BN/RNG mutation.
++    head.train();next(head.parameters()).requires_grad_(True)
++    state=object_digest(head.state_dict());modes=[m.training for m in head.modules()];flags=[p.requires_grad for p in head.parameters()];rng=torch.get_rng_state().clone()
++    off=prepared_b2_path(model,x,center_config(),meta,0,**kw)
++    on=prepared_b2_path(model,x,center_config(),meta,0,**kw,record=True,code_version='synthetic',checkpoint_source={'scope':'synthetic'})
++    assert object_digest(vars(off['packet']))==object_digest(vars(on['packet']))
++    assert torch.equal(rng,torch.get_rng_state()) and state==object_digest(head.state_dict())
++    assert modes==[m.training for m in head.modules()] and flags==[p.requires_grad for p in head.parameters()]
++    assert all(p.grad is None for p in head.parameters())
++    for key in ['final_logits','selected_candidate','selected_valid','selected_weight','affine_hard']:
++        torch.testing.assert_close(original['output'][key],on['output'][key],atol=0,rtol=0)
++    a=offline_label_flows(on['trace'],gt[0].numpy());other=gt[0].numpy().copy();other[:,2]+=100
++    b=offline_label_flows(on['trace'],other);assert a!=b
++    assert object_digest(vars(off['packet']))==object_digest(vars(on['packet']))
++    for record in on['trace']['records']:
++        d=record['node_observations']['selected_center_localization']
++        assert d['status']==('observed' if d['query_eligible'] else 'not_queried') and d['quality_source']=='this_localization_pass'
++        if not d['query_eligible']:assert d['endpoint'] is None and d['quality'] is None
++        assert record['node_observations']['terminal']['inlier'] is None
++    budget=on['trace']['b2_node_extension']['localization_budget']
++    assert budget['query_count']==sum(r['node_observations']['selected_center_localization']['query_eligible'] for r in on['trace']['records'])
++    assert budget['extra_localization_passes']==0
++    # Internal B2 scoring remains differentiable; terminal read cannot leak gradients.
++    logits=on['output']['final_logits'];torch.where(torch.isfinite(logits),logits,0.).sum().backward()
++    assert any(p.grad is not None and p.grad.abs().sum()>0 for p in model.score.parameters())
++    assert all(p.grad is None for p in head.parameters())
++
++
++def test_selected_candidate_identity_follows_permutation_not_slot_number():
++    x,out,meta,kw=terminal_case();p,_=export(x,out,meta,kw)
++    order=torch.tensor([2,0,3,1]);xx=copy.deepcopy(x);oo=copy.deepcopy(out);mm=copy.deepcopy(meta)
++    xx['candidate_xy']=xx['candidate_xy'][:,:,order];xx['candidate_valid']=xx['candidate_valid'][:,:,order]
++    oo['selected_candidate']=order.argsort()[out['selected_candidate']]
++    mm['candidate_ids']=[[[r[j] for j in order] for r in meta['candidate_ids'][0]]]
++    q,_=export(xx,oo,mm,kw)
++    assert object_digest(vars(p))==object_digest(vars(q))
++
++
++@pytest.mark.parametrize('flag',['feedback_enabled','support_enabled','refine_enabled'])
++def test_three_active_interventions_and_retired_extra_pass_cannot_combine(flag):
++    with pytest.raises(ValueError):validate_config(dict(center_config(),**{flag:True}))
++
++
++def test_replacement_not_exposed_as_other_methods_or_GT_api():
++    x,out,meta,kw=terminal_case()
++    with pytest.raises(ValueError):extract_for_common_fit('B1',out,x,x,None,0,meta['source_ids'][0],meta['candidate_ids'][0],**kw,localization_center='selected_candidate')
++    with pytest.raises(TypeError):export(x,out,meta,dict(kw,reference_affine=torch.eye(3)))
++
++
++@pytest.mark.parametrize('failure',['unsupported','low_quality'])
++def test_actual_two_stage_locator_failure_uses_its_new_valid_and_quality(failure):
++    x,out,meta,kw=terminal_case();real=local_case()['refiner'];kw['refiner']=real
++    if failure=='unsupported':kw['target_support'].zero_()
++    else:
++        with torch.no_grad():real.quality[-1].bias.fill_(-2.)
++    state=object_digest(real.state_dict());packet,d=export(x,out,meta,kw)
++    assert not packet.eligible.any() and state==object_digest(real.state_dict())
++    if failure=='unsupported':assert not d['localization_center']['valid'].any()
++    else:assert (d['localization_center']['quality']<.5).all()
++    kept,(_,matrix,_)=toolkit(packet,np.ones((256,256),bool));assert not len(kept) and matrix is None
++
++
++def test_all_six_own_relation_parameters_have_synthetic_original_loss_gradient():
++    from sdgm.candidate_mechanisms import mechanism_loss
++    from sdgm.four_branch_geometry import control_grid
++    config,x,gt,_,model=b2();out=model(**x);controls=control_grid((256,256),x['source_xy'])
++    loss,detail=mechanism_loss(out,x,gt,torch.ones_like(x['source_valid']),controls,torch.ones(controls.shape[:2],dtype=torch.bool),config['loss'],method='affine_higher_order_support')
++    state=object_digest(model.state_dict());loss.backward()
++    keys=[]
++    for name,p in model.named_parameters():
++        if name.startswith('relations.1.') and name.split('.')[2] in ['left','right','relative','support_score']:
++            assert p.grad is not None and torch.isfinite(p.grad).all() and p.grad.abs().sum()>0,name
++            keys.append(name)
++    assert len(keys)==6 and state==object_digest(model.state_dict())
